@@ -19,16 +19,51 @@ head, face, hair, flame, leg glow and any effect, separately.
 | SPEC | 12 | drawing a binding ring of teal light |
 | SOUL | 16 | FINAL LINE, with his sister behind him |
 
-## The one thing to watch
+## The resolution ceiling, and the one follow-up message
 
-A twelve-frame row is a lot to ask for in one image, and the first time we
-tried it the figures came back 207 pixels tall against a 344-pixel base sprite.
-Every prompt below therefore states the pixel arithmetic outright and asks it
-to warn you BEFORE drawing if it cannot hit that size, so you find out without
-burning a generation. If a sheet still arrives short, reply "redraw this at
-twice the resolution" rather than sending it on — I can correct scale, colour,
-registration, fringing and timing, but I cannot recover detail that was never
-drawn.
+A twelve-frame row in one image is past what the generator can render at full
+size. Asked for it, it reported its verified four-frame output as 2,172 x 724
+and warned before drawing, exactly as these prompts instruct. Measured against
+the real sheets it has delivered, that is if anything an undersell: those came
+back 1,774 to 1,941 wide and 810 to 887 tall, with the figure 740 to 855 pixels.
+Four frames at full size is comfortable. Twelve is not.
+
+So each clip is generated as three strips of four, from the SAME single prompt.
+Paste the prompt once. When it offers to split the sheet, send the follow-up
+below. Then say "next" twice. Three images come back and I assemble them.
+
+Do not let it assemble or upscale. Upscaling three strips to 9,000 x 950 adds
+no detail and softens every edge. Registration, scale matching, de-fringing,
+ordering, timing and the loop back to idle all happen in the pipeline.
+
+### The follow-up message
+
+```text
+Three strips of four is right. Do that. But three corrections:
+
+1. DO NOT assemble them into one sheet. DO NOT upscale anything. DO NOT pad to
+   9,000 x 950. Deliver three separate images at the maximum native resolution
+   you can actually render. I assemble, register and scale-match them myself
+   afterwards, and upscaling first would only destroy detail I need.
+
+2. FIGURE HEIGHT BEATS FRAME COUNT. Each figure must be at least 700 pixels
+   tall. If four frames at that height needs a wider image than you quoted,
+   make it wider. Never shrink him to fit the canvas.
+
+3. SCALE LOCK ACROSS ALL THREE IMAGES. His head must be exactly the same size
+   in all twelve frames, across all three strips. Do not zoom in for the impact
+   frame. Keep his boots on the same baseline in every strip. Everything else
+   from the brief stands: fully transparent background, nothing touching a cell
+   edge, teal flame only, no weapons, no text.
+
+Generate strip 1 now: frames 1 to 4. Then stop and wait. I will say "next" for
+frames 5 to 8, and "next" again for frames 9 to 12.
+```
+
+Check strip 1 before going on: if the figure is under about 700 pixels tall,
+push for a redraw then, not after all three are done. Scale drift between
+strips is expected and I correct it automatically, so never re-roll for size
+differences between images.
 
 ---
 
