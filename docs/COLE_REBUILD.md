@@ -164,122 +164,169 @@ rather than surface texture, because texture is what blew the colour count up.
 Proportions are still specified, but as "match image 1" rather than as the
 headline fix.
 
+## Revision 6 — chibi, matching the cast's other children
+
+Rendering the cast at their true tracker heights settled the last open
+question, and it reversed an earlier decision of mine.
+
+| sprite | tracker ratio | build | colours |
+|---|--:|---|--:|
+| Mira | 1.56 | chibi, ~3.5 heads | 647 |
+| **Cole, target** | **1.70** | **chibi, ~3.5 heads** | target a few hundred |
+| Evie | 1.62 | chibi, ~3.5 heads | **150** |
+| Kevanna | 1.83 | chibi, ~3.5 heads | 424 |
+| Dahlia | — | realistic, ~6 heads | 335 |
+| Neven | 2.25 | realistic, ~6.5 heads | 185 |
+
+Every child already in the cast is chibi at roughly 3.5 head-heights. Dahlia
+and Neven are the realistic ones. The earlier "realistic child, ~5 heads"
+decision, which I recommended, would have put Cole in Neven's system: at
+near-identical on-screen height beside Mira his head would have been about 40%
+smaller than hers, and they would not have read as the same cast.
+
+So Cole is chibi, and Dahlia is dropped as a reference entirely.
+
+**Evie becomes image 1.** She is a child, in the right system, and at 150
+distinct colours she is the flattest sprite in the cast — a better style
+target than anything else available.
+
+**Cole's on-screen ratio goes to 1.70**, up from 1.57. That puts him clearly
+above Mira at 1.56 and Evie at 1.62, still well under Kevanna at 1.83. This is
+a single number in the atlas and needs no redraw; apply it when the new sprite
+is packed.
+
 ## Reference images
 
 Kept in `sprites/cole/ref/`:
 
 | file | role |
 |---|---|
-| `proportion_target_dahlia.png` | image 1 — style, flatness and build target |
+| `style_target_evie.png` | image 1 — build, flatness and style target |
 | `cole_design_v1.png` | image 2 — WHAT he wears and carries, never HOW it is drawn |
 | `cole_official_art.png` | image 3 — his face |
-| `dreamer_grasp.png` | superseded by the design image |
-| `lab_of_horrors.jpg` | superseded |
-| `axe_omega.jpg` | superseded |
+| `scale_peer_mira.png` | not attached; the height he is measured against |
+| `proportion_target_dahlia.png` | superseded, wrong proportion system |
+| `dreamer_grasp.png`, `lab_of_horrors.jpg`, `axe_omega.jpg` | superseded by the design image |
 
 ---
 
 ## STEP 1 — THE BASE SPRITE PROMPT
 
-Attach three images in this order: Dahlia's A-pose, the design image, the
-official art.
+Attach three images in this order: Evie, the design image, the official art.
 
 ```text
 Draw Cole: one standing full-body character sprite on a fully transparent
-background, in the exact art style of ATTACHED IMAGE 1.
+background, drawn in exactly the same style and body proportions as
+ATTACHED IMAGE 1.
 
-=== THE THREE ATTACHMENTS, AND WHAT EACH IS FOR ===
-Read this first. Three images, three different jobs, do not mix them up.
+=== THE THREE ATTACHMENTS ===
+Three images, three different jobs. Do not mix them up.
 
-IMAGE 1 — a red-haired girl in a white hoodie. A DIFFERENT CHARACTER. Do not
-draw her, do not copy her hair, face, hoodie or colours. She is the STYLE AND
-BUILD TARGET. Cole must look like he was drawn by the same artist, on the same
-day, for the same game. Copy her flat shading, her clean even linework, her
-simplicity, and her child body proportions.
+IMAGE 1 — a girl with grey-green twin-tails in a dark top and baggy trousers.
+A DIFFERENT CHARACTER. Do not draw her, and do not copy her hair, face,
+clothing or colours. She is the STYLE AND BUILD TARGET. Cole must look like
+the same artist drew him for the same game on the same day. Copy her
+proportions, her flat shading, her clean linework and her simplicity.
 
 IMAGE 2 — a boy with three arms. This is COLE and his DESIGN IS CORRECT. Take
-from it WHAT he is wearing and carrying and WHICH arm is which. Do NOT take
-HOW it is drawn: image 2 is painted with gradients and far too much detail,
-and that is the single thing this redraw must fix.
+from it WHAT he wears and carries and WHICH arm is which. Do NOT copy HOW it
+is drawn. Image 2 is painted with gradients, far too detailed, and far too
+tall and old. Those are exactly the things this redraw fixes.
 
 IMAGE 3 — official artwork of Cole, head and shoulders. His FACE: face shape,
-eye shape, skin tone, the small scar marks on his cheek and nose, how his teal
-hair falls. His eyes there are ordinary brown; here they GLOW VIOLET.
-Do not reproduce the watermark.
+skin tone, the small scar marks on his cheek and nose, and how his teal hair
+falls. His eyes there are ordinary brown; here they GLOW VIOLET. Do not
+reproduce the watermark.
 
-=== THE MOST IMPORTANT RULE: DRAW IT FLAT ===
-This is the one thing that went wrong last time and the one thing that matters
-most now.
+=== RULE 1: CHIBI BUILD. COPY IMAGE 1'S PROPORTIONS EXACTLY. ===
+This is the most important rule and the one that has failed every attempt.
 
-Every surface is ONE FLAT COLOUR, plus at most ONE darker shadow tone, plus at
-most ONE lighter highlight. THREE TONES PER MATERIAL, MAXIMUM. Hard edges
+Cole is a small child built the same way as the girl in IMAGE 1:
+- His HEAD IS ENORMOUS relative to his body: roughly ONE THIRD of his total
+  standing height, hair included. Measure it. Head stacked three and a half
+  times equals his full height from hair to boot soles.
+- His BODY IS SMALL AND COMPACT: a short torso, short stubby arms and legs,
+  narrow shoulders barely wider than his head is at the jaw.
+- SIMPLE SMALL HANDS. Do not draw detailed fingers with knuckles.
+- BIG EYES filling a lot of the face, placed low on the head.
+- CHUNKY OVERSIZED BOOTS, like IMAGE 1's.
+
+The boy in IMAGE 2 is far too tall, too lanky and too old. He is drawn at
+five or six head-heights. CUT THAT IN HALF. Shrink the body, shorten the
+limbs, and make the head huge. If your Cole does not have the same
+head-to-body ratio as the girl in IMAGE 1, the drawing is wrong.
+
+He is CHIBI. Cute, small and stylised, not a realistically proportioned
+figure.
+
+=== RULE 2: DRAW IT FLAT ===
+Every surface is ONE FLAT COLOUR, plus at most ONE darker shadow tone, plus
+at most ONE lighter highlight. THREE TONES PER MATERIAL, MAXIMUM. Hard edges
 between them. Nothing blends.
 
 - NO GRADIENTS anywhere, on anything, ever.
-- NO soft or blurred shading. NO airbrushing. NO ambient occlusion.
+- NO soft or blurred shading, NO airbrushing, NO ambient occlusion.
 - NO metallic reflections, NO glossy speculars, NO chrome sheen.
-- NO surface texture, NO noise, NO grain, NO carbon-fibre weave pattern, NO
+- NO surface texture, NO noise, NO grain, NO carbon-fibre pattern, NO
   hatching, NO scratch textures.
 - If you are about to blend two colours, stop and use a hard edge instead.
 
-SIMPLIFY THE HARDWARE. The machinery on him is complex in CONCEPT but must be
-drawn with FEW, BIG, CLEAN SHAPES. Draw each armour plate as one simple
-silhouette with one flat fill. Cut the number of panel lines, bolts, seams,
-vents and small parts down hard — keep only the few that define the shape.
-A reader at thumbnail size must still understand every part of him.
+IMAGE 1 uses only a few dozen colours in the whole drawing. IMAGE 2 uses
+thousands. Be as economical as IMAGE 1.
 
-Compare: IMAGE 1 uses only a few dozen colours in total. IMAGE 2 uses
-thousands. Your drawing must be as economical as IMAGE 1.
+=== RULE 3: SIMPLIFY THE HARDWARE HARD ===
+He carries a lot of machinery, and on a small chibi body it will not fit
+unless it is drastically simplified. Draw every mechanical part as a FEW BIG
+CLEAN SHAPES with flat fills. Cut panel lines, bolts, seams, vents and small
+parts down to the handful that define each shape. Everything must still read
+clearly at thumbnail size.
 
-GRITTY WITHOUT TEXTURE: he is worn and field-repaired, but show that with a
-FEW hard-edged chips, dents and scorch marks drawn as simple flat shapes, not
-as texture or dirt. Maybe five or six marks on the whole figure. No more.
-
-=== BUILD ===
-Cole is a CHILD of about ten. Match IMAGE 1's proportions: a head large in
-proportion to the body, shorter legs relative to the torso than an adult,
-narrow shoulders, a short neck, slim limbs with real joints and real length.
-A soft round young face, no adult jawline, no cheekbones, no musculature.
-He is a small realistic child, NOT stubby, squashed or super-deformed.
+Worn and field-repaired is shown with FIVE OR SIX hard-edged chips or scorch
+marks on the whole figure, drawn as simple flat shapes. Not texture, not dirt.
 
 === HIS THREE ARMS — THE POINT OF THE DESIGN ===
-Three arms from three sources, none matching. Each drawn flat and simple.
+Three arms from three sources, none matching. All short and stubby to match
+his chibi build.
 
-RIGHT ARM, on the VIEWER'S LEFT — his own FLESH arm. Brown skin, black sleeve.
-A few fine glowing RED LINES under the skin of the hand, wrist and forearm,
-drawn as thin clean lines, not a glow cloud. A small circular REPULSER DISC in
-the palm with a pale blue-white centre. A small rectangular DOCKING PORT on
-the outside of the wrist. Not armoured. Not burning.
+RIGHT ARM, on the VIEWER'S LEFT — his own FLESH arm. Brown skin, black
+sleeve, a small simple hand. A few thin glowing RED LINES under the skin of
+the hand and forearm, drawn as clean thin lines, never a glow cloud. A small
+circular REPULSER DISC in the palm with a pale blue-white centre. A small
+rectangular DOCKING PORT on the outside of the wrist. Not armoured, not
+burning.
 
-LEFT ARM, on the VIEWER'S RIGHT — a crude dark metal prosthetic. Blocky
-blackened plates, simple shapes. A few glowing ORANGE seams between the
-plates and a short row of vent slots on the forearm. ORANGE FLAME burns off
-it, drawn as clean flat flame shapes with two tones, not as soft fire. THIS IS
-THE ONLY FIRE ON HIM.
+LEFT ARM, on the VIEWER'S RIGHT — a crude dark metal prosthetic. Chunky
+blackened plates in simple blocky shapes. A few glowing ORANGE seams between
+plates and a couple of vent slots. ORANGE FLAME burns off it, drawn as clean
+flat flame shapes in two tones, never as soft fire. THIS IS THE ONLY FIRE ON
+HIM.
 
 THIRD ARM, mounted on his UPPER BACK at the right shoulder blade — rising
 above his shoulder line and hanging down his right side, hand open near his
-hip. DEEP RED flat armour plates over a black frame, a few bronze accents,
-slim black fingers. It is an ADULT-SIZED arm on a child, so it is clearly too
-big for him. That is intentional. It is PAINTED red and DOES NOT GLOW.
+hip. DEEP RED flat armour plates over a black frame with a couple of bronze
+accents and slim dark fingers. It is a FULL-SIZED ADULT ARM on a tiny chibi
+body, so it is comically too big for him and nearly as long as he is tall.
+That is intentional and should be obvious. It is PAINTED red and DOES NOT
+GLOW.
 
 === EVERYTHING ELSE ===
-- Eyes GLOW VIOLET: flat violet irises with a near-white core. A thin PALE
-  GOLD ring around each eye.
+- Eyes GLOW VIOLET: flat violet irises with a near-white core, big and round.
+  A thin PALE GOLD ring around each eye.
 - FINGERNAILS on the flesh hand glow PALE GOLD. Lit nails only. Do NOT draw
   gold rings around his fingers or knuckles.
 - A few small VIOLET dots on exposed mechanical vertebrae at the back of his
   neck, above the collar.
-- RIGHT leg: a dark prosthetic from mid-thigh down with the same thin red
-  lines down the shin and knee. Left leg ordinary, in a boot.
+- RIGHT leg: a dark prosthetic from the knee down with the same thin red
+  lines on the shin. Left leg ordinary, in a boot. Both legs short and stubby.
 - Black tactical gear: high-collared jacket, chest harness and waist belt with
-  SQUARE WHITE-EDGED BUCKLES, thigh straps, cargo pockets, heavy boots. Draw
-  the buckles as simple white-outlined squares.
-- AXE OMEGA on his hip: a small matte black axe, a bearded blade one side and
-  a spike with a VIOLET edge the other. Simple flat shapes.
+  SQUARE WHITE-OUTLINED BUCKLES, a thigh strap, a cargo pocket, chunky boots.
+  Keep the buckles simple and few.
+- AXE OMEGA on his hip: a small matte black axe, a bearded blade one side, a
+  spike with a VIOLET edge the other. Simple flat shapes.
 - THE LAB OF HORRORS at his hip: a closed dark book with BRASS-GOLD edge
   banding and a thin VIOLET line of light at its seam.
-- Bright TEAL hair. The only teal on him.
+- Bright TEAL hair, in a big chibi hair mass with a long tail. The only teal
+  on him.
 
 === COLOUR DISCIPLINE ===
 - Thin RED LINES: right arm and right leg only. Lines, never a mass.
@@ -293,7 +340,7 @@ never red. The third arm never glows.
 
 === EXPRESSION AND POSE ===
 Worried: eyebrows raised and slightly pinched, mouth closed in a small flat
-line, eyes a little too wide. Not scowling, not smiling, not brave.
+line, big eyes a little too wide. Not scowling, not smiling, not brave.
 
 Standing at rest, facing the viewer, turned very slightly to one side, weight
 even on both feet. His flesh arm and his burning arm hang at his sides, hands
@@ -304,20 +351,26 @@ No weapons drawn, no action pose.
 - ONE figure, full body, head to boots, nothing cropped.
 - FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no fill,
   no gradient, no ground shadow, no glow behind him, no scenery, no border.
-- A tall portrait image, around 1,000 x 1,600 pixels, the figure filling
+- A tall portrait image, around 1,100 x 1,500 pixels, the figure filling
   nearly the full height.
 - No text, labels, captions, numbers, watermark or signature anywhere.
 - BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
   airbrushed rendering, photorealism, 3D render look.
 ```
 
-### What I check when it comes back
+### Acceptance checks
 
-- **Distinct colour count.** Target is Dahlia's range, a few hundred. Over
-  about 600 means it is still being painted rather than drawn flat, and that
-  is the re-roll trigger.
-- Head-height ratio against Dahlia.
+- **Head-to-height ratio.** About one third. This is the check that has failed
+  every attempt so far.
+- **Distinct colour count.** A few hundred, Evie's range. Over about 600 means
+  it is still being painted rather than drawn flat.
 - Hue per region: orange on the left arm only, red lines on the right side
   only, the third arm unlit, teal confined to the hair.
 - Three arms on the correct sides, no gold rings on the fingers.
-- Transparent background, soft antialiased edges, figure over 1,200px.
+- Transparent background, soft antialiased edges.
+
+## Still to do after the sprite lands
+
+1. Pack at ratio 1.70 rather than 1.57.
+2. Idle.
+3. The six clips: attack, hit, block, taunt, spec, soul.
