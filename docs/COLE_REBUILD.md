@@ -67,162 +67,229 @@ anchors to it as the single source of truth.
 
 ---
 
+## Revision 2 — corrections from reference
+
+- **Kevanna's Lattice is RED, not teal.** Backed by the record: Hungerlite is
+  `{s:["consumes"], w:["—"]}`, the hunger lite, and Kevanna is the character
+  with *Bite — feed/heal*. Red is hunger. Pyrelite's status is literally
+  *Scripture Burn — ignites*, so the two arms were never the same thing.
+- Red and orange are adjacent hues, so they are separated by ROLE instead:
+  Kevanna's arm is **matte lacquered red that does not glow at all**, a red
+  object; the Pyrelite arm is the only **emissive** element on him. One arm is
+  painted, the other is on fire.
+- **The eyes glow violet.** The standout feature. Violet ties them to the Lab
+  of Horrors screens and Axe Omega's spike, which suits READ THE STORY.
+- **Teal retreats to his hair only.** The leg goes red to match Kevanna's arm,
+  since she built both.
+- **The repulser is in the RIGHT palm.** Note that the graft is named LEFT HAND
+  REPULSER in the record; following the correction over the name.
+- **The spine is prosthetic** and shows as exposed vertebrae above the collar.
+- **The Lab of Horrors docks to a wrist port**, per the death log: *"Lab of
+  Horrors auto-docks to the wrist port — Mira's voice plays 'LIVE.' softly,
+  three times"*. So his right wrist carries a docking port with contact pins.
+- **Axe Omega** holstered on the hip.
+- Design language: hard-surface sci-fi engineering, drawn in the cast's
+  existing flat cel style. The rendering does not change; the hardware does.
+
+### Final colour registers
+
+| register | where | emissive? |
+|---|---|---|
+| matte red | right arm, right leg | no — paint, not light |
+| orange | left arm only | yes — the only fire on him |
+| violet | eyes, spine lights, axe spike, book seam | yes |
+| pale gold | fingertip halos, right-eye halo | yes, small |
+| teal | hair only | no |
+
+---
+
 ## STEP 1 — THE BASE SPRITE PROMPT
 
 No reference image attached. This is the one that creates him.
 
 ```text
-Draw a single full-body character sprite of a boy called Cole, as one standing
-front-facing pose on a fully transparent background. This is a reference sheet
-of one figure, not an animation and not a scene.
+Draw a single full-body character sprite of a boy called Cole: one standing
+front-facing pose on a fully transparent background. This is a character
+reference of one figure, not an animation and not a scene.
 
-=== RENDERING STYLE ===
+=== RENDERING STYLE — DO NOT DEVIATE ===
 Clean anime chibi-style sprite art: crisp vector-weight ink outlines, FLAT CEL
-SHADING with one soft shadow tone per colour, bright saturated accents, and
-crisp white-grey rim highlights along hard edges. Think a polished modern
-mobile-game character sprite.
+SHADING with one soft shadow tone per colour, bright saturated accents, crisp
+white-grey rim highlights along hard edges. A polished modern mobile-game
+character sprite.
 
-BANNED: pixel art, voxel art, 8-bit, 16-bit, any low-resolution retro game
-look, painterly rendering, airbrush gradients, photorealism, sketch lines,
-visible brush texture.
+IMPORTANT: the RENDERING stays simple, flat and graphic. It is the HARDWARE
+DESIGN that is advanced: hard-surface sci-fi engineering, drawn in a clean
+flat cel style. Do not render it realistically, do not paint it, do not add
+gradients or glossy reflections.
+
+BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
+airbrushed rendering, photorealism, 3D render look, sketch lines, brush
+texture.
+
+=== DESIGN LANGUAGE: FUTURISTIC, AND GRITTY ===
+The technology on him is advanced hard-surface engineering: crisp panel lines,
+layered armour plates with visible shutlines, exposed articulated joints,
+black carbon-fibre weave under the plating, slim cable runs, machined bolt
+rows, small inset indicator lights.
+
+But all of it has been through hell and field-repaired: scuffed plate edges,
+scorch marks, chipped paint showing bare metal underneath, one or two plates
+that clearly do not match the rest, a little grime in the recesses. Expensive
+hardware, badly used. Never clean, never showroom, never pristine.
 
 === PROPORTIONS ===
-He is a CHILD, roughly ten years old. Chibi ART STYLE but genuine CHILD BODY
-PROPORTIONS, which are two different things:
-- Head LARGE relative to the body, about one quarter of his total height.
-- Short arms, short legs, a small narrow torso, small feet.
-- Narrow shoulders, no adult jaw, no adult musculature.
-Do not age him up. Do not stylise him into a toddler either; he is a lean,
-wiry ten-year-old who has been through a great deal.
+He is a CHILD, roughly ten years old. Chibi ART STYLE with genuine CHILD BODY
+PROPORTIONS — two separate things:
+- Head LARGE relative to the body, about a quarter of his total height.
+- Short arms, short legs, small narrow torso, small feet, narrow shoulders.
+- No adult jaw, no adult musculature.
+Do not age him up and do not make him a toddler. A lean, wiry ten-year-old who
+has been through a great deal.
 
 === HEAD AND FACE ===
-- Skin: warm medium-dark brown, flat cel shading with one soft shadow tone.
-- Eyes: large and round, amber-brown irises with a bright highlight, visible
-  upper lashes, thin dark eyebrows sitting HIGH on the forehead.
+- Skin: warm medium-dark brown, flat cel shading, one soft shadow tone.
+- HIS EYES GLOW. This is the most striking thing about him and the first thing
+  anyone notices. Both eyes glow a bright VIOLET-PURPLE: luminous irises with
+  a near-white core and a soft violet bloom spilling onto the skin beneath
+  them. They read as lit from within, not reflective.
+- Large round eye shape, visible upper lashes, thin dark eyebrows sitting HIGH.
 - Expression: WORRIED. Eyebrows raised and slightly pinched together, mouth
-  closed in a small neutral line, eyes steady and a little too wide. He is
-  not scowling, not smiling, not blank, and not brave. He looks like a child
-  bracing for something.
-- Hair: bright TEAL, almost aquamarine. A short spiky layered fringe falling
-  over his forehead with a few stray strands across one eye, a few pale teal
-  highlight streaks near the crown, and a LONG low ponytail gathered behind
-  his left ear and hanging past his shoulder blades.
-- A small soft blush mark high on each cheek. Small dark earrings.
+  closed in a small neutral line, eyes a little too wide. Not scowling, not
+  smiling, not blank, not brave. A child bracing for something.
+- Hair: bright TEAL, almost aquamarine. Short spiky layered fringe over his
+  forehead with stray strands across one eye, pale teal highlight streaks near
+  the crown, and a LONG low ponytail gathered behind his left ear hanging past
+  his shoulder blades. THE HAIR IS THE ONLY TEAL THING ON HIM.
+- Small soft blush mark high on each cheek. Small dark earrings.
+
+=== HALOS ===
+- A thin PALE GOLD glowing ring floats around each FINGERTIP.
+- One slightly larger PALE GOLD ring hovers just in front of his RIGHT EYE, on
+  the viewer's left, encircling the violet glow like a monocle of light.
+- Pale gold and white-gold only. Small and delicate. They frame the violet
+  eyes, they never compete with them.
+
+=== PROSTHETIC SPINE ===
+A segmented mechanical spine runs up his back. Where it clears his jacket
+collar at the back of his neck, three or four dark armoured VERTEBRAE SEGMENTS
+are exposed, machined metal with small inset VIOLET indicator lights between
+them. Visible above the collar and at the gap where the jacket opens.
 
 === CLOTHING ===
 Black tactical gear, nearly monochrome: flat black shapes, a slightly lighter
-black for the top planes, crisp white-grey rim highlights along hard edges.
-- A high-collared black zip-front jacket, slightly too big for him, the collar
+black for top planes, crisp white-grey rim highlights on hard edges.
+- A high-collared black zip-front jacket, slightly too big for him, collar
   standing up at the back of his neck, sleeves cut short or rolled where the
   grafted arms emerge.
-- A chest harness and a waist belt, both with SQUARE WHITE-EDGED METAL BUCKLES,
-  plus smaller square buckles and keeper loops down the straps and across his
+- A chest harness and waist belt with SQUARE WHITE-EDGED METAL BUCKLES, plus
+  smaller square buckles and keeper loops down the straps and across his
   thighs. These buckles are his most recognisable surface detail. Use plenty.
 - Loose black cargo trousers with large flat pockets.
 - Heavy black lace-up boots with thick soles.
 
 === HE HAS THREE GRAFTED ARMS. THIS IS THE POINT OF THE DESIGN. ===
-They are from three different sources and NONE of them match each other. They
-should look scavenged, mismatched and obviously not built as a set. This
-mismatch is the single most important visual idea in the whole character.
+Three different sources, NONE matching. Scavenged, mismatched, obviously not
+built as a set. This mismatch is the single most important visual idea here.
 
 ARM 1 — HIS RIGHT ARM, on the VIEWER'S LEFT. "Kevanna's Lattice."
-- A finely made prosthetic arm with a visible woven LATTICE structure: an open
-  framework of slim interlocking struts over an inner armature, like something
-  built with great care by somebody who loved him.
-- Dark gunmetal structure with BRIGHT TEAL light glowing from inside the
-  lattice gaps, and thin teal filaments running along the struts.
-- A TEAL FLAME burns off this arm: bright teal, aquamarine and cyan-green, the
-  same family as his hair, with a near-white core. It reads as COLD energy,
-  not fire. Sharp-edged tongues and thin crackling filaments, like a plasma
-  arc or a gas flame. Never soft or smoky.
-- Normal child arm length and a normal-sized hand.
+- A beautifully engineered prosthetic: glossy DEEP RED lacquered armour plates
+  layered over an exposed BLACK CARBON-FIBRE lattice frame, with slim
+  BRONZE-GOLD accent struts showing through the gaps. Sharp angular plating
+  over the shoulder and a long tapered forearm plate. Slim articulated BLACK
+  mechanical fingers.
+- IT DOES NOT GLOW AND IT HAS NO FLAME. The red is PAINT, not light. This arm
+  is a red object, not a lit one. No red energy, no red aura, no red fire.
+- Built with obvious care by someone who loved him, and now scuffed and
+  chipped from use.
+- Set into the PALM: a circular REPULSER DISC with a pale blue-white lens.
+- On the WRIST, outer side: a rectangular DOCKING PORT with exposed brass
+  contact pins, clearly made for something to clip onto.
+- Normal child arm length, normal-sized hand.
 
 ARM 2 — HIS LEFT ARM, on the VIEWER'S RIGHT. "The Pyrelite Burning Arm."
-- A CRUDER, heavier prosthetic than the right one. Thick blackened scorched
-  metal plates, blunt and industrial, clearly not made with care. It was
-  welded on where his original arm used to be.
-- It runs HOT. Glowing ORANGE heat seams run between the plates like cooling
-  metal, brightest near the shoulder, and a row of VENT SLOTS along the
-  forearm leaks orange heat.
-- An ORANGE FLAME burns off this arm: orange, amber and red-gold with a
-  white-hot core. This one IS fire and should look like it: hot, rough and
-  unpleasant, unlike the clean teal of the other arm.
-- Set into the PALM of this hand is a circular REPULSER DISC with a pale
-  blue-white glow at its centre.
+- Much CRUDER and heavier. Thick blackened scorched metal plates, blunt and
+  industrial, obviously welded on rather than fitted. Where Kevanna's arm is
+  precise, this one is brutal.
+- IT IS THE ONLY THING ON HIM THAT BURNS. Glowing ORANGE heat seams run
+  between the plates like cooling metal, brightest at the shoulder, and a row
+  of VENT SLOTS along the forearm leaks orange heat.
+- An ORANGE FLAME burns off it: orange, amber and red-gold with a white-hot
+  core. Hot, rough and unpleasant. It should look like it hurts him.
 - Normal child arm length, hand slightly larger and blunter than the right.
 
 ARM 3 — "THE DREAMER // GRASP", a third arm.
-- An OVERSIZED Dustwalker arm graft mounted on his UPPER BACK at the right
-  shoulder blade, rising just above his shoulder line so it is clearly visible
-  in silhouette, then coming down beside his right side with its hand hanging
-  open near his hip.
-- It is much BIGGER than his other two arms. The hand alone is about the size
-  of his head: a heavy, blunt, four-fingered gripping claw built to crush and
-  to hold things.
-- Dark scavenged metal in a DIFFERENT, duller, browner tone from the other two
-  arms, with mismatched plates, visible rivets and old scoring.
-- IT DOES NOT GLOW. It has no light, no flame and no coloured energy anywhere
-  on it. It is the dead, heavy, unlit element of the design and that contrast
-  matters.
+- An OVERSIZED salvaged arm mounted on his UPPER BACK at the right shoulder
+  blade, rising just above his shoulder line so it reads clearly in
+  silhouette, then coming down beside his right side, its hand hanging open
+  near his hip.
+- MUCH bigger than the other two. The hand alone is about the size of his
+  head: a heavy blunt four-fingered gripping claw built to crush and to hold.
+- Dark scavenged metal in a DULLER, BROWNER tone than the other two arms.
+  Mismatched plates, visible rivets, old scoring, agricultural rather than
+  elegant.
+- IT DOES NOT GLOW. No light, no flame, no coloured energy anywhere on it. It
+  is the dead, heavy, unlit element and that contrast matters.
 
-THE THREE ARMS MUST READ AS THREE DIFFERENT OBJECTS: one teal and finely
-woven, one orange and crudely welded, one huge and dark and unlit.
+THE THREE ARMS MUST READ AS THREE DIFFERENT OBJECTS: one red and finely
+engineered, one scorched and burning orange, one huge and dark and unlit.
 
 === LEG ===
-His RIGHT leg, on the viewer's left, is a prosthetic from mid-thigh down:
-black faceted plates over the thigh, a visible articulated knee, a plated shin
-and a heavy plated foot, with a continuous BRIGHT TEAL glow line running down
-the front of the shin and a second shorter one at the knee. It matches the
-teal of his right arm, because the same person built both. His left leg is an
-ordinary leg in a black trouser and boot.
+His RIGHT leg, on the viewer's left, is a prosthetic from mid-thigh down, built
+by the same person who built his red arm and MATCHING IT: deep red lacquered
+plates over a black carbon-fibre frame with bronze-gold accents, a visible
+articulated knee, and a heavy plated foot. It does not glow. His left leg is
+an ordinary leg in a black trouser and boot.
 
-=== HALOS ===
-- A small, thin, PALE GOLD glowing ring floats around each FINGERTIP of his
-  hands. Small and delicate.
-- One slightly larger PALE GOLD ring sits over his RIGHT EYE, on the viewer's
-  left, floating just in front of his face like a monocle of light.
-- These are PALE GOLD and WHITE-GOLD only. Keep them SMALL and subtle so they
-  never compete with the orange flame. They must not be teal and must not be
-  orange.
+=== AXE OMEGA, on his right hip ===
+A compact matte black war-axe holstered head-up on his hip: sharply faceted,
+with a wide swept-back bearded blade on one side and a long thin spike out the
+other carrying a VIOLET glint along its top bevel, crisp silver highlights on
+every edge, and a small red triangle mark on the haft.
 
-=== COLOUR DISCIPLINE, A HARD RULE ===
-Three light sources, three colours, and they NEVER swap, blend or spread:
-- TEAL: his right arm and his right leg ONLY.
-- ORANGE: his left arm ONLY.
+=== THE LAB OF HORRORS, slung at his lower back or hip ===
+A thick armoured FOLDING BOOK, closed: a dark slab the size of a large
+hardback with heavy BRASS-GOLD edge banding, corner brackets and a chunky
+hinge spine. Thin VIOLET light leaks from the seam where it closes. A short
+strap holds it to his belt. It is built to clip onto the docking port on his
+right wrist.
+
+=== COLOUR DISCIPLINE — A HARD RULE ===
+Four registers, and they NEVER swap, blend or spread:
+- MATTE RED, no glow: his right arm and his right leg ONLY. Paint, not light.
+- EMISSIVE ORANGE: his left arm ONLY. The only fire on him.
+- VIOLET: his eyes, the spine's indicator lights, the axe spike, the light
+  leaking from the book.
 - PALE GOLD: the fingertip halos and the eye halo ONLY.
-His right arm must NEVER be orange. His left arm must NEVER be teal. If the
-two arms burn the same colour as each other, the drawing has failed.
+TEAL appears ONLY in his hair. His right arm must never burn or glow. His left
+arm must never be red-lacquered or teal. If both arms look like the same kind
+of object, the drawing has failed.
 
 === POSE ===
-Standing at rest, facing the viewer and turned very slightly to one side,
-weight even on both feet, both of his main arms hanging relaxed at his sides
-with the hands open. The GRASP hangs behind and beside him, its big hand open
-near his hip. Calm, still, a little braced. No weapons drawn, no action pose.
+Standing at rest, facing the viewer, turned very slightly to one side, weight
+even on both feet, both main arms hanging relaxed at his sides with the hands
+open. The GRASP hangs behind and beside him, big hand open near his hip. The
+axe stays holstered and the book stays closed and slung. Calm, still, a little
+braced. No weapons drawn, no action pose.
 
 === OUTPUT ===
-- ONE figure, full body, head to boots, nothing cut off.
+- ONE figure, full body, head to boots, nothing cut off or cropped.
 - FULLY TRANSPARENT BACKGROUND. No white, no grey, no drawn-in checkerboard,
   no colour fill, no gradient, no ground shadow, no glow pooled behind him, no
-  vignette, no scenery, no border or frame.
-- Render as LARGE and as detailed as you possibly can. A tall portrait image,
-  ideally around 1,000 x 1,600 pixels, with the figure filling almost the full
-  height. This is a single figure, so spend the entire resolution budget on it.
-- No text, no labels, no captions, no numbers, no watermark, no signature
-  anywhere in the image.
+  vignette, no scenery, no border, no frame.
+- Render as LARGE and as detailed as you possibly can: a tall portrait image,
+  ideally around 1,000 x 1,600 pixels, the figure filling nearly the full
+  height. This is a single figure, so spend the whole resolution budget on it.
+- No text, labels, captions, numbers, watermark or signature anywhere.
 ```
 
-### What I will check when it comes back
+### What I check when it comes back
 
-- Hue measured per side: teal must be confined to his right arm and right leg,
-  orange to his left arm, with no overlap. This is the one thing the previous
-  prompts could not express, and it is now measurable.
-- Three distinct arms present, the GRASP unlit.
-- Transparent background, soft antialiased edges.
-- Figure height. A single figure should clear 1,200 pixels easily, since the
-  whole resolution budget goes to one pose.
+- Hue per region: no red on the left arm, no orange on the right arm, teal
+  confined to the hair. Measurable, unlike the old blanket ban on warm colours.
+- Three distinct arms, the GRASP unlit.
+- Transparent background, soft antialiased edges, figure over 1,200px.
 - Child proportions: head about a quarter of total height.
 
-If the GRASP reads as confusing at sprite scale, that is the one element worth
-a re-roll, since it is the newest idea and the hardest to place. Everything
-else I can work with or correct downstream.
+The GRASP and the spine are the two newest ideas and the likeliest to come
+back unreadable. If one element needs a re-roll, expect it to be those.
