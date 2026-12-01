@@ -134,23 +134,52 @@ design no longer needs inventing:
 The part references are retired: the design image already carries the axe, the
 book and all three arms correctly.
 
+## Revision 5 — Dahlia as the proportion target, and the nail halos
+
+Comparing every child sprite in the project at matched height settled it.
+`assets/dahlia_apose.png` is a child at about five head-heights, full body,
+neutral pose, realistic anatomy, clean flat cel rendering. It is the exact
+build chosen for Cole, already working in this cast, so it replaces Neven as
+image 1. A direct template beats "be shorter than this adult".
+
+Kevanna is deliberately NOT used. She is a different proportion system at
+roughly 3.5 head-heights with much heavier stylisation, and pairing her with
+Dahlia would hand the generator two contradictory child templates.
+
+Measured, at matched height:
+
+| sprite | aspect | build |
+|---|--:|---|
+| Kevanna | 0.962 | chibi child, ~3.5 heads |
+| Dahlia reference | 0.566 | child, ~4.5 heads |
+| **Dahlia apose** | **0.520** | **child, ~5 heads — the target** |
+| Cole, first generation | 0.596 | reads 5.5 to 6, too old |
+| Neven | 0.335 | adult, ~6.5 heads |
+
+The fingertip halos change from rings to GLOWING PALE GOLD FINGERNAILS. Rings
+around the fingers read as jewellery, which is what made them look wrong. The
+record only says "the halos sit around his nails", so lit nails satisfy it
+without the ring shape.
+
 ## Reference images
 
 Kept in `sprites/cole/ref/`:
 
 | file | role |
 |---|---|
-| `cole_official_art.png` | official bust art — face, hair, skin, scars |
-| `cole_design_v1.png` | first full generation — correct design, wrong build |
-| `dreamer_grasp.png` | the red and black arm (superseded by the design image) |
-| `lab_of_horrors.jpg` | the folding book (superseded) |
-| `axe_omega.jpg` | the war-axe (superseded) |
+| `proportion_target_dahlia.png` | image 1 — build and rendering |
+| `cole_design_v1.png` | image 2 — the design, which is correct |
+| `cole_official_art.png` | image 3 — his face |
+| `dreamer_grasp.png` | superseded by the design image |
+| `lab_of_horrors.jpg` | superseded |
+| `axe_omega.jpg` | superseded |
 
 ---
 
 ## STEP 1 — THE BASE SPRITE PROMPT
 
-Attach three images in this order: Neven, the design image, the official art.
+Attach three images in this order: Dahlia's A-pose, the design image, the
+official art.
 
 ```text
 Redraw the character shown in ATTACHED IMAGE 2, using the body proportions and
@@ -161,14 +190,16 @@ One standing full-body sprite on a fully transparent background.
 Read this first. The three images have three different jobs and you must not
 mix them up.
 
-ATTACHED IMAGE 1 — a tall man in a long coat, smoking. This is a DIFFERENT
-CHARACTER. Do not draw this person and do not copy his clothes, his hair, his
-face or his coat. He is here for TWO things only:
-  (a) RENDERING STYLE. Copy his flat cel shading, his clean even ink
-      linework, his restrained palette and his overall finish exactly.
-  (b) SCALE AND ANATOMY. He is an adult, about six and a half head-heights
-      tall, drawn with realistic limb structure and natural proportions.
-      Cole is drawn in that same realistic system.
+ATTACHED IMAGE 1 — a red-haired girl in a white hoodie, standing with her
+arms out. This is a DIFFERENT CHARACTER. Do not draw this person, and do not
+copy her hair, her face, her hoodie or her colours. She is here for TWO
+things only, and they are the whole reason this redraw exists:
+  (a) BODY PROPORTIONS. She is a CHILD, about five head-heights tall, with
+      realistic anatomy: real limb length, real joints, a head larger in
+      proportion than an adult's, a short neck and narrow shoulders. COLE IS
+      BUILT EXACTLY LIKE THIS. Copy her build precisely.
+  (b) RENDERING STYLE. Copy her flat cel shading, her clean even ink
+      linework, her restrained palette and her overall finish exactly.
 
 ATTACHED IMAGE 2 — a boy with three arms. THIS IS COLE, and his DESIGN IS
 CORRECT. Copy every design element from him faithfully: all three arms and
@@ -190,9 +221,10 @@ Draw him at FIVE HEAD-HEIGHTS total. Measure it: his head, stacked five times,
 equals his full standing height from the top of his hair to the soles of his
 boots.
 
-The adult in IMAGE 1 is about six and a half head-heights. Cole is SHORTER
-than that and his head is PROPORTIONALLY LARGER, but his body is built on the
-same realistic anatomy. Specifically:
+The child in IMAGE 1 is already drawn at exactly the build Cole needs. Put
+them side by side in your head: same head size relative to the body, same leg
+length relative to the torso, same shoulder width, same limb thickness.
+Specifically:
 - Shorter legs relative to his torso than an adult has.
 - A head noticeably larger in proportion than an adult's.
 - Narrow shoulders, a short neck, a small chest, slim limbs.
@@ -202,6 +234,9 @@ same realistic anatomy. Specifically:
 He must NOT be stubby, squashed, super-deformed or chibi. His arms and legs
 have real joints, real length and real structure, exactly like IMAGE 1's. He
 is a small realistic ten-year-old, not a doll.
+
+IMAGE 1 IS THE MEASURING STICK. If your drawing of Cole does not have the same
+head-to-body ratio as the girl in IMAGE 1, it is wrong.
 
 The figure in IMAGE 2 is too tall and too old. Shorten the legs, enlarge the
 head, soften the face, and narrow the frame until he plainly reads as a child.
@@ -238,7 +273,11 @@ HIS THREE ARMS, each on the correct side:
   for him. That is intentional.
 
 EVERYTHING ELSE FROM IMAGE 2:
-- Glowing VIOLET eyes, with thin PALE GOLD halo rings around them.
+- Glowing VIOLET eyes, each ringed by a thin PALE GOLD halo.
+- His FINGERNAILS on the flesh hand GLOW PALE GOLD, like small lit
+  nails. Do NOT draw gold rings around his fingers or knuckles. In IMAGE 2
+  these read as jewellery, which is wrong. They are glowing nails, nothing
+  more.
 - Small VIOLET indicator lights on the exposed mechanical vertebrae at the
   back of his neck, above the collar.
 - His RIGHT leg a dark prosthetic from mid-thigh down with the same fine RED
@@ -257,7 +296,7 @@ EVERYTHING ELSE FROM IMAGE 2:
 - Matte RED LACQUER, unlit: the back-mounted third arm only.
 - ORANGE fire: the left arm only.
 - VIOLET: eyes, spine lights, axe spike, the book's seam.
-- PALE GOLD: the halo rings only.
+- PALE GOLD: the eye halos and the glowing fingernails only.
 - TEAL: his hair only.
 Never swap these. His right arm is never armoured or burning, his left arm is
 never red, the third arm never glows.
@@ -284,8 +323,10 @@ book closed. No weapons drawn, no action pose.
 
 ### What I check when it comes back
 
-- **Head-height count.** Five, measured. This is the whole point of the redraw.
+- **Head-height count against Dahlia.** Five. This is the only thing that
+  failed last time and the only thing that matters this round.
 - Hue per region: orange on the left arm only, red wires on the right side
   only, the third arm unlit, teal confined to the hair.
 - Three arms on the correct sides.
+- No gold rings on the fingers; lit nails instead.
 - Transparent background, soft antialiased edges, figure over 1,200px.
