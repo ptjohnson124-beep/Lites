@@ -105,15 +105,53 @@ anchors to it as the single source of truth.
 
 ## STEP 1 — THE BASE SPRITE PROMPT
 
-No reference image attached. This is the one that creates him.
+Attach FOUR images, in this order:
+
+1. `sprites/cole/cole_base.png` — his existing sprite. STYLE, FACE, HAIR and
+   CLOTHING reference only. Its arms are what we are replacing, so the prompt
+   tells the generator to ignore them.
+2. The red and black mechanical arm reference — construction of Kevanna's
+   Lattice.
+3. The folding book with brass edges and glowing screens — the Lab of Horrors.
+4. The black faceted war-axe — Axe Omega.
 
 ```text
 Draw a single full-body character sprite of a boy called Cole: one standing
 front-facing pose on a fully transparent background. This is a character
 reference of one figure, not an animation and not a scene.
 
+=== THE ATTACHED IMAGES, AND WHAT EACH ONE IS FOR ===
+Read this before anything else. Each attachment has a DIFFERENT job and you
+must not confuse them.
+
+ATTACHED IMAGE 1 — Cole's existing sprite. This is a STYLE AND FACE reference
+ONLY. Copy from it: the art style, the line weight, the flat cel shading, the
+child body proportions, his face, his eye shape, his teal hair and ponytail,
+his skin tone, his black tactical clothing and all its square white-edged
+buckles.
+DO NOT COPY HIS ARMS FROM IT. The arms in that image are being REPLACED
+entirely and are wrong. Ignore them completely. Also ignore the revolver he is
+holding, the teal flame on his arm, and the colour of his leg. His eyes in that
+image do not glow; in this new drawing they must.
+
+ATTACHED IMAGE 2 — a red and black mechanical arm. This is the CONSTRUCTION
+reference for his right arm, "Kevanna's Lattice": the layered red lacquered
+plates, the black carbon frame beneath them, the bronze accents, the slim
+articulated black fingers. Copy its build and its colour, but redraw it in the
+flat cel sprite style of IMAGE 1, scaled to a child's arm, and make it scuffed
+and worn rather than showroom clean.
+
+ATTACHED IMAGE 3 — a dark folding book device with brass edges and glowing
+screens. This is "THE LAB OF HORRORS". In this drawing it is CLOSED and slung
+at his belt.
+
+ATTACHED IMAGE 4 — a black faceted war-axe. This is "AXE OMEGA". In this
+drawing it is holstered on his hip.
+
+The written description below overrides all four images wherever they disagree.
+
 === RENDERING STYLE — DO NOT DEVIATE ===
-Clean anime chibi-style sprite art: crisp vector-weight ink outlines, FLAT CEL
+Match ATTACHED IMAGE 1 exactly. Clean anime chibi-style sprite art: crisp vector-weight ink outlines, FLAT CEL
 SHADING with one soft shadow tone per colour, bright saturated accents, crisp
 white-grey rim highlights along hard edges. A polished modern mobile-game
 character sprite.
@@ -193,7 +231,8 @@ Three different sources, NONE matching. Scavenged, mismatched, obviously not
 built as a set. This mismatch is the single most important visual idea here.
 
 ARM 1 — HIS RIGHT ARM, on the VIEWER'S LEFT. "Kevanna's Lattice."
-- A beautifully engineered prosthetic: glossy DEEP RED lacquered armour plates
+- Built like ATTACHED IMAGE 2. A beautifully engineered prosthetic: glossy
+  DEEP RED lacquered armour plates
   layered over an exposed BLACK CARBON-FIBRE lattice frame, with slim
   BRONZE-GOLD accent struts showing through the gaps. Sharp angular plating
   over the shoulder and a long tapered forearm plate. Slim articulated BLACK
@@ -242,13 +281,15 @@ articulated knee, and a heavy plated foot. It does not glow. His left leg is
 an ordinary leg in a black trouser and boot.
 
 === AXE OMEGA, on his right hip ===
-A compact matte black war-axe holstered head-up on his hip: sharply faceted,
+As ATTACHED IMAGE 4. A compact matte black war-axe holstered head-up on his
+hip: sharply faceted,
 with a wide swept-back bearded blade on one side and a long thin spike out the
 other carrying a VIOLET glint along its top bevel, crisp silver highlights on
 every edge, and a small red triangle mark on the haft.
 
 === THE LAB OF HORRORS, slung at his lower back or hip ===
-A thick armoured FOLDING BOOK, closed: a dark slab the size of a large
+As ATTACHED IMAGE 3. A thick armoured FOLDING BOOK, closed: a dark slab the
+size of a large
 hardback with heavy BRASS-GOLD edge banding, corner brackets and a chunky
 hinge spine. Thin VIOLET light leaks from the seam where it closes. A short
 strap holds it to his belt. It is built to clip onto the docking port on his
