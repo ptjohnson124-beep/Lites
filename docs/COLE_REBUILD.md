@@ -222,166 +222,208 @@ Earlier revisions of this document swung between a realistic five-head build
 and a three-head chibi. Both were overcorrections from eyeballing. The
 gridline measurement above supersedes them.
 
-## Reference images
+## Reference images — the full attachment set
 
-Kept in `sprites/cole/ref/`:
+All in `sprites/cole/ref/`. Attach all eight, in this order.
 
-| file | role |
-|---|---|
-| `style_target_evie.png` | image 1 — flatness and build target, 150 colours |
-| `cole_design_v1.png` | image 2 — WHAT he wears and carries, never HOW it is drawn |
-| `cole_official_art.png` | image 3 — his face |
-| `scale_peer_mira.png` | not attached; the height he is measured against |
-| `proportion_target_dahlia.png` | superseded, wrong proportion system |
-| `dreamer_grasp.png`, `lab_of_horrors.jpg`, `axe_omega.jpg` | superseded by the design image |
+| # | file | job |
+|--:|---|---|
+| 1 | `style_target_evie.png` | style and build target, 150 colours |
+| 2 | `scale_peer_mira.png` | second build reference, the peer he stands beside |
+| 3 | `cole_official_art.png` | his face |
+| 4 | `cole_design_v1.png` | the design only, never the rendering |
+| 5 | `last_word_revolver.jpg` | LAST WORD, held in his flesh hand |
+| 6 | `axe_omega.jpg` | AXE OMEGA, on his hip |
+| 7 | `lab_of_horrors.jpg` | THE LAB OF HORRORS, closed at his hip |
+| 8 | `dreamer_grasp.png` | THE DREAMER // GRASP, the back-mounted third arm |
+
+`proportion_target_dahlia.png` is retired — wrong proportion system.
+
+Images 5 to 8 are photographic and heavily rendered, so the prompt states
+explicitly that they are SHAPE references only: keep the silhouette and the
+colours, discard the rendering, redraw each as a flat chibi prop.
+
+## Changes in this pass
+
+- **Two child references** rather than one. Evie for flatness, Mira as the
+  peer he is measured against, both confirming the same chibi build.
+- **LAST WORD is added** and held in his flesh hand, barrel down, as his old
+  sprite had it. That is his recognisable silhouette, and it costs only the
+  repulser disc being partly hidden behind the grip.
+- **The nail halos are now glowing fingernails**, with an explicit instruction
+  not to draw rings, bands or hoops, since that is what they became last time.
+- The axe and book stay on the base sprite despite the clutter risk on a
+  3.5-head body, because this is a character reference rather than an
+  animation frame. The clips will stow them.
 
 ---
 
 ## STEP 1 — THE BASE SPRITE PROMPT
 
-Attach three images in this order: Evie, the design image, the official art.
-
 ```text
-Draw Cole: one standing full-body character sprite on a fully transparent
-background, drawn in exactly the same style and body proportions as
-ATTACHED IMAGE 1.
+Draw Cole: ONE standing full-body character sprite on a fully transparent
+background, in exactly the style and body proportions of IMAGE 1 and IMAGE 2.
 
-=== THE THREE ATTACHMENTS ===
-Three images, three different jobs. Do not mix them up.
+===============================================================
+THE EIGHT ATTACHMENTS — READ THIS BEFORE DRAWING
+Each image has ONE job. Do not blend their jobs together.
+===============================================================
 
-IMAGE 1 — a girl with grey-green twin-tails in a dark top and baggy trousers.
-A DIFFERENT CHARACTER. Do not draw her, and do not copy her hair, face,
-clothing or colours. She is the STYLE AND BUILD TARGET. Cole must look like
-the same artist drew him for the same game on the same day. Copy her
-proportions, her flat shading, her clean linework and her simplicity.
+IMAGE 1 — a girl with grey-green twin-tails, dark top, baggy trousers.
+  JOB: STYLE AND BUILD TARGET. A DIFFERENT CHARACTER. Do not draw her and do
+  not copy her hair, face, clothing or colours. Copy her chibi proportions,
+  her FLAT shading, her clean linework and her economy of detail.
 
-IMAGE 2 — a boy with three arms. This is COLE and his DESIGN IS CORRECT. Take
-from it WHAT he wears and carries and WHICH arm is which. Do NOT copy HOW it
-is drawn. Image 2 is painted with gradients, far too detailed, and far too
-tall and old. Those are exactly the things this redraw fixes.
+IMAGE 2 — a girl with long green hair in a white lab coat.
+  JOB: SECOND BUILD REFERENCE, same art style. ALSO A DIFFERENT CHARACTER,
+  do not draw her. She is the character Cole stands next to, and he is only
+  slightly taller than her. Confirms the same chibi build as IMAGE 1.
 
-IMAGE 3 — official artwork of Cole, head and shoulders. His FACE: face shape,
-skin tone, the small scar marks on his cheek and nose, and how his teal hair
-falls. His eyes there are ordinary brown; here they GLOW VIOLET. Do not
-reproduce the watermark.
+IMAGE 3 — anime bust portrait of a teal-haired boy.
+  JOB: COLE'S FACE. Copy his face shape, skin tone, the small scar marks on
+  his cheek and nose, and how his teal hair falls. His eyes there are
+  ordinary brown; in this drawing they GLOW VIOLET.
+  Do not reproduce the watermark.
 
-=== RULE 1: CHIBI BUILD, THREE AND A HALF HEADS ===
+IMAGE 4 — a tall boy with three arms, heavily rendered.
+  JOB: THE DESIGN ONLY. This is Cole and WHAT he wears and carries is
+  correct, and WHICH arm is which is correct. DO NOT COPY HOW IT IS DRAWN:
+  it is painted with gradients, far too detailed, and far too tall and old.
+  Those are the exact faults this drawing must fix.
 
-Cole is a small child built like the girl in IMAGE 1, with one difference:
-he is slightly LESS squashed than she is.
+IMAGE 5 — a long silver revolver with a vented barrel rib.
+  JOB: HIS GUN, "LAST WORD". Pale worn silver-steel with a dark grip.
 
-- THE GIRL IN IMAGE 1 is about THREE head-heights tall.
-- COLE IS THREE AND A HALF head-heights tall. Measure it: his head, stacked
-  three and a half times, equals his full standing height from the top of his
-  hair to the soles of his boots. He is a little leggier than she is, but only
-  a little.
-- His HEAD IS HUGE relative to his body, hair included.
-- His BODY IS SMALL AND COMPACT: a short torso, short arms and legs, narrow
-  shoulders barely wider than his head.
-- SIMPLE SMALL HANDS. Do not draw detailed fingers with knuckles.
+IMAGE 6 — a black faceted war-axe with a violet-edged spike.
+  JOB: HIS AXE, "AXE OMEGA".
+
+IMAGE 7 — a dark folding book with brass edges and violet screens.
+  JOB: HIS BOOK, "THE LAB OF HORRORS". Here it is CLOSED.
+
+IMAGE 8 — a red and black mechanical arm.
+  JOB: HIS THIRD ARM, "THE DREAMER // GRASP". Red plates over a black frame
+  with bronze accents and slim dark fingers.
+
+IMAGES 5 TO 8 ARE SHAPE REFERENCES ONLY. They are photographic and detailed.
+Redraw every one of them as a SIMPLE FLAT CHIBI PROP in the style of IMAGE 1.
+Keep their silhouette and their colours. Throw away their rendering.
+
+===============================================================
+RULE 1 — CHIBI BUILD, THREE AND A HALF HEADS
+===============================================================
+Cole is a small child built like IMAGES 1 and 2, slightly less squashed.
+- Those girls are about THREE head-heights tall. COLE IS THREE AND A HALF.
+  His head stacked three and a half times equals his full standing height
+  from the top of his hair to the soles of his boots.
+- HEAD HUGE relative to the body, hair included.
+- BODY SMALL AND COMPACT: short torso, short arms and legs, narrow shoulders
+  barely wider than his head.
+- SIMPLE SMALL HANDS. No detailed fingers or knuckles.
 - BIG EYES filling much of the face, set low on the head.
-- CHUNKY OVERSIZED BOOTS, like IMAGE 1's.
+- CHUNKY OVERSIZED BOOTS.
+The boy in IMAGE 4 is about four and a half heads, too tall and too old.
+Bring him down: bigger head, shorter legs, smaller torso.
 
-The boy in IMAGE 2 is drawn at about four and a half head-heights, which is
-too tall and too old. Bring him down to three and a half: enlarge the head,
-shorten the legs, shrink the torso.
-
-He is CHIBI. Small, stylised and cute in build, even though his gear is grim.
-
-=== RULE 2: DRAW IT FLAT ===
-Every surface is ONE FLAT COLOUR, plus at most ONE darker shadow tone, plus
-at most ONE lighter highlight. THREE TONES PER MATERIAL, MAXIMUM. Hard edges
-between them. Nothing blends.
-
+===============================================================
+RULE 2 — DRAW IT FLAT. THIS IS THE MOST IMPORTANT RULE.
+===============================================================
+Every surface is ONE FLAT COLOUR plus at most ONE darker shadow tone plus at
+most ONE lighter highlight. THREE TONES PER MATERIAL MAXIMUM. Hard edges.
+Nothing blends.
 - NO GRADIENTS anywhere, on anything, ever.
 - NO soft or blurred shading, NO airbrushing, NO ambient occlusion.
 - NO metallic reflections, NO glossy speculars, NO chrome sheen.
-- NO surface texture, NO noise, NO grain, NO carbon-fibre pattern, NO
-  hatching, NO scratch textures.
-- If you are about to blend two colours, stop and use a hard edge instead.
+- NO surface texture, NO noise, NO grain, NO carbon-fibre pattern,
+  NO hatching, NO scratch textures.
+- About to blend two colours? Stop. Use a hard edge.
+IMAGES 1 and 2 use a few dozen colours each. IMAGE 4 uses thousands.
+Be as economical as IMAGES 1 and 2.
 
-IMAGE 1 uses only a few dozen colours in the whole drawing. IMAGE 2 uses
-thousands. Be as economical as IMAGE 1.
+===============================================================
+RULE 3 — SIMPLIFY THE HARDWARE HARD
+===============================================================
+He carries a lot of gear and it will not fit on a small chibi body unless it
+is drastically simplified. Draw every mechanical part and every prop as a FEW
+BIG CLEAN SHAPES with flat fills. Cut panel lines, bolts, seams, vents and
+small parts to the handful that define each shape. Everything must read at
+thumbnail size.
+Worn and field-repaired is FIVE OR SIX hard-edged chips or scorch marks on
+the whole figure, as simple flat shapes. Not texture, not dirt.
 
-=== RULE 3: SIMPLIFY THE HARDWARE HARD ===
-He carries a lot of machinery, and on a small chibi body it will not fit
-unless it is drastically simplified. Draw every mechanical part as a FEW BIG
-CLEAN SHAPES with flat fills. Cut panel lines, bolts, seams, vents and small
-parts down to the handful that define each shape. Everything must still read
-clearly at thumbnail size.
-
-Worn and field-repaired is shown with FIVE OR SIX hard-edged chips or scorch
-marks on the whole figure, drawn as simple flat shapes. Not texture, not dirt.
-
-=== HIS THREE ARMS — THE POINT OF THE DESIGN ===
+===============================================================
+HIS THREE ARMS — THE POINT OF THE DESIGN
+===============================================================
 Three arms from three sources, none matching. All short and stubby to match
 his chibi build.
 
-RIGHT ARM, on the VIEWER'S LEFT — his own FLESH arm. Brown skin, black
-sleeve, a small simple hand. A few thin glowing RED LINES under the skin of
-the hand and forearm, drawn as clean thin lines, never a glow cloud. A small
-circular REPULSER DISC in the palm with a pale blue-white centre. A small
-rectangular DOCKING PORT on the outside of the wrist. Not armoured, not
-burning.
+RIGHT ARM, on the VIEWER'S LEFT — HIS OWN FLESH ARM. Brown skin, black
+sleeve, small simple hand. A few thin glowing RED LINES under the skin of the
+hand and forearm — clean thin lines, never a glow cloud. A small circular
+REPULSER DISC in the palm with a pale blue-white centre. A small rectangular
+DOCKING PORT on the outside of the wrist. Not armoured, not burning.
+HE HOLDS LAST WORD (IMAGE 5) IN THIS HAND, barrel pointing down at his side.
 
 LEFT ARM, on the VIEWER'S RIGHT — a crude dark metal prosthetic. Chunky
-blackened plates in simple blocky shapes. A few glowing ORANGE seams between
-plates and a couple of vent slots. ORANGE FLAME burns off it, drawn as clean
-flat flame shapes in two tones, never as soft fire. THIS IS THE ONLY FIRE ON
-HIM.
+blackened plates in simple blocky shapes, a few glowing ORANGE seams between
+them and a couple of vent slots. ORANGE FLAME burns off it, drawn as clean
+flat flame shapes in two tones, never soft fire. THE ONLY FIRE ON HIM.
 
-THIRD ARM, mounted on his UPPER BACK at the right shoulder blade — rising
-above his shoulder line and hanging down his right side, hand open near his
-hip. DEEP RED flat armour plates over a black frame with a couple of bronze
-accents and slim dark fingers. It is a FULL-SIZED ADULT ARM on a tiny chibi
-body, so it is comically too big for him and nearly as long as he is tall.
-That is intentional and should be obvious. It is PAINTED red and DOES NOT
-GLOW.
+THIRD ARM — "THE DREAMER // GRASP" (IMAGE 8), mounted on his UPPER BACK at
+the right shoulder blade, rising above his shoulder line and hanging down his
+right side, hand open near his hip. DEEP RED flat plates over a black frame,
+a couple of bronze accents, slim dark fingers. It is a FULL ADULT-SIZED ARM
+on a tiny chibi body, so it is comically too big, nearly as long as he is
+tall. That is intentional. PAINTED red. IT DOES NOT GLOW.
 
-=== EVERYTHING ELSE ===
-- Eyes GLOW VIOLET: flat violet irises with a near-white core, big and round.
-  A thin PALE GOLD ring around each eye.
-- FINGERNAILS on the flesh hand glow PALE GOLD. Lit nails only. Do NOT draw
-  gold rings around his fingers or knuckles.
+===============================================================
+THE REST OF HIM
+===============================================================
+- Eyes GLOW VIOLET: flat violet irises, near-white core, big and round, with
+  a thin PALE GOLD ring around each eye.
+- HIS FINGERNAILS GLOW PALE GOLD on the flesh hand — the nails themselves are
+  small lit shapes. DO NOT draw gold rings, bands or hoops around his fingers
+  or knuckles. In IMAGE 4 they look like jewellery, which is WRONG.
 - A few small VIOLET dots on exposed mechanical vertebrae at the back of his
   neck, above the collar.
-- RIGHT leg: a dark prosthetic from the knee down with the same thin red
-  lines on the shin. Left leg ordinary, in a boot. Both legs short and stubby.
+- RIGHT leg: dark prosthetic from the knee down with the same thin red lines
+  on the shin. Left leg ordinary, in a boot. Both legs short and stubby.
 - Black tactical gear: high-collared jacket, chest harness and waist belt with
   SQUARE WHITE-OUTLINED BUCKLES, a thigh strap, a cargo pocket, chunky boots.
-  Keep the buckles simple and few.
-- AXE OMEGA on his hip: a small matte black axe, a bearded blade one side, a
-  spike with a VIOLET edge the other. Simple flat shapes.
-- THE LAB OF HORRORS at his hip: a closed dark book with BRASS-GOLD edge
-  banding and a thin VIOLET line of light at its seam.
-- Bright TEAL hair, in a big chibi hair mass with a long tail. The only teal
-  on him.
+  Keep buckles simple and few.
+- AXE OMEGA (IMAGE 6) holstered head-up on his right hip. Simple flat shapes.
+- THE LAB OF HORRORS (IMAGE 7) slung closed at his left hip: a dark book with
+  BRASS-GOLD edge banding and a thin VIOLET line of light at its seam.
+- Bright TEAL hair in a big chibi hair mass with a long tail. The only teal.
 
-=== COLOUR DISCIPLINE ===
+===============================================================
+COLOUR DISCIPLINE
+===============================================================
 - Thin RED LINES: right arm and right leg only. Lines, never a mass.
 - Flat RED PAINT, unlit: the back-mounted third arm only.
 - ORANGE: the left arm only. The only fire.
 - VIOLET: eyes, neck dots, axe spike, the book's seam.
-- PALE GOLD: eye rings and fingernails only.
+- PALE GOLD: eye rings and glowing fingernails only.
+- PALE SILVER: the revolver only.
 - TEAL: hair only.
 Never swap these. His right arm is never armoured or burning. His left arm is
 never red. The third arm never glows.
 
-=== EXPRESSION AND POSE ===
+===============================================================
+EXPRESSION, POSE, OUTPUT
+===============================================================
 Worried: eyebrows raised and slightly pinched, mouth closed in a small flat
 line, big eyes a little too wide. Not scowling, not smiling, not brave.
 
 Standing at rest, facing the viewer, turned very slightly to one side, weight
-even on both feet. His flesh arm and his burning arm hang at his sides, hands
-open. The third arm hangs behind and beside him. Axe holstered, book closed.
-No weapons drawn, no action pose.
+even on both feet. Flesh arm down at his side holding the revolver barrel
+down. Burning arm down at his other side, hand open. Third arm hanging behind
+and beside him. Axe holstered, book closed. No action pose.
 
-=== OUTPUT ===
 - ONE figure, full body, head to boots, nothing cropped.
 - FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no fill,
   no gradient, no ground shadow, no glow behind him, no scenery, no border.
-- A tall portrait image, around 1,100 x 1,500 pixels, the figure filling
-  nearly the full height.
+- A tall portrait image around 1,100 x 1,500 pixels, figure filling nearly
+  the full height.
 - No text, labels, captions, numbers, watermark or signature anywhere.
 - BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
   airbrushed rendering, photorealism, 3D render look.
@@ -389,13 +431,13 @@ No weapons drawn, no action pose.
 
 ### Acceptance checks
 
-- **Head-to-height ratio: 3.5.** Chin at roughly two sevenths of total height.
-- **Distinct colour count: a few hundred.** Over about 650 and it is still
-  being painted rather than drawn flat. This is the check that actually
-  matters.
+- **Distinct colour count under about 650.** The cast runs 150 to 647. The
+  first rebuild generation hit 1326. This is the check that matters most.
+- **Head-to-height ratio 3.5**, chin at roughly two sevenths of total height.
 - Hue per region: orange on the left arm only, red lines on the right side
-  only, the third arm unlit, teal confined to the hair.
-- Three arms on the correct sides, no gold rings on the fingers.
+  only, the third arm unlit, teal confined to the hair, silver on the gun.
+- Three arms on the correct sides.
+- Glowing nails, not finger rings.
 - Transparent background, soft antialiased edges.
 
 ## Still to do after the sprite lands
