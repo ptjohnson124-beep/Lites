@@ -106,232 +106,186 @@ Knock-on calls taken rather than asked:
 Red appears twice on purpose and the two are not alike: fine lines of red
 light threaded through a human arm, versus a solid red painted machine.
 
+## Revision 4 — proportions
+
+The first full generation got the DESIGN right and the BUILD wrong. Three
+arms correct and correctly assigned, red wires in the flesh arm and the leg,
+repulser disc, wrist dock, violet eyes, gold halos, spine lights, axe, book,
+and orange confined to the left arm. What it missed was that he is a child.
+
+Scaled against the cast it stood with Neven and Ralkis, not with Cole and
+Kevanna. Which exposed something bigger: the cast spans two incompatible
+proportion systems. Kevanna is about 3.5 head-heights, old Cole 4, Neven 6.5.
+
+Decided: **realistic child at five head-heights**. The same drawing system as
+Neven and Ralkis, with a genuine ten-year-old inside it — shorter legs, larger
+head, softer face — rather than a chibi. That follows the direction the cast
+has been moving and still reads as a child beside the party.
+
+So the redraw works from three references rather than starting over, since the
+design no longer needs inventing:
+
+| image | job |
+|---|---|
+| 1. `sprites/neven/neven_base.png` | rendering style, and an adult scale yardstick |
+| 2. `sprites/cole/ref/cole_design_v1.png` | the design, which is correct |
+| 3. `sprites/cole/ref/cole_official_art.png` | his face |
+
+The part references are retired: the design image already carries the axe, the
+book and all three arms correctly.
+
 ## Reference images
 
 Kept in `sprites/cole/ref/`:
 
 | file | role |
 |---|---|
-| `cole_official_art.png` | official bust art — face, hair, skin, scars, clothing |
-| `dreamer_grasp.png` | the red and black arm — THE DREAMER // GRASP |
-| `lab_of_horrors.jpg` | the folding book device |
-| `axe_omega.jpg` | the war-axe |
+| `cole_official_art.png` | official bust art — face, hair, skin, scars |
+| `cole_design_v1.png` | first full generation — correct design, wrong build |
+| `dreamer_grasp.png` | the red and black arm (superseded by the design image) |
+| `lab_of_horrors.jpg` | the folding book (superseded) |
+| `axe_omega.jpg` | the war-axe (superseded) |
 
 ---
 
 ## STEP 1 — THE BASE SPRITE PROMPT
 
-Attach all four reference images above, in that order.
+Attach three images in this order: Neven, the design image, the official art.
 
 ```text
-Draw a single full-body character sprite of a boy called Cole: one standing
-front-facing pose on a fully transparent background. This is a character
-reference of one figure, not an animation and not a scene.
+Redraw the character shown in ATTACHED IMAGE 2, using the body proportions and
+the rendering style of ATTACHED IMAGE 1, and the face of ATTACHED IMAGE 3.
+One standing full-body sprite on a fully transparent background.
 
-=== THE ATTACHED IMAGES, AND WHAT EACH ONE IS FOR ===
-Read this first. Each attachment has a DIFFERENT job. Do not confuse them.
+=== WHAT EACH ATTACHMENT IS FOR ===
+Read this first. The three images have three different jobs and you must not
+mix them up.
 
-ATTACHED IMAGE 1 — official artwork of Cole, head and shoulders. THIS IS HIM.
-Match it exactly for his FACE, his EYE SHAPE, his SKIN TONE, his TEAL HAIR and
-how it falls, the small SCAR marks on his cheek and the bridge of his nose,
-and his BLACK HIGH-COLLARED TACTICAL CLOTHING with its straps and buckles.
-Reproduce that face faithfully. Two differences only, both deliberate:
-  - In that picture his eyes are ordinary amber-brown. In THIS drawing they
-    GLOW VIOLET. Everything else about the eyes stays the same.
-  - That picture is a bust. Draw the FULL BODY.
-Do NOT reproduce the watermark text in the corner.
+ATTACHED IMAGE 1 — a tall man in a long coat, smoking. This is a DIFFERENT
+CHARACTER. Do not draw this person and do not copy his clothes, his hair, his
+face or his coat. He is here for TWO things only:
+  (a) RENDERING STYLE. Copy his flat cel shading, his clean even ink
+      linework, his restrained palette and his overall finish exactly.
+  (b) SCALE AND ANATOMY. He is an adult, about six and a half head-heights
+      tall, drawn with realistic limb structure and natural proportions.
+      Cole is drawn in that same realistic system.
 
-ATTACHED IMAGE 2 — a red and black mechanical arm. This is "THE DREAMER //
-GRASP", his third arm. Copy its construction and colour closely: layered
-glossy RED lacquered plates over an exposed BLACK CARBON-FIBRE frame, slim
-BRONZE accent struts, a sharply pointed shoulder cowl, a long tapered forearm
-plate, and slim articulated BLACK mechanical fingers. Redraw it in the flat
-cel sprite style, and make it scuffed and worn rather than showroom clean.
+ATTACHED IMAGE 2 — a boy with three arms. THIS IS COLE, and his DESIGN IS
+CORRECT. Copy every design element from him faithfully: all three arms and
+which side each is on, the colours, the glowing violet eyes, the gold halo
+rings, the red wires, the axe, the book, the clothing, the boots, the leg.
+The ONLY thing wrong with that image is his proportions and its rendering.
+Keep the design, change the build.
 
-ATTACHED IMAGE 3 — a dark folding book device with brass edges and violet
-screens. This is "THE LAB OF HORRORS". Here it is CLOSED and slung at his belt.
+ATTACHED IMAGE 3 — official artwork of Cole, head and shoulders. Use this for
+his FACE: the exact face shape, the eye shape, the skin tone, the small scar
+marks on his cheek and nose, and how his teal hair falls. His eyes in that
+picture are ordinary brown; in the new drawing they GLOW VIOLET as in IMAGE 2.
+Do not reproduce the watermark.
 
-ATTACHED IMAGE 4 — a black faceted war-axe with a violet-edged spike. This is
-"AXE OMEGA". Here it is holstered on his hip.
+=== PROPORTIONS — THE WHOLE POINT OF THIS REDRAW ===
+Cole is a CHILD of about TEN YEARS OLD.
 
-The written description below overrides all four wherever they disagree.
+Draw him at FIVE HEAD-HEIGHTS total. Measure it: his head, stacked five times,
+equals his full standing height from the top of his hair to the soles of his
+boots.
 
-=== RENDERING STYLE ===
-Clean anime sprite art: crisp vector-weight ink outlines, FLAT CEL SHADING
-with one soft shadow tone per colour, bright saturated accents, crisp
-white-grey rim highlights along hard edges. A polished modern mobile-game
-character sprite, in the style of ATTACHED IMAGE 1.
+The adult in IMAGE 1 is about six and a half head-heights. Cole is SHORTER
+than that and his head is PROPORTIONALLY LARGER, but his body is built on the
+same realistic anatomy. Specifically:
+- Shorter legs relative to his torso than an adult has.
+- A head noticeably larger in proportion than an adult's.
+- Narrow shoulders, a short neck, a small chest, slim limbs.
+- A soft, round, young face. No adult jawline, no cheekbones, no adult
+  musculature.
 
-IMPORTANT: the RENDERING stays simple, flat and graphic. It is the HARDWARE
-DESIGN that is advanced: hard-surface sci-fi engineering drawn in a clean flat
-cel style. Do not render realistically, do not paint it, no gradients, no
-glossy 3D reflections.
+He must NOT be stubby, squashed, super-deformed or chibi. His arms and legs
+have real joints, real length and real structure, exactly like IMAGE 1's. He
+is a small realistic ten-year-old, not a doll.
+
+The figure in IMAGE 2 is too tall and too old. Shorten the legs, enlarge the
+head, soften the face, and narrow the frame until he plainly reads as a child.
+
+=== RENDERING ===
+Match IMAGE 1. Clean even ink outlines of consistent weight, FLAT CEL SHADING
+with one soft shadow tone per colour, a restrained palette, crisp highlights
+only on hard edges.
+
+Keep it FLATTER and SIMPLER than IMAGE 2, which is over-rendered. Fewer
+gradients, less noise, less texture detail, cleaner shapes. The hardware is
+still complex in DESIGN, but it is DRAWN simply and graphically.
 
 BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
-airbrushed rendering, photorealism, 3D render look, sketch lines, brush texture.
+airbrushed rendering, photorealism, 3D render look, heavy gradients, sketch
+lines, visible brush texture.
 
-=== DESIGN LANGUAGE: FUTURISTIC, AND GRITTY ===
-The technology on him is advanced hard-surface engineering: crisp panel lines,
-layered armour plates with visible shutlines, exposed articulated joints,
-black carbon-fibre weave under the plating, slim cable runs, machined bolt
-rows, small inset indicator lights.
+=== CARRY THESE OVER FROM IMAGE 2 EXACTLY ===
 
-All of it has been through hell and field-repaired: scuffed plate edges,
-scorch marks, chipped paint showing bare metal, one or two plates that plainly
-do not match, grime in the recesses. Expensive hardware, badly used. Never
-clean, never showroom, never pristine.
+HIS THREE ARMS, each on the correct side:
+- HIS RIGHT ARM, on the VIEWER'S LEFT: his own FLESH arm, brown skin, with
+  fine glowing RED LATTICE WIRES under the skin running up the hand, wrist and
+  forearm. A small circular REPULSER DISC in the palm with a pale blue-white
+  lens. A brass-pinned DOCKING PORT on the outside of the wrist. Not armoured,
+  not burning.
+- HIS LEFT ARM, on the VIEWER'S RIGHT: a crude scorched dark metal prosthetic
+  with glowing ORANGE heat seams between the plates, vent slots along the
+  forearm, and ORANGE FLAME burning off it. This is the ONLY fire on him.
+- A THIRD ARM mounted on his UPPER BACK at the right shoulder blade, rising
+  above his shoulder line and hanging down his right side: glossy DEEP RED
+  lacquered plates over a black carbon frame with bronze accents and slim
+  black articulated fingers. It is matte painted red and DOES NOT GLOW. It is
+  an adult-sized arm, so against a five-head child it looks clearly too big
+  for him. That is intentional.
 
-=== PROPORTIONS ===
-He is a CHILD, roughly ten years old, with genuine CHILD BODY PROPORTIONS:
-head large relative to the body at about a quarter of his total height, short
-arms, short legs, a small narrow torso, narrow shoulders, small feet. No adult
-jaw, no adult musculature. Do not age him up.
-
-=== HEAD AND FACE — FROM IMAGE 1 ===
-- Face, skin tone and the scar marks: copy IMAGE 1.
-- Hair: bright TEAL exactly as IMAGE 1 — the layered fringe, the way it falls
-  across his forehead, the long teal length behind. THE HAIR IS THE ONLY TEAL
-  THING ON HIM.
-- HIS EYES GLOW VIOLET. This is the most striking thing about him and the
-  first thing anyone notices. Keep the eye shape from IMAGE 1, but the irises
-  are now luminous VIOLET-PURPLE with a near-white core and a soft violet
-  bloom spilling onto the skin beneath them. Lit from within, not reflective.
-- Expression: WORRIED. Eyebrows raised and slightly pinched together, mouth
-  closed in a small flat line, eyes a little too wide. Not scowling, not
-  smiling, not blank, not brave. A child bracing for something.
-
-=== HALOS ===
-- A thin PALE GOLD glowing ring floats around each FINGERTIP of his flesh hand.
-- One slightly larger PALE GOLD ring hovers in front of his RIGHT EYE, on the
-  viewer's left, encircling the violet glow like a monocle of light.
-- Pale gold and white-gold only, small and delicate. They frame the violet
-  eyes; they never compete with them.
-
-=== PROSTHETIC SPINE ===
-A segmented mechanical spine runs up his back. Where it clears his jacket
-collar at the back of his neck, three or four dark armoured VERTEBRAE SEGMENTS
-are exposed — machined metal with small inset VIOLET indicator lights between
-them.
-
-=== CLOTHING ===
-As IMAGE 1: black tactical gear, nearly monochrome, flat black shapes with a
-slightly lighter black for top planes and crisp white-grey rim highlights.
-A high-collared black zip-front jacket a little too big for him, a chest
-harness and waist belt with SQUARE WHITE-EDGED METAL BUCKLES, smaller buckles
-and keeper loops down the straps and across his thighs, loose black cargo
-trousers with large flat pockets, heavy black lace-up boots with thick soles.
-The buckles are his most recognisable surface detail. Use plenty.
-
-=== HIS THREE ARMS. THIS IS THE POINT OF THE DESIGN. ===
-Three arms from three different sources, NONE of them matching. One is flesh,
-one is beautiful, one is a horror. That mismatch is the single most important
-visual idea in the character.
-
-ARM 1 — HIS RIGHT ARM, on the VIEWER'S LEFT. "THE WRITER'S HANDSHAKE."
-- THIS IS HIS OWN REAL ARM. Flesh and blood, the same brown skin as his face,
-  in a black sleeve. It is NOT a prosthetic and NOT armoured.
-- Running through it, just under the skin, is a fine network of LATTICE WIRES
-  that GLEAM RED: slim glowing red filament lines tracing up the back of his
-  hand, along his fingers, over his wrist and up the inside of his forearm,
-  like circuitry set beneath the skin. A faint soft red bloom on the skin
-  around each line.
-- His sister built this into the arm he already had. It is delicate, precise
-  work, and it is the only part of him that is still his own.
-- A thin RED gleam only. No armour plates, no flame, no fire, no large glowing
-  mass. Fine lines of red light in a human arm.
-- Set into the PALM of this hand: a small circular REPULSER DISC with a pale
-  blue-white lens.
-- On the WRIST, outer side: a rectangular DOCKING PORT with exposed brass
-  contact pins, built for the Lab of Horrors to clip onto.
-
-ARM 2 — HIS LEFT ARM, on the VIEWER'S RIGHT. "THE PYRELITE BURNING ARM."
-- A CRUDE, heavy prosthetic. Thick blackened scorched metal plates, blunt and
-  industrial, plainly welded on rather than fitted. Where the Grasp is
-  elegant, this is brutal. It replaced the arm he lost.
-- IT IS THE ONLY THING ON HIM THAT BURNS. Glowing ORANGE heat seams run
-  between the plates like cooling metal, brightest at the shoulder, and a row
-  of VENT SLOTS along the forearm leaks orange heat.
-- An ORANGE FLAME burns off it: orange, amber and red-gold with a white-hot
-  core. Hot, rough and unpleasant. It should look like it hurts him.
-- A child's arm length, with a blunt, slightly oversized mechanical hand.
-
-ARM 3 — "THE DREAMER // GRASP", his third arm. Built like IMAGE 2.
-- A beautifully engineered prosthetic: glossy DEEP RED lacquered armour plates
-  layered over an exposed BLACK CARBON-FIBRE frame, slim BRONZE accent struts
-  showing through the gaps, a sharply pointed shoulder cowl, a long tapered
-  forearm plate, and slim articulated BLACK mechanical fingers.
-- IT IS MOUNTED ON HIS UPPER BACK at the right shoulder blade, rising above
-  his shoulder line so it reads clearly in silhouette, then coming down beside
-  his right side with its hand hanging open near his hip.
-- IT IS AN ADULT-SIZED ARM ON A CHILD'S BODY. Noticeably longer, thicker and
-  heavier than either of his own arms, with a hand large enough to close right
-  around a piece of his gear. It does not fit him and that is the point.
-- The red on it is LACQUERED PAINT, not light. It does NOT glow and has NO
-  flame. A red object, not a lit one.
-- Scuffed, chipped and scorched from use, never showroom clean.
-
-THE THREE ARMS MUST READ AS THREE DIFFERENT THINGS: one a human arm threaded
-with fine red light, one a scorched machine on fire, one a big beautiful red
-machine that does not belong to him.
-
-=== LEG ===
-His RIGHT leg, on the viewer's left, is a prosthetic from mid-thigh down:
-black faceted plates over a black carbon frame, a visible articulated knee, a
-plated shin and a heavy plated foot — with the SAME fine RED LATTICE WIRES as
-his right arm running down the shin and across the knee, because his sister
-built this too. Thin red gleaming lines only, no red paint, no flame. His left
-leg is an ordinary leg in a black trouser and boot.
-
-=== AXE OMEGA, holstered on his right hip ===
-As IMAGE 4. A compact matte black war-axe held head-up: sharply faceted, a
-wide swept-back bearded blade on one side, a long thin spike out the other
-with a VIOLET glint along its top bevel, crisp silver highlights on every
-edge, a small red triangle mark on the haft.
-
-=== THE LAB OF HORRORS, slung at his lower back or hip ===
-As IMAGE 3, CLOSED. A thick armoured folding book: a dark slab the size of a
-large hardback with heavy BRASS-GOLD edge banding, corner brackets and a
-chunky hinge spine. Thin VIOLET light leaks from the seam where it shuts. A
-short strap holds it to his belt.
+EVERYTHING ELSE FROM IMAGE 2:
+- Glowing VIOLET eyes, with thin PALE GOLD halo rings around them.
+- Small VIOLET indicator lights on the exposed mechanical vertebrae at the
+  back of his neck, above the collar.
+- His RIGHT leg a dark prosthetic from mid-thigh down with the same fine RED
+  LATTICE WIRES down the shin and knee. Left leg ordinary, in a boot.
+- Black tactical gear: high-collared jacket, chest harness and waist belt with
+  SQUARE WHITE-EDGED METAL BUCKLES, thigh straps, cargo pockets, heavy boots.
+- AXE OMEGA holstered on his hip: matte black, faceted, a bearded blade one
+  side and a spike with a VIOLET edge the other.
+- THE LAB OF HORRORS slung at his hip: a closed armoured book, dark with heavy
+  BRASS-GOLD edge banding and VIOLET light leaking from the seam.
+- Bright TEAL hair, the only teal on him.
 
 === COLOUR DISCIPLINE — A HARD RULE ===
-Five registers that NEVER swap, blend or spread:
-- THIN RED GLEAMING WIRES, in flesh and under plating: his right arm and his
-  right leg ONLY. Fine lines of light, never a mass, never paint.
-- MATTE RED LACQUER, unlit: the Dreamer // Grasp ONLY. Paint, never light.
-- EMISSIVE ORANGE: his left arm ONLY. The only fire on him.
-- VIOLET: his eyes, the spine indicator lights, the axe spike, the light
-  leaking from the book.
-- PALE GOLD: the fingertip halos and the eye halo ONLY.
-TEAL appears ONLY in his hair. His right arm is never armoured and never on
-fire. His left arm is never red. The Grasp never glows.
+- Thin gleaming RED WIRES: right arm and right leg only. Fine lines, never a
+  mass, never paint.
+- Matte RED LACQUER, unlit: the back-mounted third arm only.
+- ORANGE fire: the left arm only.
+- VIOLET: eyes, spine lights, axe spike, the book's seam.
+- PALE GOLD: the halo rings only.
+- TEAL: his hair only.
+Never swap these. His right arm is never armoured or burning, his left arm is
+never red, the third arm never glows.
 
-=== POSE ===
+=== EXPRESSION AND POSE ===
+Worried. Eyebrows raised and slightly pinched, mouth closed in a small flat
+line, eyes a little too wide. Not scowling, not smiling, not brave. A child
+bracing for something.
+
 Standing at rest, facing the viewer, turned very slightly to one side, weight
-even on both feet. His right flesh arm and his left burning arm hang relaxed
-at his sides, hands open. The GRASP hangs behind and beside him, its big hand
-open near his hip. The axe stays holstered, the book stays closed and slung.
-Calm, still, a little braced. No weapons drawn, no action pose.
+even on both feet, his flesh arm and his burning arm hanging at his sides with
+the hands open, the third arm hanging behind and beside him. Axe holstered,
+book closed. No weapons drawn, no action pose.
 
 === OUTPUT ===
-- ONE figure, full body, head to boots, nothing cut off or cropped.
-- FULLY TRANSPARENT BACKGROUND. No white, no grey, no drawn-in checkerboard,
-  no colour fill, no gradient, no ground shadow, no glow pooled behind him, no
-  vignette, no scenery, no border, no frame.
-- Render as LARGE and as detailed as you can: a tall portrait image, ideally
-  around 1,000 x 1,600 pixels, the figure filling nearly the full height. One
-  figure, so spend the whole resolution budget on it.
+- ONE figure, full body, head to boots, nothing cropped.
+- FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no colour
+  fill, no gradient, no ground shadow, no glow behind him, no scenery, no
+  border, no frame.
+- As LARGE and detailed as you can: a tall portrait image, ideally around
+  1,000 x 1,600 pixels, the figure filling nearly the full height.
 - No text, labels, captions, numbers, watermark or signature anywhere.
 ```
 
 ### What I check when it comes back
 
-- Hue per region: no orange on the right side, no red on the left arm, teal
-  confined to the hair, the Grasp unlit.
-- Three arms that read as three different kinds of object.
+- **Head-height count.** Five, measured. This is the whole point of the redraw.
+- Hue per region: orange on the left arm only, red wires on the right side
+  only, the third arm unlit, teal confined to the hair.
+- Three arms on the correct sides.
 - Transparent background, soft antialiased edges, figure over 1,200px.
-- Child proportions: head about a quarter of total height.
-
-The Writer's Handshake is now the likeliest thing to come back wrong, because
-"flesh arm with fine red wires under the skin" is easy to over-read into
-another full prosthetic. If it arrives armoured, that is the re-roll.
