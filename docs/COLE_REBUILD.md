@@ -195,13 +195,40 @@ above Mira at 1.56 and Evie at 1.62, still well under Kevanna at 1.83. This is
 a single number in the atlas and needs no redraw; apply it when the new sprite
 is packed.
 
+## Revision 7 — Vergil, and the proportions finally settled
+
+Vergil is also a child, which adds the data point that settles this. Measured
+with gridlines over each sprite:
+
+| child | chin falls at | heads | tracker ratio | colours |
+|---|---|--:|--:|--:|
+| Mira | 1/3 line | ~3 | 1.56 | 647 |
+| Evie | 1/3 line | ~3 | 1.62 | 150 |
+| Kevanna | 1/3 line | ~3 | 1.83 | 424 |
+| Vergil | 1/4 line | ~4 | 2.17 | 443 |
+| Cole, first generation | just past 1/4 | ~4.5 | — | **1326** |
+
+The cast's children span three to four head-heights rather than one system,
+and Cole's first generation at about four and a half was already close to
+Vergil's build. The proportions were never the main failure. The cast runs
+150 to 650 distinct colours and that generation used 1326, which is the
+actual reason it looked like it came from a different game.
+
+Settled: **three and a half head-heights**, above the girls at three and
+below Vergil at four. That matches his on-screen ratio of 1.70, which puts
+him above Mira and Evie and below Kevanna and Vergil.
+
+Earlier revisions of this document swung between a realistic five-head build
+and a three-head chibi. Both were overcorrections from eyeballing. The
+gridline measurement above supersedes them.
+
 ## Reference images
 
 Kept in `sprites/cole/ref/`:
 
 | file | role |
 |---|---|
-| `style_target_evie.png` | image 1 — build, flatness and style target |
+| `style_target_evie.png` | image 1 — flatness and build target, 150 colours |
 | `cole_design_v1.png` | image 2 — WHAT he wears and carries, never HOW it is drawn |
 | `cole_official_art.png` | image 3 — his face |
 | `scale_peer_mira.png` | not attached; the height he is measured against |
@@ -238,26 +265,28 @@ skin tone, the small scar marks on his cheek and nose, and how his teal hair
 falls. His eyes there are ordinary brown; here they GLOW VIOLET. Do not
 reproduce the watermark.
 
-=== RULE 1: CHIBI BUILD. COPY IMAGE 1'S PROPORTIONS EXACTLY. ===
-This is the most important rule and the one that has failed every attempt.
+=== RULE 1: CHIBI BUILD, THREE AND A HALF HEADS ===
 
-Cole is a small child built the same way as the girl in IMAGE 1:
-- His HEAD IS ENORMOUS relative to his body: roughly ONE THIRD of his total
-  standing height, hair included. Measure it. Head stacked three and a half
-  times equals his full height from hair to boot soles.
-- His BODY IS SMALL AND COMPACT: a short torso, short stubby arms and legs,
-  narrow shoulders barely wider than his head is at the jaw.
+Cole is a small child built like the girl in IMAGE 1, with one difference:
+he is slightly LESS squashed than she is.
+
+- THE GIRL IN IMAGE 1 is about THREE head-heights tall.
+- COLE IS THREE AND A HALF head-heights tall. Measure it: his head, stacked
+  three and a half times, equals his full standing height from the top of his
+  hair to the soles of his boots. He is a little leggier than she is, but only
+  a little.
+- His HEAD IS HUGE relative to his body, hair included.
+- His BODY IS SMALL AND COMPACT: a short torso, short arms and legs, narrow
+  shoulders barely wider than his head.
 - SIMPLE SMALL HANDS. Do not draw detailed fingers with knuckles.
-- BIG EYES filling a lot of the face, placed low on the head.
+- BIG EYES filling much of the face, set low on the head.
 - CHUNKY OVERSIZED BOOTS, like IMAGE 1's.
 
-The boy in IMAGE 2 is far too tall, too lanky and too old. He is drawn at
-five or six head-heights. CUT THAT IN HALF. Shrink the body, shorten the
-limbs, and make the head huge. If your Cole does not have the same
-head-to-body ratio as the girl in IMAGE 1, the drawing is wrong.
+The boy in IMAGE 2 is drawn at about four and a half head-heights, which is
+too tall and too old. Bring him down to three and a half: enlarge the head,
+shorten the legs, shrink the torso.
 
-He is CHIBI. Cute, small and stylised, not a realistically proportioned
-figure.
+He is CHIBI. Small, stylised and cute in build, even though his gear is grim.
 
 === RULE 2: DRAW IT FLAT ===
 Every surface is ONE FLAT COLOUR, plus at most ONE darker shadow tone, plus
@@ -360,10 +389,10 @@ No weapons drawn, no action pose.
 
 ### Acceptance checks
 
-- **Head-to-height ratio.** About one third. This is the check that has failed
-  every attempt so far.
-- **Distinct colour count.** A few hundred, Evie's range. Over about 600 means
-  it is still being painted rather than drawn flat.
+- **Head-to-height ratio: 3.5.** Chin at roughly two sevenths of total height.
+- **Distinct colour count: a few hundred.** Over about 650 and it is still
+  being painted rather than drawn flat. This is the check that actually
+  matters.
 - Hue per region: orange on the left arm only, red lines on the right side
   only, the third arm unlit, teal confined to the hair.
 - Three arms on the correct sides, no gold rings on the fingers.
