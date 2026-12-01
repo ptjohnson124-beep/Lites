@@ -134,32 +134,35 @@ design no longer needs inventing:
 The part references are retired: the design image already carries the axe, the
 book and all three arms correctly.
 
-## Revision 5 — Dahlia as the proportion target, and the nail halos
+## Revision 5 — the real diagnosis, corrected
 
-Comparing every child sprite in the project at matched height settled it.
-`assets/dahlia_apose.png` is a child at about five head-heights, full body,
-neutral pose, realistic anatomy, clean flat cel rendering. It is the exact
-build chosen for Cole, already working in this cast, so it replaces Neven as
-image 1. A direct template beats "be shorter than this adult".
+The first full generation was judged "too adult" and the next prompt was
+written around proportions. Measuring it properly with gridlines showed that
+was wrong: Cole gen 1 is about five head-heights and Dahlia's A-pose is about
+six, so he was already the MORE child-proportioned of the two.
 
-Kevanna is deliberately NOT used. She is a different proportion system at
-roughly 3.5 head-heights with much heavier stylisation, and pairing her with
-Dahlia would hand the generator two contradictory child templates.
+What actually separates him from the child sprites that work is rendering
+economy, and it is measurable:
 
-Measured, at matched height:
+| sprite | edge density | distinct colours (16-step) |
+|---|--:|--:|
+| Dahlia, the target | 18.9% | 335 |
+| Kevanna | 4.5% | 424 |
+| Neven | 12.5% | 185 |
+| **Cole gen 1** | 20.5% | **1326** |
 
-| sprite | aspect | build |
-|---|--:|---|
-| Kevanna | 0.962 | chibi child, ~3.5 heads |
-| Dahlia reference | 0.566 | child, ~4.5 heads |
-| **Dahlia apose** | **0.520** | **child, ~5 heads — the target** |
-| Cole, first generation | 0.596 | reads 5.5 to 6, too old |
-| Neven | 0.335 | adult, ~6.5 heads |
+Line density is nearly identical to Dahlia's. Colour count is four times hers
+and seven times Neven's. He was painted with gradients while the whole cast is
+flat cel with a handful of tones. That, not the build, is why he read as
+belonging to a different game.
 
-The fingertip halos change from rings to GLOWING PALE GOLD FINGERNAILS. Rings
-around the fingers read as jewellery, which is what made them look wrong. The
-record only says "the halos sit around his nails", so lit nails satisfy it
-without the ring shape.
+So the final prompt leads with FLATNESS: three tones per material at most,
+hard edges only, no gradients, no texture, no metallic sheen, and the hardware
+simplified to few big clean shapes. Grit is a handful of hard-edged chips
+rather than surface texture, because texture is what blew the colour count up.
+
+Proportions are still specified, but as "match image 1" rather than as the
+headline fix.
 
 ## Reference images
 
@@ -167,8 +170,8 @@ Kept in `sprites/cole/ref/`:
 
 | file | role |
 |---|---|
-| `proportion_target_dahlia.png` | image 1 — build and rendering |
-| `cole_design_v1.png` | image 2 — the design, which is correct |
+| `proportion_target_dahlia.png` | image 1 — style, flatness and build target |
+| `cole_design_v1.png` | image 2 — WHAT he wears and carries, never HOW it is drawn |
 | `cole_official_art.png` | image 3 — his face |
 | `dreamer_grasp.png` | superseded by the design image |
 | `lab_of_horrors.jpg` | superseded |
@@ -182,151 +185,139 @@ Attach three images in this order: Dahlia's A-pose, the design image, the
 official art.
 
 ```text
-Redraw the character shown in ATTACHED IMAGE 2, using the body proportions and
-the rendering style of ATTACHED IMAGE 1, and the face of ATTACHED IMAGE 3.
-One standing full-body sprite on a fully transparent background.
+Draw Cole: one standing full-body character sprite on a fully transparent
+background, in the exact art style of ATTACHED IMAGE 1.
 
-=== WHAT EACH ATTACHMENT IS FOR ===
-Read this first. The three images have three different jobs and you must not
-mix them up.
+=== THE THREE ATTACHMENTS, AND WHAT EACH IS FOR ===
+Read this first. Three images, three different jobs, do not mix them up.
 
-ATTACHED IMAGE 1 — a red-haired girl in a white hoodie, standing with her
-arms out. This is a DIFFERENT CHARACTER. Do not draw this person, and do not
-copy her hair, her face, her hoodie or her colours. She is here for TWO
-things only, and they are the whole reason this redraw exists:
-  (a) BODY PROPORTIONS. She is a CHILD, about five head-heights tall, with
-      realistic anatomy: real limb length, real joints, a head larger in
-      proportion than an adult's, a short neck and narrow shoulders. COLE IS
-      BUILT EXACTLY LIKE THIS. Copy her build precisely.
-  (b) RENDERING STYLE. Copy her flat cel shading, her clean even ink
-      linework, her restrained palette and her overall finish exactly.
+IMAGE 1 — a red-haired girl in a white hoodie. A DIFFERENT CHARACTER. Do not
+draw her, do not copy her hair, face, hoodie or colours. She is the STYLE AND
+BUILD TARGET. Cole must look like he was drawn by the same artist, on the same
+day, for the same game. Copy her flat shading, her clean even linework, her
+simplicity, and her child body proportions.
 
-ATTACHED IMAGE 2 — a boy with three arms. THIS IS COLE, and his DESIGN IS
-CORRECT. Copy every design element from him faithfully: all three arms and
-which side each is on, the colours, the glowing violet eyes, the gold halo
-rings, the red wires, the axe, the book, the clothing, the boots, the leg.
-The ONLY thing wrong with that image is his proportions and its rendering.
-Keep the design, change the build.
+IMAGE 2 — a boy with three arms. This is COLE and his DESIGN IS CORRECT. Take
+from it WHAT he is wearing and carrying and WHICH arm is which. Do NOT take
+HOW it is drawn: image 2 is painted with gradients and far too much detail,
+and that is the single thing this redraw must fix.
 
-ATTACHED IMAGE 3 — official artwork of Cole, head and shoulders. Use this for
-his FACE: the exact face shape, the eye shape, the skin tone, the small scar
-marks on his cheek and nose, and how his teal hair falls. His eyes in that
-picture are ordinary brown; in the new drawing they GLOW VIOLET as in IMAGE 2.
+IMAGE 3 — official artwork of Cole, head and shoulders. His FACE: face shape,
+eye shape, skin tone, the small scar marks on his cheek and nose, how his teal
+hair falls. His eyes there are ordinary brown; here they GLOW VIOLET.
 Do not reproduce the watermark.
 
-=== PROPORTIONS — THE WHOLE POINT OF THIS REDRAW ===
-Cole is a CHILD of about TEN YEARS OLD.
+=== THE MOST IMPORTANT RULE: DRAW IT FLAT ===
+This is the one thing that went wrong last time and the one thing that matters
+most now.
 
-Draw him at FIVE HEAD-HEIGHTS total. Measure it: his head, stacked five times,
-equals his full standing height from the top of his hair to the soles of his
-boots.
+Every surface is ONE FLAT COLOUR, plus at most ONE darker shadow tone, plus at
+most ONE lighter highlight. THREE TONES PER MATERIAL, MAXIMUM. Hard edges
+between them. Nothing blends.
 
-The child in IMAGE 1 is already drawn at exactly the build Cole needs. Put
-them side by side in your head: same head size relative to the body, same leg
-length relative to the torso, same shoulder width, same limb thickness.
-Specifically:
-- Shorter legs relative to his torso than an adult has.
-- A head noticeably larger in proportion than an adult's.
-- Narrow shoulders, a short neck, a small chest, slim limbs.
-- A soft, round, young face. No adult jawline, no cheekbones, no adult
-  musculature.
+- NO GRADIENTS anywhere, on anything, ever.
+- NO soft or blurred shading. NO airbrushing. NO ambient occlusion.
+- NO metallic reflections, NO glossy speculars, NO chrome sheen.
+- NO surface texture, NO noise, NO grain, NO carbon-fibre weave pattern, NO
+  hatching, NO scratch textures.
+- If you are about to blend two colours, stop and use a hard edge instead.
 
-He must NOT be stubby, squashed, super-deformed or chibi. His arms and legs
-have real joints, real length and real structure, exactly like IMAGE 1's. He
-is a small realistic ten-year-old, not a doll.
+SIMPLIFY THE HARDWARE. The machinery on him is complex in CONCEPT but must be
+drawn with FEW, BIG, CLEAN SHAPES. Draw each armour plate as one simple
+silhouette with one flat fill. Cut the number of panel lines, bolts, seams,
+vents and small parts down hard — keep only the few that define the shape.
+A reader at thumbnail size must still understand every part of him.
 
-IMAGE 1 IS THE MEASURING STICK. If your drawing of Cole does not have the same
-head-to-body ratio as the girl in IMAGE 1, it is wrong.
+Compare: IMAGE 1 uses only a few dozen colours in total. IMAGE 2 uses
+thousands. Your drawing must be as economical as IMAGE 1.
 
-The figure in IMAGE 2 is too tall and too old. Shorten the legs, enlarge the
-head, soften the face, and narrow the frame until he plainly reads as a child.
+GRITTY WITHOUT TEXTURE: he is worn and field-repaired, but show that with a
+FEW hard-edged chips, dents and scorch marks drawn as simple flat shapes, not
+as texture or dirt. Maybe five or six marks on the whole figure. No more.
 
-=== RENDERING ===
-Match IMAGE 1. Clean even ink outlines of consistent weight, FLAT CEL SHADING
-with one soft shadow tone per colour, a restrained palette, crisp highlights
-only on hard edges.
+=== BUILD ===
+Cole is a CHILD of about ten. Match IMAGE 1's proportions: a head large in
+proportion to the body, shorter legs relative to the torso than an adult,
+narrow shoulders, a short neck, slim limbs with real joints and real length.
+A soft round young face, no adult jawline, no cheekbones, no musculature.
+He is a small realistic child, NOT stubby, squashed or super-deformed.
 
-Keep it FLATTER and SIMPLER than IMAGE 2, which is over-rendered. Fewer
-gradients, less noise, less texture detail, cleaner shapes. The hardware is
-still complex in DESIGN, but it is DRAWN simply and graphically.
+=== HIS THREE ARMS — THE POINT OF THE DESIGN ===
+Three arms from three sources, none matching. Each drawn flat and simple.
 
-BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
-airbrushed rendering, photorealism, 3D render look, heavy gradients, sketch
-lines, visible brush texture.
+RIGHT ARM, on the VIEWER'S LEFT — his own FLESH arm. Brown skin, black sleeve.
+A few fine glowing RED LINES under the skin of the hand, wrist and forearm,
+drawn as thin clean lines, not a glow cloud. A small circular REPULSER DISC in
+the palm with a pale blue-white centre. A small rectangular DOCKING PORT on
+the outside of the wrist. Not armoured. Not burning.
 
-=== CARRY THESE OVER FROM IMAGE 2 EXACTLY ===
+LEFT ARM, on the VIEWER'S RIGHT — a crude dark metal prosthetic. Blocky
+blackened plates, simple shapes. A few glowing ORANGE seams between the
+plates and a short row of vent slots on the forearm. ORANGE FLAME burns off
+it, drawn as clean flat flame shapes with two tones, not as soft fire. THIS IS
+THE ONLY FIRE ON HIM.
 
-HIS THREE ARMS, each on the correct side:
-- HIS RIGHT ARM, on the VIEWER'S LEFT: his own FLESH arm, brown skin, with
-  fine glowing RED LATTICE WIRES under the skin running up the hand, wrist and
-  forearm. A small circular REPULSER DISC in the palm with a pale blue-white
-  lens. A brass-pinned DOCKING PORT on the outside of the wrist. Not armoured,
-  not burning.
-- HIS LEFT ARM, on the VIEWER'S RIGHT: a crude scorched dark metal prosthetic
-  with glowing ORANGE heat seams between the plates, vent slots along the
-  forearm, and ORANGE FLAME burning off it. This is the ONLY fire on him.
-- A THIRD ARM mounted on his UPPER BACK at the right shoulder blade, rising
-  above his shoulder line and hanging down his right side: glossy DEEP RED
-  lacquered plates over a black carbon frame with bronze accents and slim
-  black articulated fingers. It is matte painted red and DOES NOT GLOW. It is
-  an adult-sized arm, so against a five-head child it looks clearly too big
-  for him. That is intentional.
+THIRD ARM, mounted on his UPPER BACK at the right shoulder blade — rising
+above his shoulder line and hanging down his right side, hand open near his
+hip. DEEP RED flat armour plates over a black frame, a few bronze accents,
+slim black fingers. It is an ADULT-SIZED arm on a child, so it is clearly too
+big for him. That is intentional. It is PAINTED red and DOES NOT GLOW.
 
-EVERYTHING ELSE FROM IMAGE 2:
-- Glowing VIOLET eyes, each ringed by a thin PALE GOLD halo.
-- His FINGERNAILS on the flesh hand GLOW PALE GOLD, like small lit
-  nails. Do NOT draw gold rings around his fingers or knuckles. In IMAGE 2
-  these read as jewellery, which is wrong. They are glowing nails, nothing
-  more.
-- Small VIOLET indicator lights on the exposed mechanical vertebrae at the
-  back of his neck, above the collar.
-- His RIGHT leg a dark prosthetic from mid-thigh down with the same fine RED
-  LATTICE WIRES down the shin and knee. Left leg ordinary, in a boot.
+=== EVERYTHING ELSE ===
+- Eyes GLOW VIOLET: flat violet irises with a near-white core. A thin PALE
+  GOLD ring around each eye.
+- FINGERNAILS on the flesh hand glow PALE GOLD. Lit nails only. Do NOT draw
+  gold rings around his fingers or knuckles.
+- A few small VIOLET dots on exposed mechanical vertebrae at the back of his
+  neck, above the collar.
+- RIGHT leg: a dark prosthetic from mid-thigh down with the same thin red
+  lines down the shin and knee. Left leg ordinary, in a boot.
 - Black tactical gear: high-collared jacket, chest harness and waist belt with
-  SQUARE WHITE-EDGED METAL BUCKLES, thigh straps, cargo pockets, heavy boots.
-- AXE OMEGA holstered on his hip: matte black, faceted, a bearded blade one
-  side and a spike with a VIOLET edge the other.
-- THE LAB OF HORRORS slung at his hip: a closed armoured book, dark with heavy
-  BRASS-GOLD edge banding and VIOLET light leaking from the seam.
-- Bright TEAL hair, the only teal on him.
+  SQUARE WHITE-EDGED BUCKLES, thigh straps, cargo pockets, heavy boots. Draw
+  the buckles as simple white-outlined squares.
+- AXE OMEGA on his hip: a small matte black axe, a bearded blade one side and
+  a spike with a VIOLET edge the other. Simple flat shapes.
+- THE LAB OF HORRORS at his hip: a closed dark book with BRASS-GOLD edge
+  banding and a thin VIOLET line of light at its seam.
+- Bright TEAL hair. The only teal on him.
 
-=== COLOUR DISCIPLINE — A HARD RULE ===
-- Thin gleaming RED WIRES: right arm and right leg only. Fine lines, never a
-  mass, never paint.
-- Matte RED LACQUER, unlit: the back-mounted third arm only.
-- ORANGE fire: the left arm only.
-- VIOLET: eyes, spine lights, axe spike, the book's seam.
-- PALE GOLD: the eye halos and the glowing fingernails only.
-- TEAL: his hair only.
-Never swap these. His right arm is never armoured or burning, his left arm is
-never red, the third arm never glows.
+=== COLOUR DISCIPLINE ===
+- Thin RED LINES: right arm and right leg only. Lines, never a mass.
+- Flat RED PAINT, unlit: the back-mounted third arm only.
+- ORANGE: the left arm only. The only fire.
+- VIOLET: eyes, neck dots, axe spike, the book's seam.
+- PALE GOLD: eye rings and fingernails only.
+- TEAL: hair only.
+Never swap these. His right arm is never armoured or burning. His left arm is
+never red. The third arm never glows.
 
 === EXPRESSION AND POSE ===
-Worried. Eyebrows raised and slightly pinched, mouth closed in a small flat
-line, eyes a little too wide. Not scowling, not smiling, not brave. A child
-bracing for something.
+Worried: eyebrows raised and slightly pinched, mouth closed in a small flat
+line, eyes a little too wide. Not scowling, not smiling, not brave.
 
 Standing at rest, facing the viewer, turned very slightly to one side, weight
-even on both feet, his flesh arm and his burning arm hanging at his sides with
-the hands open, the third arm hanging behind and beside him. Axe holstered,
-book closed. No weapons drawn, no action pose.
+even on both feet. His flesh arm and his burning arm hang at his sides, hands
+open. The third arm hangs behind and beside him. Axe holstered, book closed.
+No weapons drawn, no action pose.
 
 === OUTPUT ===
 - ONE figure, full body, head to boots, nothing cropped.
-- FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no colour
-  fill, no gradient, no ground shadow, no glow behind him, no scenery, no
-  border, no frame.
-- As LARGE and detailed as you can: a tall portrait image, ideally around
-  1,000 x 1,600 pixels, the figure filling nearly the full height.
+- FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no fill,
+  no gradient, no ground shadow, no glow behind him, no scenery, no border.
+- A tall portrait image, around 1,000 x 1,600 pixels, the figure filling
+  nearly the full height.
 - No text, labels, captions, numbers, watermark or signature anywhere.
+- BANNED: pixel art, voxel art, 8-bit, 16-bit, retro game looks, painterly or
+  airbrushed rendering, photorealism, 3D render look.
 ```
 
 ### What I check when it comes back
 
-- **Head-height count against Dahlia.** Five. This is the only thing that
-  failed last time and the only thing that matters this round.
-- Hue per region: orange on the left arm only, red wires on the right side
+- **Distinct colour count.** Target is Dahlia's range, a few hundred. Over
+  about 600 means it is still being painted rather than drawn flat, and that
+  is the re-roll trigger.
+- Head-height ratio against Dahlia.
+- Hue per region: orange on the left arm only, red lines on the right side
   only, the third arm unlit, teal confined to the hair.
-- Three arms on the correct sides.
-- No gold rings on the fingers; lit nails instead.
+- Three arms on the correct sides, no gold rings on the fingers.
 - Transparent background, soft antialiased edges, figure over 1,200px.
