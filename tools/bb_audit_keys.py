@@ -1,0 +1,86 @@
+#!/usr/bin/env python3.13
+"""Audit which sprite clips on disk are keyed into a tracker HTML.
+
+Matches by IMAGE CONTENT, not by filename: every cast atlas is decoded from
+its embedded base64 data URI, three frames are sampled from each keyed clip,
+and each is matched against every same-length clip in sprites/.
+
+Correct matches score about 0.008 to 0.03. Anything above 0.05 is not a match.
+
+Usage: python3.13 tools/bb_audit_keys.py <tracker.html> [sprites_dir]
+"""
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+import numpy as np, json, base64, io, glob, os, sys
+
+def load_cast(path):
+    s = open(path, encoding="utf-8", errors="replace").read()
+    i = s.index("const CAST = ["); st = s.index("[", i); d = 0
+    for j in range(st, len(s)):
+        if s[j] == "[": d += 1
+        elif s[j] == "]":
+            d -= 1
+            if d == 0: return json.loads(s[st:j+1])
+    raise SystemExit("could not bracket-match CAST")
+
+def inkcrop(im):
+    a = np.array(im.convert("RGBA")); o = a[..., 3] > 8
+    if o.sum() < 20: return None
+    ys = np.where(o.any(axis=1))[0]; xs = np.where(o.any(axis=0))[0]
+    return im.crop((xs.min(), ys.min(), xs.max()+1, ys.max()+1))
+
+def feat(im):
+    c = inkcrop(im)
+    if c is None: return None
+    a = np.array(c.convert("RGBA").resize((40, 56), Image.LANCZOS)).astype(float) / 255.0
+    al = a[..., 3]
+    return np.concatenate([al.ravel(), (a[..., :3] * al[..., None]).reshape(-1)])
+
+def main():
+    html = sys.argv[1] if len(sys.argv) > 1 else sys.exit(__doc__)
+    sdir = sys.argv[2] if len(sys.argv) > 2 else "sprites"
+    cast = load_cast(html)
+    disk = {}
+    for f in sorted(glob.glob(os.path.join(sdir, "*", "*.webp"))):
+        im = Image.open(f); fr = []
+        for k in range(im.n_frames):
+            im.seek(k); g = feat(im.copy())
+            if g is not None: fr.append(g)
+        disk[os.path.relpath(f, sdir).replace(".webp", "")] = fr
+
+    used, rows, total = set(), [], 0
+    for e in cast:
+        at = e.get("atlas") or {}
+        clips = at.get("clips") or {}
+        total += len(clips)
+        src = e.get("src", "")
+        if not src.startswith("data:"):
+            rows.append((e["key"], "(atlas not embedded)", 0, None, 9)); continue
+        sh = Image.open(io.BytesIO(base64.b64decode(src.split(",", 1)[1]))).convert("RGBA")
+        cw, ch = at["cell"]; cols = at["cols"]
+        for clip, v in sorted(clips.items()):
+            ns = sorted(set(v["frames"]))
+            gs = []
+            for n in (ns[0], ns[len(ns)//2], ns[-1]):
+                r, c = divmod(n, cols)
+                g = feat(sh.crop((c*cw, r*ch, (c+1)*cw, (r+1)*ch)))
+                if g is not None: gs.append(g)
+            best = (9.0, None)
+            for k, frames in disk.items():
+                if not frames or len(frames) != len(ns): continue
+                t = sum(min(np.abs(g - f2).mean() for f2 in frames) for g in gs) / max(1, len(gs))
+                if t < best[0]: best = (t, k)
+            rows.append((e["key"], clip, len(ns), best[1], best[0]))
+            if best[1] and best[0] < 0.05: used.add(best[1])
+
+    print("%-18s %-15s %3s  %-30s %s" % ("cast key", "clip", "fr", "matched disk file", "dist"))
+    for k, c, n, m, dd in rows:
+        flag = "" if (m and dd < 0.05) else "   <-- NO CONFIDENT MATCH"
+        print("%-18s %-15s %3d  %-30s %.4f%s" % (k, c, n, m or "-", dd, flag))
+    print("\n%d cast entries, %d clips keyed" % (len(cast), total))
+    missing = [k for k in sorted(disk) if k not in used]
+    print("\nDISK CLIPS NOT KEYED (%d):" % len(missing))
+    for k in missing: print("   ", k)
+
+if __name__ == "__main__":
+    main()
