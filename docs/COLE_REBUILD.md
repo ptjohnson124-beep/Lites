@@ -440,6 +440,100 @@ and beside him. Axe holstered, book closed. No action pose.
 - Glowing nails, not finger rings.
 - Transparent background, soft antialiased edges.
 
+## STEP 1b — TOUCH-UP PASS
+
+The base sprite landed and is kept at `sprites/cole/ref/cole_base_v2.png`.
+
+Measured against the acceptance checks:
+
+| check | target | result |
+|---|---|---|
+| distinct colours | under ~650 | **794** — over, but flat in appearance; not re-rolled |
+| background | transparent | clean, corners at zero |
+| edges | antialiased | 3.96% semi-transparent |
+| red confined to his right side | yes | 56,424 px left vs 766 right |
+| orange confined to his left arm | yes | 61,773 px right vs 10,561 left |
+
+The 10,561 orange pixels on his right side are the gold fingernails and eye
+halos reading warm, not flame.
+
+Four corrections requested, all surgical, so this is an edit pass rather than
+a regenerate: the revolver reads fake and generic, the fingernails are vague
+gold blobs, the eye halos are too solid, and the flesh arm needs a far denser
+red lattice.
+
+Attach two images: the sprite itself, and `last_word_revolver.jpg`.
+
+```text
+Here is a finished character sprite (IMAGE 1) that is almost right. Redraw it
+with FOUR SPECIFIC CHANGES and nothing else.
+
+KEEP EVERYTHING ELSE PIXEL-FOR-PIXEL THE SAME: the same pose, the same chibi
+proportions, the same head size, the same face, the same teal hair, the same
+black clothing and every buckle, the same red back-mounted arm, the same
+orange burning arm, the same axe, the same book, the same boots, the same
+flat cel shading with no gradients, the same transparent background, the same
+image size. This is a touch-up, NOT a redraw. Do not restyle anything. Do not
+change his proportions. Do not change the composition.
+
+-----------------------------------------------------------------
+CHANGE 1 — THE REVOLVER. This is the important one.
+-----------------------------------------------------------------
+The pistol in his right hand currently looks small, generic and toy-like.
+Replace it with the revolver in IMAGE 2, redrawn as a flat chibi prop.
+
+Make it look like a real, heavy, specific weapon:
+- MUCH LONGER BARREL. The barrel alone should be about as long as the whole
+  rest of the gun. It currently stops far too short.
+- A FLAT RAISED RIB runs along the top of the barrel with a row of THREE OR
+  FOUR RECTANGULAR SLOTS cut through it. This vented rib is the single most
+  recognisable feature of this gun. It must be there and it must read clearly.
+- A CHUNKY ROUND CYLINDER behind the barrel, clearly a revolver cylinder,
+  noticeably thicker than the barrel.
+- An EXPOSED HAMMER with a small spur at the back.
+- A PALE BONE-WHITE GRIP PANEL, lighter than the rest of the gun.
+- Body in WORN PALE SILVER-GREY steel, with two or three small dark scuff
+  marks. Flat colours, hard edges, no metallic sheen and no gradients.
+Scale it so it reads as a big heavy hand cannon in a small child's hand, and
+keep it in the same hand at the same angle, barrel pointing down.
+
+-----------------------------------------------------------------
+CHANGE 2 — THE FINGERNAILS
+-----------------------------------------------------------------
+The glowing nails on his flesh hand are currently vague gold blobs. Draw each
+FINGERNAIL as its own distinct small shape: a clear rounded-rectangle nail
+with a thin dark outline, filled pale gold, with a tiny near-white highlight.
+Each finger gets one. They should read as individual lit fingernails, not as
+a smear of gold. Keep them small.
+
+-----------------------------------------------------------------
+CHANGE 3 — THE EYE HALOS
+-----------------------------------------------------------------
+The gold rings around his eyes are currently too solid and too heavy. Make
+them FAINT AND SEE-THROUGH: thin, soft, semi-transparent pale gold rings that
+his eyes and skin are clearly visible through. They should look like a faint
+ring of light hanging in front of his face, not like solid gold jewellery
+drawn on top of it. Reduce their opacity a lot and thin the line.
+
+-----------------------------------------------------------------
+CHANGE 4 — MORE RED WIRES IN THE FLESH ARM
+-----------------------------------------------------------------
+His right arm, on the viewer's left, is his own flesh arm with his sister's
+lattice wires under the skin. There are currently far too few of them.
+
+Add MANY MORE thin glowing RED LINES: a proper branching lattice network
+running across the back of his hand, along every finger, around the wrist,
+and all the way up the forearm, continuing up past the elbow and disappearing
+under his sleeve at the shoulder. They should branch and fork like veins or
+circuit traces, finer and denser than now, covering the whole visible arm.
+
+Keep them THIN LINES. Not a glow cloud, not a solid red mass, not armour
+plating. Fine red circuitry under brown skin. The arm stays a flesh arm.
+
+-----------------------------------------------------------------
+Those four changes only. Everything else stays exactly as it is in IMAGE 1.
+```
+
 ## Still to do after the sprite lands
 
 1. Pack at ratio 1.70 rather than 1.57.
