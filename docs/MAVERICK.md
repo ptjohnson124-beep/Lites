@@ -168,3 +168,91 @@ Cole's read as weight instead of as a rigid prop.
 
 For Maverick the hanging mask is the obvious lag element: it is heavy, it is
 on a strap, and it is the thing the eye will follow.
+
+---
+
+# v1 — what came back, measured
+
+Design accepted. Two misses, one of them mine.
+
+| | heads | colours |
+|---|--:|--:|
+| Kevanna (child) | ~3.1 | 424 |
+| **Maverick v1** | **~5.7** | **359** |
+| Neven (adult) | ~5.7 | 177 |
+
+**Colour economy passes** — 359, inside the cast's 150–647 and well under the
+650 ceiling. Nothing to fix there.
+
+**Proportion missed.** He is drawn at the same head count as Neven, so he
+reads as a slim adult rather than as the register between the chibi children
+and the realistic adults. Asked for five, got Neven's.
+
+**Pose is a mannequin, and that is the brief's fault.** It said *"arms
+relaxed at his sides, shoulders square to the viewer, head level"* — a
+neutral reference pose. But the cast does not do neutral reference poses:
+Kevanna stands with a hand on her hip, her weight dropped onto one leg and
+her claw raised; Neven has both hands in his pockets, his weight on one leg
+and his head turned. Maverick v1 is the only perfectly symmetric figure in
+the cast. That was the wrong instruction, not a bad generation.
+
+**The mohawk went sideways.** The brief asked for spines running front to
+back along the centre of the skull. They came back as a transverse arc across
+the front — a crown, not a mohawk.
+
+## v2 prompt
+
+Sent with the v1 image attached as the single reference, so the design is
+held and only the pose, the rig and the build change.
+
+```
+Redraw this exact character. Keep the design identical — same face, same
+black hair with green streaks, same glowing green eyes, same serrated grin,
+same black jacket with the bright green lining, same charcoal harness straps
+with orange tabs, same gas mask hanging on its strap at his chest, same
+orange glove cuffs, same holstered orange-panelled pistol at his right
+thigh, same dark trousers and heavy boots. Same flat cel shading, same hard
+black outline, same plain white background, same full body with nothing
+cropped.
+
+Change four things and nothing else.
+
+1. THE POSE. He is standing at ease with his weight dropped onto ONE leg,
+   not planted evenly on both. Specifically:
+     - his weight is on his LEFT leg, which is straight; that hip is pushed
+       out to the side
+     - his RIGHT knee is soft and bent, that foot turned outward about 30
+       degrees and set slightly forward
+     - his LEFT shoulder sits lower than his right
+     - his RIGHT thumb is hooked into the chest strap of the mask harness,
+       that elbow out from his body
+     - his LEFT arm hangs loose, hand open and relaxed, a little away from
+       his hip, NOT pressed against his leg
+     - his head is tilted about 10 degrees toward his lower shoulder, chin
+       dropped slightly so he is looking up at the viewer from under his
+       brows
+   Nothing about him should be symmetric. No part of this is a T-pose or an
+   A-pose or a neutral reference stance. He is loose, light on his feet and
+   a little cocky — someone who runs for a living and has never been caught.
+
+2. THE MOHAWK RIG. Wrong direction in the reference. The steel spines must
+   run FRONT TO BACK along the centre line of his skull, from his forehead
+   over the crown toward the back of his head, like a mohawk. In the
+   reference they are arranged in an arc ACROSS the front of his head like a
+   crown or a tiara, which is wrong. Six or seven blunt angular blades, the
+   tallest in the middle, with the thin orange cable running back along
+   their bases.
+
+3. THE BUILD. Make his head slightly LARGER relative to his body, and his
+   legs slightly shorter — about five head-heights from the crown of his
+   skull to the floor rather than the roughly six in the reference. He is a
+   teenager, not a grown man: a little top-heavy, not long-limbed.
+
+4. WEAR. He is a desert runner and his kit is not new. Add dust scuffing and
+   scratches on the toes and outer edges of both boots and up the shins,
+   fray at one jacket cuff, and one strap tab sitting crooked. Keep it
+   subtle — scuffed, not damaged, and still flat cel shading with no
+   texture or gradients.
+
+Everything else stays exactly as it is in the reference image.
+```
