@@ -432,3 +432,42 @@ back into frame 1 so the loop joins invisibly.
 - Colour discipline: orange on the left arm only, red wires on his right side
   only, the Grasp never glowing, teal in the hair only.
 - Frame 24 close enough to frame 1 for the loop to join.
+
+---
+
+## BUILT
+
+24 frames cut from three 2x4 grids, per-batch scale corrected, boot-registered,
+inverse-step timed to 4,400 ms, looping. Output at
+`sprites/cole/cole_idle.webp` and `.gif`, 416 x 420, 24 ANMF frames.
+
+### Measured
+
+| | result |
+|---|--:|
+| mean frame-to-frame step | **77.2** (was 27.4) |
+| batch 1 mean step | 34.1 |
+| batch 2 mean step | 100.0 |
+| batch 3 mean step | 97.5 |
+| loop seam, frame 24 to 1 | 104.3 against a median of 90.1 |
+| per-batch scale correction | x1.019, x0.961, x0.998 |
+| boot anchor spread before registration | 130 px horizontal |
+
+### Two things worth knowing
+
+**Batch 1 was not regenerated.** The first image is the same file as before the
+brief was rewritten, so frames 1 to 8 still measure 34.1 against roughly 100
+for the other two batches. The timing covers for it: those frames drew 250 to
+430 ms holds while the active frames drew 90 to 150 ms, so the opening reads as
+waiting rather than as broken. Re-running batch 1 against the corrected prompt
+would make the whole loop consistent.
+
+**The loop seam is slightly visible.** Frame 24 sits 104.3 from frame 1 where
+the median step is 90.1, because batch 3 ends with his body turned and the gun
+held across him while frame 1 has it hanging straight down. Small, and only
+noticeable on close watching.
+
+### Still to do
+
+1. Pack at ratio 1.70 and key into the tracker.
+2. The six clips: attack, hit, block, taunt, spec, soul.
