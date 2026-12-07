@@ -97050,5 +97050,248 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 45 -->
 
+
+<!-- BEGIN BLACKBOX PASS 46 — THE WIND-UP LANDS — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * THE WIND-UP LANDS — PASS 46
+ *
+ * The bug, exactly: PRESSURE picks a significant hostile each round, has it
+ * wind up its heaviest attack spec, names the target, and writes
+ *
+ *     [TELEGRAPH] X is winding up SPEC — and it is looking at Y.
+ *     One round: move, guard, or hit it hard enough to break the wind-up.
+ *
+ * and then, one round later:
+ *
+ *     if (u.__tele && rd > u.__tele.round) { u.__tele = null; unst(u, "Telegraphed"); }
+ *
+ * It is deleted. Silently. Nothing fires it. The only path that ever spent a
+ * wind-up was the damage wrapper -- if the hostile happened to attack that
+ * exact target by hand, the hit was read as the telegraphed one. Left alone
+ * it evaporated, and the section in that block headed
+ *
+ *     AI: the telegraphed swing is the swing it takes
+ *
+ * is a comment with no code under it. So the table braces for a thing that
+ * never arrives, which is worse than no telegraph at all: it teaches
+ * everyone that the warnings are noise.
+ *
+ * This pass does two things.
+ *
+ *  1. THE SWING LANDS. At the end of the round it was due, an unbroken
+ *     wind-up goes off by itself. The counterplay the log already promised
+ *     is the counterplay that works: move or guard and it comes in at x0.6,
+ *     stand there and it is x1.5, hit the winder hard enough and it is
+ *     broken outright, or pull its MF under the cost and it fizzles. All of
+ *     that already existed and was simply never reachable.
+ *
+ *  2. IT IS ON SCREEN. A band under the exchange strip naming every live
+ *     wind-up, who it is aimed at, and how long is left -- including the
+ *     NEMESIS tells, which were only visible if you went looking in a panel.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbWindup) return;
+ window.__bbWindup = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const nameOf = (u) => String((u && u.name) || "");
+ const first = (u) => nameOf(u).split(/[\s—,]/)[0] || nameOf(u);
+ const st = (u, n) => !!(u && (u.statuses || []).some(s => s && s.n === n));
+ const unst = (u, n) => { if (u) u.statuses = (u.statuses || []).filter(s => !(s && s.n === n)); };
+ const alive = (u) => !!u && !u.down && !u.dead && !u.benched;
+
+ const CFG = window.__bbWindupCfg = Object.assign({
+  land: true,        /* an unbroken wind-up goes off by itself          */
+  band: true,        /* the INCOMING band                               */
+  force: 1.0         /* multiplier on what a landed wind-up actually does */
+ }, T(() => JSON.parse(localStorage.getItem("bb46.cfg") || "{}"), {}) || {});
+ const saveCfg = () => T(() => localStorage.setItem("bb46.cfg", JSON.stringify(CFG)));
+
+ /* ------------------------------------------------------- firing the swing */
+
+ function specNamed(u, n) {
+  const list = T(() => G("specsFor")(u), []) || [];
+  return list.find(s => s && s.n === n) || null;
+ }
+
+ function fireDue(e) {
+  if (!CFG.land || !e) return;
+  const round = e.round || 1;
+  (e.units || []).forEach(u => {
+   const t = u && u.__tele;
+   if (!t || t.round !== round) return;            /* not this round's business */
+
+   const clear = () => { u.__tele = null; unst(u, "Telegraphed"); };
+
+   if (!alive(u)) { clear(); return; }
+
+   /* broken: the counterplay the log promised */
+   if (u.stunned || st(u, "Stunned") || st(u, "Knocked Down")) {
+    log("hit", "[WIND-UP BROKEN] " + nameOf(u) + " never gets " + t.spec + " out — it is off its feet when the swing was due. The wind-up is spent for nothing.");
+    clear(); return;
+   }
+
+   const sp = specNamed(u, t.spec);
+   const mf = sp ? (+sp.mf || 0) : 15;
+   if ((u.mf || 0) < mf) {
+    log("hit", "[WIND-UP FIZZLES] " + nameOf(u) + " cannot pay for " + t.spec + " — " + Math.round(u.mf || 0) + " MF against the " + mf + " it needed. The charge collapses in its hands.");
+    clear(); return;
+   }
+
+   /* the named target may be gone; it swings at whoever is in front of it */
+   let tg = (e.units || []).find(x => x.id === t.target);
+   let reaimed = false;
+   if (!tg || !alive(tg)) {
+    const alt = (e.units || []).filter(x => x.side !== u.side && alive(x));
+    if (!alt.length) {
+     log("hit", "[WIND-UP WASTED] " + nameOf(u) + " finishes " + t.spec + " with nothing left standing in front of it.");
+     clear(); return;
+    }
+    tg = alt.sort((a, b) => (a.hp || 0) - (b.hp || 0))[0];
+    t.target = tg.id; reaimed = true;
+   }
+
+   u.mf = Math.max(0, (u.mf || 0) - mf);
+
+   /* Priced the way the brain prices a spec of this weight, then handed to
+      the ordinary damage path -- which is where PRESSURE's own read already
+      lives, so moving or guarding still cuts it to x0.6 and standing there
+      still takes x1.5, and every resistance applies as normal. */
+   const base = Math.round(((u.atk || 20) * (1.1 + mf / 40)) * (+CFG.force || 1));
+   log("hit", "[WIND-UP LANDS] " + nameOf(u) + " finishes " + t.spec + " and puts it into " + nameOf(tg) +
+    (reaimed ? " — the body it was aimed at is already down, so it takes the nearest one instead." : ".") +
+    " The charge is spent: −" + mf + " MF.");
+   T(() => window.applyDamageToTarget(e, u, tg, base, -1, "strike"));
+   T(() => G("satanFlash")("THE WIND-UP LANDS", nameOf(u).toUpperCase() + " — " + String(t.spec).toUpperCase() + " — ON " + nameOf(tg).toUpperCase() + "."));
+   /* the damage wrapper clears __tele when it reads the swing; if the hit was
+      refused outright, clear it here so it cannot fire a second time */
+   if (u.__tele === t) clear();
+  });
+ }
+
+ /* fire BEFORE the round turns, which is also before PRESSURE deletes it */
+ T(() => {
+  const o = window.nextRound;
+  if (typeof o !== "function" || o.__bb46) return;
+  const n = function () {
+   T(() => fireDue(eng()));
+   return o.apply(this, arguments);
+  };
+  n.__bb46 = true;
+  window.nextRound = n;
+  const btn = $("btnNext"); if (btn) btn.onclick = window.nextRound;
+ });
+
+ /* ------------------------------------------------------- the INCOMING band */
+
+ function incoming() {
+  const e = eng(); if (!e) return [];
+  const out = [];
+  const round = e.round || 1;
+  (e.units || []).forEach(u => {
+   if (!alive(u) || !u.__tele) return;
+   const t = u.__tele;
+   const tg = (e.units || []).find(x => x.id === t.target);
+   const inR = t.round - round;
+   out.push({
+    who: first(u), at: tg ? first(tg) : "?", what: t.spec,
+    when: inR <= 0 ? "lands when this round ends" : inR === 1 ? "lands at the end of next round" : "lands in " + inR + " rounds",
+    hot: inR <= 0,
+    how: "move, guard, or hit " + first(u) + " hard enough to break it"
+   });
+  });
+  /* the brain's own tells, which only ever showed up inside a panel */
+  (e.units || []).forEach(u => {
+   if (!alive(u) || !u.__nemCommit || !u.__nemCommit.pending) return;
+   const c = u.__nemCommit;
+   const tg = (e.units || []).find(x => x.id === c.targetId);
+   const inR = (c.round || round) - round;
+   if (inR < 0) return;
+   out.push({
+    who: first(u), at: tg ? first(tg) : "the field", what: String(c.label || "a Special"),
+    when: inR <= 0 ? "it is holding this for right now" : "held for next round",
+    hot: inR <= 0,
+    how: "a stun, a knockdown, or its MF pulled under the cost"
+   });
+  });
+  return out;
+ }
+
+ function band() {
+  let c = $("bb46inc");
+  if (!c) {
+   c = document.createElement("div");
+   c.id = "bb46inc";
+   document.body.appendChild(c);
+  }
+  const list = CFG.band ? incoming() : [];
+  if (!list.length) { c.style.display = "none"; return; }
+  c.style.display = "block";
+  c.innerHTML = list.slice(0, 4).map(x =>
+   '<div class="r' + (x.hot ? " hot" : "") + '">' +
+    '<span class="w">⚠</span>' +
+    '<span class="a">' + esc(x.who) + '</span>' +
+    '<span class="s">is winding up</span>' +
+    '<span class="k">' + esc(x.what) + '</span>' +
+    '<span class="s">at</span>' +
+    '<span class="t">' + esc(x.at) + '</span>' +
+    '<span class="when">' + esc(x.when) + '</span>' +
+    '<span class="how">' + esc(x.how) + '</span>' +
+   '</div>').join("");
+ }
+
+ const css = document.createElement("style");
+ css.textContent =
+  "#bb46inc{position:fixed;left:50%;transform:translateX(-50%);top:58px;z-index:9654;display:none;max-width:94vw;" +
+  "font:12px ui-monospace,Menlo,monospace;pointer-events:none}" +
+  "#bb46inc .r{display:flex;align-items:center;gap:7px;margin-bottom:3px;padding:4px 12px;border-radius:4px;" +
+  "background:rgba(28,14,4,.95);border:1px solid #8a5a1a;color:#e8d0a8;box-shadow:0 4px 18px rgba(0,0,0,.55)}" +
+  "#bb46inc .r.hot{background:rgba(44,8,10,.96);border-color:#e04646;color:#ffd5d9}" +
+  "#bb46inc .w{color:#ffb347}#bb46inc .r.hot .w{color:#ff4d5e}" +
+  "#bb46inc .a{color:#ffd166;font-weight:700}" +
+  "#bb46inc .s{color:#8f7a56;font-size:11px}" +
+  "#bb46inc .k{color:#fff;font-weight:700;letter-spacing:.02em}" +
+  "#bb46inc .t{color:#ff4d5e;font-weight:800}" +
+  "#bb46inc .when{color:#ffb347;font-size:11px;border-left:1px solid #5a4a2a;padding-left:7px}" +
+  "#bb46inc .r.hot .when{color:#ff8a93;border-left-color:#7a3340}" +
+  "#bb46inc .how{color:#8f7a56;font-size:10.5px}";
+ document.head.appendChild(css);
+
+ /* keep it current the way every other panel here does: off the page render */
+ T(() => {
+  const o = window.render;
+  if (typeof o !== "function" || o.__bb46) return;
+  const n = function () { const r = o.apply(this, arguments); T(band); return r; };
+  n.__bb46 = true; window.render = n;
+ });
+ setInterval(() => T(band), 1500);
+ T(band);
+
+ /* ------------------------------------------------------------------ dials */
+ window.__bbDeckExtra = (window.__bbDeckExtra || []).concat([
+  { k: "VIEW", lb: "Wind-ups: land them or not", sb: "an unbroken telegraph going off by itself is " + (CFG.land ? "ON" : "OFF") + " — this toggles it",
+    run: () => { CFG.land = !CFG.land; saveCfg(); T(() => G("toast")("Wind-ups now " + (CFG.land ? "LAND when the round they were due ends." : "expire quietly, the way they used to."))); } },
+  { k: "VIEW", lb: "Fire every wind-up that is due now", sb: "without waiting for the round to turn", run: () => { T(() => fireDue(eng())); T(() => G("render")()); } }
+ ]);
+
+ window.blackboxWindup = { cfg: CFG, fire: () => fireDue(eng()), incoming, band };
+
+ log("system",
+  "[WIND-UPS] A telegraphed swing now actually lands. At the end of the round it was due, an unbroken wind-up goes off: " +
+  "move or guard and it comes in at ×0.6, stand there and it is ×1.5, break the winder off its feet and it is lost, " +
+  "or pull its MF under the cost and it fizzles. Every live wind-up is listed across the top, with who it is aimed at and how long is left. " +
+  "Before this, a telegraph was announced and then quietly deleted a round later — nothing ever fired it.");
+})();
+</script>
+<!-- END BLACKBOX PASS 46 -->
+
 </body>
 </html>
