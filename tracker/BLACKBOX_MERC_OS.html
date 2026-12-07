@@ -95742,5 +95742,531 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 43 -->
 
+
+<!-- BEGIN BLACKBOX PASS 44 — THE DECK — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * THE DECK — one key for everything, and a screen that stops stacking up.
+ *
+ * The complaint this answers, in the words it was made in: "there has to be
+ * a better way for me to see all i need to see here at once, and also making
+ * navigation more simple better way to find skills i get lost and space out
+ * a lot so i sound dumb and incompetent."
+ *
+ * None of that is a user problem. It is thirty-odd floating panels that each
+ * open wherever they like, a per-unit action drawer that collapses twenty
+ * buttons behind "⋯ actions (20)", a spec list that lives in a dropdown
+ * inside another dropdown, and no single place that says whose turn it is.
+ * Nobody holds that in their head. The screen should hold it instead.
+ *
+ * Three things, no rules changed:
+ *
+ *  1. THE DECK (Ctrl/⌘+K, or the FIND pill top-left)
+ *     One search box over every spec, every action, every button on every
+ *     unit card, every unit, and the view commands below. It opens over the
+ *     whole page, so it never has to be scrolled to. Arrow keys move, Enter
+ *     runs it, Escape closes.
+ *
+ *     Opened with nothing typed it is a standing-orders board instead: the
+ *     round, which side is up, how many actions are actually left, and the
+ *     selected unit's HP and MF. That is the "where am I" line.
+ *
+ *     Every row that cannot be taken says SO, and says why — "needs 2
+ *     actions, 1 left", "needs 14 MF, 9 left". Reading a reason off a screen
+ *     is not the same as being caught out at the table.
+ *
+ *  2. TIDY THE SCREEN
+ *     Takes every loose floating panel and stacks it into clean columns down
+ *     the right edge, no overlap, nothing buried. The four event windows keep
+ *     their new spots across a reload.
+ *
+ *  3. HIDE EVERY FLOATING PANEL / BRING THE PANELS BACK
+ *     A clean sheet when it has gotten away from you, and one row to undo it.
+ *     Undo restores both the hide AND the last tidy.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbDeck) return;
+ window.__bbDeck = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const toast = (m) => T(() => G("toast")(m));
+ const fire = (el, t) => T(() => el.dispatchEvent(new Event(t, { bubbles: true })));
+ const clean = (s) => String(s || "").replace(/\s+/g, " ").trim();
+
+ function flash(el) {
+  T(() => el.animate(
+   [{ outline: "2px solid #7ef0ff", outlineOffset: "2px" },
+    { outline: "2px solid rgba(126,240,255,0)", outlineOffset: "2px" }],
+   { duration: 1100, easing: "ease-out" }));
+ }
+ function showCard(uid) {
+  const c = document.querySelector('.unit[data-uid="' + uid + '"]');
+  if (!c) return;
+  T(() => c.scrollIntoView({ block: "center", behavior: "smooth" }));
+  flash(c);
+ }
+ function showResolve() {
+  const c = document.querySelector(".card.resolve");
+  if (!c) return;
+  T(() => c.scrollIntoView({ block: "center", behavior: "smooth" }));
+  flash(c);
+ }
+
+ /* ===================================================== 1 · THE VIEW TOOLS */
+
+ /* Panels that are furniture, not clutter: bars, rails, docks, the boot
+    veil, the panic strip. Moving these would break the screen rather than
+    tidy it. Everything else that floats is fair game. */
+ const FURNITURE = new Set([
+  "bb44pal", "bb44btn", "bb35Bar", "bbPanicVeil", "bbPanicStrip", "bbBoot",
+  "bbJSPill", "bbDkTab", "bbTMenu", "bbRail", "bbSRail", "bbDock", "bbTDock",
+  "bbTurnOver", "bbAir", "bbCall"
+ ]);
+
+ function floaters() {
+  const out = [];
+  const take = (el) => {
+   if (!el || el.nodeType !== 1) return;
+   if (el.id && (FURNITURE.has(el.id) || /^bb44/.test(el.id))) return;
+   if (el.tagName === "SCRIPT" || el.tagName === "STYLE" || el.tagName === "LINK") return;
+   const cs = T(() => getComputedStyle(el), null); if (!cs) return;
+   if (cs.position !== "fixed") return;
+   if (cs.display === "none" || cs.visibility === "hidden" || Number(cs.opacity) === 0) return;
+   const r = el.getBoundingClientRect();
+   if (r.width < 140 || r.height < 64) return;
+   /* a full-bleed backdrop is a modal, not a panel */
+   if (r.width > window.innerWidth * 0.92 && r.height > window.innerHeight * 0.8) return;
+   if (out.indexOf(el) < 0) out.push(el);
+  };
+  Array.from(document.body.children).forEach(take);
+  document.querySelectorAll("#bbEW > .b35w").forEach(take);
+  return out;
+ }
+
+ let PREV = null;   /* positions before the last tidy */
+ let STASH = null;  /* display values before the last hide */
+
+ function tidy() {
+  const els = floaters();
+  if (!els.length) { toast("Nothing is floating loose right now."); return; }
+  PREV = els.map(el => ({ el: el, css: el.style.cssText }));
+
+  const GAP = 6, TOP = 30, BOT = 8;
+  const room = window.innerHeight - TOP - BOT;
+  /* keep the reading order they already had, left to right then down, so
+     nothing teleports somewhere unrecognisable */
+  els.sort((a, b) => {
+   const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+   return (ra.left - rb.left) || (ra.top - rb.top);
+  });
+
+  /* Each panel is un-anchored and measured one at a time, then committed. A
+     panel pinned by `bottom` can change height the moment it is pinned by
+     `top` instead, and laying out against the old height is how you get a
+     tidy screen that is still overlapping. A panel that does not fit is
+     never touched at all — it keeps its own anchoring and is just put away. */
+  /* Panels get the right-hand slice of the screen and no more. Marching them
+     all the way across until they bury the sheet is not tidy, it is the same
+     mess in straighter rows — the cards underneath are the thing being run. */
+  const LEFT = Math.round(window.innerWidth * 0.40);
+  let right = window.innerWidth - 8, y = TOP, colW = 0;
+  const placed = {};
+  let spill = 0;
+  els.forEach((el, i) => {
+   const orig = PREV[i].css;
+   el.style.right = "auto"; el.style.bottom = "auto";
+   el.style.left = "0px"; el.style.top = "0px";
+   void el.offsetHeight;
+   const r = el.getBoundingClientRect();
+   const w = r.width, h = Math.min(r.height, room);
+   if (y > TOP && y + h > TOP + room) { right -= colW + GAP; y = TOP; colW = 0; }
+   /* No honest room left. Stacking it on top of something else is the exact
+      problem this is here to fix, so it goes back to how it was and is put
+      away instead, and counted — "bring the panels back" returns every one. */
+   if (right - w < LEFT) { el.style.cssText = orig; el.classList.add("bb44away"); spill++; return; }
+   const x = right - w;
+   el.style.left = Math.round(x) + "px";
+   el.style.top = Math.round(y) + "px";
+   if (/^b35-/.test(el.id || "")) placed[el.id.slice(4)] = { x: Math.round(x), y: Math.round(y), w: Math.round(w), h: Math.round(r.height) };
+   y += h + GAP; colW = Math.max(colW, w);
+  });
+
+  /* Anything that still hangs off the bottom gets pulled back up. */
+  els.forEach(el => {
+   if (el.classList.contains("bb44away")) return;
+   const r = el.getBoundingClientRect();
+   if (r.bottom > window.innerHeight - 2) {
+    const t = Math.max(TOP, window.innerHeight - 2 - r.height);
+    el.style.top = Math.round(t) + "px";
+   }
+  });
+
+  /* the four event windows remember where they are — keep that true */
+  if (Object.keys(placed).length) T(() => {
+   const cur = JSON.parse(localStorage.getItem("bb35.win") || "{}") || {};
+   Object.keys(placed).forEach(k => { cur[k] = placed[k]; });
+   localStorage.setItem("bb35.win", JSON.stringify(cur));
+  });
+
+  const fit = els.length - spill;
+  toast("Tidied " + fit + " panel" + (fit === 1 ? "" : "s") + " into the right edge." +
+   (spill ? " " + spill + " would not fit on this screen and " + (spill === 1 ? "is" : "are") + " put away — ⌘K → “bring the panels back”." : ""));
+ }
+
+ function stashAll() {
+  const els = floaters();
+  if (!els.length) { toast("Nothing is floating loose right now."); return; }
+  STASH = els.slice();
+  els.forEach(o => { o.classList.add("bb44away"); });
+  toast("Hid " + els.length + " panel" + (els.length === 1 ? "" : "s") + ". ⌘K → “bring the panels back”.");
+ }
+
+ function restore() {
+  let n = 0;
+  document.querySelectorAll(".bb44away").forEach(el => { el.classList.remove("bb44away"); n++; });
+  STASH = null;
+  if (PREV) { PREV.forEach(o => { o.el.style.cssText = o.css; n++; }); PREV = null; }
+  toast(n ? "Panels put back where they were." : "Nothing to put back.");
+ }
+
+ /* ======================================================= 2 · THE INDEX */
+
+ function actorNow() {
+  const e = eng(); if (!e) return null;
+  const s = $("resActor");
+  return (e.units || []).find(u => u.id === (s && s.value)) || null;
+ }
+
+ function buildRows() {
+  const out = [];
+  const e = eng();
+
+  /* ---- view commands: always available, even with no fight loaded ---- */
+  out.push({ k: "VIEW", lb: "Tidy the screen", sb: "stack every floating panel down the right edge, nothing overlapping", run: tidy });
+  out.push({ k: "VIEW", lb: "Hide every floating panel", sb: "clear the screen down to the sheet itself", run: stashAll });
+  out.push({ k: "VIEW", lb: "Bring the panels back", sb: "undoes the last hide and the last tidy", run: restore });
+
+  if (!e) return out;
+  const a = actorNow();
+
+  /* ---- the selected unit's specs, with the real affordability read ---- */
+  const specsFor = G("specsFor");
+  if (specsFor && a) {
+   const list = T(() => specsFor(a), []) || [];
+   const key = (a.side === e.acting) ? "battle" : "retal";
+   const rem = T(() => Math.max(0, e.pools[key].max - e.pools[key].used), 0);
+   const mfHave = a.mf || 0;
+   list.forEach((s, i) => {
+    const cost = s.actCost || 1, mf = s.mf || 0;
+    let no = "";
+    if (cost > rem) no = "needs " + cost + " action" + (cost > 1 ? "s" : "") + ", " + rem + " left";
+    else if (mf > mfHave) no = "needs " + mf + " MF, " + mfHave + " left";
+    out.push({
+     k: "SPEC",
+     lb: s.n,
+     sb: "MF −" + mf + (cost > 1 ? " · " + cost + " actions" : "") + ((s.rolls || 1) > 1 ? " · " + s.rolls + " hits" : "") +
+         (s.d ? " — " + String(s.d).replace(/\s+/g, " ").slice(0, 96) : ""),
+     ds: s.d || "",
+     no: no,
+     run: () => {
+      const sel = $("resAction"); if (!sel) return;
+      sel.value = "spec"; fire(sel, "change");
+      T(() => G("renderResExtra")());
+      const sp = $("specSel"); if (sp) { sp.value = String(i); fire(sp, "change"); }
+      T(() => G("updChance")());
+      showResolve();
+     }
+    });
+   });
+  }
+
+  /* ---- every entry in the Action dropdown, with its optgroup ---- */
+  const sel = $("resAction");
+  if (sel) Array.from(sel.options).forEach(o => {
+   if (!o.value || o.value === "spec") return;
+   out.push({
+    k: "ACT",
+    lb: clean(o.textContent),
+    sb: clean((o.parentNode && o.parentNode.label) || ""),
+    ds: o.title || "",
+    no: o.disabled ? "not offered to this unit right now" : "",
+    run: () => {
+     sel.value = o.value; fire(sel, "change");
+     T(() => G("renderResExtra")());
+     T(() => G("updChance")());
+     T(() => G("renderQuickBar")());
+     showResolve();
+    }
+   });
+  });
+
+  /* ---- every button on every unit card, including the collapsed drawer.
+         This is the one that matters most: those buttons are real and they
+         are invisible behind "⋯ actions (20)". ---- */
+  document.querySelectorAll('.unit[data-uid] .u-acts button, .unit[data-uid] .u-acts-more button').forEach(b => {
+   const lb = clean(b.textContent);
+   if (!lb) return;
+   if (/^(⋯|▴|▾)/.test(lb)) return;             /* the drawer toggle itself */
+   const card = b.closest('.unit[data-uid]');
+   const uid = card && card.dataset ? card.dataset.uid : "";
+   const u = (e.units || []).find(x => x.id === uid);
+   let grp = "";
+   const box = b.closest(".uag");
+   if (box) {
+    const p = box.previousElementSibling;
+    if (p && p.classList && p.classList.contains("uag-h")) grp = clean(p.textContent);
+   }
+   out.push({
+    k: "KIT",
+    lb: lb,
+    sb: (u ? u.name : "") + (grp ? " · " + grp : ""),
+    ds: b.title || "",
+    no: b.disabled ? "this button is disabled right now" : "",
+    run: () => { showCard(uid); b.click(); }
+   });
+  });
+
+  /* ---- the units themselves: jump to a card, and make them the actor ---- */
+  (e.units || []).forEach(u => {
+   const tags = [];
+   if (u.side === "team") tags.push("party"); else tags.push("hostile");
+   if (u.down) tags.push("down");
+   if (u.benched) tags.push("reserve");
+   out.push({
+    k: "UNIT",
+    lb: u.name,
+    sb: tags.join(" · ") + (u.hp != null ? " · " + u.hp + (u.hpMax ? "/" + u.hpMax : "") + " HP" : "") + (u.mf != null ? " · " + u.mf + " MF" : ""),
+    ds: "",
+    no: "",
+    run: () => {
+     const s = $("resActor");
+     if (s && !u.down && !u.benched) { s.value = u.id; fire(s, "change"); T(() => G("renderResolve")()); }
+     showCard(u.id);
+    }
+   });
+  });
+
+  return out;
+ }
+
+ /* ======================================================== 3 · THE PANEL */
+
+ const KINDS = ["ALL", "SPEC", "ACT", "KIT", "UNIT", "VIEW"];
+ const KINDLB = { SPEC: "SPECS", ACT: "ACTIONS", KIT: "CARD BUTTONS", UNIT: "UNITS", VIEW: "VIEW" };
+ let kind = "ALL", q = "", cur = 0, ROWS = [], SHOWN = [];
+
+ const css = document.createElement("style");
+ css.textContent =
+  ".bb44away{display:none!important}" +
+  "#bb44btn{position:fixed;left:4px;top:3px;z-index:9670;font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.06em;" +
+  "padding:2px 8px;border-radius:12px;cursor:pointer;border:1px solid #7ef0ff;background:rgba(10,24,30,.94);color:#bdf4ff}" +
+  "#bb44btn:hover{background:rgba(18,44,54,.96);color:#fff}" +
+  "#bb44pal{position:fixed;inset:0;z-index:99000;display:none;background:rgba(4,6,10,.74);backdrop-filter:blur(3px);" +
+  "align-items:flex-start;justify-content:center;font:12px ui-monospace,Menlo,monospace}" +
+  "#bb44pal.show{display:flex}" +
+  ".d4box{margin-top:7vh;width:min(880px,94vw);max-height:80vh;display:flex;flex-direction:column;" +
+  "background:#0a0c14;border:1px solid #3a3350;border-top:2px solid #7ef0ff;border-radius:8px;box-shadow:0 18px 60px rgba(0,0,0,.7);overflow:hidden}" +
+  ".d4now{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:7px 10px;border-bottom:1px solid #1d1830;background:rgba(18,22,34,.6);font-size:10px;letter-spacing:.1em}" +
+  ".d4now span{padding:2px 7px;border-radius:10px;border:1px solid #2e2744;color:#b9b0d4}" +
+  ".d4now .rd{border-color:#4a4068;color:#e6dff5}" +
+  ".d4now .sd{border-color:#7ef0ff;color:#bdf4ff}" +
+  ".d4now .ac{border-color:#7ee0a0;color:#d8ffe6}" +
+  ".d4now .ac.zero{border-color:#ff8a93;color:#ffd5d9}" +
+  ".d4now .wh{border-color:#c79bff;color:#e8d8ff}" +
+  ".d4in{border:0;outline:0;background:#06070c;color:#eae4fb;font:400 16px ui-monospace,Menlo,monospace;padding:12px 14px;border-bottom:1px solid #1d1830}" +
+  ".d4in::placeholder{color:#5d5578}" +
+  ".d4tabs{display:flex;gap:4px;padding:6px 10px;border-bottom:1px solid #1d1830;flex-wrap:wrap;align-items:center}" +
+  ".d4tabs button{font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.08em;padding:3px 9px;border-radius:11px;cursor:pointer;" +
+  "border:1px solid #3a3350;background:#110f1c;color:#9c92bb}" +
+  ".d4tabs button.on{border-color:#7ef0ff;color:#bdf4ff;background:rgba(14,40,50,.8)}" +
+  ".d4tabs label{margin-left:auto;font-size:9px;letter-spacing:.08em;color:#8a80a8;display:flex;align-items:center;gap:5px;cursor:pointer}" +
+  ".d4list{overflow:auto;flex:1;padding:4px 0}" +
+  ".d4r{display:flex;align-items:baseline;gap:9px;padding:6px 12px;cursor:pointer;border-left:3px solid transparent}" +
+  ".d4r:hover{background:rgba(255,255,255,.035)}" +
+  ".d4r.sel{background:rgba(126,240,255,.09);border-left-color:#7ef0ff}" +
+  ".d4r .kd{flex:none;width:52px;font-size:8px;letter-spacing:.14em;color:#6f6590;text-align:right}" +
+  ".d4r.SPEC .kd{color:#c79bff}.d4r.ACT .kd{color:#7ec8ff}.d4r.KIT .kd{color:#9fe8a8}.d4r.UNIT .kd{color:#ffd166}.d4r.VIEW .kd{color:#7ef0ff}" +
+  ".d4r .lb{color:#eae4fb;font-size:12.5px;flex:none;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
+  ".d4r .sb{color:#8a80a8;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}" +
+  ".d4r .no{flex:none;font-size:9.5px;color:#ff9aa5;border:1px solid #6a2a34;border-radius:9px;padding:1px 7px;white-space:nowrap}" +
+  ".d4r.cant .lb{color:#9a90b4}" +
+  ".d4none{padding:22px 14px;color:#6f6590;text-align:center;font-size:12px}" +
+  ".d4foot{padding:6px 11px;border-top:1px solid #1d1830;color:#6f6590;font-size:9px;letter-spacing:.09em;display:flex;gap:12px;flex-wrap:wrap}" +
+  ".d4foot b{color:#9c92bb;font-weight:700}";
+ document.head.appendChild(css);
+
+ const btn = document.createElement("button");
+ btn.id = "bb44btn";
+ btn.textContent = "⌘K FIND";
+ btn.title = "Find any spec, action, card button or unit — and tidy the screen. Ctrl+K (⌘K on a Mac).";
+ document.body.appendChild(btn);
+
+ const pal = document.createElement("div");
+ pal.id = "bb44pal";
+ pal.innerHTML =
+  '<div class="d4box">' +
+   '<div class="d4now" id="d4now"></div>' +
+   '<input class="d4in" id="d4in" autocomplete="off" spellcheck="false" placeholder="type a spec, an action, a button, a name…">' +
+   '<div class="d4tabs" id="d4tabs">' +
+    KINDS.map(k => '<button data-k="' + k + '"' + (k === "ALL" ? ' class="on"' : '') + '>' + (k === "ALL" ? "EVERYTHING" : KINDLB[k]) + '</button>').join("") +
+    '<label><input type="checkbox" id="d4can"> only what they can do right now</label>' +
+   '</div>' +
+   '<div class="d4list" id="d4list"></div>' +
+   '<div class="d4foot"><span><b>↑ ↓</b> move</span><span><b>⏎</b> run it</span><span><b>esc</b> close</span>' +
+    '<span><b>tab</b> next group</span><span style="margin-left:auto">a red tag means it will not go through, and why</span></div>' +
+  '</div>';
+ document.body.appendChild(pal);
+
+ const inp = $("d4in"), list = $("d4list"), now = $("d4now"), canBox = $("d4can");
+
+ function nowPaint() {
+  const e = eng();
+  if (!e) { now.innerHTML = '<span class="rd">NO FIGHT LOADED</span>'; return; }
+  const bp = T(() => e.pools.battle, { max: 0, used: 0 }) || { max: 0, used: 0 };
+  const left = Math.max(0, (bp.max || 0) - (bp.used || 0));
+  const a = actorNow();
+  let h = '<span class="rd">ROUND ' + (e.round || 1) + '</span>' +
+   '<span class="sd">' + (e.acting === "team" ? "PARTY" : "HOSTILES") + ' UP</span>' +
+   '<span class="ac' + (left ? "" : " zero") + '">' + left + ' of ' + (bp.max || 0) + ' ACTIONS LEFT</span>';
+  if (a) h += '<span class="wh">' + esc(a.name) + (a.hp != null ? ' · ' + a.hp + (a.hpMax ? '/' + a.hpMax : '') + ' HP' : '') + (a.mf != null ? ' · ' + a.mf + ' MF' : '') + '</span>';
+  now.innerHTML = h;
+ }
+
+ function score(r, toks) {
+  const lb = r.lb.toLowerCase(), hay = (r.lb + " " + (r.sb || "") + " " + (r.ds || "")).toLowerCase();
+  let s = 0;
+  for (const t of toks) {
+   if (hay.indexOf(t) < 0) return -1;
+   if (lb.indexOf(t) === 0) s += 6;
+   else if (new RegExp("\\b" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(lb)) s += 4;
+   else if (lb.indexOf(t) >= 0) s += 2;
+   else s += 1;
+  }
+  return s;
+ }
+
+ function paint() {
+  nowPaint();
+  const toks = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let rs = ROWS.filter(r => kind === "ALL" || r.k === kind);
+  if (canBox.checked) rs = rs.filter(r => !r.no);
+  if (toks.length) {
+   rs = rs.map(r => ({ r: r, s: score(r, toks) })).filter(x => x.s >= 0)
+          .sort((x, y) => y.s - x.s).map(x => x.r);
+  }
+  if (!toks.length && kind === "ALL") {
+   /* An empty box should be a map of what is here, not the first 150 specs.
+      A slice of every group, in the order you would actually reach for them. */
+   const CAP = { VIEW: 3, UNIT: 40, SPEC: 26, ACT: 26, KIT: 26 };
+   const by = {}; rs.forEach(r => { (by[r.k] = by[r.k] || []).push(r); });
+   let mix = [];
+   ["VIEW", "UNIT", "SPEC", "ACT", "KIT"].forEach(k => {
+    const g = by[k] || []; if (!g.length) return;
+    mix = mix.concat(g.slice(0, CAP[k]));
+    if (g.length > CAP[k]) mix.push({ k: k, lb: "… " + (g.length - CAP[k]) + " more " + KINDLB[k].toLowerCase(), sb: "type to search them, or press tab for the " + KINDLB[k].toLowerCase() + " group", more: k });
+   });
+   rs = mix;
+  }
+  SHOWN = rs.slice(0, 150);
+  if (cur >= SHOWN.length) cur = Math.max(0, SHOWN.length - 1);
+
+  if (!SHOWN.length) {
+   list.innerHTML = '<div class="d4none">nothing matches “' + esc(q) + '”' +
+    (canBox.checked ? ' among what can actually be taken right now' : '') + '.</div>';
+   return;
+  }
+  list.innerHTML = SHOWN.map((r, i) => {
+   const tip = [r.ds, r.no].filter(Boolean).join(" — ");
+   return '<div class="d4r ' + r.k + (i === cur ? " sel" : "") + (r.no ? " cant" : "") + '" data-i="' + i + '"' +
+    (tip ? ' title="' + esc(tip) + '"' : "") + '>' +
+    '<span class="kd">' + r.k + '</span>' +
+    '<span class="lb">' + esc(r.lb) + '</span>' +
+    '<span class="sb">' + esc(r.sb || r.ds || "") + '</span>' +
+    (r.no ? '<span class="no">' + esc(r.no) + '</span>' : "") +
+    '</div>';
+  }).join("");
+  const sel = list.querySelector(".d4r.sel");
+  if (sel) T(() => sel.scrollIntoView({ block: "nearest" }));
+ }
+
+ function open() {
+  ROWS = T(buildRows, []) || [];
+  q = ""; cur = 0; inp.value = "";
+  pal.classList.add("show");
+  paint();
+  T(() => { inp.focus(); inp.select(); });
+ }
+ function close() { pal.classList.remove("show"); }
+ function run(i) {
+  const r = SHOWN[i]; if (!r) return;
+  if (r.more) {
+   kind = r.more; cur = 0;
+   $("d4tabs").querySelectorAll("[data-k]").forEach(x => x.classList.toggle("on", x.dataset.k === kind));
+   paint(); T(() => inp.focus());
+   return;
+  }
+  close();
+  T(() => r.run());
+ }
+
+ btn.onclick = open;
+ inp.addEventListener("input", e => { q = e.target.value; cur = 0; paint(); });
+ canBox.addEventListener("change", () => { cur = 0; paint(); });
+ $("d4tabs").addEventListener("click", e => {
+  const b = e.target.closest("[data-k]"); if (!b) return;
+  kind = b.dataset.k; cur = 0;
+  $("d4tabs").querySelectorAll("[data-k]").forEach(x => x.classList.toggle("on", x.dataset.k === kind));
+  paint(); T(() => inp.focus());
+ });
+ list.addEventListener("click", e => {
+  const r = e.target.closest("[data-i]"); if (!r) return;
+  run(Number(r.dataset.i));
+ });
+ pal.addEventListener("mousedown", e => { if (e.target === pal) close(); });
+
+ inp.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown") { e.preventDefault(); cur = Math.min(cur + 1, SHOWN.length - 1); paint(); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); cur = Math.max(cur - 1, 0); paint(); }
+  else if (e.key === "PageDown") { e.preventDefault(); cur = Math.min(cur + 10, SHOWN.length - 1); paint(); }
+  else if (e.key === "PageUp") { e.preventDefault(); cur = Math.max(cur - 10, 0); paint(); }
+  else if (e.key === "Enter") { e.preventDefault(); run(cur); }
+  else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); }
+  else if (e.key === "Tab") {
+   e.preventDefault();
+   const i = KINDS.indexOf(kind);
+   kind = KINDS[(i + (e.shiftKey ? KINDS.length - 1 : 1)) % KINDS.length];
+   cur = 0;
+   $("d4tabs").querySelectorAll("[data-k]").forEach(x => x.classList.toggle("on", x.dataset.k === kind));
+   paint();
+  }
+ });
+
+ /* Ctrl+K / ⌘K from anywhere, including from inside another input, because
+    that is exactly when you have lost the thread. Capture phase so nothing
+    already bound to K gets there first. */
+ document.addEventListener("keydown", e => {
+  if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+  if (String(e.key).toLowerCase() !== "k") return;
+  e.preventDefault(); e.stopPropagation();
+  if (pal.classList.contains("show")) close(); else open();
+ }, true);
+
+ window.blackboxDeck = { open: open, close: close, tidy: tidy, hide: stashAll, restore: restore };
+
+ T(() => G("addLog")("system",
+  "[THE DECK] Ctrl+K (⌘K) — or the FIND pill, top-left — searches every spec, every action, " +
+  "every button on every unit card and every unit by name, and says which ones cannot be taken and why. " +
+  "Opened empty it shows the round, which side is up and how many actions are left. " +
+  "It also carries TIDY THE SCREEN, HIDE EVERY FLOATING PANEL and BRING THE PANELS BACK."));
+})();
+</script>
+<!-- END BLACKBOX PASS 44 -->
+
 </body>
 </html>
