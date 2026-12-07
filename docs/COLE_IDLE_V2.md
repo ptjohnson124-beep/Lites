@@ -395,3 +395,278 @@ their own. They hang where they hang. Only the soft things lag.
 
 Paste this block into the idle brief after the state tables, and keep the same
 two-image structure. Frames 9 to 16 carry the second half of every table.
+
+
+---
+
+## Version 5 prompt — the idle with secondary motion
+
+Attach `sprites/cole/cole_base_new.png`. Paste batch 1, say "next", paste
+batch 2.
+
+The physics is woven into the frame tables rather than bolted on at the end,
+so the hip offset, breath and ponytail angle sit alongside the flame, gun and
+light tables. The tables deliberately disagree with each other in several
+frames, and the brief says so outright, because that disagreement is the
+effect. The ponytail is still at 0 in frame 2 while the hips have moved, and
+still swinging left at frame 13 after the hips have returned.
+
+### BATCH 1 — frames 1 to 8
+
+```text
+You are drawing a LOOPING IDLE ANIMATION for the character in ATTACHED IMAGE 1.
+
+IMAGE 1 is Cole, finished and correct, and the ONLY source of truth for his
+design. Copy him exactly: the same chibi proportions, head size, face, teal
+hair and ponytail, black tactical clothing and every buckle, boots, and the
+same flat cel shading with hard edges and no gradients.
+
+===============================================================
+HOW TO READ THIS BRIEF
+===============================================================
+Every moving part has its own table below giving its EXACT STATE in every
+frame. Draw the state listed. Do not average them out, do not keep anything
+"subtle", and do not tidy them into agreement with each other. Several tables
+deliberately DISAGREE with each other in the same frame — that disagreement is
+what makes the animation feel physical, and removing it ruins the whole thing.
+
+What never changes: his boots stay in exactly the same place, he never takes a
+step, he never raises the revolver, he never aims, and the big red arm never
+swings or reaches.
+
+===============================================================
+1. THE WEIGHT SHIFT — this drives everything else
+===============================================================
+He stands still but is not frozen. His weight rocks from one foot to the
+other. His boots do not move; only his hips and balance do.
+
+Hip offset from centre in pixels, positive toward the viewer's right:
+  f1: 0    f2: +2    f3: +4    f4: +5
+  f5: +4   f6: +2    f7: 0     f8: -2
+His shoulders lean slightly the OPPOSITE way to his hips, a few pixels only,
+the way a person counterbalances when standing.
+
+===============================================================
+2. THE BREATH — in pixels
+===============================================================
+Shoulder height above the frame 1 position:
+  f1: 0    f2: +2    f3: +4    f4: +6
+  f5: +7   f6: +8    f7: +8    f8: +7
+His chest widens very slightly as it rises. Frames 6 and 7 are the top of the
+breath held, so the shoulders barely change between them.
+
+===============================================================
+3. THE PONYTAIL — IT LAGS THE HEAD BY TWO FRAMES
+===============================================================
+This is the single most important thing in the brief. Everything soft on him
+has WEIGHT, so it starts moving LATE and arrives LATE.
+
+Ponytail angle from vertical, positive swinging toward the viewer's right:
+  f1: 0    f2: 0     f3: +2    f4: +4
+  f5: +6   f6: +6    f7: +4    f8: +2
+
+Look at frame 2: his hips have already moved to +2 but the ponytail is STILL
+AT 0. It has not caught up yet. That delay is the entire effect. If the
+ponytail moves in the same frame as his body, he looks like a stiff plastic
+figure being tilted. One frame late and he has mass.
+
+The ponytail also BENDS along its length rather than staying straight: the
+base swings first and the tip arrives last, so it curves through the motion.
+
+===============================================================
+4. THE STRAPS, HEM AND POUCHES — ONE FRAME BEHIND
+===============================================================
+The loose ends of his chest harness and waist straps, the bottom hem of his
+jacket, and the pouch and book on his hip all swing ONE FRAME AFTER his hips.
+Small movements, two or three pixels, but visibly out of step with his body.
+
+HIS THREE ARMS DO NOT HAVE WEIGHT. They are metal, bone and machine. They do
+not drift or swing on their own. Only soft things lag.
+
+===============================================================
+5. THE FLAME — A DIFFERENT FIRE IN EVERY FRAME
+===============================================================
+The orange flame on his left arm, on the viewer's right:
+  f1: THREE separate tongues. Tallest reaches his shoulder. Tips point up.
+  f2: TWO tongues, the middle two merged. Tallest reaches his ear. One small
+      ember detached above it.
+  f3: FOUR short stubby tongues, none higher than his elbow. No embers.
+  f4: TWO tall thin tongues, tallest above his head, leaning right.
+  f5: ONE broad tongue, wide at the base, reaching his shoulder, leaning left.
+  f6: THREE tongues all leaning right, tallest at his ear. Two embers floating.
+  f7: TWO stubby tongues at elbow height and one thin spike above the head.
+  f8: THREE tongues, tallest at his shoulder, upright, one ember. Close to f1
+      but NOT identical.
+
+===============================================================
+6. THE REVOLVER — IT SWINGS LIKE A PENDULUM
+===============================================================
+He holds it loosely barrel-down and it hangs from his hand. His ARM does not
+move; only the gun's ANGLE changes. It also swings one frame behind his hips,
+because it has weight too.
+
+Angle from straight down, positive barrel swung forward:
+  f1: 0    f2: 0     f3: +4    f4: +7
+  f5: +5   f6: +1    f7: -3    f8: -5
+The barrel tip must travel a clear distance, roughly the width of his boot,
+between frame 4 and frame 8.
+
+===============================================================
+7. THE RED LATTICE WIRES — BRIGHTNESS 1 TO 10
+===============================================================
+The wires under the skin of his flesh arm and on his shin:
+  f1: 3    f2: 5    f3: 7    f4: 9
+  f5: 10   f6: 8    f7: 5    f8: 3
+At 10 they are thick, bright and obvious. At 3 they are thin dark lines. The
+difference between f1 and f5 must be dramatic.
+
+===============================================================
+8. THE VIOLET SPINE NODES — BRIGHTNESS 1 TO 10
+===============================================================
+  f1: 6    f2: 4    f3: 2    f4: 2
+  f5: 4    f6: 7    f7: 9    f8: 8
+
+===============================================================
+9. THE BIG RED ARM'S HAND
+===============================================================
+The arm keeps hanging. Only the fingers move.
+  f1: fully open, fingers spread.      f5: closed into a loose fist.
+  f2: fingers a quarter curled.        f6: fingers half open again.
+  f3: fingers half curled.             f7: fingers three-quarters open.
+  f4: fingers three-quarters curled.   f8: fully open, as f1.
+
+===============================================================
+10. HIS EYES
+===============================================================
+  f1: glowing violet.          f5: open, glowing violet.
+  f2: glowing violet.          f6: HALF AMBER, the violet dropping out.
+  f3: eyes half closed.        f7: FULLY AMBER. Ordinary warm brown eyes,
+  f4: eyes FULLY CLOSED.           round iris, pupil, white highlight,
+      A blink.                     NO GLOW AT ALL.
+                               f8: back to glowing violet.
+No gold rings anywhere. Do not draw them.
+
+===============================================================
+11. HIS FACE
+===============================================================
+Uncomfortable throughout: eyebrows raised and slightly pinched, mouth a small
+flat line. His head turns slowly from looking down-and-away at f1 toward
+almost facing front by f8, a couple of degrees per frame.
+
+===============================================================
+LAYOUT
+===============================================================
+- ONE image, EXACTLY EIGHT frames, as a GRID: FOUR ACROSS, TWO ROWS DOWN.
+- READING ORDER: left to right along the TOP row, then the BOTTOM row.
+- All eight cells exactly the same width and height.
+- CRITICAL: draw BOTH ROWS AT EXACTLY THE SAME SCALE. His head must be the
+  same size in the bottom row as in the top row.
+- FULLY TRANSPARENT BACKGROUND. No white, no grey, no checkerboard, no fill,
+  no gradient, no ground shadow, no glow behind him, no cell borders.
+- Each figure AT LEAST 420 PIXELS TALL, roughly 2,000 x 1,200 overall.
+- His feet on one shared baseline, identical in both rows.
+- NOTHING touches a cell edge. No frame numbers, labels, borders or text.
+- FLAT CEL SHADING, three tones per material maximum, hard edges, no
+  gradients, no texture, no metallic sheen.
+- BANNED: pixel art, voxel art, 8-bit, 16-bit, retro looks, painterly or
+  airbrushed rendering, photorealism, 3D render look.
+
+Draw the FIRST image now: frames 1 to 8. Then stop. I will say "next" for
+frames 9 to 16.
+```
+
+### BATCH 2 — say "next", then paste this
+
+```text
+Now frames 9 to 16. Same grid, same character size, same baseline, same rules.
+Every table continues. Tables still deliberately disagree with each other in
+the same frame — keep that disagreement.
+
+1. HIP OFFSET, pixels, positive toward the viewer's right:
+   f9: -4   f10: -5   f11: -4   f12: -2
+   f13: 0   f14: +2   f15: +2   f16: +1
+   Shoulders counterbalance the opposite way, a few pixels.
+
+2. THE BREATH, shoulder height above the frame 1 position:
+   f9: +5   f10: +3   f11: +1   f12: 0
+   f13: -1  f14: -1   f15: 0    f16: 0
+   The dip at f13 and f14 is the bottom of the exhale, where he sinks just
+   below his resting height before settling back for the loop.
+
+3. THE PONYTAIL, angle from vertical, LAGGING THE BODY BY TWO FRAMES:
+   f9: 0    f10: -2   f11: -5   f12: -6
+   f13: -5  f14: -3   f15: -1   f16: 0
+   Look at frame 13: his hips have already returned to 0 but the ponytail is
+   STILL swinging left at -5. It has not caught up. Keep that. It bends along
+   its length, base first and tip last.
+
+4. STRAPS, HEM AND POUCHES: one frame behind his hips, two or three pixels.
+   The three arms still do not drift. Only soft things lag.
+
+5. THE FLAME, a different fire every frame:
+   f9:  TWO tongues, tallest at his shoulder, leaning left.
+   f10: FOUR short tongues at elbow height, one ember above.
+   f11: ONE tall narrow tongue reaching above his head, upright.
+   f12: THREE tongues, middle tallest at his ear, two embers off the top.
+   f13: TWO broad tongues at shoulder height, leaning right.
+   f14: FIVE small stubby tongues, none above the elbow.
+   f15: TWO tongues, tallest at his ear, upright, one ember.
+   f16: THREE tongues, tallest at his shoulder, upright, one ember. Close to
+        frame 1 for the loop but drawn fresh.
+
+6. THE REVOLVER. It keeps swinging AND his thumb works the cylinder. Both at
+   once. He never lifts it and never looks at it.
+   Angle from straight down, positive barrel forward:
+   f9: -3   f10: 0    f11: +3   f12: +5
+   f13: +3  f14: 0    f15: -2   f16: -1
+   The thumb and cylinder:
+   f9:  thumb on the grip, cylinder at rest, chamber holes drawn clearly.
+   f10: thumb lifted off the grip, moving up toward the cylinder.
+   f11: thumb ON the cylinder, resting against it, not yet pushing.
+   f12: thumb PUSHES. The cylinder has rotated about a sixth of a turn — the
+        chamber holes are visibly in different positions than f11.
+   f13: thumb still pushing. Rotated a further sixth. The holes move again.
+   f14: thumb easing off. Cylinder stops in its new position.
+   f15: thumb sliding back down toward the grip.
+   f16: thumb back on the grip, as f9.
+   The rotation must be visible: between f11 and f13 the chamber holes travel
+   a clear distance around the cylinder face.
+
+7. THE RED LATTICE WIRES, brightness 1 to 10:
+   f9: 4    f10: 6   f11: 8   f12: 10
+   f13: 8   f14: 6   f15: 4   f16: 3
+
+8. THE VIOLET SPINE NODES, brightness 1 to 10:
+   f9: 6    f10: 4   f11: 3   f12: 2
+   f13: 4   f14: 6   f15: 7   f16: 6
+
+9. THE BIG RED ARM'S HAND. Still hanging, only fingers move:
+   f9: open.                    f13: three-quarters curled.
+   f10: a quarter curled.       f14: loose fist.
+   f11: half curled.            f15: half open.
+   f12: half curled.            f16: fully open, as f1.
+
+10. HIS EYES:
+   f9: glowing violet.    f13: HALF AMBER, the violet dropping out.
+   f10: glowing violet.   f14: FULLY AMBER. Ordinary warm brown eyes, round
+   f11: half closed.           iris, pupil, white highlight, NO GLOW AT ALL.
+   f12: FULLY CLOSED.     f15: back to glowing violet.
+        A blink.          f16: glowing violet.
+   No gold rings anywhere.
+
+11. HIS FACE. Uncomfortable throughout. His head turns slowly back from almost
+    facing front at f9 to looking down-and-away by f16.
+
+Frame 16 must sit very close to frame 1 in pose and lighting so the loop joins
+invisibly.
+```
+
+### What I check
+
+- **Ponytail lag.** Its angle must trail the hip offset by about two frames.
+  If they move together, the effect failed and nothing else matters.
+- Flame area varying more than 25% frame to frame.
+- Revolver barrel tip travelling visibly between its extremes.
+- Figure height spread under 5% across both rows.
+- Cylinder holes visibly rotated between frames 11 and 13.
+- Amber eyes on frames 7 and 14 only.
