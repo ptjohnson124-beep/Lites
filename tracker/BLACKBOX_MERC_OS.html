@@ -46663,6 +46663,8 @@ function resolve(){
  else if(part==="soulengine"){targetingEngine=true;dmgMult*=1.5;hc=Math.max(3,hc-Math.round(15*csEaseFactor));}
  else if(part==="head"){dmgMult*=0.75;hc=Math.max(3,hc-Math.round(18*csEaseFactor));}
  else if(part==="lowerbody"){dmgMult*=0.7;hc=Math.max(3,hc-Math.round(10*csEaseFactor));}
+ /* PASS 45 — the deep called shots, priced the same way the four above are. */
+ else if(window.__bbParts&&window.__bbParts[part]){const __P=window.__bbParts[part];dmgMult*=__P.dmg;hc=Math.max(3,hc-Math.round(__P.hit*csEaseFactor));}
  if(opticLocked){actor.opticLockTarget=null;}
  const clean=(hc-dc)>=20;
  /* Mitigation-style answers (Block/Check/Overpower) don't try to avoid the hit at all —
@@ -46851,7 +46853,12 @@ function resolve(){
   if((part==="head"||part==="lowerbody")&&target){
    let staggerChance=part==="head"?0.55:0.4;
    if(target.colossal)staggerChance*=0.25;
-   if(Math.random()<staggerChance){target.penalty=true;retalNote+=" · STAGGERED ("+(part==="head"?"head shot":"lower body shot")+")";}
+   /* PASS 45 — a body that was staggered last round shrugs this one off, so a
+      party that can reach the head cannot simply hold it there all fight. */
+   if(Math.random()<staggerChance){
+    if(window.__bbLockRefused&&window.__bbLockRefused(target,"Staggered")){retalNote+=" · rides out the stagger (still shaking off the last one)";}
+    else{target.penalty=true;if(window.__bbLockApplied)window.__bbLockApplied(target,"Staggered");retalNote+=" · STAGGERED ("+(part==="head"?"head shot":"lower body shot")+")";}
+   }
    else if(target.colossal)retalNote+=" · too massive to stagger from this";
   }
   if(liteFx&&actor.lite==="Verdlite"&&actor.hpMax){
@@ -95951,6 +95958,8 @@ T(() => {
   out.push({ k: "VIEW", lb: "Tidy the screen", sb: "stack every floating panel down the right edge, nothing overlapping", run: tidy });
   out.push({ k: "VIEW", lb: "Hide every floating panel", sb: "clear the screen down to the sheet itself", run: stashAll });
   out.push({ k: "VIEW", lb: "Bring the panels back", sb: "undoes the last hide and the last tidy", run: restore });
+  /* rows any later block registers for itself */
+  T(() => (window.__bbDeckExtra || []).forEach(r => { if (r && r.lb && typeof r.run === "function") out.push(r); }));
 
   if (!e) return out;
   const a = actorNow();
@@ -96267,6 +96276,779 @@ T(() => {
 })();
 </script>
 <!-- END BLACKBOX PASS 44 -->
+
+
+<!-- BEGIN BLACKBOX PASS 45 — THE FIGHT — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * THE FIGHT — PASS 45
+ *
+ * Seven things, all aimed at the same complaint: the fight stops you
+ * constantly, it is unclear who just got hit, and the hostiles do not
+ * actually fight back.
+ *
+ *  1. FLOW        — one switch that turns off every optional stop at once.
+ *  2. WHO IS HIT  — the body taking the hit goes red and bold in the log,
+ *                   and one strip at the top says the last exchange plainly.
+ *  3. PARTS       — throat, jaw, ribs, gut, spine, shoulder, hand, fingers,
+ *                   knee, foot. Each with its own reach, damage and opening.
+ *  4. LOCK COOL   — Staggered / Stunned / Knocked Down cannot be reapplied
+ *                   to the same body for N rounds. No more stone-locking.
+ *  5. AGGRESSION  — a dial on how hard the brain swings, and a hunger timer
+ *                   that makes a hostile that has not used a spec in a while
+ *                   reach for one. Not spam: pressure.
+ *  6. SECOND PHASE— a hostile Re-Rev is a real phase change now: soul armour
+ *                   off its own engine, a heal, a stat step, an MF surge, and
+ *                   the brain is told to play it that way.
+ *  7. THE EDGE    — when a hit would put a body down, it asks you first.
+ *                   DOWN, or WITHSTANDS IT. Your call, every time.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbFight) return;
+ window.__bbFight = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const toast = (m) => T(() => G("toast")(m));
+ const rd = () => T(() => eng().round, 1) || 1;
+ const nameOf = (u) => String((u && u.name) || "");
+ const first = (u) => nameOf(u).split(/[\s—,]/)[0] || nameOf(u);
+
+ /* hostiles keep their health in a shared integrity pool, the party on the unit */
+ const hpOf = (u) => T(() => G("bbHpOf")(u), 0) || 0;
+ function hpMaxOf(u) {
+  if (!u) return 0;
+  if (u.side === "enemy") return T(() => G("poolIntegMax")(eng(), G("integPoolKey")(u)), 0) || 0;
+  return (+u.hpMax || 0);
+ }
+ function setHp(u, v) {
+  if (!u) return;
+  if (u.side === "enemy") { T(() => G("setPoolInteg")(eng(), G("integPoolKey")(u), Math.max(0, Math.round(v)))); return; }
+  u.hp = Math.max(0, Math.round(v));
+ }
+ const status = (u, n, r) => T(() => G("pushStatus")(u, n, r == null ? 2 : r));
+ const has = (u, n) => !!(u && (u.statuses || []).some(s => s.n === n));
+ const repaint = () => { T(() => G("save")()); T(() => G("render")()); };
+
+ /* the saved settings for all seven */
+ const LS = "bb45.cfg";
+ const CFG = window.__bbFightCfg = Object.assign({
+  flow: false,          /* the master override                                   */
+  redName: true,        /* the body being hit goes red and bold in the log       */
+  strip: true,          /* the last-exchange strip at the top                    */
+  parts: true,          /* the deep called shots                                 */
+  lockCool: 2,          /* rounds before Staggered/Stunned/Down can land again   */
+  aggro: 1.0,           /* how hard the brain swings: 1.0 is as shipped          */
+  hunger: true,         /* a hostile that has not speced in a while reaches for one */
+  patience: 2,          /* turns it will go without a spec before it gets hungry  */
+  phase: true,          /* Re-Rev is a real second phase                          */
+  lastStand: true,      /* ask before anything goes down                          */
+  standWho: "all"       /* "all" | "elite" (elites and bosses only) | "enemy"     */
+ }, T(() => JSON.parse(localStorage.getItem(LS) || "{}"), {}) || {});
+ const saveCfg = () => T(() => localStorage.setItem(LS, JSON.stringify(CFG)));
+
+ /* =====================================================================
+    1 — FLOW. One switch over every optional stop.
+    ===================================================================== */
+
+ let FLOW_WAS = null;
+ function stops() {
+  return {
+   b35: window.__bb35 || null,
+   ok: window.__bbOK || null,
+   prev: window.__bbEndPrev || null,
+   n2: window.blackboxNemesis2 || null
+  };
+ }
+ function setFlow(on) {
+  const s = stops();
+  if (on) {
+   if (!FLOW_WAS) {
+    FLOW_WAS = {
+     off: s.b35 ? s.b35.off : null,
+     ask: s.b35 ? Object.assign({}, s.b35.ask) : null,
+     ok: s.ok ? s.ok.on : null,
+     prev: s.prev ? s.prev.on : null,
+     hc: s.n2 ? T(() => s.n2.cfg().confirm, null) : null,
+     ac: s.n2 ? T(() => s.n2.acfg().confirm, null) : null
+    };
+   }
+   if (s.b35) { s.b35.off = true; s.b35.ask.qte = false; s.b35.ask.small = false; s.b35.ask.passive = false; }
+   if (s.ok) s.ok.on = false;
+   if (s.prev) s.prev.on = false;
+   if (s.n2) { T(() => { s.n2.cfg().confirm = false; }); T(() => { s.n2.acfg().confirm = false; }); }
+  } else if (FLOW_WAS) {
+   const w = FLOW_WAS;
+   if (s.b35) { if (w.off != null) s.b35.off = w.off; if (w.ask) Object.assign(s.b35.ask, w.ask); }
+   if (s.ok && w.ok != null) s.ok.on = w.ok;
+   if (s.prev && w.prev != null) s.prev.on = w.prev;
+   if (s.n2) { if (w.hc != null) T(() => { s.n2.cfg().confirm = w.hc; }); if (w.ac != null) T(() => { s.n2.acfg().confirm = w.ac; }); }
+   FLOW_WAS = null;
+  }
+  CFG.flow = !!on; saveCfg(); paintPill();
+  T(() => localStorage.setItem("bb35.ask", JSON.stringify((window.__bb35 || { ask: {} }).ask)));
+  T(() => localStorage.setItem("bbEndPrev.off", on ? "1" : "0"));
+  T(() => window.__bbNemConsole && window.__bbNemConsole.refresh());
+  log("system", "[FLOW] " + (on ? "ON — beat checks, small-action OKs, passive OKs, the end-round preview and the AI confirms are all off. Nothing will stop you until you turn it back." : "OFF — the stops are back the way you had them."));
+  toast(on ? "FLOW ON — nothing will stop you." : "FLOW OFF — the stops are back.");
+ }
+ /* flow has to be re-applied once the later blocks have booted their own flags */
+ function reassert() { if (CFG.flow) { const w = FLOW_WAS; FLOW_WAS = w; setFlowQuiet(true); } }
+ function setFlowQuiet(on) {
+  const s = stops();
+  if (!on) return;
+  if (s.b35) { s.b35.off = true; s.b35.ask.qte = false; s.b35.ask.small = false; s.b35.ask.passive = false; }
+  if (s.ok) s.ok.on = false;
+  if (s.prev) s.prev.on = false;
+  if (s.n2) { T(() => { s.n2.cfg().confirm = false; }); T(() => { s.n2.acfg().confirm = false; }); }
+ }
+
+ /* =====================================================================
+    2 — WHO IS GETTING HIT.
+    The body on the receiving end is wrapped in private markers as the line
+    is written, and the one formatter every log view goes through turns
+    those into red bold. Marking at write time is the only way the renderer
+    can know which of the two names in a line is the one being hit.
+    ===================================================================== */
+
+ const M0 = "\u0011", M1 = "\u0012";          /* never appear in real text */
+
+ T(() => {
+  const o = window.styleLogText;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function (txt, fxt) {
+   const s = o.call(this, txt, fxt);
+   return String(s)
+    .split(M0).join('<span class="bb45-hit">')
+    .split(M1).join('</span>');
+  };
+  n.__bb45 = true;
+  window.styleLogText = n;
+ });
+
+ T(() => {
+  const o = window.addLog;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function (k, t, fxt) {
+   let txt = t;
+   if (CFG.redName) txt = mark(txt, k);
+   return o.call(this, k, txt, fxt);
+  };
+  n.__bb45 = true;
+  window.addLog = n;
+ });
+
+ /* Only mark where a line is genuinely about an exchange, and only the
+    defender's name — marking both names would say nothing. */
+ function mark(txt, kind) {
+  const s = String(txt == null ? "" : txt);
+  if (s.indexOf(M0) >= 0) return s;
+  const rc = T(() => window.__bbResolveCtx, null);
+  const tg = rc && rc.target;
+  if (!tg || !nameOf(tg)) return s;
+  const isExchange = kind === "hit" || kind === "miss" || /\bdmg\b|CRIT!|lands|fails to land|goes down|is down/.test(s);
+  if (!isExchange) return s;
+  const full = nameOf(tg), sh = first(tg);
+  if (s.indexOf(full) >= 0) return s.split(full).join(M0 + full + M1);
+  if (sh.length >= 3 && s.indexOf(sh) >= 0) return s.split(sh).join(M0 + sh + M1);
+  return s;
+ }
+
+ /* ---- the strip: one line, the last exchange, in words you can read out */
+ let LAST = null;
+ function strip() {
+  let c = $("bb45strip");
+  if (!c) {
+   c = document.createElement("div");
+   c.id = "bb45strip";
+   document.body.appendChild(c);
+   c.onclick = () => { c.style.display = "none"; };
+   c.title = "the last exchange — click to hide it until the next one";
+  }
+  if (!CFG.strip || !LAST) { c.style.display = "none"; return; }
+  const L = LAST;
+  c.style.display = "flex";
+  c.innerHTML =
+   '<span class="a">' + esc(L.a) + '</span>' +
+   '<span class="ar">➜</span>' +
+   '<span class="d">' + esc(L.d) + '</span>' +
+   (L.dmg ? '<span class="n">' + L.dmg + ' dmg</span>' : '<span class="n miss">no land</span>') +
+   (L.part ? '<span class="p">' + esc(L.part) + '</span>' : "") +
+   (L.note ? '<span class="x">' + esc(L.note) + '</span>' : "");
+ }
+ function sayExchange(att, def, dmg, part, note) {
+  LAST = { a: att ? nameOf(att) : "—", d: def ? nameOf(def) : "—", dmg: Math.max(0, Math.round(+dmg || 0)), part: part || "", note: note || "" };
+  T(strip);
+ }
+ window.__bb45Say = sayExchange;
+
+ /* =====================================================================
+    3 — THE PARTS. A called shot at something specific.
+
+    Every one of these is priced the same way the four that shipped are:
+    a damage multiplier, a penalty to how hard it is to land, and a chance
+    of an opening. Nothing here invents a mechanic the engine cannot
+    resolve -- the openings are statuses it already carries.
+    ===================================================================== */
+
+ const PARTS = window.__bbParts = {
+  throat:   { lb: "Throat",              dmg: 0.55, hit: 28, open: "Staggered",    p: 0.50, mf: 12, note: "a hand goes to the throat and the next word does not come out" },
+  jaw:      { lb: "Jaw",                 dmg: 0.70, hit: 24, open: "Disoriented",  p: 0.55, note: "the jaw goes and the room tilts with it" },
+  ribs:     { lb: "Ribs",                dmg: 0.95, hit: 12, open: "Bleed",        p: 0.35, note: "something gives under the plate" },
+  gut:      { lb: "Stomach / Gut",       dmg: 0.85, hit: 14, open: "Staggered",    p: 0.30, mf: 10, note: "folded around it, and the frequency goes with the air" },
+  spine:    { lb: "Spine / Lower Back",  dmg: 1.20, hit: 26, open: "Staggered",    p: 0.50, note: "straight down the column" },
+  shoulder: { lb: "Shoulder",            dmg: 0.80, hit: 18, open: "Exposed",      p: 0.40, note: "the arm drops and the guard opens with it" },
+  hand:     { lb: "Hand",                dmg: 0.50, hit: 26, open: "Exposed",      p: 0.50, note: "whatever it was holding is not held the same way now" },
+  fingers:  { lb: "Fingers",             dmg: 0.30, hit: 34, open: "Exposed",      p: 0.70, note: "fingers do not come back from that in one round" },
+  knee:     { lb: "Knee",                dmg: 0.70, hit: 22, open: "Knocked Down", p: 0.45, note: "the knee folds the wrong way" },
+  foot:     { lb: "Foot",                dmg: 0.50, hit: 24, open: "Staggered",    p: 0.40, note: "it cannot plant on that side any more" }
+ };
+
+ /* the options, appended to the four that already ship */
+ T(() => {
+  const o = window.renderParts;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function () {
+   const r = o.apply(this, arguments);
+   T(() => {
+    const sel = $("resPart");
+    if (!sel || !CFG.parts || sel.querySelector('[data-bb45]')) return;
+    const keep = sel.value;
+    const core = sel.querySelector('option[value="core"]');
+    const grp = document.createElement("optgroup");
+    grp.label = "— CALLED SHOTS · SOMETHING SPECIFIC —";
+    grp.setAttribute("data-bb45", "1");
+    Object.keys(PARTS).forEach(k => {
+     const P = PARTS[k];
+     const op = document.createElement("option");
+     op.value = k;
+     op.textContent = P.lb + " (×" + P.dmg.toFixed(2).replace(/0$/, "") + " dmg, −" + P.hit + " to land" + (P.open ? ", " + Math.round(P.p * 100) + "% " + P.open : "") + ")";
+     op.title = P.note;
+     grp.appendChild(op);
+    });
+    /* straight after Core, before the grafts and the gear */
+    if (core && core.nextSibling) sel.insertBefore(grp, core.nextSibling);
+    else sel.appendChild(grp);
+    if (keep) sel.value = keep;
+   });
+   return r;
+  };
+  n.__bb45 = true;
+  window.renderParts = n;
+ });
+
+ /* The opening a called shot buys, applied after the hit has landed.
+    Driven from the damage wrapper below so it fires on every path that
+    actually deals damage, not only the one in the Resolve panel. */
+ let PART_DONE = null;
+ function partOpening(att, def, dmg) {
+  if (!CFG.parts || !def || !(dmg > 0)) return "";
+  const k = T(() => ($("resPart") || {}).value, "");
+  const P = PARTS[k];
+  if (!P) return "";
+  /* One opening per exchange. Without this every damage-over-time tick and
+     every splash hit landing while the panel still reads "throat" would buy
+     another one, which is not a called shot, it is a loop. */
+  const rc = T(() => window.__bbResolveCtx, null);
+  const tag = (rc ? String(rc.__bb45id || (rc.__bb45id = Math.random())) : "x") + "|" + def.id + "|" + k;
+  if (PART_DONE === tag) return "";
+  PART_DONE = tag;
+  let out = "";
+  if (P.mf && (def.mf || 0) > 0) {
+   const lost = Math.min(def.mf, P.mf);
+   def.mf = Math.max(0, def.mf - lost);
+   out += " −" + lost + " MF";
+  }
+  if (P.open && Math.random() < P.p) {
+   if (lockRefused(def, P.open)) {
+    out += " · " + P.open + " refused (still shaking off the last one)";
+   } else {
+    status(def, P.open, P.open === "Bleed" ? 3 : 2);
+    out += " · " + P.open;
+   }
+  }
+  log("hit", "[" + P.lb.toUpperCase() + "] " + nameOf(att) + " goes for " + nameOf(def) + "'s " + P.lb.toLowerCase() +
+   " — " + P.note + "." + (out ? " (" + out.replace(/^ · /, "").trim() + ")" : ""));
+  return P.lb.toLowerCase() + out;
+ }
+
+ /* =====================================================================
+    4 — THE LOCK COOLDOWN.
+
+    Staggered, Stunned and Knocked Down are the three that take a body's
+    turn away. With nothing stopping them being reapplied, a party that
+    can reach one can hold a boss in it from round two to the end -- which
+    is exactly what happened to Angi. One cooldown, every path, both sides.
+    ===================================================================== */
+
+ const LOCKS = { "Staggered": 1, "Stunned": 1, "Knocked Down": 1, "Stun": 1, "Knockdown": 1 };
+
+ function lockRefused(u, n) {
+  if (!u || !LOCKS[n] || !(CFG.lockCool > 0)) return false;
+  u.__lockCool = u.__lockCool || {};
+  const until = u.__lockCool[n] || 0;
+  return rd() < until;
+ }
+ function lockApplied(u, n) {
+  if (!u || !LOCKS[n] || !(CFG.lockCool > 0)) return;
+  u.__lockCool = u.__lockCool || {};
+  u.__lockCool[n] = rd() + CFG.lockCool;
+ }
+
+ window.__bbLockRefused = lockRefused;
+ window.__bbLockApplied = lockApplied;
+
+ T(() => {
+  const o = window.pushStatus;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function (u, name, roundsLeft) {
+   if (LOCKS[name] && CFG.lockCool > 0 && u) {
+    if (lockRefused(u, name)) {
+     /* say it once per body per round, or the log fills with refusals */
+     u.__lockSaid = u.__lockSaid || {};
+     const key = name + "@" + rd();
+     if (!u.__lockSaid[key]) {
+      u.__lockSaid[key] = 1;
+      log("system", "[RIDES IT OUT] " + nameOf(u) + " shakes off the attempt to put it in " + name +
+       " again — it has " + Math.max(0, (u.__lockCool[name] || 0) - rd()) + " more round(s) before that can land on it a second time.");
+     }
+     return;
+    }
+    lockApplied(u, name);
+   }
+   return o.apply(this, arguments);
+  };
+  n.__bb45 = true;
+  window.pushStatus = n;
+ });
+
+ /* =====================================================================
+    5 — AGGRESSION AND HUNGER.
+
+    The brain prices a spec against a plain attack and the plain attack
+    nearly always wins: the spec pays an MF tax, gets cut for dropping the
+    reserve, and gets held back entirely while the party is still healthy.
+    All three are good instincts and none of them are being removed. What
+    is added is a floor: a hostile that has gone this many of its own turns
+    without reaching for its kit starts wanting to, more each turn, until
+    it does. That is pressure. It is not spam -- the moment it spends one,
+    the hunger resets to nothing.
+    ===================================================================== */
+
+ function turnsSinceSpec(u) {
+  const e = eng(); if (!e || !u) return 0;
+  const tape = e.nemTape || [];
+  let n = 0;
+  for (let i = tape.length - 1; i >= 0; i--) {
+   const r = tape[i];
+   if (!r || r.actorId !== u.id) continue;
+   if (/^w?spec#/.test(String(r.act || ""))) return n;
+   n++;
+  }
+  return n;
+ }
+
+ T(() => {
+  const BN = window.blackboxNemesis;
+  if (!BN || typeof BN.full !== "function" || BN.full.__bb45) return;
+  const o = BN.full;
+  const n = function (name) {
+   const r = o.apply(this, arguments);
+   T(() => {
+    if (!r || !r.list || !r.list.length) return;
+    const u = r.unit;
+    if (!u || u.side !== "enemy") return;
+    const hungry = CFG.hunger ? Math.max(0, turnsSinceSpec(u) - (CFG.patience | 0)) : 0;
+    const aggro = +CFG.aggro || 1;
+    if (aggro === 1 && !hungry) return;
+    r.list.forEach(c => {
+     if (!c || !(c.score > 0)) return;
+     const isKit = c.kind === "spec" || c.kind === "wspec";
+     const isAttack = !!(c.act && !c.act.setup && (c.act.mult || 0) > 0);
+     let m = 1;
+     if (isAttack || isKit) m *= aggro;
+     if (isKit && hungry > 0) {
+      const h = 1 + hungry * 0.55;
+      m *= h;
+      (c.why = c.why || []).push("has not opened the kit in " + turnsSinceSpec(u) + " turns (×" + h.toFixed(2) + ")");
+     }
+     c.score *= m;
+    });
+    r.list.sort((a, b) => b.score - a.score);
+    r.chosen = r.list[0] || null;
+   });
+   return r;
+  };
+  n.__bb45 = true;
+  BN.full = n;
+ });
+
+ /* =====================================================================
+    6 — RE-REV IS A SECOND PHASE.
+
+    What it did: topped up MF, set advantage, pushed a few points back into
+    the integrity pool, and said so. Nothing about the body that came back
+    up was harder to put down than the one that went.
+
+    What it does now: the engine throws a soul shell the party has to cut
+    through before the body takes anything at all, it comes back with real
+    health, it is genuinely stronger, and the brain is told it has shifted
+    so it plays the rest of the fight spending instead of testing.
+    ===================================================================== */
+
+ function soulArmour(u) {
+  const base = Math.round((hpMaxOf(u) || 100) * 0.18) + Math.round((u.soul || 5) * 4) + Math.round(T(() => G("levelPowerScore")(u), 0) * 0.6);
+  return Math.max(12, base);
+ }
+
+ T(() => {
+  const o = window.quickReRev;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function (id) {
+   if (!CFG.phase) return o.apply(this, arguments);
+   const e = eng(); if (!e) return o.apply(this, arguments);
+   const u = (e.units || []).find(x => x.id === id);
+   if (!u || u.side !== "enemy") return o.apply(this, arguments);
+   if (u.engineRipped) { toast(nameOf(u) + "'s Soul Engine was ripped out — there is no phase left to go to."); return; }
+
+   const r = o.apply(this, arguments);     /* keep the MF restore and the pool bump it already did */
+
+   const ph = (u.__bbPhase || 1) + 1;
+   u.__bbPhase = ph;
+   const dim = ph >= 3 ? 1.6 : 1;
+
+   /* the shell: real, and it is the first thing anything has to get through */
+   const shell = Math.round(soulArmour(u) * dim);
+   u.soulArmour = (u.soulArmour || 0) + shell;
+   u.soulArmourMax = Math.max(u.soulArmourMax || 0, u.soulArmour);
+   status(u, "SOUL SHELL", 99);
+
+   /* it comes back with something in the tank */
+   const back = Math.round((hpMaxOf(u) || 0) * (ph >= 3 ? 0.30 : 0.22));
+   if (back > 0) setHp(u, Math.min(hpMaxOf(u), hpOf(u) + back));
+
+   /* and it is harder than it was */
+   const step = ph >= 3 ? 2 : 1;
+   u.atk = Math.round((u.atk || 10) * (1 + 0.12 * step));
+   u.pow = (u.pow || 5) + step;
+   u.prec = (u.prec || 5) + step;
+   u.def = (u.def || 5) + step;
+   u.mf = 100;
+   u.advantage = true;
+
+   /* tell the brain it has shifted, so the kit comes out */
+   u.__nemPhase = Math.max(u.__nemPhase || 0, ph);
+   u.__bbHungry = 0;
+
+   log("hit", "[PHASE " + ph + " — RE-REV] " + nameOf(u) + " re-revs and does not come back the same. " +
+    "The engine throws a soul shell worth " + shell + " — nothing reaches the body until that is gone. " +
+    "+" + back + " back in the tank, +" + Math.round(12 * step) + "% attack, +" + step + " to power, precision and guard, MF full. " +
+    "It stops testing the party now.");
+   T(() => G("satanFlash")("PHASE " + ph, nameOf(u).toUpperCase() + " RE-REVS — SOUL SHELL UP, " + shell + ". IT IS NOT THE SAME FIGHT."));
+   toast(nameOf(u) + " — PHASE " + ph + ". Soul shell " + shell + ".");
+   repaint();
+   return r;
+  };
+  n.__bb45 = true;
+  window.quickReRev = n;
+ });
+
+ /* =====================================================================
+    7 — THE DAMAGE WRAPPER: the shell, the called shot, the strip, and
+        the last stand. One wrapper, because this is the single place that
+        already knows a hit turned a standing body into a downed one.
+    ===================================================================== */
+
+ let STAND = null;                     /* the prompt that is currently open */
+
+ /* The engine announces a body going down from inside the damage call, before
+    anything has had a chance to ask you about it. Announcing "HOSTILE DOWN"
+    and then taking it back is worse than a pause, so while a hit is being
+    resolved the big flashes are caught and held: replayed if the answer is
+    down, dropped if they hold the edge. */
+ let FLASH_HOLD = null;
+ T(() => {
+  const o = window.satanFlash;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function () {
+   if (FLASH_HOLD) { FLASH_HOLD.push(Array.prototype.slice.call(arguments)); return; }
+   return o.apply(this, arguments);
+  };
+  n.__bb45 = true;
+  window.satanFlash = n;
+ });
+ /* Replaying is deduplicated by title: putting the body back down re-runs the
+    engine's own announcement, and the table should hear "HOSTILE DOWN" once. */
+ const flashReplay = () => {
+  const h = FLASH_HOLD; FLASH_HOLD = null;
+  if (!h || !h.length) return;
+  const seen = {};
+  h.forEach(a => { const k = String(a && a[0]); if (seen[k]) return; seen[k] = 1; T(() => window.satanFlash.apply(null, a)); });
+ };
+ const flashDrop = () => { FLASH_HOLD = null; };
+
+ T(() => {
+  const o = window.applyDamageToTarget;
+  if (typeof o !== "function" || o.__bb45) return;
+  const n = function (e, att, tg, dmg, graftIdx, actKind) {
+   let d = +dmg || 0;
+
+   /* --- the soul shell eats it first --- */
+   if (tg && tg.soulArmour > 0 && d > 0) {
+    const ate = Math.min(tg.soulArmour, d);
+    tg.soulArmour -= ate;
+    d -= ate;
+    if (tg.soulArmour <= 0) {
+     tg.soulArmour = 0;
+     T(() => { const i = (tg.statuses || []).findIndex(s => s.n === "SOUL SHELL"); if (i >= 0) tg.statuses.splice(i, 1); });
+     log("hit", "[SOUL SHELL — BROKEN] " + nameOf(tg) + "'s shell takes the last " + ate + " and goes. The body is reachable again.");
+    } else {
+     log("hit", "[SOUL SHELL] " + ate + " goes into " + nameOf(tg) + "'s shell instead of " + nameOf(tg) + " — " + tg.soulArmour + " of it left.");
+    }
+    if (d <= 0) { T(() => sayExchange(att, tg, 0, "", "all of it into the shell")); return 0; }
+   }
+
+   const wasDown = !!(tg && tg.down);
+   const before = hpOf(tg);
+   const couldAsk = CFG.lastStand && !wasDown && !STAND && standEligible(tg);
+   if (couldAsk) FLASH_HOLD = [];
+   let r;
+   try { r = o.call(this, e, att, tg, d, graftIdx, actKind); }
+   finally { if (couldAsk && !(tg && tg.down)) flashReplay(); }
+   const after = hpOf(tg);
+   const dealt = Math.max(0, Math.round(before - after)) || Math.max(0, Math.round(d));
+
+   let partNote = "";
+   T(() => { if (d > 0 && att && tg && att.side !== tg.side) partNote = partOpening(att, tg, d); });
+   if (att && tg && att !== tg && att.side !== tg.side) T(() => sayExchange(att, tg, dealt, partNote.split(" · ")[0] || "", ""));
+
+   /* --- the last stand --- */
+   if (CFG.lastStand && !wasDown && tg && tg.down && !STAND) T(() => offerStand(att, tg, dealt));
+   return r;
+  };
+  n.__bb45 = true;
+  window.applyDamageToTarget = n;
+ });
+
+ function standEligible(u) {
+  if (!u || u.__stoodRd === rd() || u.__stoodOnce) return false;
+  if (CFG.standWho === "enemy") return u.side === "enemy";
+  if (CFG.standWho === "elite") {
+   const t = T(() => window.blackboxSpecials.tierOf(u), "grunt");
+   return t === "elite" || t === "boss";
+  }
+  return true;
+ }
+
+ function offerStand(att, u, dealt) {
+  if (!standEligible(u)) return;
+  /* put them back on their feet FIRST, then ask. If the answer is "down"
+     they go straight back down, and nothing in between has run. */
+  u.down = false;
+  const keep = Math.max(1, Math.round((hpMaxOf(u) || 100) * 0.06));
+  if (hpOf(u) <= 0) setHp(u, keep);
+  STAND = { u: u, att: att, dealt: dealt };
+  paintStand();
+ }
+
+ function resolveStand(withstands) {
+  const S0 = STAND; STAND = null;
+  if (!S0) return;
+  const u = S0.u;
+  u.__stoodRd = rd();
+  if (!withstands) {
+   /* keep catching while the body is put back down, so the engine's repeat of
+      its own announcement lands in the same buffer and is deduped with it */
+   const held = FLASH_HOLD || [];
+   FLASH_HOLD = [];
+   setHp(u, 0);
+   u.down = true;
+   FLASH_HOLD = held.concat(FLASH_HOLD || []);
+   flashReplay();
+   log("hit", "[THE EDGE \u2014 DOWN] " + nameOf(u) + " does not get up. " + (S0.att ? nameOf(S0.att) + "'s " + S0.dealt + " was the one." : ""));
+  } else {
+   u.__stoodOnce = true;
+   flashDrop();
+   const back = Math.max(1, Math.round((hpMaxOf(u) || 100) * 0.12));
+   setHp(u, Math.max(hpOf(u), back));
+   u.down = false;
+   status(u, "Held The Edge", 2);
+   log("hit", "[THE EDGE \u2014 HELD] " + nameOf(u) + " takes " + S0.dealt + " and does not go down. " +
+    "Back to " + hpOf(u) + ". That is the once — the next one that gets through puts them down.");
+   T(() => G("satanFlash")("WILL NOT GO DOWN", nameOf(u).toUpperCase() + " TAKES IT AND STAYS ON THEIR FEET."));
+  }
+  T(paintStand);
+  repaint();
+ }
+
+ function paintStand() {
+  let m = $("bb45stand");
+  if (!m) {
+   m = document.createElement("div");
+   m.id = "bb45stand";
+   document.body.appendChild(m);
+  }
+  if (!STAND) { m.classList.remove("show"); return; }
+  const u = STAND.u, att = STAND.att;
+  m.innerHTML =
+   '<div class="bx">' +
+    '<div class="hd">THAT WOULD PUT THEM DOWN</div>' +
+    '<div class="who">' + esc(nameOf(u)) + '</div>' +
+    '<div class="sub">' + esc(att ? nameOf(att) + " just put " + STAND.dealt + " through them." : STAND.dealt + " went through them.") +
+     ' Your call. Nothing has happened yet.</div>' +
+    '<div class="bt">' +
+     '<button id="bb45down">THEY GO DOWN</button>' +
+     '<button id="bb45up" class="up">THEY WITHSTAND IT</button>' +
+    '</div>' +
+    '<div class="ft">withstanding leaves them at about 12% and they only get it once this fight</div>' +
+   '</div>';
+  m.classList.add("show");
+  const d = $("bb45down"), up = $("bb45up");
+  if (d) d.onclick = () => resolveStand(false);
+  if (up) up.onclick = () => resolveStand(true);
+  T(() => up && up.focus());
+ }
+
+ document.addEventListener("keydown", (ev) => {
+  if (!STAND) return;
+  const k = String(ev.key).toLowerCase();
+  if (k === "d") { ev.preventDefault(); ev.stopPropagation(); resolveStand(false); }
+  else if (k === "w" || k === "s") { ev.preventDefault(); ev.stopPropagation(); resolveStand(true); }
+ }, true);
+
+ /* ====================================================== THE LOOK AND THE DIALS */
+
+ const css = document.createElement("style");
+ css.textContent =
+  /* the body being hit, wherever a log line is drawn */
+  ".bb45-hit{color:#ff4d5e!important;font-weight:800!important;text-shadow:0 0 8px rgba(255,77,94,.45)}" +
+  /* the last-exchange strip */
+  "#bb45strip{position:fixed;left:50%;transform:translateX(-50%);top:26px;z-index:9655;display:none;align-items:center;gap:9px;" +
+  "background:rgba(8,10,16,.95);border:1px solid #3a3350;border-top:2px solid #ff4d5e;border-radius:5px;padding:5px 13px;" +
+  "font:13px ui-monospace,Menlo,monospace;color:#cfc6ea;box-shadow:0 5px 22px rgba(0,0,0,.6);cursor:pointer;max-width:92vw}" +
+  "#bb45strip .a{color:#9fe8a8}" +
+  "#bb45strip .ar{color:#6f6590}" +
+  "#bb45strip .d{color:#ff4d5e;font-weight:800;font-size:15px;letter-spacing:.02em}" +
+  "#bb45strip .n{color:#ffd166;font-weight:700}" +
+  "#bb45strip .n.miss{color:#6f6590;font-weight:400}" +
+  "#bb45strip .p{color:#7ec8ff;font-size:11px}" +
+  "#bb45strip .x{color:#8f84ad;font-size:11px}" +
+  /* the last stand */
+  "#bb45stand{position:fixed;inset:0;z-index:99500;display:none;align-items:center;justify-content:center;background:rgba(4,2,4,.9);font:12px ui-monospace,Menlo,monospace}" +
+  "#bb45stand.show{display:flex}" +
+  "#bb45stand .bx{width:min(560px,92vw);background:#0c0810;border:1px solid #7a3340;border-top:3px solid #ff4d5e;border-radius:9px;padding:20px 22px;box-shadow:0 20px 70px rgba(0,0,0,.8);text-align:center}" +
+  "#bb45stand .hd{font-size:10px;letter-spacing:.26em;color:#ff8a93}" +
+  "#bb45stand .who{font-size:27px;font-weight:800;color:#fff;letter-spacing:.03em;margin:7px 0 4px}" +
+  "#bb45stand .sub{font-size:12px;color:#b9b0d4;line-height:1.6;margin-bottom:17px}" +
+  "#bb45stand .bt{display:flex;gap:11px;justify-content:center;flex-wrap:wrap}" +
+  "#bb45stand .bt button{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.1em;padding:11px 20px;border-radius:6px;cursor:pointer;border:1px solid #7a3340;background:#1a0c12;color:#ffd5d9}" +
+  "#bb45stand .bt button:hover{background:#2a1220;color:#fff}" +
+  "#bb45stand .bt button.up{border-color:#7ee0a0;background:#0c1a12;color:#d8ffe6}" +
+  "#bb45stand .bt button.up:hover{background:#143022;color:#fff}" +
+  "#bb45stand .ft{margin-top:13px;font-size:10px;color:#6f6590;letter-spacing:.06em}" +
+  /* the pill */
+  "#bb45pill{position:fixed;left:92px;top:3px;z-index:9671;font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.06em;" +
+  "padding:2px 9px;border-radius:12px;cursor:pointer;border:1px solid #3a3350;background:rgba(14,12,24,.92);color:#bfb6da}" +
+  "#bb45pill.on{border-color:#ffd166;color:#fff1c2;background:rgba(60,44,12,.94)}" +
+  /* the dials */
+  "#bb45cfg{position:fixed;inset:0;z-index:99400;display:none;align-items:flex-start;justify-content:center;background:rgba(4,6,10,.88);font:12px ui-monospace,Menlo,monospace}" +
+  "#bb45cfg.show{display:flex}" +
+  "#bb45cfg .bx{margin-top:7vh;width:min(680px,94vw);max-height:80vh;overflow:auto;background:#0a0c14;border:1px solid #3a3350;border-top:2px solid #ffd166;border-radius:8px;padding:16px 20px;box-shadow:0 18px 60px rgba(0,0,0,.7)}" +
+  "#bb45cfg h3{margin:0 0 3px;font-size:12px;letter-spacing:.2em;color:#ffd166}" +
+  "#bb45cfg .note{font-size:10.5px;color:#8f84ad;line-height:1.6;margin:0 0 14px}" +
+  "#bb45cfg .row{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-top:1px solid #1d1830}" +
+  "#bb45cfg .row > input[type=checkbox]{margin-top:3px}" +
+  "#bb45cfg .row .lb{flex:1}" +
+  "#bb45cfg .row b{color:#eae4fb;font-weight:700;font-size:12px;display:block}" +
+  "#bb45cfg .row i{font-style:normal;color:#8f84ad;font-size:10.5px;line-height:1.55;display:block;margin-top:2px}" +
+  "#bb45cfg select,#bb45cfg input[type=number]{background:#06070c;color:#eae4fb;border:1px solid #3a3350;border-radius:4px;padding:3px 7px;font:12px ui-monospace,monospace}" +
+  "#bb45cfg .done{margin-top:15px;text-align:right}" +
+  "#bb45cfg .done button{font:700 11px ui-monospace,monospace;letter-spacing:.1em;padding:7px 16px;border-radius:5px;cursor:pointer;border:1px solid #7ef0ff;background:rgba(14,40,50,.8);color:#bdf4ff}";
+ document.head.appendChild(css);
+
+ const pill = document.createElement("button");
+ pill.id = "bb45pill";
+ pill.title = "FLOW — turn every optional stop off at once (beat checks, small-action OKs, passive OKs, the end-round preview, the AI confirms).";
+ document.body.appendChild(pill);
+ pill.onclick = () => setFlow(!CFG.flow);
+ function paintPill() {
+  pill.className = CFG.flow ? "on" : "";
+  pill.textContent = CFG.flow ? "FLOW ON" : "FLOW";
+ }
+
+ /* ---- the dials ---- */
+ function dials() {
+  let m = $("bb45cfg");
+  if (!m) { m = document.createElement("div"); m.id = "bb45cfg"; document.body.appendChild(m); m.onmousedown = (e) => { if (e.target === m) m.classList.remove("show"); }; }
+  const chk = (k, t, d) => '<div class="row"><input type="checkbox" data-k="' + k + '"' + (CFG[k] ? " checked" : "") + '><div class="lb"><b>' + t + '</b><i>' + d + '</i></div></div>';
+  m.innerHTML =
+   '<div class="bx">' +
+    '<h3>HOW THE FIGHT RUNS</h3>' +
+    '<div class="note">None of this changes a rule you wrote. It changes how hard the brain swings, how often the screen stops you, and how clearly it says what just happened.</div>' +
+    chk("redName", "The body being hit goes red and bold", "in every log line, so the one taking the hit is never the one you have to work out.") +
+    chk("strip", "Show the last exchange across the top", "one line — who swung, who took it, how much. Click it to hide it until the next one.") +
+    chk("parts", "Deep called shots", "throat, jaw, ribs, gut, spine, shoulder, hand, fingers, knee, foot — each with its own reach, damage and opening.") +
+    '<div class="row"><div class="lb"><b>Lock cooldown</b><i>rounds before Staggered, Stunned or Knocked Down can land on the same body again. 0 turns it off. This is what stops a boss being stone-locked from round two.</i></div>' +
+      '<input type="number" min="0" max="6" step="1" data-n="lockCool" value="' + (CFG.lockCool | 0) + '" style="width:60px"></div>' +
+    '<div class="row"><div class="lb"><b>Aggression</b><i>a straight multiplier on how the brain scores attacks and kit. 1.0 is as shipped; 1.4 is noticeably harder; above 2 it will throw everything.</i></div>' +
+      '<input type="number" min="0.5" max="3" step="0.1" data-n="aggro" value="' + (+CFG.aggro || 1) + '" style="width:60px"></div>' +
+    chk("hunger", "Hostiles get hungry for their kit", "a hostile that has gone several of its own turns without a spec wants one more each turn until it spends one. Spending resets it to nothing — pressure, not spam.") +
+    '<div class="row"><div class="lb"><b>Patience before it gets hungry</b><i>how many of its own turns a hostile will go without opening the kit before the hunger starts.</i></div>' +
+      '<input type="number" min="0" max="8" step="1" data-n="patience" value="' + (CFG.patience | 0) + '" style="width:60px"></div>' +
+    chk("phase", "Re-Rev is a real second phase", "a soul shell off its own engine that everything has to get through first, health back, a stat step, MF full — and the brain is told it has shifted.") +
+    chk("lastStand", "Ask before anything goes down \u2014 THE EDGE", "when a hit would put a body down it stops and asks you: they go down, or they withstand it. One withstand per body per fight.") +
+    '<div class="row"><div class="lb"><b>Ask for</b><i>which bodies get the question.</i></div>' +
+      '<select data-s="standWho">' +
+       ['all|everybody on the field', 'elite|elites and bosses only', 'enemy|hostiles only']
+        .map(x => { const p = x.split("|"); return '<option value="' + p[0] + '"' + (CFG.standWho === p[0] ? " selected" : "") + '>' + p[1] + '</option>'; }).join("") +
+      '</select></div>' +
+    '<div class="done"><button id="bb45ok">DONE</button></div>' +
+   '</div>';
+  m.classList.add("show");
+  m.querySelectorAll("[data-k]").forEach(b => b.onchange = () => { CFG[b.dataset.k] = b.checked; saveCfg(); T(strip); T(() => G("renderParts")()); });
+  m.querySelectorAll("[data-n]").forEach(b => b.onchange = () => { CFG[b.dataset.n] = Number(b.value) || 0; saveCfg(); });
+  m.querySelectorAll("[data-s]").forEach(b => b.onchange = () => { CFG[b.dataset.s] = b.value; saveCfg(); });
+  const ok = $("bb45ok"); if (ok) ok.onclick = () => m.classList.remove("show");
+ }
+
+ /* ---- rows in the Deck, so all of it is one keystroke away ---- */
+ window.__bbDeckExtra = (window.__bbDeckExtra || []).concat([
+  { k: "VIEW", lb: "How the fight runs", sb: "aggression, the stops, called shots, the lock cooldown, the last stand", run: dials },
+  { k: "VIEW", lb: "FLOW — turn every stop off", sb: "beat checks, small-action OKs, passive OKs, the end-round preview, the AI confirms", run: () => setFlow(true) },
+  { k: "VIEW", lb: "FLOW off — put the stops back", sb: "exactly the ones you had before", run: () => setFlow(false) }
+ ]);
+
+ /* ---- boot ---- */
+ window.blackboxFight = {
+  cfg: CFG, dials, flow: setFlow, say: sayExchange,
+  parts: PARTS,
+  phase: (id) => T(() => window.quickReRev(id)),
+  stand: () => STAND
+ };
+
+ paintPill();
+ T(strip);
+ /* the later blocks set their own ask flags as they boot; take flow back after */
+ [400, 1500, 4000].forEach(ms => setTimeout(() => T(reassert), ms));
+
+ log("system",
+  "[THE FIGHT] FLOW (the pill, top-left) turns every optional stop off at once. " +
+  "The body being hit is red and bold in the log, and the last exchange reads across the top. " +
+  "Called shots now include throat, jaw, ribs, gut, spine, shoulder, hand, fingers, knee and foot. " +
+  "Staggered / Stunned / Knocked Down cannot land on the same body two rounds running. " +
+  "Hostiles get hungry for their kit when they have gone too long without it. " +
+  "A hostile Re-Rev is a real phase — soul shell, health back, a stat step. " +
+  "And anything about to go down stops on THE EDGE and asks you first: D for down, W for withstands. " +
+  "All of it is on the dials — ⌘K → “how the fight runs”.");
+})();
+</script>
+<!-- END BLACKBOX PASS 45 -->
 
 </body>
 </html>
