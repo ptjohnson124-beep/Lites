@@ -96338,6 +96338,24 @@ T(() => {
 
  /* the saved settings for all seven */
  const LS = "bb45.cfg";
+ /* A candidate list from candidates() is CACHED and handed back to every
+    later caller, so multiplying c.score in place compounds on every repeat
+    call — the brain paints often, and scores ran away by x1.4 a call. Each
+    adjustment is a named factor instead: the untouched score is kept once,
+    every pass sets (or clears) its own factor, and the score is recomputed
+    from the base. Applying the same factor twice is then a no-op, and the
+    passes compose in any order. Defined defensively so deleting any one of
+    the blocks that uses it leaves the others working. */
+ window.__bbAdj = window.__bbAdj || function (c, key, mult, why) {
+  if (!c || typeof c.score !== "number") return;
+  if (c.__bbBase == null) c.__bbBase = c.score;
+  c.__bbF = c.__bbF || {};
+  if (mult == null || mult === 1) delete c.__bbF[key]; else c.__bbF[key] = mult;
+  var m = 1; for (var k in c.__bbF) m *= c.__bbF[k];
+  c.score = c.__bbBase * m;
+  if (why) { c.__bbWhy = c.__bbWhy || {}; if (!c.__bbWhy[key]) { c.__bbWhy[key] = 1; (c.why = c.why || []).push(why); } }
+ };
+
  const CFG = window.__bbFightCfg = Object.assign({
   flow: false,          /* the master override                                   */
   redName: true,        /* the body being hit goes red and bold in the log       */
@@ -96666,19 +96684,13 @@ T(() => {
     if (!u || u.side !== "enemy") return;
     const hungry = CFG.hunger ? Math.max(0, turnsSinceSpec(u) - (CFG.patience | 0)) : 0;
     const aggro = +CFG.aggro || 1;
-    if (aggro === 1 && !hungry) return;
     r.list.forEach(c => {
-     if (!c || !(c.score > 0)) return;
+     if (!c) return;
      const isKit = c.kind === "spec" || c.kind === "wspec";
      const isAttack = !!(c.act && !c.act.setup && (c.act.mult || 0) > 0);
-     let m = 1;
-     if (isAttack || isKit) m *= aggro;
-     if (isKit && hungry > 0) {
-      const h = 1 + hungry * 0.55;
-      m *= h;
-      (c.why = c.why || []).push("has not opened the kit in " + turnsSinceSpec(u) + " turns (×" + h.toFixed(2) + ")");
-     }
-     c.score *= m;
+     window.__bbAdj(c, "aggro", (isAttack || isKit) ? aggro : 1);
+     const h = (isKit && hungry > 0) ? 1 + hungry * 0.55 : 1;
+     window.__bbAdj(c, "hunger", h, h > 1 ? "has not opened the kit in " + turnsSinceSpec(u) + " turns (×" + h.toFixed(2) + ")" : null);
     });
     r.list.sort((a, b) => b.score - a.score);
     r.chosen = r.list[0] || null;
@@ -97847,15 +97859,16 @@ T(() => {
     const u = r.unit; if (!u) return;
     const e = eng(); if (!e) return;
     r.list.forEach(c => {
-     const t = c && c.target;
-     if (!t || !t.__tele || !(c.score > 0)) return;
-     /* only a swing aimed at its own side is worth dropping everything for */
-     const aim = (e.units || []).find(x => x.id === t.__tele.target);
-     if (!aim || aim.side !== u.side) return;
+     if (!c) return;
+     const t = c.target;
      const isAttack = !!(c.act && !c.act.setup && (c.act.mult || 0) > 0);
-     if (!isAttack) return;
-     c.score *= 1.7;
-     (c.why = c.why || []).push("it is holding a swing at us — break it");
+     /* only a swing aimed at its own side is worth dropping everything for */
+     let worth = false;
+     if (t && t.__tele && isAttack) {
+      const aim = (e.units || []).find(x => x.id === t.__tele.target);
+      worth = !!(aim && aim.side === u.side);
+     }
+     window.__bbAdj(c, "breakwind", worth ? 1.7 : 1, worth ? "it is holding a swing at us — break it" : null);
     });
     r.list.sort((a, b) => b.score - a.score);
     r.chosen = r.list[0] || null;
@@ -97918,6 +97931,301 @@ T(() => {
 })();
 </script>
 <!-- END BLACKBOX PASS 48 -->
+
+
+<!-- BEGIN BLACKBOX PASS 49 — THE LOSS — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * THE LOSS — PASS 49
+ *
+ * A body going down was a log line. The hostiles did not notice, the people
+ * standing next to them did not notice, and once the body was Re-Revved the
+ * fight was exactly the fight it had been three seconds earlier. Nothing
+ * about losing someone cost anything, so nothing about it landed.
+ *
+ * They can still be brought back. That is not the part being changed. What
+ * changes is that coming back is not the same as never having gone down.
+ *
+ *  1. THE MOMENT. The hostiles scent it and press for two rounds -- the
+ *     brain weights attacks up and goes for whoever is thinnest. The ones
+ *     still standing on the party side stop being careful: they hit harder
+ *     and they guard worse, both real, both for the same two rounds.
+ *
+ *  2. THE MARK, AND IT STICKS. A Re-Rev brings them back, and takes a
+ *     permanent slice off their ceiling for the rest of the engagement.
+ *     Each time they go down it is a deeper cut, floored so a body that
+ *     keeps getting up is never reduced to nothing. The engine's own
+ *     "Shaky Revival" already never expired; this gives it teeth.
+ *
+ *  3. THE TALLY. Who has fallen, how many times, and what it has cost them,
+ *     in one place, for the whole engagement.
+ *
+ * Detection is a sweep rather than a hook on the damage path, because a
+ * body can be set down in more than twenty places in this file -- a graft
+ * failing, a cardiac save, a Fusion carrying a hit, THE EDGE answering
+ * "they go down" well outside any damage call. Watching the flag catches
+ * all of them; hooking one path would catch one.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbLoss) return;
+ window.__bbLoss = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const toast = (m) => T(() => G("toast")(m));
+ const nameOf = (u) => String((u && u.name) || "");
+ const first = (u) => nameOf(u).split(/[\s—,]/)[0] || nameOf(u);
+ const rd = () => T(() => eng().round, 1) || 1;
+ const alive = (u) => !!u && !u.down && !u.dead && !u.benched;
+
+ const CFG = window.__bbLossCfg = Object.assign({
+  on: true,
+  press: 2,        /* rounds the hostiles press after someone drops        */
+  grief: 2,        /* rounds the party stops being careful                 */
+  griefDeal: 1.18, /* what a grieving party body's hits are multiplied by   */
+  griefTake: 1.14, /* and what they take, because they are not guarding     */
+  scent: 1.4,      /* how much harder the brain swings while it has scent  */
+  scar: 0.12,      /* slice off the ceiling per time they have gone down   */
+  floor: 0.40      /* never cut below this much of the original ceiling    */
+ }, T(() => JSON.parse(localStorage.getItem("bb49.cfg") || "{}"), {}) || {});
+ const saveCfg = () => T(() => localStorage.setItem("bb49.cfg", JSON.stringify(CFG)));
+
+ const pressing = () => { const e = eng(); return !!(e && CFG.on && (e.__pressUntil || 0) >= rd()); };
+ const grieving = () => { const e = eng(); return !!(e && CFG.on && (e.__griefUntil || 0) >= rd()); };
+
+ /* ====================================================== 1 — THE MOMENT */
+
+ function sweep() {
+  const e = eng(); if (!e || !CFG.on) return;
+  (e.units || []).forEach(u => {
+   if (!u || u.side !== "team" || u.benched) return;
+   const down = !!u.down;
+   if (down && !u.__lossSeen) { u.__lossSeen = true; fell(u); }
+   else if (!down && u.__lossSeen) { u.__lossSeen = false; }
+  });
+ }
+
+ function fell(u) {
+  const e = eng(); if (!e) return;
+  u.__downs = (u.__downs || 0) + 1;
+  u.__wasDown = true;
+  u.__fellRound = rd();
+
+  e.__pressUntil = rd() + Math.max(0, CFG.press | 0);
+  e.__griefUntil = rd() + Math.max(0, CFG.grief | 0);
+
+  const standing = (e.units || []).filter(x => x.side === "team" && alive(x));
+  const hostiles = (e.units || []).filter(x => x.side === "enemy" && alive(x));
+  hostiles.forEach(h => T(() => G("pushStatus")(h, "Scented", Math.max(1, CFG.press | 0))));
+  standing.forEach(p => T(() => G("pushStatus")(p, "Took It Personally", Math.max(1, CFG.grief | 0))));
+
+  log("hit", "[DOWN — " + nameOf(u).toUpperCase() + "] " + nameOf(u) + " is on the floor" +
+   (u.__downs > 1 ? " for the " + ord(u.__downs) + " time this engagement" : "") + ". " +
+   (hostiles.length ? "The other side scents it — " + hostiles.map(first).join(", ") +
+     " press for " + CFG.press + " round" + (CFG.press === 1 ? "" : "s") + ". " : "") +
+   (standing.length ? standing.map(first).join(", ") + " stop being careful: ×" +
+     CFG.griefDeal.toFixed(2) + " on what they land and ×" + CFG.griefTake.toFixed(2) + " on what reaches them, " +
+     CFG.grief + " round" + (CFG.grief === 1 ? "" : "s") + "." :
+     "There is nobody left standing to notice."));
+  T(() => G("satanFlash")("A BODY IS DOWN", nameOf(u).toUpperCase() + " IS ON THE FLOOR. THE ROOM CHANGES."));
+  T(() => G("save")());
+ }
+ const ord = (n) => n === 1 ? "first" : n === 2 ? "second" : n === 3 ? "third" : n + "th";
+
+ /* the grief, applied where it cannot be forgotten to be cleaned up */
+ T(() => {
+  const o = window.applyDamageToTarget;
+  if (typeof o !== "function" || o.__bb49) return;
+  const n = function (e, att, tg, dmg, graftIdx, actKind) {
+   let d = +dmg || 0;
+   if (CFG.on && grieving() && att && tg && att.side !== tg.side) {
+    if (att.side === "team") d = Math.round(d * (+CFG.griefDeal || 1));
+    else if (tg.side === "team") d = Math.round(d * (+CFG.griefTake || 1));
+   }
+   return o.call(this, e, att, tg, d, graftIdx, actKind);
+  };
+  n.__bb49 = true;
+  window.applyDamageToTarget = n;
+ });
+
+ /* the scent, in the brain rather than in the numbers, so the two do not
+    compound into a bloodbath — it presses, it does not hit harder */
+ T(() => {
+  const BN = window.blackboxNemesis;
+  if (!BN || typeof BN.full !== "function" || BN.full.__bb49) return;
+  const o = BN.full;
+  const n = function (name) {
+   const r = o.apply(this, arguments);
+   T(() => {
+    if (!r || !r.list || !r.list.length) return;
+    const u = r.unit; if (!u || u.side !== "enemy") return;
+    const press = (CFG.on && pressing()) ? (+CFG.scent || 1) : 1;
+    r.list.forEach(c => {
+     if (!c) return;
+     const isAttack = !!(c.act && !c.act.setup && (c.act.mult || 0) > 0);
+     const m = isAttack ? press : 1;
+     window.__bbAdj(c, "scent", m, m > 1 ? "one of theirs is already down — press" : null);
+    });
+    r.list.sort((a, b) => b.score - a.score);
+    r.chosen = r.list[0] || null;
+   });
+   return r;
+  };
+  n.__bb49 = true;
+  BN.full = n;
+ });
+
+ /* ============================================ 2 — THE MARK, AND IT STICKS */
+
+ function scar(u) {
+  if (!u || !CFG.on) return 0;
+  const downs = u.__downs || 0;
+  if (downs <= 0) return 0;
+  if (u.__hpMax0 == null) u.__hpMax0 = +u.hpMax || 0;
+  const base = +u.__hpMax0 || 0;
+  if (!base) return 0;
+  const keep = Math.max(+CFG.floor || 0.4, 1 - (+CFG.scar || 0) * downs);
+  const target = Math.max(1, Math.round(base * keep));
+  const lost = Math.max(0, (u.hpMax || 0) - target);
+  u.hpMax = target;
+  if (u.hp > u.hpMax) u.hp = u.hpMax;
+  T(() => {
+   u.statuses = (u.statuses || []).filter(s => !(s && /^CARRIED/.test(s.n)));
+   G("pushStatus")(u, "CARRIED ×" + downs, 99);
+  });
+  return lost;
+ }
+
+ T(() => {
+  const o = window.quickReRevParty;
+  if (typeof o !== "function" || o.__bb49) return;
+  const n = function (id) {
+   const e = eng();
+   const u = e && (e.units || []).find(x => x.id === id);
+   const wasDown = !!(u && u.down);
+   const r = o.apply(this, arguments);
+   T(() => {
+    if (!CFG.on || !u || !wasDown || u.down) return;       /* the roll failed; still down */
+    u.__lossSeen = false;
+    const lost = scar(u);
+    const base = +u.__hpMax0 || u.hpMax || 0;
+    const pct = base ? Math.round((1 - u.hpMax / base) * 100) : 0;
+    log("hit", "[IT STICKS] " + nameOf(u) + " is back on their feet, and does not come back whole. " +
+     (lost ? "Another " + lost + " off the ceiling — " : "The ceiling is already as low as it goes — ") +
+     u.hpMax + " now against the " + base + " they started on (−" + pct + "%), " +
+     "and it does not come back this engagement. CARRIED ×" + (u.__downs || 1) + ".");
+    toast(nameOf(u) + " is up — ceiling now " + u.hpMax + "/" + base + ".");
+    T(() => G("save")()); T(() => G("render")());
+   });
+   return r;
+  };
+  n.__bb49 = true;
+  window.quickReRevParty = n;
+ });
+
+ /* ================================================================ 3 — THE TALLY */
+
+ function tally() {
+  const e = eng(); if (!e) return [];
+  return (e.units || []).filter(u => u.side === "team" && (u.__downs || 0) > 0).map(u => {
+   const base = +u.__hpMax0 || u.hpMax || 0;
+   return {
+    who: nameOf(u), downs: u.__downs || 0,
+    now: u.hpMax || 0, was: base,
+    pct: base ? Math.round((1 - (u.hpMax || 0) / base) * 100) : 0,
+    up: !u.down, dead: !!u.dead
+   };
+  });
+ }
+
+ function tallyPanel() {
+  const list = tally();
+  let m = $("bb49tally");
+  if (!m) { m = document.createElement("div"); m.id = "bb49tally"; document.body.appendChild(m);
+   m.onmousedown = (ev) => { if (ev.target === m) m.classList.remove("show"); }; }
+  m.innerHTML =
+   '<div class="bx">' +
+    '<div class="hd">WHO HAS FALLEN</div>' +
+    (list.length
+      ? '<div class="sub">What it has cost them, for the rest of this engagement. A Re-Rev brings them back; it does not give this back.</div>' +
+        list.map(x =>
+         '<div class="r' + (x.dead ? " dead" : x.up ? "" : " down") + '">' +
+          '<span class="n">' + esc(x.who) + '</span>' +
+          '<span class="d">down ×' + x.downs + '</span>' +
+          '<span class="c">' + x.now + ' / ' + x.was + '</span>' +
+          '<span class="p">−' + x.pct + '%</span>' +
+          '<span class="s">' + (x.dead ? "dead" : x.up ? "on their feet" : "still down") + '</span>' +
+         '</div>').join("")
+      : '<div class="sub">Nobody on the party side has gone down this engagement.</div>') +
+    '<div class="bt"><button id="bb49x">CLOSE</button></div>' +
+   '</div>';
+  m.classList.add("show");
+  const x = $("bb49x"); if (x) x.onclick = () => m.classList.remove("show");
+ }
+
+ const css = document.createElement("style");
+ css.textContent =
+  "#bb49tally{position:fixed;inset:0;z-index:99420;display:none;align-items:flex-start;justify-content:center;background:rgba(4,4,8,.88);font:12px ui-monospace,Menlo,monospace}" +
+  "#bb49tally.show{display:flex}" +
+  "#bb49tally .bx{margin-top:9vh;width:min(600px,94vw);max-height:76vh;overflow:auto;background:#0a0a12;border:1px solid #3a3350;border-top:2px solid #ff4d5e;border-radius:8px;padding:17px 20px;box-shadow:0 18px 60px rgba(0,0,0,.75)}" +
+  "#bb49tally .hd{font-size:11px;letter-spacing:.22em;color:#ff4d5e}" +
+  "#bb49tally .sub{font-size:10.5px;color:#8f84ad;line-height:1.6;margin:6px 0 13px}" +
+  "#bb49tally .r{display:flex;align-items:baseline;gap:10px;padding:7px 0;border-top:1px solid #1d1830}" +
+  "#bb49tally .r .n{color:#eae4fb;font-weight:700;flex:1}" +
+  "#bb49tally .r .d{color:#ff8a93;font-weight:700;font-size:11px}" +
+  "#bb49tally .r .c{color:#ffd166;font-size:11px}" +
+  "#bb49tally .r .p{color:#ff4d5e;font-weight:800;font-size:11px}" +
+  "#bb49tally .r .s{color:#6f6590;font-size:10px;width:92px;text-align:right}" +
+  "#bb49tally .r.down .n{color:#9a90b4}" +
+  "#bb49tally .r.dead .n{color:#ff4d5e}" +
+  "#bb49tally .bt{margin-top:14px;text-align:right}" +
+  "#bb49tally .bt button{font:700 11px ui-monospace,monospace;letter-spacing:.1em;padding:7px 16px;border-radius:5px;cursor:pointer;border:1px solid #7ef0ff;background:rgba(14,40,50,.8);color:#bdf4ff}";
+ document.head.appendChild(css);
+
+ /* ------------------------------------------------------------- wiring */
+ T(() => {
+  const o = window.render;
+  if (typeof o !== "function" || o.__bb49) return;
+  const n = function () { const r = o.apply(this, arguments); T(sweep); return r; };
+  n.__bb49 = true; window.render = n;
+ });
+ setInterval(() => T(sweep), 1200);
+ T(sweep);
+
+ window.__bbDeckExtra = (window.__bbDeckExtra || []).concat([
+  { k: "VIEW", lb: "Who has fallen", sb: "the tally, and what each one has cost them for the rest of the engagement", run: tallyPanel },
+  { k: "VIEW", lb: "What a loss costs", sb: "how deep the cut is per down, and how long the room reacts",
+    run: () => {
+     const a = prompt("How much of a body's ceiling is lost each time they go down? (percent)", String(Math.round((+CFG.scar || 0) * 100)));
+     if (a == null) return;
+     CFG.scar = Math.max(0, Math.min(40, parseInt(a, 10) || 0)) / 100;
+     const b = prompt("Never cut below what percent of their original ceiling?", String(Math.round((+CFG.floor || 0) * 100)));
+     if (b != null) CFG.floor = Math.max(10, Math.min(100, parseInt(b, 10) || 40)) / 100;
+     const c = prompt("How many rounds does the room react for? (0 turns the reaction off, the mark stays)", String(CFG.press | 0));
+     if (c != null) { const v = Math.max(0, Math.min(6, parseInt(c, 10) || 0)); CFG.press = v; CFG.grief = v; }
+     saveCfg();
+     toast("A down costs " + Math.round(CFG.scar * 100) + "% of the ceiling, floored at " + Math.round(CFG.floor * 100) + "%, and the room reacts for " + CFG.press + ".");
+    } },
+  { k: "VIEW", lb: "Losses: on or off", sb: "currently " + (CFG.on ? "ON — a down leaves a mark" : "OFF — a down is just a down"),
+    run: () => { CFG.on = !CFG.on; saveCfg(); toast(CFG.on ? "A down leaves a mark again." : "Downs cost nothing lasting now."); } }
+ ]);
+
+ window.blackboxLoss = { cfg: CFG, tally, panel: tallyPanel, sweep, scar, pressing, grieving };
+
+ log("system",
+  "[THE LOSS] A body going down is an event now. The other side scents it and presses for " + CFG.press + " round(s); " +
+  "whoever is still standing stops being careful — ×" + CFG.griefDeal.toFixed(2) + " on what they land, ×" + CFG.griefTake.toFixed(2) + " on what reaches them. " +
+  "They can still be Re-Revved, and they still come back — but each time costs " + Math.round(CFG.scar * 100) + "% off their ceiling " +
+  "for the rest of the engagement, floored at " + Math.round(CFG.floor * 100) + "%. ⌘K → “who has fallen” for the tally.");
+})();
+</script>
+<!-- END BLACKBOX PASS 49 -->
 
 </body>
 </html>
