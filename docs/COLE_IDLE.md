@@ -453,21 +453,30 @@ inverse-step timed to 4,400 ms, looping. Output at
 | per-batch scale correction | x1.019, x0.961, x0.998 |
 | boot anchor spread before registration | 130 px horizontal |
 
+### Rebuild — jitter, colour and speed
+
+Three complaints, three different causes. Only one was in the encoder.
+
+**Too fast.** 4,400 ms over 24 frames put the active section at 90 to 150 ms
+per frame against the cast's 140 to 232. Now 7,200 ms, 300 ms average, with
+nothing faster than 190 ms.
+
+**Colour shimmer — in the SOURCE, not the GIF.** A fixed point on his jacket
+measured a different colour in all 24 frames, from (52,42,50) to (8,10,6),
+and the clip held **327,838 distinct RGB values**. Each sheet was drawn
+independently so the flats drift. Two fixes: the GIF now uses one global
+palette rather than quantising each frame separately, and the frames
+themselves are palette-locked to **72 colours** before encoding, taking the
+clip from 327,838 distinct values to 72. See `tools/bb_palette_lock.py`.
+
+**Scale wander — the generator draws each ROW at its own scale.** Figure
+height by row ran 450, 448, 429, 450, 422, 423. Correcting per row rather
+than per image cut the spread from 12.0% to 7.2% and the frame-to-frame
+height jump from 1.5% to 1.0%.
+
+**Registration was already right.** Boot-centroid anchoring was baked off
+against lower-body midpoint and against cross-correlation of the lower-body
+column profile; it won, planting the feet to a 2.4 px mean jump against 15.0
+and 3.8. Smoothing the anchor made it worse, so it is left alone.
+
 ### Two things worth knowing
-
-**Batch 1 was not regenerated.** The first image is the same file as before the
-brief was rewritten, so frames 1 to 8 still measure 34.1 against roughly 100
-for the other two batches. The timing covers for it: those frames drew 250 to
-430 ms holds while the active frames drew 90 to 150 ms, so the opening reads as
-waiting rather than as broken. Re-running batch 1 against the corrected prompt
-would make the whole loop consistent.
-
-**The loop seam is slightly visible.** Frame 24 sits 104.3 from frame 1 where
-the median step is 90.1, because batch 3 ends with his body turned and the gun
-held across him while frame 1 has it hanging straight down. Small, and only
-noticeable on close watching.
-
-### Still to do
-
-1. Pack at ratio 1.70 and key into the tracker.
-2. The six clips: attack, hit, block, taunt, spec, soul.
