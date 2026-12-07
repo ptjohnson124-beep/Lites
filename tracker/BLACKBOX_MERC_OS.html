@@ -97293,5 +97293,316 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 46 -->
 
+
+<!-- BEGIN BLACKBOX PASS 47 — ANSWER IT, AND SEE WHY — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * ANSWER IT, AND SEE WHY — PASS 47
+ *
+ * Three things on top of PASS 46, which made a telegraphed swing actually
+ * land. Party-side wind-ups were considered and deliberately left out.
+ *
+ *  1. ANSWER IT IN ONE CLICK. The counterplay works, but nothing on screen
+ *     says that "Guarded" is the thing that cuts a wind-up to x0.6, so in
+ *     practice nobody answers one. BRACE and BREAK IT go on the band
+ *     itself. Bracing costs a real Retaliation action, because a free 40%
+ *     off the biggest hit in the round is not a decision.
+ *
+ *  2. SEE WHY. The brain already plays postures -- PROBE, PRESS, PUNISH,
+ *     RECOVER, DESPERATE -- and picks targets for stated reasons, and none
+ *     of it has ever been on screen, so a hostile that is methodically
+ *     working an opening reads as dice. A band says what each one is doing
+ *     and who it has found.
+ *
+ *  3. MORE OF THEM. PRESSURE only ever winds up "significant" hostiles, at
+ *     a 35% roll, two at a time. On a stage of ordinary bodies you can go a
+ *     whole fight without seeing one. This tops the field up to a set
+ *     number of live wind-ups, and can include ordinary hostiles.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbAnswer) return;
+ window.__bbAnswer = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const toast = (m) => T(() => G("toast")(m));
+ const nameOf = (u) => String((u && u.name) || "");
+ const first = (u) => nameOf(u).split(/[\s—,]/)[0] || nameOf(u);
+ const st = (u, n) => !!(u && (u.statuses || []).some(s => s && s.n === n));
+ const alive = (u) => !!u && !u.down && !u.dead && !u.benched;
+ const hpOf = (u) => T(() => G("bbHpOf")(u), 0) || 0;
+ const hpMaxOf = (u) => u && u.side === "enemy"
+  ? (T(() => G("poolCeiling")(eng(), G("integPoolKey")(u)), 0) || 0)
+  : (+((u || {}).hpMax) || 0);
+ const repaint = () => { T(() => G("save")()); T(() => G("render")()); };
+
+ const CFG = window.__bbAnswerCfg = Object.assign({
+  buttons: true,      /* BRACE / BREAK IT on the band              */
+  braceCost: 1,       /* Retaliation actions a brace costs         */
+  minds: true,        /* the posture band                          */
+  topUp: true,        /* keep the field at `live` wind-ups         */
+  live: 2,            /* how many wind-ups should be going at once */
+  anyHostile: false   /* ordinary hostiles can wind up too         */
+ }, T(() => JSON.parse(localStorage.getItem("bb47.cfg") || "{}"), {}) || {});
+ const saveCfg = () => T(() => localStorage.setItem("bb47.cfg", JSON.stringify(CFG)));
+
+ /* ===================================================== 1 — ANSWERING IT */
+
+ const pools = () => T(() => eng().pools, null);
+ function retalLeft() {
+  const p = pools(); if (!p || !p.retal) return 0;
+  return Math.max(0, (p.retal.max || 0) - (p.retal.used || 0));
+ }
+ function spendRetal(n) {
+  const p = pools(); if (!p || !p.retal) return false;
+  p.retal.used = (p.retal.used || 0) + n;
+  return true;
+ }
+
+ /* what PRESSURE's own read accepts as "they answered it" */
+ const ANSWERS = ["Guarded", "Warded", "Doubly Shielded", "Foresight"];
+
+ function brace(winderId) {
+  const e = eng(); if (!e) return;
+  const u = (e.units || []).find(x => x.id === winderId);
+  const t = u && u.__tele; if (!t) return;
+  const tg = (e.units || []).find(x => x.id === t.target);
+  if (!tg) { toast("Whatever that was aimed at is not on the field any more."); return; }
+  if (ANSWERS.some(n => st(tg, n))) { toast(nameOf(tg) + " is already set for it."); return; }
+  const cost = Math.max(0, CFG.braceCost | 0);
+  if (cost && retalLeft() < cost) {
+   toast("No Retaliation actions left — " + nameOf(tg) + " cannot brace for this one.");
+   log("system", "[BRACE REFUSED] " + nameOf(tg) + " has nothing left to answer " + nameOf(u) + "'s wind-up with. It comes in at full weight.");
+   return;
+  }
+  if (cost) spendRetal(cost);
+  /* Two rounds, not one. The band shows a wind-up from the round it is
+     declared, so a brace can legitimately be set a round before the swing
+     is due -- and a one-round guard would have lapsed by the time it
+     landed, which reads as the brace simply not working. */
+  T(() => G("pushStatus")(tg, "Guarded", 2));
+  log("hit", "[BRACE] " + nameOf(tg) + " sets for " + nameOf(u) + "'s " + t.spec + " — " +
+   (cost ? cost + " Retaliation action spent. " : "") + "Read and answered: the swing comes in at ×0.6 instead of ×1.5.");
+  toast(nameOf(tg) + " braces — that swing is now ×0.6.");
+  repaint(); T(paint);
+ }
+
+ /* "hit it hard enough" is a real attack, so this points the panel at it and
+    says what the threshold actually is rather than faking a hit */
+ function breakIt(winderId) {
+  const e = eng(); if (!e) return;
+  const u = (e.units || []).find(x => x.id === winderId); if (!u) return;
+  const need = Math.max(1, Math.ceil(hpMaxOf(u) * 0.1));
+  const sel = $("resTarget");
+  if (sel) {
+   const opt = Array.from(sel.options).find(o => o.value === u.id);
+   if (opt) { sel.value = u.id; T(() => sel.dispatchEvent(new Event("change", { bubbles: true }))); }
+  }
+  T(() => G("renderParts")()); T(() => G("updChance")());
+  const card = document.querySelector(".card.resolve");
+  if (card) T(() => card.scrollIntoView({ block: "center", behavior: "smooth" }));
+  toast("Break it: " + need + " damage to " + first(u) + " in ONE hit, before the round ends.");
+  log("system", "[BREAK THE WIND-UP] " + nameOf(u) + " is holding " + u.__tele.spec +
+   ". One hit of " + need + " or more (10% of its bar) breaks the swing and staggers it. Anything less and it still goes off.");
+ }
+
+ /* ===================================================== 2 — WHAT IT IS DOING */
+
+ const POSTURE = {
+  PROBE:     { lb: "TESTING YOU",   d: "feeling out the party before it commits to anything", c: "#7ec8ff" },
+  PRESS:     { lb: "PRESSING",      d: "no opening yet, so it is just keeping the weight on", c: "#9fe8a8" },
+  PUNISH:    { lb: "PUNISHING",     d: "it has found someone open and it is going to keep going there", c: "#ff4d5e" },
+  RECOVER:   { lb: "RECOVERING",    d: "hurt, with no opening to use, so it is trying to get itself back", c: "#ffd166" },
+  DESPERATE: { lb: "NOTHING LEFT",  d: "past holding anything back — it will spend everything it has", c: "#ff8a3a" }
+ };
+
+ function minds() {
+  const e = eng(); if (!e) return [];
+  const N2 = window.blackboxNemesis2; if (!N2 || !N2.posture) return [];
+  return (e.units || []).filter(u => u.side === "enemy" && alive(u)).slice(0, 5).map(u => {
+   const P = T(() => N2.posture(u), null);
+   if (!P) return null;
+   const K = POSTURE[P.p] || { lb: P.p, d: "", c: "#bfb6da" };
+   const ph = Math.max(u.__bbPhase ? u.__bbPhase - 1 : 0, u.__nemPhase || 0);
+   return {
+    who: first(u), lb: K.lb, d: K.d, c: K.c,
+    at: P.openFoe ? first(P.openFoe) : "",
+    bar: Math.round((P.b || 0) * 100),
+    mf: Math.round(P.mf == null ? 90 : P.mf),
+    phase: ph > 0 ? ph + 1 : 0,
+    shell: u.soulArmour > 0 ? u.soulArmour : 0
+   };
+  }).filter(Boolean);
+ }
+
+ /* ===================================================== 3 — MORE WIND-UPS */
+
+ function heavySpec(u) {
+  const list = T(() => G("specsFor")(u), []) || [];
+  return list.filter(s => s && s.type === "attack" && (+s.mf || 0) >= 10)
+             .sort((a, b) => (+b.mf || 0) - (+a.mf || 0))[0] || null;
+ }
+ function liveCount(e) { return (e.units || []).filter(u => u.side === "enemy" && alive(u) && u.__tele).length; }
+
+ function topUp() {
+  if (!CFG.topUp) return;
+  const e = eng(); if (!e) return;
+  let want = Math.max(0, (CFG.live | 0) - liveCount(e));
+  if (want <= 0) return;
+  const isSig = (u) => !!(u.elite || u.colossal || u.ritualized || /Angel|Colossal|Ritualized/i.test(u.cat || ""));
+  const pool = (e.units || []).filter(u =>
+   u.side === "enemy" && alive(u) && !u.__tele && !u.stunned && !st(u, "Stunned") &&
+   (CFG.anyHostile || isSig(u)) && (u.mf == null || u.mf >= 10) && heavySpec(u));
+  const party = (e.units || []).filter(u => u.side === "team" && alive(u));
+  if (!pool.length || !party.length) return;
+  pool.sort(() => Math.random() - 0.5);
+  pool.slice(0, want).forEach(u => {
+   const sp = heavySpec(u); if (!sp) return;
+   /* at the thinnest body on the other side, the way PRESSURE picks */
+   const tg = party.slice().sort(() => Math.random() - 0.5)
+    .sort((a, b) => (hpOf(a) / Math.max(1, hpMaxOf(a))) - (hpOf(b) / Math.max(1, hpMaxOf(b))))[0];
+   if (!tg) return;
+   u.__tele = { spec: sp.n, target: tg.id, round: (e.round || 1) + 1, hp0: hpOf(u) };
+   T(() => G("pushStatus")(u, "Telegraphed", 1));
+   log("hit", "[TELEGRAPH] " + nameOf(u) + " is winding up " + sp.n + " — and it is looking at " + nameOf(tg) +
+    ". One round: move, guard, or hit it hard enough to break the wind-up.");
+  });
+  T(paint);
+ }
+
+ T(() => {
+  const o = window.nextRound;
+  if (typeof o !== "function" || o.__bb47) return;
+  const n = function () {
+   const r = o.apply(this, arguments);     /* PASS 46 fires what is due; PRESSURE then spawns its own */
+   T(topUp);                                /* and this tops the field up to the number asked for */
+   return r;
+  };
+  n.__bb47 = true;
+  window.nextRound = n;
+  const btn = $("btnNext"); if (btn) btn.onclick = window.nextRound;
+ });
+
+ /* ============================================================ THE BANDS */
+
+ const css = document.createElement("style");
+ css.textContent =
+  "#bb46inc{pointer-events:auto!important}" +
+  "#bb46inc .act{display:inline-flex;gap:5px;margin-left:8px}" +
+  "#bb46inc .act button{font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.07em;padding:2px 8px;border-radius:10px;cursor:pointer;" +
+  "border:1px solid #7ee0a0;background:rgba(10,30,18,.9);color:#d8ffe6}" +
+  "#bb46inc .act button:hover{background:rgba(18,56,34,.95);color:#fff}" +
+  "#bb46inc .act button.br{border-color:#7ec8ff;background:rgba(10,24,38,.9);color:#cfe8ff}" +
+  "#bb46inc .act button.br:hover{background:rgba(16,40,64,.95);color:#fff}" +
+  "#bb46inc .act button[disabled]{opacity:.45;cursor:not-allowed}" +
+  "#bb47mind{position:fixed;left:50%;transform:translateX(-50%);z-index:9653;display:none;max-width:94vw;" +
+  "font:11px ui-monospace,Menlo,monospace;pointer-events:none}" +
+  "#bb47mind .r{display:flex;align-items:center;gap:7px;margin-bottom:3px;padding:3px 11px;border-radius:4px;" +
+  "background:rgba(10,10,18,.94);border:1px solid #2e2744;color:#9c92bb;box-shadow:0 3px 14px rgba(0,0,0,.5)}" +
+  "#bb47mind .n{color:#eae4fb;font-weight:700}" +
+  "#bb47mind .p{font-weight:800;letter-spacing:.08em}" +
+  "#bb47mind .at{color:#ff4d5e;font-weight:700}" +
+  "#bb47mind .m{color:#6f6590;font-size:10px}" +
+  "#bb47mind .ph{color:#ffd166;font-weight:700;font-size:10px}" +
+  "#bb47mind .sh{color:#c79bff;font-weight:700;font-size:10px}";
+ document.head.appendChild(css);
+
+ function paint() {
+  T(paintButtons);
+  T(paintMinds);
+ }
+
+ function paintButtons() {
+  const c = $("bb46inc"); if (!c || c.style.display === "none" || !CFG.buttons) return;
+  const e = eng(); if (!e) return;
+  const live = (e.units || []).filter(u => u.side === "enemy" && alive(u) && u.__tele);
+  const rows = c.querySelectorAll(".r");
+  live.slice(0, rows.length).forEach((u, i) => {
+   const row = rows[i]; if (!row || row.querySelector(".act")) return;
+   const tg = (e.units || []).find(x => x.id === u.__tele.target);
+   const set = tg && ANSWERS.some(n => st(tg, n));
+   const cost = Math.max(0, CFG.braceCost | 0);
+   const poor = cost && retalLeft() < cost;
+   const span = document.createElement("span");
+   span.className = "act";
+   span.innerHTML =
+    '<button class="br" data-brace="' + esc(u.id) + '"' + (set || poor ? " disabled" : "") + ' title="' +
+     (set ? esc(nameOf(tg)) + " is already set for it" : poor ? "no Retaliation actions left" :
+      "spend " + cost + " Retaliation action so " + esc(nameOf(tg)) + " is set for it — the swing lands at ×0.6 instead of ×1.5") +
+     '">' + (set ? "✓ BRACED" : "BRACE") + '</button>' +
+    '<button data-break="' + esc(u.id) + '" title="point the Resolve panel at ' + esc(nameOf(u)) +
+     ' — one hit of ' + Math.max(1, Math.ceil(hpMaxOf(u) * 0.1)) + ' or more breaks the swing">BREAK IT</button>';
+   row.appendChild(span);
+  });
+  c.querySelectorAll("[data-brace]").forEach(b => { if (!b.__w) { b.__w = 1; b.onclick = () => brace(b.dataset.brace); } });
+  c.querySelectorAll("[data-break]").forEach(b => { if (!b.__w) { b.__w = 1; b.onclick = () => breakIt(b.dataset.break); } });
+ }
+
+ function paintMinds() {
+  let c = $("bb47mind");
+  if (!c) { c = document.createElement("div"); c.id = "bb47mind"; document.body.appendChild(c); }
+  const list = CFG.minds ? minds() : [];
+  if (!list.length) { c.style.display = "none"; return; }
+  /* sit under whatever the wind-up band is currently using */
+  const inc = $("bb46inc");
+  const top = inc && inc.style.display !== "none" ? (inc.getBoundingClientRect().bottom + 4) : 58;
+  c.style.top = Math.round(top) + "px";
+  c.style.display = "block";
+  c.innerHTML = list.map(x =>
+   '<div class="r" title="' + esc(x.d) + '">' +
+    '<span class="n">' + esc(x.who) + '</span>' +
+    '<span class="p" style="color:' + x.c + '">' + esc(x.lb) + '</span>' +
+    (x.at ? '<span class="m">on</span><span class="at">' + esc(x.at) + '</span>' : '') +
+    (x.phase ? '<span class="ph">PHASE ' + x.phase + '</span>' : '') +
+    (x.shell ? '<span class="sh">SHELL ' + x.shell + '</span>' : '') +
+    '<span class="m">' + x.bar + '% · ' + x.mf + ' MF</span>' +
+    '<span class="m">' + esc(x.d) + '</span>' +
+   '</div>').join("");
+ }
+
+ T(() => {
+  const o = window.render;
+  if (typeof o !== "function" || o.__bb47) return;
+  const n = function () { const r = o.apply(this, arguments); T(paint); return r; };
+  n.__bb47 = true; window.render = n;
+ });
+ setInterval(() => T(paint), 1500);
+ T(paint);
+
+ /* ------------------------------------------------------------------ dials */
+ window.__bbDeckExtra = (window.__bbDeckExtra || []).concat([
+  { k: "VIEW", lb: "Show what the hostiles are doing", sb: "the posture band — testing, pressing, punishing, recovering, nothing left",
+    run: () => { CFG.minds = !CFG.minds; saveCfg(); T(paint); T(() => toast("Posture band " + (CFG.minds ? "on" : "off") + ".")); } },
+  { k: "VIEW", lb: "How many wind-ups at once", sb: "currently topping the field up to " + CFG.live + (CFG.anyHostile ? ", any hostile" : ", significant hostiles only"),
+    run: () => {
+     const v = prompt("How many wind-ups should be going at once? (0 turns the top-up off)", String(CFG.live));
+     if (v == null) return;
+     CFG.live = Math.max(0, Math.min(6, parseInt(v, 10) || 0));
+     CFG.topUp = CFG.live > 0; saveCfg();
+     toast(CFG.topUp ? "The field will be kept at " + CFG.live + " wind-up(s)." : "Top-up off — only PRESSURE's own wind-ups.");
+     T(topUp); T(paint);
+    } },
+  { k: "VIEW", lb: "Let ordinary hostiles wind up too", sb: "not just elites, bosses and the named ones",
+    run: () => { CFG.anyHostile = !CFG.anyHostile; saveCfg(); T(() => toast(CFG.anyHostile ? "Any hostile with a heavy spec can wind up." : "Significant hostiles only.")); T(topUp); } },
+  { k: "VIEW", lb: "Top the wind-ups up now", sb: "without waiting for the round to turn", run: () => { T(topUp); T(() => G("render")()); } }
+ ]);
+
+ window.blackboxAnswer = { cfg: CFG, brace, breakIt, minds, topUp, paint };
+
+ log("system",
+  "[ANSWER IT] Every wind-up on the band now carries BRACE (spends a Retaliation action and takes the swing at ×0.6 instead of ×1.5) " +
+  "and BREAK IT (points Resolve at the winder and says how much one hit needs to do). " +
+  "Under it, what each hostile is actually doing — testing, pressing, punishing and who it has found, recovering, or nothing left to hold back. " +
+  "And the field is kept at " + CFG.live + " live wind-up(s) rather than whatever PRESSURE happened to roll. All on ⌘K.");
+})();
+</script>
+<!-- END BLACKBOX PASS 47 -->
+
 </body>
 </html>
