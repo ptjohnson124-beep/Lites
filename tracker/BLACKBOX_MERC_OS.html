@@ -97604,5 +97604,320 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 47 -->
 
+
+<!-- BEGIN BLACKBOX PASS 48 — WHO WINDS UP — injected block, delete to the END marker to revert -->
+<script>
+/* =========================================================================
+ * WHO WINDS UP — PASS 48
+ *
+ * Telegraphed big attacks stop being a thing any significant hostile does
+ * on a dice roll, and become a thing a named handful of bodies do, on
+ * either side of the field.
+ *
+ *   KEVANNA · ANGI · NEVEN ISHMAEL · ZALIR (and any copy of him) · MR. STRANGER
+ *
+ * Nobody else winds up. The list is a dial, so it moves as the cast does.
+ *
+ * The difference between the two sides is who decides. A hostile on the
+ * list winds up on its own, the way PRESSURE always did. A body on the
+ * party's side is declared by you -- you pick who, what, and at whom, and
+ * it costs an action now for a swing that lands at the end of next round.
+ * A player does not get a big attack rolled for them.
+ *
+ * Both are breakable, and that symmetry is the point. PRESSURE's interrupt
+ * only ever let the party break a wind-up:
+ *
+ *     if (target.__tele && attacker.side === "team" && ...)
+ *
+ * so a party wind-up would have been unanswerable. Hostiles can break one
+ * now on the same terms -- one hit worth a tenth of the winder's bar --
+ * and the brain is told to want to, so it will come for whoever is holding
+ * the swing instead of carrying on as though nothing were coming.
+ * ========================================================================= */
+(function () {
+ "use strict";
+ if (window.__bbWhoWinds) return;
+ window.__bbWhoWinds = true;
+
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const $ = (id) => document.getElementById(id);
+ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+ const eng = () => T(() => G("S").eng, null);
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const toast = (m) => T(() => G("toast")(m));
+ const nameOf = (u) => String((u && u.name) || "");
+ const first = (u) => nameOf(u).split(/[\s—,]/)[0] || nameOf(u);
+ const st = (u, n) => !!(u && (u.statuses || []).some(s => s && s.n === n));
+ const alive = (u) => !!u && !u.down && !u.dead && !u.benched;
+ const hpOf = (u) => T(() => G("bbHpOf")(u), 0) || 0;
+ const hpMaxOf = (u) => u && u.side === "enemy"
+  ? (T(() => G("poolCeiling")(eng(), G("integPoolKey")(u)), 0) || 0)
+  : (+((u || {}).hpMax) || 0);
+ const repaint = () => { T(() => G("save")()); T(() => G("render")()); };
+ const bands = () => { T(() => window.blackboxWindup && window.blackboxWindup.band()); T(() => window.blackboxAnswer && window.blackboxAnswer.paint()); };
+
+ const CFG = window.__bbWhoCfg = Object.assign({
+  on: true,
+  /* matched against the unit's name, so "COPY OF ZALIR" is caught by "Zalir" */
+  who: ["Kevanna", "Angi", "Neven", "Zalir", "Mr. Stranger"],
+  chance: 0.5,       /* per allowed hostile, per round, when there is room */
+  live: 2,           /* how many wind-ups should be going at once          */
+  declareCost: 1,    /* actions a party-side wind-up costs to declare      */
+  aiBreaks: true     /* the brain goes after whoever is holding a swing    */
+ }, T(() => JSON.parse(localStorage.getItem("bb48.cfg") || "{}"), {}) || {});
+ const saveCfg = () => T(() => localStorage.setItem("bb48.cfg", JSON.stringify(CFG)));
+
+ const mayWind = (u) => !!u && CFG.on && (CFG.who || []).some(n =>
+  String(nameOf(u)).toLowerCase().indexOf(String(n).toLowerCase()) >= 0);
+ window.__bbMayWindUp = mayWind;
+
+ /* Take the roll off PRESSURE and off PASS 47's top-up; from here one place
+    decides who winds up. Both are plain flags, so deleting this block puts
+    each of them straight back. */
+ T(() => { if (window.__bbPressure) window.__bbPressure.telegraphs = false; });
+ T(() => { if (window.__bbAnswerCfg) window.__bbAnswerCfg.topUp = false; });
+
+ function heavySpecs(u) {
+  const list = T(() => G("specsFor")(u), []) || [];
+  return list.filter(s => s && s.type === "attack" && (+s.mf || 0) >= 10)
+             .sort((a, b) => (+b.mf || 0) - (+a.mf || 0));
+ }
+ const liveCount = (e) => (e.units || []).filter(u => alive(u) && u.__tele).length;
+
+ function setWindUp(u, sp, tg, why) {
+  const e = eng(); if (!e || !u || !sp || !tg) return false;
+  u.__tele = { spec: sp.n, target: tg.id, round: (e.round || 1) + 1, hp0: hpOf(u) };
+  T(() => G("pushStatus")(u, "Telegraphed", 2));
+  const need = Math.max(1, Math.ceil(hpMaxOf(u) * 0.1));
+  log("hit", "[TELEGRAPH] " + nameOf(u) + " is winding up " + sp.n + " — and it is looking at " + nameOf(tg) +
+   ". It lands at the end of next round" + (why ? " (" + why + ")" : "") +
+   ". Move or guard and it comes in at ×0.6; stand there and it is ×1.5; " +
+   "one hit of " + need + " on " + first(u) + " breaks it outright.");
+  bands();
+  return true;
+ }
+
+ /* ------------------------------------------- hostiles wind up on their own */
+
+ function spawn() {
+  const e = eng(); if (!e || !CFG.on) return;
+  let room = Math.max(0, (CFG.live | 0) - liveCount(e));
+  if (room <= 0) return;
+  const pool = (e.units || []).filter(u =>
+   u.side === "enemy" && alive(u) && mayWind(u) && !u.__tele &&
+   !u.stunned && !st(u, "Stunned") && !st(u, "Knocked Down") &&
+   heavySpecs(u).length);
+  const foes = (e.units || []).filter(u => u.side === "team" && alive(u));
+  if (!pool.length || !foes.length) return;
+  pool.sort(() => Math.random() - 0.5);
+  pool.forEach(u => {
+   if (room <= 0) return;
+   if (Math.random() > (+CFG.chance || 0)) return;
+   const sp = heavySpecs(u)[0];
+   if ((u.mf || 0) < (+sp.mf || 0)) return;          /* it cannot pay for it anyway */
+   const tg = foes.slice().sort(() => Math.random() - 0.5)
+    .sort((a, b) => (hpOf(a) / Math.max(1, hpMaxOf(a))) - (hpOf(b) / Math.max(1, hpMaxOf(b))))[0];
+   if (setWindUp(u, sp, tg)) room--;
+  });
+ }
+
+ T(() => {
+  const o = window.nextRound;
+  if (typeof o !== "function" || o.__bb48) return;
+  const n = function () { const r = o.apply(this, arguments); T(spawn); return r; };
+  n.__bb48 = true; window.nextRound = n;
+  const btn = $("btnNext"); if (btn) btn.onclick = window.nextRound;
+ });
+
+ /* ------------------------------------------ a party-side one is declared */
+
+ function pools() { return T(() => eng().pools, null); }
+ function poolFor(u) {
+  const e = eng(), p = pools(); if (!e || !p) return null;
+  return (u.side === e.acting) ? p.battle : p.retal;
+ }
+ function actionsLeft(u) { const p = poolFor(u); return p ? Math.max(0, (p.max || 0) - (p.used || 0)) : 0; }
+
+ function declare(uid, specIdx, tgtId) {
+  const e = eng(); if (!e) return;
+  const u = (e.units || []).find(x => x.id === uid); if (!u) return;
+  if (!mayWind(u)) { toast(nameOf(u) + " is not one of the bodies that winds a big one up."); return; }
+  if (u.__tele) { toast(nameOf(u) + " is already holding a swing."); return; }
+  const sp = heavySpecs(u)[specIdx | 0];
+  const tg = (e.units || []).find(x => x.id === tgtId);
+  if (!sp || !tg) { toast("Pick a spec and something to aim it at."); return; }
+  const cost = Math.max(0, CFG.declareCost | 0);
+  if (cost && actionsLeft(u) < cost) {
+   toast("Not enough actions — winding one up costs " + cost + ".");
+   return;
+  }
+  if (cost) { const p = poolFor(u); if (p) p.used = (p.used || 0) + cost; }
+  setWindUp(u, sp, tg, cost ? cost + " action spent now" : "");
+  toast(nameOf(u) + " winds up " + sp.n + " at " + first(tg) + ".");
+  repaint();
+ }
+
+ /* ------------------------------------------------ the picker for declaring */
+
+ function picker() {
+  const e = eng();
+  let m = $("bb48pick");
+  if (!m) { m = document.createElement("div"); m.id = "bb48pick"; document.body.appendChild(m);
+   m.onmousedown = (ev) => { if (ev.target === m) m.classList.remove("show"); }; }
+  if (!e) { toast("No engagement loaded."); return; }
+  const cand = (e.units || []).filter(u => alive(u) && mayWind(u) && !u.__tele && heavySpecs(u).length);
+  if (!cand.length) {
+   m.innerHTML = '<div class="bx"><div class="hd">NOBODY CAN WIND ONE UP</div><div class="sub">' +
+    'The bodies that wind up big attacks are <b>' + esc((CFG.who || []).join(" · ")) + '</b>. ' +
+    'None of them is on the field, standing, free of a swing already, and carrying an attack spec worth 10 MF or more.' +
+    '</div><div class="bt"><button id="bb48x">CLOSE</button></div></div>';
+   m.classList.add("show");
+   const x = $("bb48x"); if (x) x.onclick = () => m.classList.remove("show");
+   return;
+  }
+  const draw = (uid) => {
+   const u = cand.find(c => c.id === uid) || cand[0];
+   const sps = heavySpecs(u);
+   const foes = (e.units || []).filter(x => x.side !== u.side && alive(x));
+   const cost = Math.max(0, CFG.declareCost | 0);
+   const left = actionsLeft(u);
+   m.innerHTML =
+    '<div class="bx">' +
+     '<div class="hd">WIND UP A BIG ONE</div>' +
+     '<div class="sub">It lands at the end of <b>next</b> round. They can move or guard to take it at ×0.6, ' +
+      'stand there and take ×1.5, or put one hit worth a tenth of ' + esc(first(u)) + '’s bar into them and break it.</div>' +
+     '<label>WHO</label><select id="bb48u">' + cand.map(c => '<option value="' + esc(c.id) + '"' + (c.id === u.id ? " selected" : "") + '>' + esc(nameOf(c)) + ' · ' + (c.side === "team" ? "party" : "hostile") + '</option>').join("") + '</select>' +
+     '<label>WINDING UP</label><select id="bb48s">' + sps.map((s, i) => '<option value="' + i + '"' + ((s.mf || 0) > (u.mf || 0) ? " disabled" : "") + '>' + esc(s.n) + ' · MF −' + (s.mf || 0) + ((s.mf || 0) > (u.mf || 0) ? " · CANNOT PAY" : "") + '</option>').join("") + '</select>' +
+     '<label>AT</label><select id="bb48t">' + foes.map(f => '<option value="' + esc(f.id) + '">' + esc(nameOf(f)) + ' · ' + Math.round(hpOf(f)) + '/' + Math.round(hpMaxOf(f)) + '</option>').join("") + '</select>' +
+     '<div class="cost">' + (cost ? cost + ' action' + (cost === 1 ? '' : 's') + ' now — ' + left + ' left in ' + (u.side === (e.acting) ? 'Battle' : 'Retaliation') : 'free') + '</div>' +
+     '<div class="bt"><button id="bb48go"' + ((cost && left < cost) || !sps.length || !foes.length ? " disabled" : "") + '>WIND IT UP</button><button id="bb48x" class="n">NEVER MIND</button></div>' +
+    '</div>';
+   m.classList.add("show");
+   const us = $("bb48u"); if (us) us.onchange = () => draw(us.value);
+   const x = $("bb48x"); if (x) x.onclick = () => m.classList.remove("show");
+   const go = $("bb48go"); if (go) go.onclick = () => {
+    m.classList.remove("show");
+    declare($("bb48u").value, +$("bb48s").value || 0, $("bb48t").value);
+   };
+  };
+  draw(cand[0].id);
+ }
+
+ /* ----------------------------------- hostiles can break a party wind-up too */
+
+ T(() => {
+  const o = window.applyDamageToTarget;
+  if (typeof o !== "function" || o.__bb48) return;
+  const n = function (e, att, tg, dmg, graftIdx, actKind) {
+   const held = !!(tg && tg.__tele);
+   const before = held ? hpOf(tg) : 0;
+   const r = o.apply(this, arguments);
+   /* PRESSURE already covers a party body breaking a hostile's wind-up; this
+      is the mirror it never had, so a declared swing is answerable. */
+   if (held && tg.__tele && att && att.side === "enemy" && tg.side === "team") {
+    const through = before - hpOf(tg);
+    if (through >= hpMaxOf(tg) * 0.1) {
+     const spec = tg.__tele.spec;
+     tg.__tele = null;
+     T(() => { tg.statuses = (tg.statuses || []).filter(s => !(s && s.n === "Telegraphed")); });
+     T(() => G("pushStatus")(tg, "Staggered", 1));
+     log("hit", "[INTERRUPTED] " + nameOf(att) + " puts " + Math.round(through) + " through " + nameOf(tg) +
+      " and breaks the wind-up. " + spec + " is lost, and so is " + first(tg) + "'s footing.");
+     T(bands);
+    }
+   }
+   return r;
+  };
+  n.__bb48 = true;
+  window.applyDamageToTarget = n;
+ });
+
+ /* ------------------------------- and the brain actually goes after the holder */
+
+ T(() => {
+  const BN = window.blackboxNemesis;
+  if (!BN || typeof BN.full !== "function" || BN.full.__bb48) return;
+  const o = BN.full;
+  const n = function (name) {
+   const r = o.apply(this, arguments);
+   T(() => {
+    if (!CFG.aiBreaks || !r || !r.list || !r.list.length) return;
+    const u = r.unit; if (!u) return;
+    const e = eng(); if (!e) return;
+    r.list.forEach(c => {
+     const t = c && c.target;
+     if (!t || !t.__tele || !(c.score > 0)) return;
+     /* only a swing aimed at its own side is worth dropping everything for */
+     const aim = (e.units || []).find(x => x.id === t.__tele.target);
+     if (!aim || aim.side !== u.side) return;
+     const isAttack = !!(c.act && !c.act.setup && (c.act.mult || 0) > 0);
+     if (!isAttack) return;
+     c.score *= 1.7;
+     (c.why = c.why || []).push("it is holding a swing at us — break it");
+    });
+    r.list.sort((a, b) => b.score - a.score);
+    r.chosen = r.list[0] || null;
+   });
+   return r;
+  };
+  n.__bb48 = true;
+  BN.full = n;
+ });
+
+ /* -------------------------------------------------------------- the look */
+ const css = document.createElement("style");
+ css.textContent =
+  "#bb48pick{position:fixed;inset:0;z-index:99450;display:none;align-items:flex-start;justify-content:center;background:rgba(4,6,10,.88);font:12px ui-monospace,Menlo,monospace}" +
+  "#bb48pick.show{display:flex}" +
+  "#bb48pick .bx{margin-top:9vh;width:min(560px,94vw);background:#0a0c14;border:1px solid #3a3350;border-top:2px solid #ffb347;border-radius:8px;padding:17px 20px;box-shadow:0 18px 60px rgba(0,0,0,.7)}" +
+  "#bb48pick .hd{font-size:11px;letter-spacing:.22em;color:#ffb347}" +
+  "#bb48pick .sub{font-size:10.5px;color:#8f84ad;line-height:1.6;margin:6px 0 14px}" +
+  "#bb48pick label{display:block;font-size:9px;letter-spacing:.18em;color:#6f6590;margin:9px 0 3px}" +
+  "#bb48pick select{width:100%;background:#06070c;color:#eae4fb;border:1px solid #3a3350;border-radius:4px;padding:6px 8px;font:12px ui-monospace,monospace}" +
+  "#bb48pick .cost{margin-top:11px;font-size:10.5px;color:#ffd166}" +
+  "#bb48pick .bt{display:flex;gap:9px;margin-top:15px;justify-content:flex-end}" +
+  "#bb48pick .bt button{font:700 11px ui-monospace,monospace;letter-spacing:.1em;padding:8px 17px;border-radius:5px;cursor:pointer;border:1px solid #ffb347;background:rgba(48,32,8,.9);color:#ffe0b0}" +
+  "#bb48pick .bt button:hover{background:rgba(72,48,12,.95);color:#fff}" +
+  "#bb48pick .bt button.n{border-color:#3a3350;background:#14101f;color:#9c92bb}" +
+  "#bb48pick .bt button[disabled]{opacity:.45;cursor:not-allowed}";
+ document.head.appendChild(css);
+
+ /* ------------------------------------------------------------------ dials */
+ window.__bbDeckExtra = (window.__bbDeckExtra || []).concat([
+  { k: "VIEW", lb: "Wind up a big one", sb: "declare a telegraphed attack — " + (CFG.who || []).join(", "), run: picker },
+  { k: "VIEW", lb: "Who is allowed to wind up", sb: "currently " + (CFG.who || []).join(", "),
+    run: () => {
+     const v = prompt("Which bodies wind up big attacks? Names separated by commas; a partial name is fine, so \"Zalir\" also catches a copy of him.", (CFG.who || []).join(", "));
+     if (v == null) return;
+     CFG.who = v.split(",").map(s => s.trim()).filter(Boolean);
+     saveCfg();
+     toast(CFG.who.length ? "Winding up: " + CFG.who.join(", ") : "Nobody winds up now.");
+     log("system", "[WIND-UPS] The bodies that telegraph a big attack are now: " + (CFG.who.join(", ") || "nobody") + ".");
+    } },
+  { k: "VIEW", lb: "How often an allowed hostile winds up", sb: "currently " + Math.round((+CFG.chance || 0) * 100) + "% a round, up to " + CFG.live + " at once",
+    run: () => {
+     const v = prompt("Chance per round that an allowed hostile winds one up (0-100):", String(Math.round((+CFG.chance || 0) * 100)));
+     if (v == null) return;
+     CFG.chance = Math.max(0, Math.min(100, parseInt(v, 10) || 0)) / 100;
+     const k = prompt("How many wind-ups at once, at most?", String(CFG.live));
+     if (k != null) CFG.live = Math.max(1, Math.min(6, parseInt(k, 10) || 1));
+     saveCfg(); toast(Math.round(CFG.chance * 100) + "% a round, up to " + CFG.live + " at once.");
+    } }
+ ]);
+
+ window.blackboxWhoWinds = { cfg: CFG, mayWind, declare, picker, spawn, setWindUp, heavySpecs };
+
+ log("system",
+  "[WHO WINDS UP] Telegraphed big attacks are no longer rolled for any significant hostile. They belong to " +
+  (CFG.who || []).join(", ") + " — and to a copy of any of them. " +
+  "A hostile on that list winds up on its own; one on your side is declared by you (⌘K → “wind up a big one”) and costs " +
+  CFG.declareCost + " action now for a swing that lands at the end of next round. " +
+  "Hostiles can break one of yours on the same terms you break one of theirs — one hit worth a tenth of the winder's bar — and the brain will go for it.");
+})();
+</script>
+<!-- END BLACKBOX PASS 48 -->
+
 </body>
 </html>
