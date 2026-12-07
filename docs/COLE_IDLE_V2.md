@@ -47,38 +47,41 @@ Frames 13 to 24 are him raising LAST WORD, sighting along it, cracking the
 cylinder and lowering it. That is a ranged attack, not an idle. It should
 become his `attack` or `ranged` clip rather than being thrown away.
 
-## Version 3 — keeping it special without the cutting
+## Version 4 — state tables instead of adjectives
 
-v2 stripped the idle to a single breath, which solved the cutting but left it
-plain. v3 puts three small gestures back, each spread over four to six frames
-so there are in-betweens, rather than five large ones crammed into 24 frames.
+v3's batch 1 landed the blink, the amber eye flicker and the red hand flex.
+Measured: figure height spread 0.7% across both rows, step CoV 0.19, no
+cutting. But three elements came back dead:
 
-The technique is the whole point: **small movements drawn across many frames**.
-v1 failed because the gestures were large and each frame was a new pose. The
-same gestures at smaller amplitude, with in-betweens, read as motion instead.
+| element | measured across 8 frames |
+|---|---|
+| orange flame | area 1180 to 1287, **2.8% change frame to frame** |
+| revolver | centroid moved **1.7 px horizontally, 6.2 px vertically, total** |
+| red lattice wires | 285 to 430 but unpatterned — noise, not a pulse |
 
-**1. The big red arm flexes its fingers**, frames 1 to 8. The arm itself never
-swings or lifts — only the hand, curling to a loose fist by frame 5 and open
-again by frame 8. A limb checking itself.
+The cause is the same mistake made four times in this clip. The brief said the
+flame "flickers gently and small, never leaping", the gun "stays hanging
+barrel-down, his arm does not move", and the wires "pulse, never in a jump".
+The gold rings failed the same way three times running, from "faint and
+see-through".
 
-**2. The eyes flicker to their real colour**, frames 6 to 7 and 13 to 14. The
-implant drops for a moment and his natural AMBER-BROWN eyes show through, with
-ordinary irises and pupils and no glow at all. The pale gold rings flash into
-view on exactly those frames and nowhere else.
+**Describing restraint produces nothing.** Every adjective of subtlety in
+these briefs has come back as zero movement.
 
-**3. He presses the cylinder**, frames 9 to 14. The revolver stays hanging
-barrel-down and he never looks at it. Only his thumb moves and the cylinder
-turns a notch. An absent-minded habit.
+So v4 replaces adjectives with per-frame state tables. The flame gets an
+explicit shape for each of the sixteen frames — how many tongues, how tall,
+which way they lean, how many embers. The revolver gets a swing angle in
+degrees per frame, since it hangs from his hand like a pendulum and should
+move with the breath while the arm stays still. The wires and spine nodes get
+a brightness number from 1 to 10 per frame. The hand gets a named finger
+position per frame.
 
-The breath runs underneath all of it, and his feet never move.
-
-The amber comes from his official bust art, where his eyes are amber-brown
-before the implant. So the flicker is his real eyes showing through rather
-than an invented effect.
+The gold rings are dropped. Three attempts, three failures, and the amber eye
+flicker already carries that beat better than a ring would.
 
 ---
 
-## THE PROMPT
+## THE PROMPT — frames 1 to 8
 
 Attach `sprites/cole/cole_base_new.png`.
 
@@ -90,86 +93,93 @@ design. Copy him exactly: the same chibi proportions, head size, face, teal
 hair and ponytail, black tactical clothing and every buckle, boots, and the
 same flat cel shading with hard edges and no gradients.
 
-=== HOW THIS ANIMATION MUST MOVE ===
+=== HOW TO READ THIS BRIEF ===
 
-Small movements, drawn across many frames. That is the whole technique.
+Every frame below lists the EXACT STATE of each moving part for that frame.
+Draw the state listed. Do not average them out, do not keep anything "subtle",
+and do not leave anything the same because it seems minor. If a part is listed
+with a different value in frame 4 than in frame 3, it MUST visibly differ.
 
-Three small things happen in this loop. Each one is SPREAD ACROSS FOUR OR FIVE
-FRAMES so it flows, instead of happening all at once. The gestures are SMALL
-IN SIZE but they are CLEARLY THERE.
+The parts that move every single frame are: THE FLAME, THE REVOLVER, THE RED
+WIRES. None of them may ever be identical between two neighbouring frames.
 
-NEIGHBOURING FRAMES MUST LOOK ALMOST THE SAME. The change from one frame to
-the next is a small step toward the next position, never a jump to it. If a
-frame looks clearly different from the frame before it, the movement was too
-big and should be split across more frames instead.
+What stays fixed: his boots never move, his body never turns or leans, he
+never takes a step, and he never raises the revolver.
 
-THINGS THAT NEVER HAPPEN IN THIS CLIP:
-- He NEVER takes a step. His boots stay in exactly the same place throughout.
-- He NEVER raises the revolver, never aims it, never points it.
-- He NEVER swings the big red arm around or reaches with it.
-- His body does not turn, lean or crouch. He stands still and breathes.
+=== THE FLAME — IT IS DIFFERENT IN EVERY FRAME ===
+The orange flame on his left arm (viewer's right). I describe its exact shape
+per frame. Flames never repeat, so neither does this.
+  f1: THREE separate tongues. Tallest reaches his shoulder. Tips point up.
+  f2: TWO tongues, the middle two merged. Tallest now reaches his ear. One
+      small ember detached above it.
+  f3: FOUR short stubby tongues, none higher than his elbow. No embers.
+  f4: TWO tall thin tongues, tallest above his head, leaning to the right.
+  f5: ONE broad tongue, wide at the base, reaching his shoulder, leaning left.
+  f6: THREE tongues again but all leaning right, tallest at his ear. Two
+      embers floating off.
+  f7: TWO stubby tongues at elbow height and one thin spike above the head.
+  f8: THREE tongues, tallest at his shoulder, upright, one ember. Close to f1
+      but NOT identical.
 
-=== THE BREATH, UNDERNEATH EVERYTHING ===
-One slow breath runs across all sixteen frames and never stops.
-- Frames 1 to 6: breathing IN. Shoulders and chest rise a tiny amount per
-  frame. A few pixels each time, no more.
-- Frames 7 to 9: the top of the breath, barely changing.
-- Frames 10 to 16: breathing OUT. Shoulders and chest sink gradually back,
-  returning to the frame 1 position so the loop joins invisibly.
-The ponytail drifts gently with the breath, a frame or two behind the body.
+=== THE REVOLVER — IT SWINGS ===
+He holds it loosely, barrel-down, and it hangs like a pendulum from his hand,
+swinging as he breathes. The ARM does not move. Only the gun's ANGLE changes.
+Measure the angle from straight down:
+  f1: 0 degrees, straight down.
+  f2: 4 degrees, barrel swung forward.
+  f3: 7 degrees forward. The furthest forward it goes.
+  f4: 5 degrees forward.
+  f5: 1 degree forward, nearly vertical.
+  f6: 3 degrees BACKWARD, barrel swung behind his leg.
+  f7: 5 degrees backward. The furthest back it goes.
+  f8: 2 degrees backward, returning toward vertical.
+The swing must be visible. The barrel tip should move a clear distance
+between frames, roughly the width of his boot from f3 to f7.
 
-=== THE THREE THINGS THAT HAPPEN ===
+=== THE RED WIRES — BRIGHTNESS BY FRAME ===
+The lattice wires under the skin of his flesh arm, and the ones on his shin.
+Draw them at this brightness, where 1 is barely visible dark red and 10 is
+blazing bright red-white:
+  f1: 3    f2: 5    f3: 7    f4: 9
+  f5: 10   f6: 8    f7: 5    f8: 3
+At 10 the wires are thick, bright and obvious. At 3 they are thin dark lines.
+The difference between f1 and f5 must be dramatic.
 
-ONE — THE BIG RED ARM FLEXES ITS FINGERS. Frames 1 to 8.
-The big red arm KEEPS HANGING exactly where it is. The arm itself does not
-swing or lift. Only its HAND moves, and only a little.
-- Frame 1: hand hanging open, fingers relaxed and slightly spread.
-- Frames 2 to 4: the fingers curl inward GRADUALLY, a little more each frame,
-  not yet closed.
-- Frame 5: the fingers reach a loose fist. Not a hard clench, just closed.
-- Frames 6 to 8: the fingers open again gradually, back to relaxed by frame 8.
-That is the entire movement. One slow flex, like a limb checking itself.
+=== THE VIOLET SPINE NODES — BRIGHTNESS BY FRAME ===
+Same 1 to 10 scale, offset from the wires:
+  f1: 6    f2: 4    f3: 2    f4: 2
+  f5: 4    f6: 7    f7: 9    f8: 8
 
-TWO — HIS EYES FLICKER TO THEIR REAL COLOUR. Frames 6, 7 and 13, 14.
-His eyes normally GLOW VIOLET. Twice in this loop the implant drops for a
-moment and you see HIS REAL EYE COLOUR, which is a warm AMBER-BROWN with a
-normal round iris, a pupil and a white highlight — ordinary human eyes, not
-glowing at all.
-- Frame 6: the violet dims and the eyes are HALF-WAY, a muddy violet-amber.
-- Frame 7: FULLY AMBER. Ordinary brown eyes. No glow whatsoever. At the same
-  moment a THIN PALE GOLD RING flashes into view around each eye, clearly
-  visible, then it is gone again.
-- Frame 8: back to glowing violet. No gold ring.
-- Frame 13: half-way again, violet dimming.
-- Frame 14: FULLY AMBER again with the gold rings flashing, same as frame 7.
-- Frame 15: back to glowing violet.
-Nothing else about his face changes during these flickers. The flicker is in
-the eyes only.
+=== THE BIG RED ARM'S HAND ===
+The arm keeps hanging. Only the fingers move.
+  f1: fully open, fingers spread.
+  f2: fingers a quarter curled.
+  f3: fingers half curled.
+  f4: fingers three-quarters curled.
+  f5: closed into a loose fist.
+  f6: fingers half open again.
+  f7: fingers three-quarters open.
+  f8: fully open, fingers spread, as f1.
 
-THREE — HE PRESSES THE CYLINDER OF THE REVOLVER. Frames 9 to 14.
-The revolver STAYS HANGING BARREL-DOWN at his side the entire time. He does
-not lift it. He does not look at it. His arm does not move. Only his THUMB
-moves, and the cylinder turns.
-- Frames 9 to 10: his thumb slides up onto the revolver's cylinder.
-- Frames 11 to 12: he PRESSES, and the cylinder ROTATES by a small amount.
-  Show the chamber holes shifting position slightly between these frames.
-- Frames 13 to 14: the thumb slides back off and settles on the grip again.
-An absent-minded habit, done without looking. Small, but visible.
+=== HIS EYES ===
+  f1: glowing violet.   f2: glowing violet.
+  f3: eyes half closed, violet.
+  f4: eyes FULLY CLOSED. A blink.
+  f5: open, glowing violet.
+  f6: HALF AMBER. The violet dropping out, a muddy violet-amber.
+  f7: FULLY AMBER. Ordinary warm brown eyes, round iris, pupil, white
+      highlight, NO GLOW AT ALL.
+  f8: back to glowing violet.
+No gold rings anywhere. Do not draw them.
+
+=== THE BREATH ===
+Shoulders and chest rise a little each frame from f1 to f6, hold at f7, and
+begin to sink at f8. The ponytail drifts with it, a frame behind.
 
 === HIS FACE ===
-Uncomfortable throughout. Eyebrows raised and slightly pinched, mouth a small
-flat line. His head drifts slowly: looking down-and-away at frame 1, almost
-facing front around frame 8, back to down-and-away by frame 16. A couple of
-degrees per frame. One slow blink around frames 3 to 4.
-
-=== THE OTHER LIGHTS, ALL SLOW ===
-- The RED LATTICE WIRES in his flesh arm and on his shin pulse once across the
-  loop: dimmest at frame 1, brightest around frame 8, dim again by frame 16.
-  A little change each frame, never a jump.
-- The VIOLET SPINE NODES do the same slow pulse, a few frames offset.
-- The REPULSER DISC in his palm stays DIM. It does not fire.
-- The ORANGE FLAME on his other arm flickers gently and small, never leaping.
-- Gold rings appear ONLY on frames 7 and 14, with the amber eyes. Nowhere else.
+Uncomfortable throughout: eyebrows raised and slightly pinched, mouth a small
+flat line. His head turns slowly from looking down-and-away at f1 toward
+almost facing front by f8. A couple of degrees per frame.
 
 === HIS PARTS ===
 - RIGHT ARM (viewer's left): FLESH arm, brown skin, thin red lattice wires
@@ -198,20 +208,94 @@ degrees per frame. One slow blink around frames 3 to 4.
 - BANNED: pixel art, voxel art, 8-bit, 16-bit, retro looks, painterly or
   airbrushed rendering, photorealism, 3D render look.
 
-Draw the FIRST image now: frames 1 to 8 — the breath in, the red hand flexing
-closed and open, the blink, and the first amber eye flicker at frames 6 and 7.
-Then stop. I will say "next" for frames 9 to 16.
+Draw the FIRST image now: frames 1 to 8. Then stop. I will say "next" for frames 9 to 16.
+```
 
-Remember: small movements, spread across several frames each. Neighbouring
-frames should look almost the same.
+---
+
+## BATCH 2 — say "next", then paste this
+
+```text
+Now frames 9 to 16. Same grid, same character size, same baseline, same rules.
+Every value below is the exact state for that frame. Nothing stays identical
+between neighbouring frames.
+
+=== THE FLAME — EXACT SHAPE PER FRAME ===
+  f9:  TWO tongues, tallest at his shoulder, leaning left.
+  f10: FOUR short tongues at elbow height, one ember above.
+  f11: ONE tall narrow tongue reaching above his head, upright.
+  f12: THREE tongues, middle tallest at his ear, two embers off the top.
+  f13: TWO broad tongues at shoulder height, leaning right.
+  f14: FIVE small stubby tongues, none above the elbow.
+  f15: TWO tongues, tallest at his ear, upright, one ember.
+  f16: THREE tongues, tallest at his shoulder, upright, one ember. Close to
+       frame 1 for the loop, but drawn fresh.
+
+=== THE REVOLVER — THE CYLINDER PRESS ===
+The gun keeps hanging barrel-down and keeps swinging, AND his thumb works the
+cylinder. Both happen at once. He never lifts it and never looks at it.
+
+Swing angle, measured from straight down:
+  f9: 0 deg    f10: 3 deg forward   f11: 5 deg forward   f12: 3 deg forward
+  f13: 0 deg   f14: 3 deg back      f15: 5 deg back      f16: 2 deg back
+
+The thumb and cylinder:
+  f9:  thumb on the grip. Cylinder at rest. Draw the chamber holes clearly.
+  f10: thumb lifted off the grip, moving up toward the cylinder.
+  f11: thumb ON the cylinder, resting against it, not yet pushing.
+  f12: thumb PUSHES. The cylinder has rotated roughly a sixth of a turn — the
+       chamber holes are visibly in different positions than in f11.
+  f13: thumb still pushing. Cylinder rotated a further sixth of a turn. The
+       holes have moved again.
+  f14: thumb easing off. Cylinder stops. Holes in their new position.
+  f15: thumb sliding back down toward the grip.
+  f16: thumb back on the grip, as f9.
+The rotation must be visible. Between f11 and f13 the chamber holes travel a
+clear distance around the cylinder face.
+
+=== THE RED WIRES — BRIGHTNESS BY FRAME, 1 to 10 ===
+  f9: 4    f10: 6   f11: 8   f12: 10
+  f13: 8   f14: 6   f15: 4   f16: 3
+At 10 thick and blazing, at 3 thin dark lines. f12 and f16 must look very
+different from each other.
+
+=== THE VIOLET SPINE NODES — 1 to 10 ===
+  f9: 6    f10: 4   f11: 3   f12: 2
+  f13: 4   f14: 6   f15: 7   f16: 6
+
+=== THE BIG RED ARM'S HAND ===
+It hangs. Only the fingers move, one slow flex, opposite phase to last time:
+  f9: open.   f10: a quarter curled.   f11: half curled.   f12: half curled.
+  f13: three-quarters curled.   f14: loose fist.
+  f15: half open.   f16: fully open, as f1.
+
+=== HIS EYES ===
+  f9: glowing violet.    f10: glowing violet.
+  f11: glowing violet.   f12: glowing violet.
+  f13: HALF AMBER, the violet dropping out.
+  f14: FULLY AMBER. Ordinary warm brown eyes, round iris, pupil, white
+       highlight, NO GLOW AT ALL.
+  f15: back to glowing violet.
+  f16: glowing violet.
+No gold rings anywhere.
+
+=== THE BREATH ===
+Shoulders and chest sink gradually from f9 through f14, then settle, reaching
+exactly the frame 1 position by f16 so the loop joins invisibly. The ponytail
+follows a frame behind.
+
+=== HIS FACE ===
+Uncomfortable throughout. His head turns slowly back from almost facing front
+at f9 to looking down-and-away by f16. One slow blink across f11 and f12:
+half closed at f11, fully closed at f12.
 ```
 
 ## Acceptance checks
 
-- **Silhouette step median between 25 and 45, nothing above 70.** v1 ran 55
-  median and 110 max, which is what read as cutting.
-- Coefficient of variation under 0.35.
+- **Flame area varies more than 25% frame to frame.** It was 2.8%.
+- **Revolver barrel tip travels a visible distance** between the furthest
+  forward and furthest back frames. It moved 1.7 px total.
+- **Red wire brightness follows the 1-to-10 curve**, dimmest and brightest
+  frames obviously different.
 - Figure height spread under 5% across both rows.
-- Boot centroid jump under 3 px after registration.
-- Amber eyes present on exactly frames 7 and 14, gold rings on those two
-  frames only.
+- Amber eyes on frames 7 and 14 only, no gold rings anywhere.
