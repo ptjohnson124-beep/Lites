@@ -299,3 +299,99 @@ half closed at f11, fully closed at f12.
   frames obviously different.
 - Figure height spread under 5% across both rows.
 - Amber eyes on frames 7 and 14 only, no gold rings anywhere.
+
+
+---
+
+## Version 5 — secondary motion
+
+The idle is keyed and working at 212 ms per frame. This section adds physical
+weight, and it belongs in every clip from here on, not just the idle.
+
+It cannot be added after the fact. The frames are flat drawings with no rig, so
+there is nothing to attach cloth to, and warping them would smear the art. It
+goes in the brief, the same way the flame and the revolver did.
+
+**The whole effect is lag.** A ponytail that swings in the same frame as the
+head reads as a rigid prop. The same ponytail swinging one frame later reads as
+having mass. Nothing else about the drawing changes.
+
+Three principles, expressed as numbers rather than adjectives, since adjectives
+have produced nothing every time in this project:
+
+- **Drag** — soft parts start moving a frame after the body.
+- **Follow-through** — they overshoot and settle after the body has stopped.
+- **Weight** — the ponytail lags two frames, straps and hem lag one.
+
+A limit worth stating: he wears a fitted tactical jacket, so there is not much
+loose cloth on him. The soft elements available are the ponytail, the loose
+strap ends, the jacket hem and the hip pouches. That is enough for real
+secondary motion but it is not a coat or a cape.
+
+```text
+=== SECONDARY MOTION: WEIGHT, DRAG AND FOLLOW-THROUGH ===
+
+Everything soft on him has WEIGHT, so it does NOT move at the same time as his
+body. It starts LATE and it arrives LATE. This one rule is what makes the
+animation feel physical instead of like a paper cut-out being tilted.
+
+THE LAG RULE. When his body moves in a frame, his ponytail, his jacket hem,
+his loose strap ends and his hip pouches do NOT follow in that same frame.
+They follow ONE FRAME LATER. The ponytail's tip follows TWO frames later than
+his head, because it is the heaviest and longest thing on him.
+
+So if his shoulders swing left in frame 5, the ponytail is still hanging where
+it was. It swings left in frame 6. Its tip is still catching up in frame 7.
+
+FOLLOW-THROUGH. When his body stops, the soft parts do not stop with it. They
+overshoot slightly, then settle back over the next frame or two. A ponytail
+that stops dead the instant the head stops looks like a stick.
+
+=== THE WEIGHT SHIFT, WHICH DRIVES EVERYTHING ===
+He is standing still, but he is not frozen. His weight rocks slowly from one
+foot to the other and back across the loop. His boots never move; only his
+hips and his balance do.
+
+Hip offset from centre, in pixels, where positive is toward the viewer's right:
+  f1:  0    f2: +2    f3: +4    f4: +5
+  f5: +4    f6: +2    f7:  0    f8: -2
+  f9: -4    f10: -5   f11: -4   f12: -2
+  f13: 0    f14: +2   f15: +2   f16: +1
+His shoulders lean slightly the OPPOSITE way to his hips, the way a person
+standing counterbalances. A few pixels, never more.
+
+=== THE BREATH, IN PIXELS ===
+Shoulder height above the frame 1 position, in pixels:
+  f1: 0    f2: +2    f3: +4    f4: +6
+  f5: +7   f6: +8    f7: +8    f8: +7
+  f9: +5   f10: +3   f11: +1   f12: 0
+  f13: -1  f14: -1   f15: 0    f16: 0
+His chest widens very slightly as it rises. At f6 to f7 the top of the breath
+is held and the shoulders barely change. The small dip at f13 to f14 is the
+bottom of the exhale, where he sinks just below his resting height before
+settling back.
+
+=== THE PONYTAIL — IT LAGS THE HEAD BY TWO FRAMES ===
+Its angle from vertical, positive swinging toward the viewer's right:
+  f1:  0    f2:  0    f3: +2    f4: +4
+  f5: +6    f6: +6    f7: +4    f8: +2
+  f9:  0    f10: -2   f11: -5   f12: -6
+  f13: -5   f14: -3   f15: -1   f16: 0
+Notice it is still at 0 in frame 2 while his hips have already moved, and it
+is still swinging left in frame 13 after his hips have come back. That delay
+is the point. It should also bend along its length rather than staying
+straight: the base follows first and the tip arrives last, so it curves.
+
+=== THE JACKET HEM AND THE STRAPS — ONE FRAME BEHIND ===
+The loose ends of his chest harness and waist straps, and the bottom hem of
+his jacket, swing one frame after his hips. Small movements, two or three
+pixels, but they must be visibly out of step with the body. The hip pouch and
+the book sway gently on their straps, also one frame behind.
+
+=== WHAT DOES NOT HAVE WEIGHT ===
+His three arms are metal, bone and machine. They do NOT drift or swing on
+their own. They hang where they hang. Only the soft things lag.
+```
+
+Paste this block into the idle brief after the state tables, and keep the same
+two-image structure. Frames 9 to 16 carry the second half of every table.
