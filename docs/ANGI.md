@@ -76,21 +76,28 @@ From `sprites/angi/ref/angi_prior_state.png`, magenta backdrop masked out:
 | dark skin | `#8C6B55` | `#78503C` `#A08C78` |
 | black kit | `#201B17` | `#141414` `#000000` |
 
-**CORRECTION.** An earlier version of this file claimed the gold arcs in her
-art were the ritualization leaking out of her, on the grounds that they match
-the ritualized `maskColor` `#E8B13A`. That does not hold. Those measurements
-came from `angi_prior_state.png`, which is an **edited** version of the art
-carrying a warm filter and added glitch fragments. Measured on the true
-original (`angi_ORIGINAL_art.jpg`), there are **no gold arcs at all** — the
-gold detector returns the lime green back at 32% — and the lime is a far more
-saturated neon.
+**CORRECTION, AND THEN A CORRECTION OF THE CORRECTION.**
 
-| | true original | the filtered edit |
-|---|---|---|
-| lime | **`#B4DC28`** | `#A0B43C` |
-| gold arcs | none | `#C8C850`–`#DCCB6E` |
+This file first said the gold arcs were the ritualization leaking out of her.
+It was then "corrected" to say that was wrong — that the arcs were a filter
+artefact, because `angi_ORIGINAL_art.jpg` has none and `angi_prior_state.png`
+does.
 
-Use `#B4DC28`. It was a nice theory about somebody's filter.
+**The first version was right.** The two images are not an original and an
+edit of the same thing. They are two different states:
+
+| file | what it is |
+|---|---|
+| `angi_ORIGINAL_art.jpg` | the **source illustration** the design is adapted from (a sheep-god gaming shut-in). Reference for hardware and silhouette only. |
+| `angi_prior_state.png` | **Angi herself, as she currently is: half ritualized.** The gold arcs and the glitch fragmentation are her condition, not post-processing. |
+
+So the gold arcs are canon and must never be dropped from her sprite. The
+colour reading still stands on its own terms though — the saturated lime
+`#B4DC28` from the source is truer than the warm-cast `#A0B43C`.
+
+The lesson, since it cost a whole generation: **two images of a character are
+not necessarily the same image twice.** Ask which state each one shows before
+calling either of them an artefact.
 
 Her tracker accent `#c9a6ff` is not missing from the art either — it is the
 violet iridescence on the visor.
@@ -174,3 +181,41 @@ It should be **teeth gritted, jaw clenched** — tension, not delight. Her unit
 card runs a bar between `HOLDING BACK` (35%, slate `#5a6f85`) and `ALL OUT`
 (100%, red `#ff6b70`). The clenched jaw *is* the holding back. Her cheerful,
 apologetic barks are what she sounds like with it held.
+
+
+## She is half ritualized RIGHT NOW
+
+This is her default state, not a stage to pass through, and it is what the
+base sprite has to show. Measured on `angi_prior_state.png`, the breakup is
+not evenly spread:
+
+| | fragment pixels |
+|---|--:|
+| top third | **6205** |
+| middle third | 3834 |
+| bottom third | **1342** |
+
+**She is coming apart from the head down**, roughly five to one. Her feet are
+still whole. That single fact does a lot of work: it gives the transformation
+a direction, it explains why she floats (the weight is leaving her top first),
+and it keeps her readable as a person from the waist down.
+
+### What the sprite needs that kept getting left out
+
+Recorded because these were dropped from three consecutive briefs:
+
+1. **The glitch itself** — hard-edged rectangular blocks, displaced scanline
+   slices, cyan `#4FD6E8` and warm chromatic split at the torn edges. Never a
+   blur, never a soft glow.
+2. **Weight physics** — the wool compresses where it rests and stretches where
+   it hangs; every cable sags in a real curve; each machine part hangs *below*
+   its attachment point and pulls that cable taut above it. Only the glitch
+   fragments rise, because they have stopped being matter.
+3. **Floating** — feet off the ground with a separated shadow, and everything
+   loose hanging in a dead plumb line, which is what actually sells it.
+4. **The wire wing** — dozens of cables fanning from **one** shoulder blade
+   only. The asymmetry is the half.
+5. **The machine coiled to her** — the rig's parts hang around her on cables
+   like extra limbs. She holds nothing. No controller.
+6. **Ominous and imposing.** She is boss-adjacent. Chin down, looking up from
+   under the brow, teeth gritted. Not cosy, not cheerful.
