@@ -94,6 +94,39 @@ wide to three units tall. IMAGE B is nearly square, which is the problem.
 
 Tuck everything in tight around her.
 
+=== THE SHAPE BUDGET — the hard constraint ===
+
+Measured against two sprites from this game that already work at 90 px:
+
+              separate objects   noise level at 90px
+  Maverick          ~20                 19.2
+  Neven             ~15                 21.2
+  IMAGE B          300+                 36.7   <- unreadable
+
+IMAGE B fails not because its details are small but because there are TOO
+MANY SEPARATE THINGS. Around thirty wool lobes, forty cables, two hundred
+glitch specks, six machine parts each with internal detail.
+
+THE WHOLE IMAGE MUST CONTAIN NO MORE THAN ABOUT 35 SEPARATE VISIBLE OBJECTS.
+Count them as you draw. The budget:
+
+  her body, head, two arms, two legs             6
+  wool hair, drawn as 8 ROUNDED LOBES            8
+  the coat as ONE shape with a collar and hem    2
+  two horns                                      2
+  visor and amber lens                           2
+  two neon lime leg wraps                        2
+  wing cables — 8 thick ones ONLY                8
+  glitch fragments — 12 blocks ONLY             12
+  gold arcs — 5 thick forks ONLY                 5
+  machine parts — 3 simple blocks                3
+
+Anything not on that list, do not draw. No small bolts, no panel lines, no
+cable clips, no connectors, no studs, no speckle, no dust, no texture marks,
+no extra straps. Every one of those costs budget and buys nothing at 90 px.
+
+When in doubt between two shapes and one, draw one.
+
 === MAKE EVERY FEATURE BIGGER ===
 
 A feature smaller than about 1/30th of her body height disappears completely.
@@ -154,17 +187,18 @@ view.
 
 === CHECK BEFORE YOU FINISH ===
 
-  1. Is the image clearly taller than it is wide, about 2 wide to 3 tall?
-  2. As a black silhouette, does she read as a figure with ONE wing — lopsided,
+   1. Can you count the separate objects, and is the total under about 35?
+   2. Is the image clearly taller than it is wide, about 2 wide to 3 tall?
+   3. As a black silhouette, does she read as a figure with ONE wing — lopsided,
      not symmetrical?
-  3. Is the wing the only thing extending outward?
-  4. Are the three machine parts tucked in tight, overlapping her body?
-  5. Is her body at least a third of the total image width?
-  6. Are there only 10-14 glitch fragments, each hand-sized or bigger?
-  7. Are the wing cables thick enough to read as one bold shape?
-  8. Are the two horns visible and clear of the wool?
-  9. Are her teeth gritted with no smile?
- 10. Is the background plain white and empty?
+   4. Is the wing the only thing extending outward?
+   5. Are the three machine parts tucked in tight, overlapping her body?
+   6. Is her body at least a third of the total image width?
+   7. Are there only 10-14 glitch fragments, each hand-sized or bigger?
+   8. Are the wing cables thick enough to read as one bold shape?
+   9. Are the two horns visible and clear of the wool?
+  10. Are her teeth gritted with no smile?
+  11. Is the background plain white and empty?
 ```
 
 ---

@@ -291,3 +291,39 @@ against her body and overlap her outline rather than floating out beside her.
 As a black shape she must read as a figure with **one** wing — lopsided. Image
 clearly taller than wide, roughly 2:3, with her body at least a third of the
 total width.
+
+## The measurable target: a shape budget
+
+Benchmarked take 3 against two sprites from this game that already read at
+90 px. The discriminator is not colour count or detail size — it is **how
+many separate things are in the picture.**
+
+| at 90 px | width | colours | **edge density** |
+|---|--:|--:|--:|
+| Maverick (works) | 39 | 176 | **19.2** |
+| Neven (works) | 26 | 97 | **21.2** |
+| Angi take 3 | 41 | 355 | **36.7** |
+
+Edge density is mean pixel-to-pixel contrast — a direct measure of visual
+noise. Working sprites sit at 19–21. Take 3 is nearly double.
+
+Counting objects explains it. Maverick is roughly twenty: hood, hair, face,
+jacket, two sleeves, two hands, chest rig, a few straps, trousers, two boots,
+mask, horns. Take 3 is north of three hundred: ~30 wool lobes, ~40 cables,
+~200 glitch specks, 6 machine parts with internal detail.
+
+**Acceptance test for any sprite from here on: edge density under ~22 and
+colour count under ~200, measured at 90 px.** Both are cheap to check before
+committing to an idle, and both would have caught this before three
+generations were spent on it.
+
+The budget written into prompt v5 totals about 35 objects. It is deliberately
+tighter than Maverick's twenty plus her extras, because the wing, the glitch
+and the machine parts are the whole character and have to survive.
+
+### What the crop test showed
+
+Deleting the left-hand machine parts from take 3 and re-cropping moved aspect
+0.75 → 0.47 and silhouette symmetry 0.726 → 0.668, and she stopped reading as
+a moth. **She was still mush.** Composition and legibility are two
+independent failures; fixing one does not touch the other.
