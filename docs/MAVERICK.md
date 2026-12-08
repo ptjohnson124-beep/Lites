@@ -510,3 +510,252 @@ THE EYES STILL DO NOT MATCH. The left is still one frame behind the right.
 THE LOOP MUST CLOSE: frame 16 runs straight back into frame 1, so frame 16
 is close to frame 1 without being a copy of it.
 ```
+
+---
+
+# Idle, take 2 — one sheet, and the diagnosis that drove it
+
+## The jumpiness was not the animation. It was the join.
+
+Measured per frame, the first attempt looked like this:
+
+```
+   within sheet 1   12 – 36      fine
+   within sheet 2   20 – 28      fine
+   8 -> 9  (sheet boundary)      39.9
+  16 -> 1  (loop boundary)       59.2   <- 2.5x the median
+```
+
+Every bad cut was at a boundary between the two images. Nothing inside
+either sheet was wrong. Two separately generated sheets cannot be made to
+meet, and no amount of prompting the second one to "match the first" closed
+the gap — sheet 2 came back with 3px of bounce against sheet 1's 15px, 9.4%
+wider, and 24% more green and 33% more orange on screen because it held the
+jacket open further.
+
+**So take 2 is one image of sixteen frames.** At the generator's ~1.6 MP
+budget a 4x4 gives a 1253x1253 canvas, 313px cells and a figure about 288px
+tall. That is smaller than the 445px the two-sheet layout gave, and it does
+not matter: the atlas packs at 192 and Mira ships at 318. Losing a third of
+the source height to remove both bad joins is the right trade.
+
+## More hyperactive without bigger cuts
+
+Four things, none of which raise the per-frame silhouette change:
+
+1. **An irregular bounce.** The first version bounced on a clean 4-frame
+   cycle, which reads as a metronome. This one peaks on frames 2, 5, 8, 12
+   and 16 — gaps of 3, 3, 4, 4 — so he never settles into a rhythm.
+2. **More layers moving at once.** A shoulder hitch, both hands fidgeting
+   rather than one, breath on its own slower cycle. Interior motion is free
+   against the acceptance metric.
+3. **Faster playback.** 90 ms a frame instead of 120. A 1440 ms loop. This
+   is pure hyperactivity at zero cost to the step measurement.
+4. **Sharper drops.** The bounce falls faster than it rises, which reads as
+   twitchy rather than floaty, without changing the amplitude.
+
+## The mask lag, stated harder
+
+Last time it landed at 1 frame with r = +0.42 against the 2 asked for. This
+time the peak frames are named on both sides and the prompt carries an
+explicit check — the mask's highest value must never share a frame with the
+heels' highest. Heels peak on 2, 5, 8, 12, 16; the mask peaks on 4, 7, 10,
+14 and 2.
+
+## Prompt — take 2, all 16 frames in ONE image
+
+```
+Draw a 16-frame animation sheet of the attached character, as ONE single
+image.
+
+═══ LAYOUT ═══
+A 4 x 4 grid. 4 rows, 4 columns, 16 equal cells, no gaps between them.
+Reading order is left to right along each row, then down to the next row:
+  row 1 = frames 1, 2, 3, 4
+  row 2 = frames 5, 6, 7, 8
+  row 3 = frames 9, 10, 11, 12
+  row 4 = frames 13, 14, 15, 16
+Plain flat white background. No borders, no grid lines, no frame numbers,
+no labels, no captions.
+
+═══ THE RULES THAT MATTER MOST ═══
+These four break the animation if they are not followed. Everything else
+is detail.
+
+1. SAME SIZE, ALL SIXTEEN. The character is drawn at exactly the same
+   scale in every one of the 16 cells. Do not draw row 1 larger than row 4.
+   Do not let him grow or shrink across the sheet. If you measure him from
+   the top of his hair to the bottom of his boots, that distance is the
+   same number in all 16 cells.
+
+2. SAME FLOOR, ALL SIXTEEN. His boot soles sit at the same height inside
+   every cell. He never slides up or down the cell between frames.
+
+3. SAME POSITION, ALL SIXTEEN. He is centred the same way horizontally in
+   every cell. He never drifts left or right across the sheet.
+
+4. SAME CLOTHES, ALL SIXTEEN. His jacket hangs open by exactly the same
+   amount in every frame, showing the same width of green lining. His
+   sleeves are pushed up to the same place. The holstered pistol is in the
+   same spot on his thigh. Do not let the jacket open wider or close up as
+   the sheet goes on.
+
+═══ WHAT HE IS DOING ═══
+He faces the viewer, front-on, standing in the stance from the reference:
+weight on one leg, right hand up near the gas mask on his chest, left hand
+hanging loose. This is an IDLE — he stays where he is. He is not walking,
+not turning, not attacking. His toes never leave the floor.
+
+HE IS NEVER STILL FOR A SINGLE FRAME. He runs on an adrenaline engine. He
+bounces on the balls of his feet, he fidgets, his eyes flicker, his head
+never settles. Something moves in every frame.
+
+BUT HE NEVER MOVES FAR. Every frame is a SMALL step from the one before.
+He is twitchy and fast, not wild. If any single frame looks like a big
+jump from its neighbour, it is wrong.
+
+═══ HIS EYES ARE IMPLANTS, NOT LAMPS ═══
+Translucent green crystal wafers set into the sockets, lit from BEHIND so
+the light comes through the crystal rather than shining out of it. A flat
+facet across each one. A few fine hairline filaments running a short way
+out from the outer corner of each eye into the skin of his temple. They
+look grown into him and slightly wrong — a little too large for the
+sockets, a little too deep. Still hard black outline, still flat cel
+shading. Not a glow effect, not a bloom.
+
+═══ THE FRAME TABLE ═══
+Draw each frame exactly as its row says.
+
+ FRAME | heels | head | R eye | L eye | node | breath | mask lift | mask tilt | shoulder
+   1   |   2   | +10  |   7   |   8   |  1   |   0    |     1     |    +2     |  level
+   2   |   3   | +12  |   9   |   7   |  2   |   1    |     3     |    +4     |  R hitched up
+   3   |   0   |  +8  |   6   |   9   |  3   |   2    |     2     |     0     |  level
+   4   |   2   |  +4  |   4   |   6   |  4   |   2    |     3     |    -4     |  level
+   5   |   3   |   0  |   8   |   4   |  5   |   1    |     1     |    -2     |  L hitched up
+   6   |   1   |  -3  |  10   |   8   |  6   |   0    |     2     |     0     |  level
+   7   |   0   |   0  |   7   |  10   |  7   |   0    |     3     |    +4     |  level
+   8   |   3   |  +5  |   5   |   7   |  —   |   1    |     2     |    +2     |  R hitched up
+   9   |   1   |  +9  |   9   |   5   |  1   |   2    |     1     |     0     |  level
+  10   |   0   | +12  |   6   |   9   |  2   |   2    |     3     |    -4     |  L hitched up
+  11   |   2   | +10  |   4   |   6   |  3   |   1    |     2     |    -2     |  level
+  12   |   3   |  +6  |   8   |   4   |  4   |   0    |     1     |     0     |  level
+  13   |   1   |  +2  |  10   |   8   |  5   |   0    |     2     |    +2     |  R hitched up
+  14   |   0   |  -2  |   7   |  10   |  6   |   1    |     3     |    +4     |  level
+  15   |   2   |  +4  |   5   |   7   |  7   |   1    |     2     |    +2     |  L hitched up
+  16   |   3   |  +8  |   8   |   5   |  —   |   0    |     1     |     0     |  level
+
+WHAT EACH COLUMN MEANS:
+
+  heels — how far BOTH heels are lifted off the floor. 0 is flat on the
+    ground, 3 is the highest. His toes stay down the whole time. 3 is about
+    one boot-sole thickness. This is a bounce, never a jump, and his feet
+    never leave their spot on the floor.
+    He RISES slowly and DROPS fast: going up through 1, 2, 3 is gradual;
+    coming down to 0 is sharp. That is what makes him look twitchy instead
+    of floaty.
+
+  head — head tilt in degrees. Positive leans toward his lower (left)
+    shoulder. Negative leans the other way. He is never upright and still.
+
+  R eye / L eye — how brightly that eye's crystal is lit, 1 is dim and 10
+    is blazing.
+    ★ THE TWO EYES ARE NEVER THE SAME BRIGHTNESS IN ANY FRAME. ★
+    The left eye is always doing what the right eye did one frame earlier.
+    Draw the two different numbers given. Never average them, never match
+    them up, never make both eyes the same. This is the single detail that
+    makes him look wrong, and it must survive.
+
+  node — which spine on his head rig is lit. Count 1 at the front of his
+    skull to 7 at the back. ONLY that one spine glows; the other six are
+    dull grey steel. Across the sheet the lit spine travels front to back
+    over his head, twice. "—" means none of them are lit that frame.
+
+  breath — how far his chest has risen. 0 is rest, 2 is the top of a
+    breath. This runs on its own slower cycle, not in time with the bounce.
+
+  mask lift — how far the hanging gas mask has swung UP and away from his
+    chest. 0 is resting against him, 3 is highest off him.
+
+  mask tilt — how far the mask has swung sideways, in degrees. Positive
+    swings toward his right.
+
+  shoulder — "level" means both shoulders in their normal position. "R
+    hitched up" means his right shoulder is pulled up an inch toward his
+    ear and the left is normal. "L hitched up" is the mirror of that. It
+    is a small restless twitch, not a shrug.
+
+═══ THE HANDS ═══
+  Frames 1-4    His right thumb is hooked into the mask's chest strap.
+                On frame 3 his index finger lifts off the strap, on frame
+                4 it is back down.
+                His left hand hangs loose and open; its fingers splay
+                apart on frame 2 and relax on frame 3.
+  Frames 5-6    His right hand taps the chest strap twice — knuckles
+                flexed on frame 5, relaxed on frame 6.
+                Left hand closes to a loose fist on frame 6.
+  Frame 7       His right hand comes off the strap and drops to rest on
+                the grip of the holstered pistol at his thigh.
+                Left hand opens again.
+  Frames 8-11   He drums his fingers on the pistol grip: index raised on
+                frame 8, middle on frame 9, ring on frame 10, little
+                finger on frame 11.
+                At the same time his left hand taps its fingers against
+                his thigh on frames 9, 10 and 11.
+  Frame 12      His right hand lifts off the grip, halfway back up.
+  Frames 13-16  His right thumb is hooked back into the chest strap.
+                His left hand hangs open, fingers flicking outward on
+                frames 14 and 15.
+
+═══ HIS MOUTH ═══
+A closed grin of sharp serrated teeth in EVERY frame. It is slightly
+wider on frames 6, 7, 13 and 14. He never stops grinning.
+
+═══ WEIGHT — THE PART THAT MAKES IT LOOK REAL ═══
+Everything hanging off him is heavy, and NONE of it keeps up with his body.
+When he bounces, his gear is still catching up.
+
+  His heels reach their highest on frames 2, 5, 8, 12 and 16.
+  The gas mask reaches ITS highest TWO FRAMES LATER — on frames 4, 7, 10,
+  14 and 2.
+
+  ★ CHECK THIS BEFORE YOU FINISH: the frame where the mask is highest must
+    NEVER be the same frame where the heels are highest. If the mask and
+    the body peak together, the whole figure reads as one solid prop
+    instead of a person with gear hanging off them. The delay IS the
+    weight. ★
+
+The same delay applies to everything loose on him. Each of these is TWO
+FRAMES behind his body:
+  - the open hem of his jacket
+  - the green lining panels hanging down his front (lightest cloth on him,
+    so they travel the furthest)
+  - the hood bunched at the back of his shoulders
+  - the loose ends of the harness straps
+His sleeve cuffs are ONE frame behind. The orange cable on his head rig is
+THREE frames behind — the slowest thing on him.
+
+═══ THE LOOP MUST CLOSE ═══
+Frame 16 runs straight back into frame 1 and plays forever. The change
+from frame 16 to frame 1 must be just as SMALL as the change between any
+other two neighbouring frames. Look at frame 16 and frame 1 side by side:
+they should look like neighbours, nearly the same, not like two different
+poses. This is the single most common way an animation like this fails.
+
+═══ KEEP IDENTICAL IN EVERY FRAME ═══
+His face, his hair, the green streaks, the head rig, the mask, every strap
+and buckle and pouch, the orange glove cuffs, the holstered pistol, the
+trousers, the boots, the scuffing on them, the flat cel shading, the hard
+black outline, the white background. Only the things listed in the table,
+the hands section and the weight section change.
+
+═══ BEFORE YOU FINISH, CHECK ═══
+  □ Exactly 16 cells in a 4 x 4 grid, one image
+  □ He is the same size in all 16
+  □ His boots are on the same line in all 16
+  □ His jacket is open the same amount in all 16
+  □ No two frames are identical copies of each other
+  □ No frame is a big jump from the one before it
+  □ The two eyes are different brightnesses in every single frame
+  □ The mask never peaks in the same frame as the heels
+  □ Frame 16 looks like a neighbour of frame 1
+```
