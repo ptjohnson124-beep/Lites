@@ -1388,3 +1388,118 @@ moment of the cycle. They should look like neighbours.
   □ The two eyes differ in every frame
   □ Frame 16 looks like a neighbour of the attached sheet's frame 1
 ```
+
+---
+
+# TAKE 6 — THE FACE FIX (accepted)
+
+Takes 1–5 all failed on the same two features, and every time the cause was
+my wording, not the generator.
+
+**The eye.** Every brief I wrote said *fill the eye opening with green,
+remove the pupil*. That instruction can only produce a lamp, and it did,
+five times. Cropping the original art closely (`ref/FACE_REFERENCE_eyes_and_grin.png`)
+settled it: the eye has **four** parts, not one.
+
+| part | what it is |
+|---|---|
+| opening | normal almond shape, visible upper lid and lashes |
+| sclera | **dark**, near-black — this is what makes him look wrong |
+| iris | round glowing green circle, ~half the eye height, not filling it |
+| pupil | small dark dot, ~⅓ the iris width, centred |
+
+The green is the **iris**, not the eye.
+
+**The mouth.** Every brief said *wide*. In the original art it is **small** —
+about a quarter of face width, thin, flat, low, barely parted. Asking for
+"wide" produced the cartoon rictus the user rejected three separate times.
+
+## Method
+
+Take 6 is a **face-only repaint of take 5's sheets**, not a regeneration.
+Take 5 had the best bodies of any take (within-sheet 0.9%, sheet-to-sheet
+0.8%) and re-rolling them would have thrown that away. Each run attached
+the take-5 sheet plus the face crop, and the prompt forbade any change
+below the jaw. Sheet 2's prompt additionally ordered the face lightened,
+because take 5 drew it in heavy shadow.
+
+Run 1 in a clean thread; run 2 **in that same thread**, so the corrected
+sheet 1 was in context as the reference while sheet 2 was drawn.
+
+## What the repaint preserved
+
+| | take 5 | take 6 |
+|---|--:|--:|
+| figure height sheet 1 | 531 px | 532 px |
+| figure height sheet 2 | 526 px | 526 px |
+| within-sheet spread | 0.8% | 0.9% |
+| sheet-to-sheet height | 0.8% | 0.9% |
+| silhouette IoU vs take 5 | — | 95.4–98.4% |
+| colours (s1 / s2) | 715 / 646 | 670 / 670 |
+
+Bodies survived intact. The repaint did touch them slightly (body-band
+change ≈ 8–12 mean RGB, same order as the head band), but the silhouette,
+height and pose all held.
+
+## What the repaint fixed
+
+| | take 5 | take 6 |
+|---|--:|--:|
+| sheet 2 skin lightness | 160.2 | 192.3 |
+| sheet 1 → 2 skin gap | 21.1 | **7.1** |
+| frames with a bright-teeth band | 15 / 16 | **3 / 16** |
+| pupil present | no | **yes, every frame** |
+| iris span, scale-corrected (s1 / s2) | 18.16 / 16.68 | 18.10 / 16.14 |
+
+The shadow on sheet 2 was the half-loop flicker risk; closing the gap from
+21.1 to 7.1 removes it.
+
+## Measurement honesty
+
+Two of my four detectors were unreliable and I did not quote them:
+
+- The **mouth-width** detector keys on near-white teeth. Take 6's teeth are
+  dim and small, so it returns 0 for most frames and one false 100% off a
+  skin highlight. The *useful* signal is the count of frames where a bright
+  teeth band exists at all: 15/16 → 3/16.
+- The **"dark pixels inside the iris"** pupil detector returns ratios above
+  1, i.e. it is catching the dark hair around the eye, not the pupil. The
+  pupil was confirmed by eye on a magnified crop instead.
+
+## Final clip
+
+```
+python3.13 tools/maverick_idle_build.py  t6
+python3.13 tools/maverick_idle_export.py t6
+```
+
+Both scripts now take the take tag as argv[1] (default `t6`).
+
+| metric | value | target |
+|---|--:|---|
+| silhouette median | 27.6 | cast 25–45 ✓ |
+| silhouette max | 50.1 | ceiling 70 ✓ |
+| CoV | 0.28 | under 0.35 ✓ |
+| sheet join (8→9) | 36.5 | take 1 was 39.9 |
+| loop join (16→1) | 29.4 | take 1 was 59.2 |
+| frames / timing | 16 × 170 ms = 2720 ms | — |
+| WebP | 16 ANMF chunks, 798 KB | — |
+
+Pre-bounce the silhouette median was 18.3 with CoV 0.41 — under the cast
+band and uneven. The post bounce (`K=0.022`, heels `0,1,2,3,3,2,1,0` twice,
+vertical stretch anchored at the sole) lifts the median into the band *and*
+drops CoV to 0.28, because the pattern it adds is smoother than what is
+already there. It is zero on frames 1, 8, 9 and 16, so neither join moves.
+
+## Prompt lessons, cumulative
+
+1. Adjectives of restraint produce nothing. Per-frame state tables work.
+2. Name the **structure**, not the impression. "Glowing green eye" gave a
+   lamp for five takes; "dark sclera + round iris + pupil dot" landed first try.
+3. Anti-targets earn their space. The `✗ Do NOT fill the whole eye with
+   green` line is what broke the lamp.
+4. Reference the user's own art, cropped tight to the feature in question.
+   A full-body reference does not carry a 40-pixel mouth.
+5. Rejected output poisons a thread — the model drifts back to its own last
+   answer. Start a new chat to redo; stay in the thread to continue.
+6. Repaint, don't regenerate, once some part of the sheet is right.

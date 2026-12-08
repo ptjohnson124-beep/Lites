@@ -1,15 +1,23 @@
-"""Maverick idle, take 3 — two 2x4 sheets at full resolution.
+"""Maverick idle — two 2x4 sheets at full resolution, cut/registered/measured.
 
 Take 2's single 4x4 closed the joins but cost 2.4x the figure area and the
-eyes with it. Take 3 goes back to two sheets and closes the joins by
+eyes with it. Take 3 went back to two sheets and closed the joins by
 construction instead: the heels read 0 on frames 1, 8, 9 and 16, so both
 sides of both joins are the bottom of the same bounce, and sheet 2's first
 frame was specified as a redraw of sheet 1's last.
+
+Take 6 is take 5's bodies with the face repainted (human eye shape, dark
+sclera, green iris, pupil dot; small flat mouth) and sheet 2 lightened out
+of shadow.
+
+Usage: maverick_idle_build.py [take_tag]      (default: t6)
 """
 from PIL import Image
 import numpy as np
 
-SHEETS=["sprites/maverick/ref/t3_sheet_1.png","sprites/maverick/ref/t3_sheet_2.png"]
+import sys
+TAG = sys.argv[1] if len(sys.argv) > 1 else "t6"
+SHEETS=[f"sprites/maverick/ref/{TAG}_sheet_1.png", f"sprites/maverick/ref/{TAG}_sheet_2.png"]
 OUT="/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/mav"
 
 def key(rgb):
@@ -40,7 +48,7 @@ grp={}
 for c in cells: grp.setdefault((c["sheet"],c["row"]),[]).append(c["h"])
 tgt=float(np.mean([c["h"] for c in cells]))
 scale={k:tgt/float(np.mean(v)) for k,v in grp.items()}
-print("target %.1f px" % tgt)
+print("take %s  |  target %.1f px" % (TAG, tgt))
 for k in sorted(scale): print("  sheet %d row %d  mean %6.1f  x%.4f" % (k[0],k[1],np.mean(grp[k]),scale[k]))
 for c in cells:
     s=scale[(c["sheet"],c["row"])]
@@ -64,7 +72,7 @@ for i,c in enumerate(cells):
     sx0,sy0=max(0,-dx),max(0,-dy); dx0,dy0=max(0,dx),max(0,dy)
     ww=min(w-sx0,CW-dx0); hh=min(h-sy0,CH-dy0)
     canvas[i,dy0:dy0+hh,dx0:dx0+ww]=c["rgba"][sy0:sy0+hh,sx0:sx0+ww]
-np.save(f"{OUT}/reg_t3.npy",canvas)
+np.save(f"{OUT}/reg_{TAG}.npy",canvas)
 
 def step(a,b):
     aa,ab=a[...,3]/255.,b[...,3]/255.

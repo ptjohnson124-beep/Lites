@@ -14,13 +14,16 @@ so neither join moves by a single point at any strength.
 """
 from PIL import Image
 import numpy as np
+import sys
+
+TAG = sys.argv[1] if len(sys.argv) > 1 else "t6"
 
 SP="/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/mav"
 HEELS=[0,1,2,3,3,2,1,0, 0,1,2,3,3,2,1,0]
 K=0.022          # 6.6% crown travel; 0.034 reaches the cast band but visibly stretches him
 MS=170
 
-c=np.load(f"{SP}/reg_t3.npy")
+c=np.load(f"{SP}/reg_{TAG}.npy")
 
 def bob(canvas,k):
     out=np.zeros_like(canvas)
