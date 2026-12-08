@@ -1503,3 +1503,73 @@ already there. It is zero on frames 1, 8, 9 and 16, so neither join moves.
 5. Rejected output poisons a thread — the model drifts back to its own last
    answer. Start a new chat to redo; stay in the thread to continue.
 6. Repaint, don't regenerate, once some part of the sheet is right.
+
+---
+
+# KEYED INTO THE TRACKER
+
+```
+python3.13 tools/bb_atlas.py --name maverick \
+    --map <clips>.json --out web/
+python3.13 tools/bb_cast.py --html tracker/BLACKBOX_MERC_OS.html \
+    --name maverick --label Maverick --atlas web/maverick_atlas.json \
+    --out tracker/BLACKBOX_MERC_OS.html
+```
+
+Packed: cell 92x197, 4x4 grid, 16 unique cells, 0 deduped, atlas 0.13 MB
+(0.18 MB as base64). Tracker 35.22 MB, unchanged to two decimals.
+
+Audit: `bb_audit_keys.py` matches by image content, not filename.
+`maverick idle 16 maverick/maverick_idle 0.0185` — inside the correct-match
+band of 0.008–0.03. 15 cast entries, 83 clips keyed. All 90 script blocks
+pass `node --check`.
+
+## Setting his height — and why the ratio nearly got it wrong
+
+`bb_atlas.py` computed `unit = 108.2`, i.e. ratio 1.821, which would have
+stood him level with Kevanna, a child. So an override was needed, as
+`CAST_PROPORTIONS.md` says it always is.
+
+**The first override was wrong.** Aiming for ratio 2.20 (between Vergil's
+2.17 and Neven's 2.25) gave him a drawn body of **183.5** — taller than both
+Namesins and solidly inside the adult band. Ratio is `cell_h / unit`, and a
+cell is as tall as the tallest clip in it, so characters with weapon or
+effect headroom carry a high ratio while drawing small. Maverick's cell is
+93% full; Vergil's is 77%. Equal ratios, very different people.
+
+Corrected by measuring the **rendered body** instead. The feed computes
+`zoom = target / atlas.unit`, so drawn height scales as `1 / unit`:
+
+```
+unit 89.5 -> 101.4      ratio 2.201 -> 1.943      drawn 183.5 -> 161.1
+```
+
+| | drawn body |
+|---|--:|
+| Vergil — tallest child | 151.0 |
+| **Maverick** | **161.1** (155.3–165.1 across the bounce) |
+| Mrs Namesin — shortest adult | 167.8 |
+| Neven | 194.2 |
+
+Clear of both bands, which is what "between Neven and the other children"
+asks for. His 155–165 range is the post bounce breathing; the top of it
+overlaps Mrs Namesin's bottom (163.8), which is fine — two people breathing
+past each other, not a size pop.
+
+Raising his `unit` is also safe for everyone else: `commonFigure()` takes the
+**minimum** of `unit * min(1, avail/cell_w)` across the whole cast, so a
+larger unit can only move him away from being the constraining character.
+
+## The accidental eye twitch
+
+Sheet 2's irises measure ~11% smaller than sheet 1's, scale-corrected
+(span 18.10 vs 16.14 % of figure height; area 23.48 vs 20.62). This was
+logged as a defect risk — his eyes subtly change size every half-loop.
+
+Kept deliberately. On a character whose eyes are Vellusan implants it reads
+as the hardware resyncing rather than as an inconsistency, and it is the
+single most characterful thing in the clip. **Technique worth reusing:** a
+small, periodic mismatch between sheet halves reads as malfunction, not as
+error, on any character whose canon says the part is artificial. The
+threshold matters — 11% reads as a twitch, and the registration pass already
+removes anything that would read as a jump.

@@ -3,7 +3,8 @@
 Measured, not estimated. Built so this stops being re-derived every time a
 sprite is made.
 
-- **ratio** — on-screen height in the tracker, the atlas `unit` multiplier.
+- **ratio** — `cell_h / unit`. An input to the renderer, NOT on-screen height;
+  see the correction below before comparing characters with it.
 - **heads** — body proportion, measured with gridlines over the sprite.
 - **colours** — distinct colours at 16-step quantisation, normalised to 800px
   tall. A proxy for flat cel versus painted rendering.
@@ -20,6 +21,7 @@ sprite is made.
 | Ralkis | adult | 2.30 | ~6 | 243 |
 | Mr Namesin | adult | 2.35 | ~6 | 220 |
 | M.C.P. | — | 2.73 | n/a | — |
+| **Maverick** | teen | **1.94** | **~5** | **670** |
 
 ## The two systems
 
@@ -38,15 +40,58 @@ Cole's first rebuild generation measured 1326, roughly double the cast's
 worst and nearly nine times Evie's. That, not his build, is why he looked
 like he came from another game.
 
-## Known inconsistency
+## Correction: the "Vergil is taller than Mrs Namesin" inconsistency is not real
 
-**Vergil, a child, is taller on screen than Mrs Namesin, an adult** — 2.17
-against 2.15. He is also drawn chibi at four heads while she is realistic at
-six, so at those ratios a chibi child stands over a realistic adult.
+An earlier version of this file recorded that **Vergil, a child, stands taller
+on screen than Mrs Namesin, an adult** (2.17 against 2.15), and proposed
+dropping his ratio to about 1.95 to fix it.
 
-Not urgent and nothing depends on it, but worth knowing before the next pass
-over the cast. The cheap fix is dropping Vergil's ratio to about 1.95, which
-keeps him the tallest child while putting every adult above every child.
+That was wrong, and acting on it would have broken him. The error was comparing
+`ratio` as if it were on-screen height. It is not. `ratio` is `cell_h / unit`,
+and a cell is as tall as the tallest clip packed into it — so a character whose
+cell carries weapon or effect headroom gets a high ratio while drawing small.
+
+Measured by **actual rendered body pixels**, the order is the right way round:
+
+| | ratio | body fills cell | DRAWN BODY |
+|---|--:|--:|--:|
+| Vergil | 2.174 | 0.77 | **151.0** |
+| Mrs Namesin | 2.149 | 0.87 | **167.8** |
+
+She is 11% taller on screen. Vergil's ratio is inflated purely because his cell
+holds his axe. Dropping him to 1.95 as proposed would have taken him to about
+135 — down among Evie (133.8) and Kevanna (132.8), destroying him as the
+tallest child in order to fix a problem that did not exist.
+
+**Compare characters by drawn body, never by ratio.** Ratio is an input to the
+renderer, not a measurement of the output.
+
+## Drawn body heights (measured, median over every idle frame)
+
+Normalised to 90 px per unit. The feed computes `zoom = target / atlas.unit`,
+so these are proportional to what actually appears on screen.
+
+| character | ratio | DRAWN | band |
+|---|--:|--:|---|
+| Prime Distortion | 1.560 | 129.0 | child |
+| Mira | 1.561 | 131.5 | child |
+| Verdant Echo | 1.560 | 131.8 | child |
+| Kevanna | 1.827 | 132.8 | child |
+| Evie | 1.620 | 133.8 | child |
+| Cole | 1.700 | 146.6 | child |
+| Dahlia | 2.534 | 150.4 | child |
+| Vergil | 2.174 | 151.0 | child (tallest) |
+| **Maverick** | **1.943** | **161.1** | **teen** |
+| Mrs Namesin | 2.149 | 167.8 | adult (shortest) |
+| Mr Namesin | 2.351 | 177.2 | adult |
+| G:Wings Husk | 2.150 | 180.9 | adult |
+| Ralkis | 2.299 | 190.6 | adult |
+| Neven | 2.249 | 194.2 | adult |
+| M.C.P. | 2.735 | 227.2 | — |
+
+Three bands now, not two: children 129–151, **teen 161**, adults 168–194.
+Maverick is the only character between the groups and is drawn at ~5 heads,
+between the children's 3–4 and the adults' 6–6.5.
 
 ## Where the ratios live
 
