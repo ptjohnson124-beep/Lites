@@ -1125,3 +1125,15 @@ Specifically, across the eight frames:
   □ The grin is wider than it is in IMAGE A in every frame
   □ The two eyes differ — in width, in brightness, or both — in every frame
 ```
+
+### Which files go into take 4
+
+Two runs, two images each. The face reference is the same in both.
+
+| run | IMAGE A — redrawn | IMAGE B — face only |
+|---|---|---|
+| 1 | `sprites/maverick/ref/t3_sheet_1.png` | `sprites/maverick/ref/idle_sheet_1.png` |
+| 2 | `sprites/maverick/ref/t3_sheet_2.png` | `sprites/maverick/ref/idle_sheet_1.png` |
+
+IMAGE B is take 1's sheet. It is attached only so the eyes and the grin can
+be copied off it; nothing else about it is wanted.
