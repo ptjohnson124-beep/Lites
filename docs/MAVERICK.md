@@ -1137,3 +1137,254 @@ Two runs, two images each. The face reference is the same in both.
 
 IMAGE B is take 1's sheet. It is attached only so the eyes and the grin can
 be copied off it; nothing else about it is wanted.
+
+---
+
+# Take 5 — from the beginning, with the face finally pinned down
+
+## What each take got wrong, in order
+
+| take | eyes | grin | verdict |
+|---|---|---|---|
+| 1 | bright green, faint dark pupil | wide, flat, closed lips, thin tooth line | **eyes and grin both close** |
+| 3 | dark iris ring inside the green | small closed smile | too sweet |
+| 4 | perfect solid circles, no eye shape | gaping open mouth, full teeth | cartoonish |
+
+Take 4 followed the brief exactly. The brief said *"stretched wide across his
+whole face, corners pulled back well past the edges of his nose… too much
+grin for the face it is on"*, and it also said *"solid disc"* — so it drew
+two circles and a rictus. Both my words.
+
+## The two distinctions that were missing
+
+**An eye shape is not a circle.** The glow should fill the almond opening of
+his eye, following its outline, narrowing at the corners. Take 4 drew
+geometric circles, which read as goggles or lit dots rather than eyes. The
+fix is to say the green fills the eye *opening*, and that the opening keeps
+its shape.
+
+**A grin can be wide without being tall.** Take 1's mouth is wide and flat —
+a long closed-lipped line with a thin band of teeth. Take 4's is tall — a
+gaping hole with a full set top and bottom. Height is what makes it
+cartoonish, not width. So: as wide as take 4, as flat as take 1.
+
+Three attempts have shown that adjectives for the grin ("wide", "big",
+"less expressive") land somewhere random. This time it is described by
+*shape and by what it is not*.
+
+## Everything else carries over unchanged
+
+Take 3's body animation measured well and none of it is in question:
+CoV 0.15, sheet join 27.1, loop join 25.5, worst frame 34.2 against a
+ceiling of 70, 495px figures, 620 raw colours. The frame table, the join
+pinning (heels at 0 on frames 1, 8, 9 and 16), the smooth-body
+jumpy-interior split and the mask lag are all kept exactly as they were.
+
+## Prompt — take 5, sheet 1 of 2 (frames 1–8)
+
+Attach the approved base sprite (`maverick_base_v2.png`) only.
+
+```
+Using the attached character sheet as the exact design reference, draw an
+8-frame animation sheet of this character.
+
+LAYOUT: one image, a 2 x 4 grid — 2 rows, 4 columns, 8 cells, no gaps.
+Frame 1 top-left, reading left to right along the top row then the bottom
+row. Plain flat white background. No borders, no grid lines, no numbers.
+
+DRAW HIM LARGE — he fills most of the height of his cell, head near the top
+and boots near the bottom. His face must be big enough to show fine detail.
+
+CONSISTENCY ACROSS ALL EIGHT CELLS: the same size, boot soles on the same
+line, centred the same way, jacket open by the same amount showing the same
+width of green lining.
+
+HE FACES THE VIEWER, front-on, in the stance from the reference — weight on
+one leg, right hand up at the gas mask's chest strap, left hand hanging
+loose. This is an IDLE. He stays where he is and his toes never leave the
+floor.
+
+═══════════════════════════════════════════════════════════════════
+   HIS FACE. READ THIS TWICE. PREVIOUS ATTEMPTS GOT IT WRONG TWICE.
+═══════════════════════════════════════════════════════════════════
+
+THE EYES GLOW, AND THEY ARE STILL EYE-SHAPED.
+
+  Each eye is the normal almond shape of a human eye — wider in the middle,
+  tapering to a point at the inner and outer corners, with an upper lid
+  line above it. That almond opening is filled completely with solid bright
+  green light. A small paler core near the centre is good.
+
+  ✗ NOT a circle. ✗ NOT a disc. ✗ NOT a dot. ✗ NOT a sphere.
+  Do not draw two round glowing balls. The glow fills the shape of an eye,
+  and that shape still has corners and a lid.
+
+  Inside the green there is no pupil, no iris ring and no dark centre.
+  Just light, in the shape of an eye.
+
+HIS SKIN IS NORMAL AND HIS FACE IS IN SHADOW.
+
+  Keep his skin tone exactly as it is in the reference. Do NOT make him
+  pale, white, grey or corpse-coloured. He is a living person.
+  Put a hard-edged flat shadow across his brow and upper face, the way a
+  hood or a low light would, so the green of his eyes is the brightest
+  thing on him. Cel shading — a shadow SHAPE, not a soft gradient.
+
+THE GRIN IS WIDE BUT FLAT. THIS IS THE PART THAT KEEPS GOING WRONG.
+
+  His mouth is a LONG, LOW, almost horizontal line, curving up at both
+  ends. It is wide — it reaches most of the way across his face. It is
+  barely open — the lips part by only a thin gap, and through that gap you
+  see one narrow band of small sharp pointed teeth, like a zipper.
+
+  Think: a flat smirk with teeth showing through it.
+
+  ✗ NOT a gaping mouth. ✗ NOT an open jaw.
+  ✗ NOT a full set of teeth top AND bottom with a dark gap between them.
+  ✗ NOT a laugh. ✗ NOT a cartoon rictus or a jack-o-lantern mouth.
+  ✗ No tongue, no throat, no dark cavity.
+
+  The HEIGHT of the mouth opening matters more than its width. Keep it
+  thin. If the mouth is taller than about one tenth of his head height,
+  it is wrong. Wide is right. Tall is wrong.
+
+HE IS WIRED, AND IT SHOWS IN THE EYES, NOT THE MOUTH.
+
+  The mouth stays more or less the same all the way through — a steady
+  flat sharp grin. The expression changes in the EYES and the BROWS:
+  how wide each eye is open, how bright each burns, and the angle of each
+  eyebrow. The two eyes are almost never the same as each other.
+
+═══ THE FRAME TABLE ═══
+ FRAME | heels | head | R eye | L eye | R lid | L lid | node | mask lift | mask tilt
+   1   |   0   | +12  |   7   |   7   | wide  | wide  |  1   |     2     |     0
+   2   |   1   | +10  |  10   |   7   | wide  | half  |  2   |     1     |    -2
+   3   |   2   |  +7  |   5   |  10   | half  | wide  |  3   |     1     |    -3
+   4   |   3   |  +4  |   8   |   5   | wide  | wide  |  4   |     1     |    -2
+   5   |   3   |  +2  |   4   |   8   | half  | wide  |  5   |     2     |     0
+   6   |   2   |  +3  |   9   |   4   | wide  | half  |  6   |     3     |    +2
+   7   |   1   |  +6  |   6   |   9   | wide  | wide  |  7   |     3     |    +3
+   8   |   0   |  +9  |  10   |   6   | wide  | wide  |  —   |     2     |    +2
+
+  heels — how far both heels lift off the floor, 0 flat to 3 highest; toes
+    stay down; 3 is about one boot-sole thick. It rises 0,1,2,3 and falls
+    3,2,1,0 — one even step at a time. No step bigger than the others.
+  head — head tilt in degrees, positive leaning toward his lower (left)
+    shoulder.
+  R eye / L eye — how brightly that eye burns, 1 dim to 10 blazing.
+    Never the same number in the same frame.
+  R lid / L lid — "wide" means the eye is fully open. "half" means that
+    eyelid is lowered to about half, narrowing the almond. The eye still
+    glows and still keeps its shape when narrowed.
+  node — which spine on the head rig is lit, 1 at the front of his skull to
+    7 at the back; only that one glows, the rest are dull steel; "—" none.
+  mask lift — how far the hanging gas mask has swung up off his chest,
+    0 resting against him to 3 highest.
+  mask tilt — the mask's sideways swing in degrees, positive toward his right.
+
+═══ HIS RIGHT HAND TRAVELS, IT DOES NOT TELEPORT ═══
+One continuous journey over these eight frames, a little lower each frame:
+  Frame 1  thumb hooked into the mask's chest strap
+  Frame 2  thumb still hooked, wrist beginning to turn
+  Frame 3  thumb still hooked, elbow starting to drop
+  Frame 4  hand releases the strap, still up near his chest
+  Frame 5  hand a third of the way down toward his thigh
+  Frame 6  hand two-thirds down, fingers opening
+  Frame 7  fingertips reaching the grip of the holstered pistol
+  Frame 8  hand resting on the pistol grip
+HIS LEFT HAND hangs loose; its fingers curl slowly closed across 1 to 4 and
+open slowly across 5 to 8, a little more each frame.
+
+═══ WEIGHT ═══
+Everything hanging off him lags behind his body. His heels are highest on
+frames 4 and 5; the gas mask is highest on frames 6 and 7, TWO FRAMES LATER,
+and never peaks in the same frame as the heels. The jacket hem, the green
+lining panels, the bunched hood and the loose strap ends are two frames
+behind as well; his sleeve cuffs one frame; the orange rig cable three.
+
+═══ KEEP IDENTICAL ═══ His design, colours, outfit, every strap, buckle and
+pouch, the orange glove cuffs, the holstered pistol, the boots and their
+scuffing, the flat cel shading, the hard black outline, the white background.
+
+═══ CHECK BEFORE FINISHING ═══
+  □ 8 cells, 2 x 4, one image
+  □ Same size, same floor line, same centring in all 8
+  □ Each eye is almond-shaped with corners and a lid — NOT a circle
+  □ No pupil, iris ring or dark centre inside any eye
+  □ His skin is its normal tone, not pale or white
+  □ His face is shadowed so the eyes are the brightest thing on him
+  □ The mouth is a thin wide line, not a gaping hole
+  □ Only one narrow band of teeth shows — not a full set top and bottom
+  □ The two eyes differ in brightness, in lid, or both, in every frame
+  □ No frame is a bigger step than its neighbours
+```
+
+## Prompt — take 5, sheet 2 of 2 (frames 9–16)
+
+Attach the base sprite **and** finished sheet 1.
+
+```
+This is the SECOND half of the same 16-frame animation. The first half is
+attached. Draw 8 more frames, same 2 x 4 layout, same white background.
+
+★ YOUR FIRST FRAME IS A REDRAW OF THE LAST FRAME OF THE ATTACHED SHEET. ★
+Not "similar to" — the same pose, the same position, the same size, copied
+as exactly as you can. The ONLY things you change are the brightness of his
+two eyes and his eyelids. His heels are flat on the floor in both. His right
+hand is resting on the pistol grip in both. If your first frame and the
+attached sheet's last frame do not look like the same drawing, the animation
+will visibly jump.
+
+Match the attached sheet's scale exactly — measure him from the top of his
+hair to the bottom of his boots and draw him that size, boots on the same
+line, jacket open by the same amount.
+
+Repeat the ENTIRE FACE section from the first sheet: eyes almond-shaped and
+not circles, filled with solid green, no pupil, normal skin, face in shadow,
+mouth a thin wide flat line with one narrow band of sharp teeth, never a
+gaping mouth.
+
+═══ THE FRAME TABLE ═══
+ FRAME | heels | head | R eye | L eye | R lid | L lid | node | mask lift | mask tilt
+   9   |   0   |  +9  |  10   |  10   | wide  | wide  |  1   |     2     |    +2
+  10   |   1   | +11  |   6   |  10   | half  | wide  |  2   |     1     |     0
+  11   |   2   | +12  |   9   |   6   | wide  | half  |  3   |     1     |    -2
+  12   |   3   | +10  |   4   |   9   | wide  | wide  |  4   |     1     |    -3
+  13   |   3   |  +7  |   8   |   4   | wide  | half  |  5   |     2     |    -2
+  14   |   2   |  +5  |   5   |   8   | half  | wide  |  6   |     3     |     0
+  15   |   1   |  +7  |  10   |   5   | wide  | wide  |  7   |     3     |    +2
+  16   |   0   | +10  |   7   |  10   | wide  | wide  |  —   |     2     |    +2
+
+Note the lids mirror the first sheet — where that one narrowed his right eye
+this one narrows his left, so the sixteen frames do not repeat themselves
+halfway through.
+
+═══ HIS RIGHT HAND COMES BACK ═══
+One continuous journey, a little higher each frame:
+  Frame 9   hand resting on the pistol grip (copied from the attached sheet)
+  Frame 10  index finger lifts off the grip
+  Frame 11  index down, middle finger lifts
+  Frame 12  middle down, ring finger lifts
+  Frame 13  whole hand begins to lift off the grip
+  Frame 14  hand a third of the way back up
+  Frame 15  hand two-thirds of the way back up
+  Frame 16  fingers almost at the chest strap, about to hook the thumb in
+HIS LEFT HAND hangs loose, fingers curling closed across 9 to 12 and opening
+across 13 to 16.
+
+═══ WEIGHT ═══ Heels highest on 12 and 13; the mask highest on 14 and 15,
+two frames later, never the same frame. Jacket hem, lining panels, hood and
+strap ends two frames behind; sleeve cuffs one; the rig cable three.
+
+═══ THE LOOP ═══ Frame 16 runs back into frame 1 of the attached sheet. In
+both, his heels are flat and his hand is at the chest strap — the same
+moment of the cycle. They should look like neighbours.
+
+═══ CHECK BEFORE FINISHING ═══
+  □ Frame 9 is a redraw of the attached sheet's last frame
+  □ Same size and floor line as the attached sheet
+  □ Eyes almond-shaped, not circles; no pupils; normal skin tone
+  □ The mouth is a thin wide line in every frame, never a gaping hole
+  □ The two eyes differ in every frame
+  □ Frame 16 looks like a neighbour of the attached sheet's frame 1
+```
