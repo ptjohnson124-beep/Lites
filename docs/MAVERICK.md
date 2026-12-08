@@ -301,7 +301,46 @@ moves far. Four bounce cycles in sixteen frames, no single frame changing
 much, and something different happening in every one of them. That also
 happens to be what an ADRENAL_LOOP engine should look like.
 
+## The cyberware, and what Vellusan actually looks like
+
+His eyes are **Vellusan implants**. That word is not decoration — it is Cole's
+surname, and the file already specifies what Vellusan hardware is, inside
+Cole's own engine block:
+
+> `IMPRINT NODE — IMPR-CORE // IMPR-CORE_v3.4 (Vellusan Director, StoryEnd variant)`
+> *Form: translucent **ossia-crystalline wafer** (14mm), micro-grafted to
+> dorsolateral hippocampal cortex via **psalmic filaments**, spine-anchored
+> C4–C5. Coating: **Canticle-Lock varnish**.*
+
+So Vellusan tech is not metal and not a lamp. It is **translucent crystal,
+grown and grafted with filaments, varnish-coated.** His eyes are wafers with
+light coming through them, not LEDs set in a socket, and fine filament lines
+run a short way into the skin at the outer corners.
+
+A Runnā nobody with no origin in any log should not be carrying Vellusan
+hardware at all. That is the point, and it is the same thread as the gun he
+hands Cole — *"For a second he cannot remember which of them taught him that
+grip."*
+
+**"A bit stranger than normal" is given a mechanism rather than a mood: the
+two eyes do not sync.** The right leads and the left repeats it one frame
+later, all the way through the loop. Nothing else about him is wrong; the
+eyes are just never quite together.
+
+The head rig gets to be a relay instead of a hat: one node lights at a time
+and the pulse travels front to back over his skull, twice per loop.
+
+### Where the showiness goes
+
+The acceptance metric is split into **silhouette** and **interior**, and only
+the silhouette has a ceiling — 25–45 median, nothing over 70. Eye flare,
+crystal refraction, node pulses and filament glow are all interior. They can
+be as busy as they like without costing anything against the metric that
+made Cole's first idle read as cutting. That is the right place to spend the
+cyberware budget.
+
 ## The frame table
+
 
 Nothing here is an adjective. Every element is a number or a named position
 per frame, because on Cole's idle every adjective of restraint — "flickers
@@ -332,72 +371,99 @@ the bottom row. Plain flat white background. No borders, no numbers, no
 labels, no gutter lines.
 
 CRITICAL — SIZE AND POSITION:
-  - The character must be drawn at EXACTLY the same size in all 8 cells.
-    Do not draw one row larger or smaller than the other row.
+  - The character is drawn at EXACTLY the same size in all 8 cells. Do not
+    draw one row larger or smaller than the other row.
   - His feet rest on the same baseline height in all 8 cells.
   - He is centred horizontally in every cell and does not drift sideways.
   - Nothing is cropped in any cell.
 
-WHO HE IS: he faces the viewer, front-on, the same standing stance as the
-reference. This is an IDLE — he is standing in place, not walking, not
-attacking, not turning around. His feet do not move from where they are and
-his toes never leave the floor.
+HE FACES THE VIEWER, front-on, in the same stance as the reference: weight
+on one leg, right hand up at the mask's chest strap, left hand hanging
+loose. This is an IDLE. His feet stay where they are and his toes never
+leave the floor.
 
-HE IS NEVER STILL. He runs on an adrenaline engine and it shows: he is
-bouncing lightly on the balls of his feet the whole time, and something on
-him is moving in every single frame. But he never moves FAR — no frame is a
-big jump from the one before it. Small, fast, constant.
+HE IS NEVER STILL. He runs on an adrenaline engine and it shows — he bounces
+lightly on the balls of his feet the whole time and something on him moves
+in every single frame. But he never moves FAR. No frame is a big jump from
+the one before it. Small, fast, constant.
+
+HIS EYES ARE NOT LAMPS. They are CYBERNETIC IMPLANTS: translucent green
+crystal wafers set into the sockets, lit from behind so the light comes
+THROUGH the crystal rather than shining out of it, with a visible flat facet
+across each one and a few fine hairline filaments running a short way out
+from the outer corner of each eye into the skin of his temple. They should
+look grown into him and slightly wrong — a little too large for the sockets,
+a little too deep. Keep the hard black outline around them; this is still
+flat cel shading, not a glow effect.
 
 Draw each frame exactly as this table says.
 
-FRAME 1  heels 2 | head +10 | eyes 7  | mask lift 1, tilt +2 | cable +1
-FRAME 2  heels 3 | head +10 | eyes 9  | mask lift 1, tilt  0 | cable  0
-FRAME 3  heels 1 | head +11 | eyes 6  | mask lift 2, tilt -2 | cable  0
-FRAME 4  heels 0 | head +12 | eyes 5  | mask lift 3, tilt -4 | cable -1
-FRAME 5  heels 2 | head  +8 | eyes 8  | mask lift 2, tilt -2 | cable -1
-FRAME 6  heels 3 | head  +3 | eyes 10 | mask lift 1, tilt  0 | cable  0
-FRAME 7  heels 2 | head  -2 | eyes 7  | mask lift 2, tilt +2 | cable  0
-FRAME 8  heels 0 | head  -3 | eyes 4  | mask lift 3, tilt +4 | cable +1
+FRAME 1  heels 2 | head +10 | R eye 7  | L eye 6  | rig node 1 | breath 0 | mask lift 1, tilt +2
+FRAME 2  heels 3 | head +10 | R eye 9  | L eye 7  | rig node 2 | breath 0 | mask lift 1, tilt  0
+FRAME 3  heels 1 | head +11 | R eye 6  | L eye 9  | rig node 3 | breath 1 | mask lift 2, tilt -2
+FRAME 4  heels 0 | head +12 | R eye 5  | L eye 6  | rig node 4 | breath 1 | mask lift 3, tilt -4
+FRAME 5  heels 2 | head  +8 | R eye 8  | L eye 5  | rig node 5 | breath 2 | mask lift 2, tilt -2
+FRAME 6  heels 3 | head  +3 | R eye 10 | L eye 8  | rig node 6 | breath 2 | mask lift 1, tilt  0
+FRAME 7  heels 2 | head  -2 | R eye 7  | L eye 10 | rig node 7 | breath 2 | mask lift 2, tilt +2
+FRAME 8  heels 0 | head  -3 | R eye 4  | L eye 7  | rig node — | breath 1 | mask lift 3, tilt +4
 
 WHAT THE NUMBERS MEAN:
-  heels — how far both heels are lifted off the floor. 0 is flat, 3 is the
-    highest. His toes stay on the floor at all times. This is a small
-    bounce: 3 is about the thickness of his boot sole, not a jump.
-  head — how far his head is tilted, in degrees. Positive tilts toward his
-    lower (left) shoulder, negative tilts the other way.
-  eyes — how brightly his green eyes are burning, 1 is dim and 10 is
-    blazing. This is an uneven pulse, not a smooth fade. Draw the number.
-  mask lift — how far the hanging gas mask has swung up and away from his
-    chest. 0 rests against him, 3 is highest off him.
-  mask tilt — how far the mask has swung sideways, in degrees. Positive
-    swings toward his right.
-  cable — which way the orange cable on his head rig is leaning. -1 is back,
-    0 is centred, +1 is forward.
+  heels — how far both heels are lifted off the floor. 0 flat, 3 highest.
+    His toes stay down. 3 is about one boot-sole thick, not a jump.
+  head — head tilt in degrees. Positive tilts toward his lower (left)
+    shoulder, negative the other way.
+  R eye / L eye — how brightly that eye's crystal is lit, 1 dim to 10
+    blazing. THE TWO EYES ARE DELIBERATELY OUT OF STEP: the left eye is
+    always doing what the right eye did one frame earlier. Draw them at the
+    two different numbers given. Never match them up. This is the single
+    thing that makes him look wrong, and it must survive.
+  rig node — which spine on his head rig is lit, counting 1 at the front to
+    7 at the back. Only that one is lit; the rest are dull steel. The lit
+    pulse travels front to back over his skull. "—" means none are lit.
+  breath — how far his chest has risen, 0 at rest to 2 at the top of a
+    breath. This is slower than the bounce: one long breath across the
+    whole sheet.
+  mask lift — how far the hanging gas mask has swung up off his chest.
+    0 rests against him, 3 is highest off him.
+  mask tilt — the mask's sideways swing in degrees, positive toward his
+    right.
 
 HANDS, exactly:
   Frames 1-3   his right thumb is hooked into the mask's chest strap,
-               fingers still. His left hand hangs loose and open at his
-               side; its fingers curl into a loose fist on frame 2 and
-               open again on frame 3.
+               fingers still. His left hand hangs loose and open; its
+               fingers curl to a loose fist on frame 2 and open on frame 3.
   Frames 4-5   his right index finger taps the chest strap — lifted on
                frame 4, back down on frame 5.
   Frames 6-8   right thumb hooked again, still. Left hand hangs open.
 
-HIS MOUTH: a closed grin of sharp serrated teeth in every frame. It is
-slightly wider on frames 6 and 7 than on the others.
+HIS MOUTH: a closed grin of sharp serrated teeth in every frame, slightly
+wider on frames 6 and 7.
 
-THE MOST IMPORTANT RULE — THE MASK IS HEAVY AND IT LAGS BEHIND HIM:
-His bounce peaks on frames 2 and 6. The mask reaches its own extremes TWO
-FRAMES LATER, on frames 4 and 8. It is on a strap and it does not keep up
-with him. Do not draw the mask swinging in time with his body — if the mask
-and the body peak in the same frame the whole thing reads as a rigid prop
-instead of a weight on a strap. The hood bunched on his shoulders and the
-hem of his jacket follow the mask, not the body.
+WEIGHT AND CLOTH — THE MOST IMPORTANT PART OF THIS BRIEF.
+Everything hanging off him is heavy and NONE of it keeps up with his body.
+His bounce peaks on frames 2 and 6. Each of these reaches its own extreme a
+set number of frames LATER:
+
+  the gas mask on its strap ........ 2 frames late, so frames 4 and 8
+  the open hem of his jacket ....... 2 frames late
+  the green lining panels hanging
+    down his front .................. 2 frames late, and they are the
+                                      lightest cloth on him, so they travel
+                                      furthest
+  the hood bunched at his shoulders   2 frames late
+  the loose harness strap ends ..... 2 frames late
+  his sleeve cuffs ................. 1 frame late
+  the orange cable on his head rig .  3 frames late
+
+Do NOT draw any of it swinging in time with his body. If the cloth and the
+body peak in the same frame the whole figure reads as one rigid prop. The
+lag IS the weight. On every frame, his body is already somewhere and his
+clothes are still arriving.
 
 KEEP IDENTICAL IN EVERY FRAME: his design, his colours, his outfit, every
 strap and buckle, the holstered pistol at his thigh, the flat cel shading,
-the hard black outline, the white background. Only the things in the table
-and the hand notes change.
+the hard black outline, the white background. Only the things in the table,
+the hand notes and the cloth change.
 
 NO two frames may be identical copies. NO frame may be a large jump from the
 one before it.
@@ -405,31 +471,28 @@ one before it.
 
 ## Prompt — sheet 2 of 2 (frames 9–16)
 
-Identical to sheet 1 except for the table and the hand notes. Send the same
-character sheet reference **and** sheet 1, so the size carries over.
+Same opening, the same eye and cloth sections. Send the character sheet
+**and** sheet 1 so the size carries over.
 
 ```
-[same opening as sheet 1, then:]
-
 This is the SECOND half of the same animation. Attached is the first half —
 draw this character at EXACTLY the same size as he is in that sheet, with
 his feet on the same baseline.
 
-FRAME 9   heels 2 | head  0 | eyes 8  | mask lift 2, tilt +2 | cable +1
-FRAME 10  heels 3 | head +5 | eyes 9  | mask lift 1, tilt  0 | cable  0
-FRAME 11  heels 1 | head +9 | eyes 6  | mask lift 2, tilt -2 | cable  0
-FRAME 12  heels 0 | head +11| eyes 4  | mask lift 3, tilt -4 | cable -1
-FRAME 13  heels 2 | head +12| eyes 7  | mask lift 2, tilt -2 | cable -1
-FRAME 14  heels 3 | head +11| eyes 10 | mask lift 1, tilt  0 | cable  0
-FRAME 15  heels 1 | head +10| eyes 8  | mask lift 2, tilt +2 | cable  0
-FRAME 16  heels 1 | head +10| eyes 6  | mask lift 3, tilt +4 | cable +1
+FRAME 9   heels 2 | head   0 | R eye 8  | L eye 4  | rig node 1 | breath 1 | mask lift 2, tilt +2
+FRAME 10  heels 3 | head  +5 | R eye 9  | L eye 8  | rig node 2 | breath 0 | mask lift 1, tilt  0
+FRAME 11  heels 1 | head  +9 | R eye 6  | L eye 9  | rig node 3 | breath 0 | mask lift 2, tilt -2
+FRAME 12  heels 0 | head +11 | R eye 4  | L eye 6  | rig node 4 | breath 0 | mask lift 3, tilt -4
+FRAME 13  heels 2 | head +12 | R eye 7  | L eye 4  | rig node 5 | breath 1 | mask lift 2, tilt -2
+FRAME 14  heels 3 | head +11 | R eye 10 | L eye 7  | rig node 6 | breath 1 | mask lift 1, tilt  0
+FRAME 15  heels 1 | head +10 | R eye 8  | L eye 10 | rig node 7 | breath 1 | mask lift 2, tilt +2
+FRAME 16  heels 1 | head +10 | R eye 6  | L eye 8  | rig node — | breath 0 | mask lift 3, tilt +4
 
 HANDS, exactly:
   Frame 9      his right hand comes off the chest strap and drops to rest
                on the grip of the holstered pistol at his thigh.
-  Frames 10-12 he drums his fingers on the pistol grip — index finger
-               raised on frame 10, middle finger on frame 11, ring finger
-               on frame 12.
+  Frames 10-12 he drums his fingers on the pistol grip — index raised on
+               frame 10, middle on frame 11, ring on frame 12.
   Frame 13     his right hand lifts off the grip, halfway back up.
   Frames 14-16 his right thumb is hooked back into the chest strap.
   Left hand    hangs loose and open throughout, except frames 10, 11 and 12
@@ -437,9 +500,13 @@ HANDS, exactly:
 
 HIS MOUTH: the closed serrated grin, slightly wider on frames 12, 13 and 14.
 
-THE MASK LAGS: his bounce peaks on frames 10 and 14; the mask reaches its
-extremes two frames later, on frames 12 and 16.
+THE CLOTH STILL LAGS: his bounce peaks on frames 10 and 14, so the mask, the
+jacket hem, the green lining panels, the hood and the strap ends all reach
+their extremes on frames 12 and 16, and the head-rig cable three frames
+behind rather than two.
+
+THE EYES STILL DO NOT MATCH. The left is still one frame behind the right.
 
 THE LOOP MUST CLOSE: frame 16 runs straight back into frame 1, so frame 16
-is close to frame 1 but not a copy of it.
+is close to frame 1 without being a copy of it.
 ```
