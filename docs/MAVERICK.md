@@ -1008,3 +1008,120 @@ neighbours — almost the same drawing.
   □ The hand's journey back up is smooth
   □ Frame 16 looks like a neighbour of the attached sheet's frame 1
 ```
+
+---
+
+# Take 4 — the face only
+
+## The mistake
+
+Take 3's brief said the eyes were *"CYBERNETIC IMPLANTS, not lamps —
+translucent green crystal lit from BEHIND so light comes through the crystal
+rather than shining out of it… Not a glow effect, not a bloom."* That was
+invented from Cole's engine spec, and it removed exactly the thing that made
+him look unhinged.
+
+Measured, take 3's eyes are *brighter* than take 1's — peak green 231
+against 196, 623 pixels against 385. The numbers say it got better. The
+numbers were measuring the wrong thing. Side by side the difference is:
+
+| | take 1 (wanted) | take 3 (made) |
+|---|---|---|
+| eye interior | solid green disc, **no pupil** | dark iris ring inside the green |
+| face lighting | in shadow, eyes are the only light | evenly lit, pleasant |
+| grin | wide, serrated, across the whole mouth | small closed smile |
+
+He looks *sweet* in take 3. He is not supposed to look sweet.
+
+## The fix, scoped as small as possible
+
+The take 3 animation is good — CoV 0.15, both joins held, 495px figures,
+620 colours. Nothing about the body or the timing needs to change. So this
+is not another full regeneration: it is the same two sheets, redrawn with
+**only the face different**, with take 1's sheet attached as the face
+reference.
+
+Two sheets in, two sheets out, everything below the collar untouched.
+
+## Prompt — take 4, run once per sheet
+
+Attach the take 3 sheet being fixed **plus** take 1's sheet 1 as the face
+reference.
+
+```
+Two images are attached.
+
+  IMAGE A — the 8-frame animation sheet to redraw.
+  IMAGE B — a sheet of the same character with the FACE I want.
+
+Redraw IMAGE A exactly as it is, changing ONLY his face.
+
+═══ WHAT STAYS EXACTLY THE SAME AS IMAGE A ═══
+Everything from the collar down, in all 8 frames:
+  - the same 2 x 4 layout, same cell positions, same white background
+  - his body position and pose in each frame, unchanged
+  - the same size, the same floor line, the same centring
+  - the jacket, the green lining, every strap, buckle and pouch
+  - the gas mask hanging on his chest and exactly where it sits per frame
+  - the orange glove cuffs, the holstered pistol, the trousers, the boots
+  - his hair, the green streaks, the head rig and its lit spine
+  - the flat cel shading and the hard black outline
+Do not re-pose him. Do not resize him. Do not move anything. If you changed
+something below his jaw, you have gone wrong.
+
+═══ WHAT CHANGES — HIS FACE, AND IT IS THREE SPECIFIC THINGS ═══
+
+1. THE EYES ARE SOLID GLOWING DISCS WITH NO PUPIL.
+   In IMAGE A each eye has a dark ring or pupil inside the green. REMOVE IT.
+   Each eye is one flat, solid, unbroken shape of bright green, edge to
+   edge, with nothing darker inside it. No pupil, no iris, no highlight, no
+   catchlight. Like a lamp behind a lens, not like an eye with a green
+   colour. Look at IMAGE B — that is the right amount of nothing inside them.
+
+2. HIS FACE IS IN SHADOW SO THE EYES ARE THE BRIGHTEST THING ON HIM.
+   In IMAGE A his face is evenly lit and his skin is pale. Darken it. Put
+   his brow, his eye sockets and the upper half of his face into shadow, the
+   way IMAGE B does, so the green is the only light coming off him. The
+   shadow is a hard-edged flat shape, not a soft gradient — this is still
+   cel shading. He should read as a face lit from inside by two green
+   lights, and nothing else.
+
+3. THE GRIN IS WIDE, OPEN AND FULL OF TEETH.
+   In IMAGE A he is doing a small closed smile. He looks friendly. He is
+   not friendly. Give him the grin from IMAGE B: stretched wide across his
+   whole face, corners pulled back well past the edges of his nose, lips
+   parted, showing a full row of sharp serrated teeth top and bottom. It
+   should look like too much grin for the face it is on.
+
+═══ THE EXPRESSION IS CRAZY, AND IT CHANGES FRAME TO FRAME ═══
+He is not calm. He is wired and it shows in his eyes, and the look is never
+quite the same twice. Across the 8 frames vary these:
+
+  - how WIDE each eye is open. Some frames both are wide and staring. Some
+    frames one is narrowed to a slit while the other stays wide. They are
+    almost never the same as each other.
+  - how BRIGHT each eye burns. Keep the brightness difference that is
+    already in IMAGE A — the two eyes are never equally bright in any frame.
+  - the ANGLE of his eyebrows. One up and one down in some frames, both
+    pulled down hard in others.
+  - how wide the grin is, from wide to even wider. It never closes and it
+    never goes flat.
+
+Specifically, across the eight frames:
+  Frame 1  both eyes wide, brows level, grin wide
+  Frame 2  left eye narrowing, right brow up, grin wider
+  Frame 3  left eye a slit, right eye wide, grin widest — nearly a laugh
+  Frame 4  both eyes wide again, both brows down hard, grin wide
+  Frame 5  right eye narrowing, left brow up, grin wider
+  Frame 6  right eye a slit, left eye wide, grin widest
+  Frame 7  both eyes wide, brows level, grin wide
+  Frame 8  both eyes very wide and staring straight out, grin wide
+
+═══ CHECK BEFORE FINISHING ═══
+  □ Everything below his jaw is identical to IMAGE A in all 8 frames
+  □ Neither eye has a pupil, an iris ring or a highlight in any frame
+  □ His face is in shadow and the eyes are the brightest thing on him
+  □ His mouth is open and showing serrated teeth in every frame
+  □ The grin is wider than it is in IMAGE A in every frame
+  □ The two eyes differ — in width, in brightness, or both — in every frame
+```
