@@ -253,3 +253,41 @@ Also: keep the cell narrow. `commonFigure()` takes the minimum of
 `unit * min(1, avail/cell_w)` across the whole cast, so a wide cell does not
 just shrink her — it can shrink **everyone**. The wing, parts and fragments
 stay within about one body-width sideways and half a head-height above.
+
+## Take 3: good art, wrong shape
+
+The v4 generation (`sprites/angi/ref/take3_half_ritual.png`) is the best
+Angi so far and still unusable, for a reason that only appears at display
+size.
+
+Rendered at 63–96 px, **the machine parts hanging out to her left balance the
+cable wing on her right**, and she reads as a symmetrical winged moth. Her
+body becomes a dark strip roughly 18 px wide. The one-sided wing was the
+entire visual signal that she is half-transformed, and the composition
+cancels it.
+
+Measured: content extent 1036 × 1425, aspect **0.73** — nearly square.
+
+### What can and cannot be fixed after generation
+
+Worth separating, because three briefs were spent on the wrong half:
+
+| problem | fixable in post? |
+|---|---|
+| colour count (1885 vs 650 ceiling) | **yes** — the export palette-locks it; Maverick went 670 → 112 with no visible loss |
+| painterly rendering | mostly — the lock flattens a lot of it |
+| detail too fine to read | no |
+| wide or symmetrical silhouette | **no** |
+| body too small a fraction of the cell | **no** |
+
+So colour count should not be briefed at all. It cost words in v4 for
+nothing. The brief's job is the silhouette, the feature sizes and the aspect
+ratio — the things that are decided at generation time and permanent after.
+
+### The composition rule for this character
+
+One side only. The wing extends; nothing else does. The machine parts tuck in
+against her body and overlap her outline rather than floating out beside her.
+As a black shape she must read as a figure with **one** wing — lopsided. Image
+clearly taller than wide, roughly 2:3, with her body at least a third of the
+total width.
