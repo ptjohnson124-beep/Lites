@@ -6,7 +6,7 @@ before it can come apart.
 
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
-| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v3 ready** |
+| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v4 ready** |
 | 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
 | 3 | prior-state idle | new chat | approved sprite 1 | after 1 lands |
 | 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
@@ -22,208 +22,216 @@ to redo something; stay in the thread only to continue from something good.
 
 ---
 
-# PROMPT 1 v3 — Angi, HALF RITUALIZED (her current state)
+# PROMPT 1 v4 — Angi, half ritualized, BUILT FOR 90 PIXELS
 
-**New chat. Attach BOTH: `angi_prior_state.png` as IMAGE A (her actual state)
-and `angi_ORIGINAL_art.jpg` as IMAGE B (the hardware reference).**
+**New chat. Attach `angi_prior_state.png` as IMAGE A and
+`angi_ORIGINAL_art.jpg` as IMAGE B.**
 
-v1 and v2 both failed the same way: they described a person standing with her
-gear. She is not that. She is **half ritualized** — mid-transformation,
-floating, coming apart — and that is the whole sprite.
+v3 had the right content and the wrong scale — it was a brief for a poster.
+Measured: her reference art is **1251 colours** against a house ceiling of
+650, and at the 63–96 px the tracker actually draws at, the glitch, the fine
+cables and her face are all sub-pixel mush. v4 keeps every idea and rebuilds
+it out of shapes big enough to survive.
+
+The governing rule: **a feature smaller than 3% of her height does not exist.**
 
 ```
 I am giving you two reference images of a character called Angi.
 
 IMAGE A is Angi as she is NOW: half-transformed, glitching apart, gold current
-crawling over her, fragments of her breaking off into the air.
+crawling over her. Use it for her STATE and her MOOD.
 
-IMAGE B is the same character before any of that, and it is there for ONE
-reason: it shows what her machine is actually built from. Use it for the
-hardware only.
+IMAGE B shows what her machine is built from. Use it for the HARDWARE only.
 
-YOUR TASK: draw her as a single full-body character sprite on a plain white
-background, in the state IMAGE A shows — half ritualized.
+YOUR TASK: draw her as a single full-body GAME SPRITE on a plain white
+background, in the half-ritualized state IMAGE A shows.
 
-She must look OMINOUS and IMPOSING. Not cute, not cosy, not cheerful. This is
-a boss. Someone seeing this should be uneasy.
+=== READ THIS FIRST: THIS IS A SPRITE, NOT AN ILLUSTRATION ===
 
-=== THE MOST IMPORTANT THING: SHE IS HALF RITUALIZED ===
+This image will be displayed about 90 PIXELS TALL in a game. That is smaller
+than a thumbnail. It completely controls how it must be drawn.
 
-A transformation is happening to her and it is not finished. It is eating her
-from the TOP DOWN:
+  - Anything smaller than about 1/30th of her body height will VANISH. Do not
+    draw it.
+  - Use BIG SIMPLE SHAPES with hard outlines and strong colour separation.
+  - Use FEW COLOURS. Flat blocks of colour with one shadow tone each. No
+    gradients, no airbrushing, no painted texture, no rendered highlights, no
+    grain, no noise.
+  - Think of a clean flat cel-shaded fighting-game character select portrait,
+    not a painted illustration.
 
-  - Her HEAD, HAIR AND SHOULDERS are coming apart — breaking into hard-edged
-    rectangular pixel blocks that detach and drift up and outward into the air
-    around her
-  - Her CHEST AND ARMS are frayed at the edges, with smaller fragments lifting
-    off
-  - Her HIPS AND LEGS are still solid and whole
-  - Her FEET are completely intact
+The references are painted and detailed. DO NOT imitate their rendering. Take
+the design from them and redraw it flat, bold and simple.
 
-The fragmentation must be heaviest above her head and must thin out to nothing
-by her knees. Roughly five times as much breakup at the top as at the bottom.
+=== HER SILHOUETTE IS THE WHOLE JOB ===
 
-This is not a filter laid over the whole picture. It is her body failing in one
-direction.
+At this size people read the outline before anything else. Hers must be
+instantly recognisable in black alone: a floating figure, a big round mass of
+wool, two horns, and one ragged wing on a single side.
 
-=== THE GLITCH — draw it as real geometry, not as a blur ===
+Keep her outline CLEAN and READABLE. Do not fringe it with small details.
 
-  - Hard-edged RECTANGULAR BLOCKS of her, displaced sideways from where they
-    should be, in a range of sizes from tiny to a hand's width
-  - Whole horizontal SLICES of her shifted left or right, like a torn scanline
-  - CHROMATIC SPLIT at the torn edges: a thin cyan #4FD6E8 offset on one side
-    and a warm red-orange on the other
-  - Loose blocks drifting away from her into clear white space, getting smaller
-    and sparser the further out they go
-  - A few blocks that are pure flat colour with no detail in them at all
+=== SHE IS HALF RITUALIZED — coming apart from the head down ===
 
-No soft blur. No motion smear. No gaussian glow. Hard edges on every fragment.
+A transformation is eating her downward:
+
+  - head, hair and shoulders breaking into pieces
+  - chest and arms ragged at the edges
+  - hips and legs solid
+  - feet completely whole
+
+Draw this with BIG BLOCKS, not fine static:
+
+  - Exactly 10 to 14 fragments in the whole image. No more.
+  - Each fragment is a hard-edged RECTANGLE, and each is LARGE — roughly the
+    size of her hand, or bigger. None smaller than her eye.
+  - They sit close in around her head and shoulders and drift outward and
+    upward, getting sparser. The furthest ones are no more than one head-width
+    away from her.
+  - Each is a flat block of solid colour lifted from her body — a slab of wool
+    cream, a slab of black, a slab of skin tone. No detail inside them.
+  - Two or three horizontal SLICES of her head and shoulders shifted sideways
+    by about half a head-width, like a torn scanline.
+
+  X No fine pixel static. X No chromatic fringing or colour-split edges — it
+  is invisible at this size. X No blur, smear or glow. X No dust or speckle.
 
 === GOLD CURRENT ===
 
-Bright gold #E8B13A electrical arcs crawl over her whole body — branching,
-thin, forking like lightning. They run along her limbs, jump between the
-machine parts around her, and are brightest where she is breaking apart worst.
-This is the transformation burning through her.
+Bright gold #E8B13A lightning over her body. Draw only 5 or 6 arcs TOTAL, each
+THICK and boldly forked, running the length of a limb or across her chest.
 
-=== HER MACHINE — coiled around her, NOT held ===
+  X Not a fine web. X Not hairline branching. Thin lines disappear at sprite
+  size. Fewer and fatter.
 
-Her RAM-SPAWNER has come apart. Its pieces now hang and coil AROUND her body on
-thick black cables, like extra limbs that belong to her.
+=== HER MACHINE — coiled to her, not held ===
 
-Use IMAGE B for what the pieces are. They must stay recognisably the same
-hardware:
+Her RAM-SPAWNER has come apart and its pieces hang around her on cables.
 
-  - the GIANT SMARTPHONE chassis with its triple camera array
-  - the NINTENDO SWITCH with its neon green and pink controllers
-  - the GREY FINNED PC HEATSINK PANELS
-  - the CONSOLE from the base of the rig
-  - sections of the NEON LIME ROLL-CAGE with white stripe markings
+Use only THREE pieces, chosen because they are recognisable as blocky
+silhouettes, and draw each one LARGE — each about the size of her head:
 
-These float and hang around her at different heights — one over each shoulder,
-one low at her hip, one behind her — each one slung on its own thick cable. The
-cables wrap and coil around her arms, her waist and her legs on their way out
-to the pieces. Several screens are still on and lit.
+  1. the GIANT SMARTPHONE slab, its three camera lenses drawn as three big
+     simple circles, floating over her right shoulder
+  2. a GREY FINNED HEATSINK BLOCK, fins as four or five thick bold lines, low
+     at her left hip
+  3. a NEON LIME ROLL-CAGE SECTION with one white stripe, behind her head
 
-SHE IS NOT HOLDING ANYTHING. Both hands are empty and open. There is no game
-controller anywhere in this image.
+  X Do not draw the Switch, the console, the stylus or the small devices. They
+  are too small to read and they clutter her outline.
 
-=== THE WIRE WING ===
+Each hangs below its own thick cable. SHE IS HOLDING NOTHING. Both hands are
+empty and open. There is no game controller in this image.
 
-On ONE side of her only — her left, the viewer's right — a WING made of cables.
+=== THE WIRE WING — one side only ===
 
-Dozens of black cables of different thicknesses fan out and up from her
-shoulder blade in the shape of a spread wing. They arc out, then fall, so the
-wing reads as heavy rather than light. The longest cables trail far down past
-her feet. Gold current runs along some of them.
+From her LEFT shoulder blade (the viewer's right) a wing of cables.
 
-The other shoulder has NO wing. That asymmetry is the point: she is half
-transformed, and only half of her has wings yet.
+  - Only 8 to 10 cables, each THICK — as thick as her finger
+  - They fan up and out, then fall, so the wing reads heavy rather than light
+  - Together they must make ONE bold readable wing shape, not a thin scribble
+  - The longest two or three trail down past her feet
+  - The other shoulder has NO wing at all
+
+That asymmetry is the half, and at this size it is the clearest signal that
+something is wrong with her.
 
 === SHE IS FLOATING ===
 
-Her feet hang a short distance off the ground, toes pointed slightly down,
-weight gone out of her legs.
+Her feet hang off the ground, toes pointed slightly down. A soft dark oval
+shadow on the ground below her, clearly separated from her feet.
 
-THE WAY YOU SELL THIS IS WITH WHAT HANGS. Because nothing is holding her up,
-every loose thing on her falls straight down in a dead plumb line:
+Because nothing holds her up, everything loose falls in a dead plumb line:
+her coat hangs long and narrow, the cables drop vertically before curving out
+to the machine parts, the wing's long cables trail straight down.
 
-  - her coat hangs straight down, pulled long and narrow
-  - the cables drop vertically before curving away to the machine parts
-  - the wing's long cables trail straight down
-  - her leg wraps hang slightly loose
+=== WEIGHT — everything except the fragments must look heavy ===
 
-Draw a soft shadow on the ground beneath her, separated from her feet.
+  - THE WOOL compresses and flattens where it rests on her shoulders, and
+    stretches long where it hangs. It never floats outward.
+  - EVERY CABLE SAGS in a deep curve. No cable is a straight line. Thicker
+    cables sag more.
+  - EACH MACHINE PART hangs BELOW where its cable attaches, pulling that cable
+    straight and taut above it while the slack gathers underneath.
+  - HER COAT PULLS DOWN on her shoulders and creases there.
+  - Only the glitch fragments rise. They have stopped being matter.
 
-=== WEIGHT — every object must look like it has mass ===
-
-This keeps getting left out. Nothing here is weightless:
-
-  - HER WOOL is heavy. It compresses and flattens where it sits on her
-    shoulders, and stretches long where it hangs. It does not float outward.
-  - THE CABLES SAG. Each one hangs in a deep natural curve between its two
-    ends. Thicker cables sag more. No cable is a straight line.
-  - THE MACHINE PARTS ARE HEAVY. Each hangs BELOW the point its cable attaches
-    to, pulling that cable taut and straight above it while the slack gathers
-    below.
-  - HER COAT PULLS DOWN on her shoulders, creasing the fabric there.
-  - The only things that rise are the glitch fragments, because they have
-    stopped being matter.
-
-=== HER DESIGN — keep all of it ===
+=== HER DESIGN ===
 
   - Dark brown skin, bright green eyes
-  - SHEEP WOOL HAIR: thick cream-white wool in distinct rounded lobes with
-    clean outlines, heavy, falling past her shoulders. Not a soft cloud.
-  - TWO GREY HORNS curling back from her head, partly buried in the wool
-  - A translucent visor pushed up on her forehead, violet and blue iridescent
+  - SHEEP WOOL HAIR: cream-white, drawn as about a dozen BIG rounded lobes with
+    thick outlines. Big simple bumps, not many small curls.
+  - TWO GREY HORNS curling back, drawn large and clearly clear of the wool so
+    they read in silhouette
+  - A violet visor pushed up on her forehead — one simple flat shape
   - One round glowing amber lens at her right temple
-  - A heavy SHEEP WOOL COAT worn open, with a visible collar, lapels and hem so
-    it reads as a separate garment from her hair
-  - Black bodysuit and shorts, belted
-  - Neon lime padded wraps on thighs and shins
-  - Cream bandage wrapping on her lower legs
+  - A heavy wool COAT worn open, with a clear collar and hem so it reads as a
+    separate garment from her hair
+  - Black bodysuit and shorts
+  - Neon lime wraps on thighs and shins — big flat blocks of colour
+  - Cream bandage on her lower legs
 
-Her hair and coat must NOT merge into one shape. Draw the boundary. Together
-they should take up about a third of the image, not two thirds.
+Hair and coat must NOT merge into one mass. Together they take up about a
+third of the image, not two thirds.
 
-=== COLOURS ===
+=== COLOURS — use only these, flat, one shadow tone each ===
 
-  neon lime        #B4DC28    gold current     #E8B13A
-  wool cream       #E3D6C2    shadow           #C8B4A0
-  dark skin        #8C6B55    deep shadow      #78503C
-  black            #141414    visor            #C9A6FF
-  glitch cyan      #4FD6E8
+  neon lime     #B4DC28     gold current   #E8B13A
+  wool cream    #E3D6C2     wool shadow    #C8B4A0
+  dark skin     #8C6B55     skin shadow    #78503C
+  black         #141414     visor violet   #C9A6FF
+  grey metal    #9AA0A6
 
-=== HER POSE AND FACE ===
+Do not introduce other colours. Keep the total number of distinct colours in
+the finished image LOW — this is a flat-shaded game sprite.
 
-Hanging in the air, upright, squared to the viewer, shoulders low and level.
-Arms loose at her sides with the hands open and empty, fingers slightly spread.
-Chin DOWN, looking up at the viewer from under her brow.
+=== POSE AND FACE ===
+
+Hanging upright in the air, squared to the viewer, shoulders low and level.
+Arms loose at her sides, hands open and empty. Chin DOWN, looking up at the
+viewer from under her brow.
+
+She must look OMINOUS and IMPOSING. This is a boss. Not cute, not cosy.
 
 Her teeth are GRITTED:
   - Lips parted and pulled back horizontally
   - Upper and lower teeth PRESSED TOGETHER along their whole length — a thin
     closed line of teeth, not an open mouth
-  - Jaw muscle tight and visible at the hinge
   - Brows drawn down and in, a hard crease between them
-  - Eyes narrowed, fixed on the viewer
+  - Eyes narrowed and fixed on the viewer
 
-She is enduring this, not enjoying it.
+Draw the face with FEW, BOLD marks. At this size it is two angry eye shapes,
+one hard brow line and one gritted mouth line. Do not render it finely.
 
-  X No smile. X No grin. X No open shouting mouth. X No raised mouth corners.
+  X No smile. X No grin. X No raised mouth corners.
 
-Do NOT draw a T-pose. Do NOT draw her standing on the ground. Do NOT draw her
-sitting or crouching.
+Do NOT draw a T-pose. Do NOT stand her on the ground. Do NOT draw her sitting.
 
-=== PROPORTION AND RENDERING ===
+=== KEEP HER COMPACT ===
 
-Tall adult woman, about six and a half heads. Flat cel shading, clean black
-line art, hard-edged shadows. No airbrushing, no painterly blending. The only
-things that glow are the gold current, the amber lens and the lit screens.
+Her cell has to stay narrow or she renders smaller than everyone else. The
+wing, the machine parts and the fragments must all stay CLOSE to her body —
+nothing further out sideways than about one of her body-widths, and nothing
+above her head by more than half a head-height.
 
-Keep the distinct colour count low — this is a game sprite.
+Spread nothing wide. Tuck it all in around her.
 
 === BACKGROUND ===
 
-Plain flat WHITE and completely empty. No magenta, no pink, no background
-texture, no text, no logos, no UI panels, no title cards, no second view.
-Only the figure, her floating machine parts, her wing and her drifting
-fragments.
+Plain flat WHITE and completely empty. No magenta, no pink, no texture, no
+text, no logos, no UI panels, no title cards, no second view.
 
 === CHECK BEFORE YOU FINISH ===
 
-  1. Is she floating, with a shadow on the ground below her feet?
-  2. Is the breakup heaviest above her head and absent at her feet?
-  3. Are the fragments hard-edged rectangular blocks, not a blur?
-  4. Are her machine parts hanging around her on coiled cables, with none of
-     them in her hands?
-  5. Is there a cable wing on ONE side only?
-  6. Does every cable sag in a curve, with the heavy parts hanging below their
-     attachment points?
-  7. Is gold current branching over her body?
-  8. Are her teeth gritted with no smile at all?
-  9. Does she look ominous and imposing rather than cosy?
+  1. Is it drawn FLAT — no gradients, no painted texture, no rendered noise?
+  2. Would the silhouette alone still read as her?
+  3. Are there 10-14 LARGE rectangular fragments, none tiny?
+  4. Are there only 3 machine parts, each about head-sized?
+  5. Is the wing 8-10 thick cables on ONE side, making one bold shape?
+  6. Is she floating, with a separated shadow below?
+  7. Does every cable sag, with the heavy parts hanging below their cables?
+  8. Are her teeth gritted with no smile?
+  9. Is everything tucked close to her body rather than spread wide?
  10. Is the background plain white and completely empty?
 ```
 

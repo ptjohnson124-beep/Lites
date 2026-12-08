@@ -219,3 +219,37 @@ Recorded because these were dropped from three consecutive briefs:
    like extra limbs. She holds nothing. No controller.
 6. **Ominous and imposing.** She is boss-adjacent. Chin down, looking up from
    under the brow, teeth gritted. Not cosy, not cheerful.
+
+## Scale is a design constraint, not a finishing step
+
+Measured, after v3 was written as a brief for an illustration rather than a
+sprite:
+
+| | colours at 800px |
+|---|--:|
+| Angi's reference art | **1251** |
+| generated take 2 | 960 |
+| Maverick's accepted sheet | 549 |
+| house range | 150–647 |
+| Cole's rejected rebuild | 1326 |
+
+Her art sits beside the Cole rebuild that was thrown out for looking like it
+came from another game. And `bb_atlas.py` puts the cast on screen at **63–96
+px tall**; rendered at that size the reference's glitch, cables and face are
+all sub-pixel mush.
+
+**The rule that falls out: a feature smaller than ~3% of body height does not
+exist.** Every idea survives, but only rebuilt at a size that reads:
+
+| idea | illustration version | sprite version |
+|---|---|---|
+| glitch | hundreds of fine fragments, chromatic fringing | **10–14 hand-sized slabs**, no fringing |
+| gold current | fine branching web | **5–6 thick forked arcs** |
+| the machine | phone, Switch, heatsinks, console, stylus | **3 head-sized pieces**; the rest clutters the outline |
+| wire wing | dozens of thin cables | **8–10 finger-thick cables**, one bold shape |
+| face | fully rendered | two eye shapes, one brow line, one mouth line |
+
+Also: keep the cell narrow. `commonFigure()` takes the minimum of
+`unit * min(1, avail/cell_w)` across the whole cast, so a wide cell does not
+just shrink her — it can shrink **everyone**. The wing, parts and fragments
+stay within about one body-width sideways and half a head-height above.
