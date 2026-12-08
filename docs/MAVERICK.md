@@ -259,6 +259,27 @@ Everything else stays exactly as it is in the reference image.
 
 ---
 
+# v2 — measured
+
+| | v1 | **v2** | asked for |
+|---|--:|--:|--:|
+| heads | 5.7 | **~5.3** | 5 |
+| colours | 359 | **362** | under 650 |
+| ink box | 458x1423 | 577x1417 | — |
+| pose | symmetric | **stanced** | stanced |
+
+Accepted as the base. He now sits between Kevanna at 3.1 and Neven at 5.7
+rather than equal to Neven, the stance is asymmetric at every joint, and the
+wear came through on the trousers and boots.
+
+**The mohawk did not take.** The spines still sit in an arc across the front
+of his skull rather than running front to back. Left as it is — it reads as a
+spiked head-rig and is not worth another generation.
+
+**The idle brief below needs no change for v2.** Its frame table already has
+his right hand at the chest strap and his left hanging loose and open, which
+is the stance v2 arrived in.
+
 # Idle
 
 ## Which way he faces
