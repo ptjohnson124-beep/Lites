@@ -759,3 +759,252 @@ the hands section and the weight section change.
   □ The mask never peaks in the same frame as the heels
   □ Frame 16 looks like a neighbour of frame 1
 ```
+
+
+---
+
+# Idle, take 3 — the 4x4 was the wrong trade
+
+## What the 4x4 actually cost
+
+| | figure | eye pixels, frame 1 |
+|---|--:|--:|
+| two sheets of 8 | 445px | **350** |
+| one 4x4 of 16 | 288px | **130** |
+
+2.4x the area, gone. The eyes lost 2.7x their pixel count, which is exactly
+why the eye work that made him look wrong stopped reading. The 4x4 removed
+both bad joins — the loop seam went from 59.2 to 15.3, better than a typical
+frame — but it paid for that with the one detail that gave him character.
+
+So: back to 445px, and solve the joins a different way.
+
+## The joins, solved by construction instead of by hope
+
+Asking sheet 2 to "match sheet 1" failed. The new approach makes the joins
+*mechanically* small:
+
+**The bounce is at its lowest point at both ends of both sheets.** Heels
+read 0 on frames 1, 8, 9 and 16. Frame 8 and frame 9 are therefore the same
+moment in the cycle, and so are frame 16 and frame 1. There is nothing to
+mismatch because both sides of each join are the bottom of a bounce.
+
+On top of that, sheet 2's first frame is specified as a **redraw of sheet 1's
+last frame**, with only the eyes changed — not "similar to", a redraw.
+
+## Choppiness: the diagnosis was wrong
+
+The last build measured a silhouette step of 11.6 to 33.4 across its frames —
+a 3x spread. The median was fine. The *unevenness* is what reads as chop: a
+sequence that moves a little, a little, then a lot looks like it skipped,
+regardless of its average.
+
+So take 3 splits the two things that were fighting each other:
+
+- **The silhouette moves smoothly and evenly.** Every value in the body
+  columns changes by at most one step between frames. The bounce is a clean
+  rise and fall, the head drifts, the hands travel continuously from one
+  place to another instead of teleporting between named poses.
+- **The interior stays irregular.** The eyes jump around, the rig nodes
+  pulse, because interior motion is free against the acceptance metric and
+  irregularity there reads as twitchy rather than as skipping.
+
+Even silhouette, jumpy interior. That is what hyperactive-but-smooth is.
+
+## Prompt — take 3, sheet 1 of 2 (frames 1–8)
+
+```
+Using the attached character sheet as the exact design reference, draw an
+8-frame animation sheet of this character.
+
+LAYOUT: one image, a 2 x 4 grid — 2 rows, 4 columns, 8 cells, no gaps.
+Frame 1 top-left, reading left to right along the top row, then left to
+right along the bottom row. Plain flat white background. No borders, no
+grid lines, no numbers, no labels.
+
+DRAW HIM LARGE. He should fill most of the height of his cell — head near
+the top, boots near the bottom, only a small margin. The fine detail on his
+face matters more than anything else in this image, so do not draw him small
+in the middle of a lot of empty space.
+
+CONSISTENCY, ALL EIGHT CELLS:
+  - exactly the same size in every cell
+  - boot soles on the same line in every cell
+  - centred the same way in every cell
+  - jacket open by exactly the same amount, showing the same width of green
+    lining, in every cell
+
+HE FACES THE VIEWER, front-on, in the stance from the reference: weight on
+one leg, right hand up at the gas mask's chest strap, left hand hanging
+loose. This is an IDLE — he stays where he is, toes never leaving the floor.
+
+═══ HIS EYES ARE THE POINT OF THIS SPRITE ═══
+Draw them large and draw them carefully. They are CYBERNETIC IMPLANTS, not
+lamps: translucent green crystal wafers set into the sockets, lit from
+BEHIND so light comes through the crystal rather than shining out of it.
+A clear flat facet cut across each one, catching the light differently from
+the rest. Three or four fine hairline filaments running out from the outer
+corner of each eye a short way into the skin of his temple. They sit a
+little too large for the sockets and a little too deep, so they look grown
+into him rather than fitted.
+
+★ THE TWO EYES ARE NEVER THE SAME BRIGHTNESS IN ANY FRAME. ★
+The left eye is always doing whatever the right eye did one frame earlier.
+Draw the two different numbers the table gives. Never match them, never
+average them. This is what makes him look wrong, and it is the single most
+important thing in the sheet after the design itself.
+
+═══ TWO KINDS OF MOVEMENT, AND THEY ARE DIFFERENT ═══
+
+HIS BODY MOVES SMOOTHLY. The bounce, his head, his arms — every one of
+these changes by a small, even amount from each frame to the next. Never a
+little, a little, then a lot. If one frame is a bigger step than its
+neighbours, the whole thing looks like it skipped. Smooth and even.
+
+HIS CYBERNETICS DO NOT. The eyes jump between brightnesses with no pattern,
+the lit node on his head rig steps along. That is where the twitchiness
+lives. Restless eyes, smooth body.
+
+═══ THE FRAME TABLE ═══
+ FRAME | heels | head | R eye | L eye | node | breath | mask lift | mask tilt
+   1   |   0   | +12  |   7   |   7   |  1   |   0    |     2     |     0
+   2   |   1   | +10  |  10   |   7   |  2   |   1    |     1     |    -2
+   3   |   2   |  +7  |   5   |  10   |  3   |   1    |     1     |    -3
+   4   |   3   |  +4  |   8   |   5   |  4   |   2    |     1     |    -2
+   5   |   3   |  +2  |   4   |   8   |  5   |   2    |     2     |     0
+   6   |   2   |  +3  |   9   |   4   |  6   |   1    |     3     |    +2
+   7   |   1   |  +6  |   6   |   9   |  7   |   1    |     3     |    +3
+   8   |   0   |  +9  |  10   |   6   |  —   |   0    |     2     |    +2
+
+  heels — how far BOTH heels are lifted off the floor, 0 flat to 3 highest.
+    Toes stay down. 3 is about one boot-sole thickness. Notice this rises
+    0,1,2,3 and falls 3,2,1,0 — one step at a time, evenly. Do not make any
+    of those steps bigger than the others.
+  head — head tilt in degrees, positive leaning toward his lower (left)
+    shoulder.
+  R eye / L eye — brightness of that eye's crystal, 1 dim to 10 blazing.
+    Different in every frame. See the rule above.
+  node — which spine on the head rig is lit, 1 at the front of his skull to
+    7 at the back. Only that one glows, the rest are dull grey steel.
+    "—" means none are lit.
+  breath — chest rise, 0 rest to 2 top of a breath.
+  mask lift — how far the hanging gas mask has swung up off his chest, 0
+    resting against him to 3 highest off him.
+  mask tilt — the mask's sideways swing in degrees, positive toward his right.
+
+═══ HIS RIGHT HAND TRAVELS, IT DOES NOT TELEPORT ═══
+Over these eight frames his right hand makes ONE continuous journey from
+the chest strap down to the pistol at his thigh. It must be a smooth path —
+each frame the hand is a little lower than the frame before, never jumping.
+
+  Frame 1  thumb hooked into the mask's chest strap
+  Frame 2  thumb still hooked, wrist beginning to turn
+  Frame 3  thumb still hooked, elbow starting to drop
+  Frame 4  hand releases the strap, still up near his chest
+  Frame 5  hand a third of the way down toward his thigh
+  Frame 6  hand two-thirds of the way down, fingers opening
+  Frame 7  fingertips reaching the grip of the holstered pistol
+  Frame 8  hand resting on the pistol grip
+
+HIS LEFT HAND hangs loose at his side the whole time. Its fingers curl
+slowly closed across frames 1 to 4 and open slowly again across 5 to 8 —
+a little more each frame, never a sudden change.
+
+═══ WEIGHT ═══
+Everything hanging off him is heavy and lags behind his body.
+His heels are highest on frames 4 and 5. The gas mask is highest on frames
+6 and 7 — TWO FRAMES LATER. It never peaks in the same frame as his heels.
+The jacket hem, the green lining panels, the bunched hood and the loose
+strap ends are all two frames behind his body as well. His sleeve cuffs are
+one frame behind. The orange cable on his head rig is three frames behind.
+
+═══ HIS MOUTH ═══ A closed grin of sharp serrated teeth in every frame,
+slightly wider on frames 5 and 6.
+
+═══ KEEP IDENTICAL ═══ His design, colours, outfit, every strap, buckle and
+pouch, the orange glove cuffs, the holstered pistol, the boots and their
+scuffing, the flat cel shading, the hard black outline, the white background.
+
+═══ CHECK BEFORE FINISHING ═══
+  □ 8 cells, 2 x 4, one image
+  □ Same size, same floor line, same centring in all 8
+  □ He fills most of his cell — the face is large enough to see detail in
+  □ The two eyes are different brightnesses in every single frame
+  □ The crystal facet and the temple filaments are visible on both eyes
+  □ No frame is a bigger step than its neighbours
+  □ The hand's journey is smooth — never jumps position between frames
+  □ The mask peaks on 6 and 7, not on 4 and 5
+```
+
+## Prompt — take 3, sheet 2 of 2 (frames 9–16)
+
+Attach the character sheet **and** finished sheet 1.
+
+```
+This is the SECOND half of the same 16-frame animation. The first half is
+attached. Draw 8 more frames, same 2 x 4 layout, same white background.
+
+★ THE MOST IMPORTANT INSTRUCTION ★
+YOUR FIRST FRAME IS A REDRAW OF THE LAST FRAME OF THE ATTACHED SHEET.
+Not "similar to it" — the same pose, the same position, the same size, the
+same everything, copied as exactly as you can manage. The ONLY thing you
+change is the brightness of his two eyes. His heels are flat on the floor
+in both. His right hand is resting on the pistol grip in both. If your
+first frame and the attached sheet's last frame do not look like the same
+drawing, the animation will visibly jump and the whole sheet is wasted.
+
+Match that sheet's scale exactly. Measure him from the top of his hair to
+the bottom of his boots in the attached sheet and draw him that same size
+here, with his boots on the same line and his jacket open by the same
+amount.
+
+═══ THE FRAME TABLE ═══
+ FRAME | heels | head | R eye | L eye | node | breath | mask lift | mask tilt
+   9   |   0   |  +9  |  10   |  10   |  1   |   0    |     2     |    +2
+  10   |   1   | +11  |   6   |  10   |  2   |   1    |     1     |     0
+  11   |   2   | +12  |   9   |   6   |  3   |   1    |     1     |    -2
+  12   |   3   | +10  |   4   |   9   |  4   |   2    |     1     |    -3
+  13   |   3   |  +7  |   8   |   4   |  5   |   2    |     2     |    -2
+  14   |   2   |  +5  |   5   |   8   |  6   |   1    |     3     |     0
+  15   |   1   |  +7  |  10   |   5   |  7   |   1    |     3     |    +2
+  16   |   0   | +10  |   7   |  10   |  —   |   0    |     2     |    +2
+
+Same column meanings as the first sheet. Same smooth-body, jumpy-eyes rule:
+the heels rise 0,1,2,3 and fall 3,2,1,0 one even step at a time, while the
+eyes jump around with no pattern and are never the same as each other.
+
+═══ HIS RIGHT HAND COMES BACK ═══
+One continuous journey from the pistol grip back up to the chest strap.
+Smooth — each frame a little higher than the last, never jumping.
+
+  Frame 9   hand resting on the pistol grip (copied from the attached sheet)
+  Frame 10  index finger lifts off the grip
+  Frame 11  index down, middle finger lifts
+  Frame 12  middle down, ring finger lifts
+  Frame 13  whole hand begins to lift off the grip
+  Frame 14  hand a third of the way back up
+  Frame 15  hand two-thirds of the way back up
+  Frame 16  fingers almost at the chest strap, about to hook the thumb in
+
+HIS LEFT HAND hangs loose, fingers curling slowly closed across 9 to 12 and
+opening slowly across 13 to 16.
+
+═══ WEIGHT ═══ Heels highest on 12 and 13; the mask highest on 14 and 15,
+two frames later, never the same frame. Jacket hem, lining panels, hood and
+strap ends two frames behind the body; sleeve cuffs one; the rig cable three.
+
+═══ THE LOOP ═══
+Frame 16 runs straight back into frame 1 of the attached sheet. In both his
+heels are flat on the floor and his hand is at the chest strap, so they are
+the same moment of the cycle. Frame 16 and that frame should look like
+neighbours — almost the same drawing.
+
+═══ CHECK BEFORE FINISHING ═══
+  □ Frame 9 is a redraw of the attached sheet's last frame, eyes aside
+  □ Same size and floor line as the attached sheet
+  □ The two eyes are different brightnesses in every single frame
+  □ The crystal facet and temple filaments are visible on both eyes
+  □ No frame is a bigger step than its neighbours
+  □ The hand's journey back up is smooth
+  □ Frame 16 looks like a neighbour of the attached sheet's frame 1
+```
