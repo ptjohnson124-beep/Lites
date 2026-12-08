@@ -70,16 +70,27 @@ From `sprites/angi/ref/angi_prior_state.png`, magenta backdrop masked out:
 
 | element | mean | dominant buckets |
 |---|---|---|
-| lime armour | `#A3AC42` | `#A0B43C` `#B4B43C` `#B4C83C` |
+| lime armour | **`#B4DC28`** (original) | filtered edit reads `#A0B43C` |
 | gold arcs | `#DCCB6E` | `#C8C850` `#B4C850` |
 | cream fur | `#E3D6C2` | `#C8B4A0` `#F0DCC8` `#DCC8B4` |
 | dark skin | `#8C6B55` | `#78503C` `#A08C78` |
 | black kit | `#201B17` | `#141414` `#000000` |
 
-**The gold already in her art is the ritualization leaking out.** Her arcs
-measure `#C8C850`–`#DCCB6E`; her ritualized `maskColor` is `#E8B13A`. Same
-family. The art drawn for her normal state already shows the process she
-reversed pushing back through. The sprite is built on that, not on a new idea.
+**CORRECTION.** An earlier version of this file claimed the gold arcs in her
+art were the ritualization leaking out of her, on the grounds that they match
+the ritualized `maskColor` `#E8B13A`. That does not hold. Those measurements
+came from `angi_prior_state.png`, which is an **edited** version of the art
+carrying a warm filter and added glitch fragments. Measured on the true
+original (`angi_ORIGINAL_art.jpg`), there are **no gold arcs at all** — the
+gold detector returns the lime green back at 32% — and the lime is a far more
+saturated neon.
+
+| | true original | the filtered edit |
+|---|---|---|
+| lime | **`#B4DC28`** | `#A0B43C` |
+| gold arcs | none | `#C8C850`–`#DCCB6E` |
+
+Use `#B4DC28`. It was a nice theory about somebody's filter.
 
 Her tracker accent `#c9a6ff` is not missing from the art either — it is the
 violet iridescence on the visor.
@@ -117,5 +128,49 @@ everything else. Her inverted halo carries the meaning.
 
 | file | what it is |
 |---|---|
-| `sprites/angi/ref/angi_prior_state.png` | her normal state, the palette source |
+| `sprites/angi/ref/angi_ORIGINAL_art.jpg` | **the true original — use this for palette and detail** |
+| `sprites/angi/ref/angi_prior_state.png` | a filtered edit of the above; warm cast, added glitch and gold arcs |
+| `sprites/angi/ref/take1_prior_base.png` | first generated base sprite; rejected, see below |
 | `sprites/angi/ref/ritual_form_reference_RED.jpg` | the silhouette to recolour; **red is wrong**, it recolours to lime + gold |
+
+
+## What the original art actually shows
+
+The source piece is titled 羊仙 / **SHEEP FAIRY** / 羊の神, subtitled
+*Royal house Internet addiction syndrome* (御宅网瘾综合征). She is a sheep god
+who became a gaming shut-in. Angi keeps all of it: **horns, sheep-wool hair,
+wool coat.**
+
+### The RAM-SPAWNER is a gaming rig, not a gun
+
+This was got badly wrong on the first pass, which described "a melee striking
+weapon on a heavy rectangular frame" and produced a generic sci-fi cannon. The
+original shows:
+
+- a **giant smartphone** chassis forming the main body — the triple camera
+  array and flash are plainly visible on the back
+- a **Nintendo Switch** docked into the left side, neon green and pink Joy-Cons
+- **PC heatsink panels** in grey and silver
+- a **console** at the base
+- a lime roll-cage frame over the top with white stripe markings
+- heavy black and green cables looping off it and pooling on the floor
+
+The name stops being arbitrary once you see it: **RAM**-SPAWNER. So does her
+whole kit — Rising Guard, Heavy Cancel, Guard Break, and *Meter Burn Finish,
+"her own added flair, not copied from any game, a technique she wrote herself
+once she understood the pattern language well enough."* Her pick quotes are
+fighting-game quotes. She is a gamer and her weapon is her setup.
+
+### She fights by playing
+
+She does not swing the rig. She holds the **lime-green controller**; the rig
+follows her, tethered by its cables. The fighting stance and the controller are
+the same joke, and the mechanics already agree with it.
+
+### The expression is not a grin
+
+The first generated base had her grinning, because the prompt asked for one.
+It should be **teeth gritted, jaw clenched** — tension, not delight. Her unit
+card runs a bar between `HOLDING BACK` (35%, slate `#5a6f85`) and `ALL OUT`
+(100%, red `#ff6b70`). The clenched jaw *is* the holding back. Her cheerful,
+apologetic barks are what she sounds like with it held.

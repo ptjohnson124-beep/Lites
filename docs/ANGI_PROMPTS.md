@@ -6,8 +6,8 @@ before it can come apart.
 
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
-| 1 | prior-state base | new chat | her prior-state art | **ready** |
-| 2 | ritualized base | **same chat as 1** | the red mecha image | **ready** |
+| 1 | prior-state base | new chat | `angi_ORIGINAL_art.jpg` | **v2 ready** |
+| 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
 | 3 | prior-state idle | new chat | approved sprite 1 | after 1 lands |
 | 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
 | 5 | transformation | new chat | sprites 1 + 2 | needs 3 and 4 to agree |
@@ -22,73 +22,139 @@ to redo something; stay in the thread only to continue from something good.
 
 ---
 
-# PROMPT 1 — prior state, base sprite
+# PROMPT 1 v2 — prior state, base sprite
 
-**New chat. Attach: `sprites/angi/ref/angi_prior_state.png`**
+**New chat. Attach `sprites/angi/ref/angi_ORIGINAL_art.jpg` (and optionally the
+filtered edit as a secondary).**
+
+v1 is dead. It asked for a grin, described the rig as a generic melee weapon,
+dropped the sheep traits and under-specified the cabling. All four came back
+wrong, as they should have.
 
 ```
-I am giving you one reference image of a character called Angi.
+I am giving you reference art of a character called Angi. Study it closely.
 
-YOUR TASK: redraw this exact character as a single clean full-body character
-sprite, standing on a plain white background, in a fighting stance.
+YOUR TASK: redraw this character as a single clean full-body character sprite,
+standing in a fighting stance on a plain white background.
 
-This is reference art, not a sprite. I need the same character, same design,
-same colours, redrawn as a usable game sprite.
+I do NOT want a copy of the reference pose. In the reference she is sitting
+down. I want the same character, same design, same hardware, redrawn standing
+and ready to fight.
 
-=== KEEP HER DESIGN EXACTLY ===
+=== WHO SHE IS ===
 
-  - Dark brown skin
-  - Voluminous cream-white curly hair, thick and wild, past her shoulders
-  - A headset visor across her eyes with a violet iridescent sheen on the glass
-    and one round glowing amber lens over her right eye
-  - Thin black cables trailing from the headset down past her jaw
-  - A huge, thick cream-coloured fur coat worn open, collar swallowing her neck
-  - A black bodysuit underneath, with a belted waist
-  - Lime-green armoured braces on her thighs and shins
-  - White bandage wrapping on her lower legs
-  - Gold electrical arcs crackling off her body, thin and branching
+A sheep god who became a gaming shut-in. Dark brown skin, green eyes. She
+fights the way she plays: she holds a controller, and her machine does the
+rest. Keep the sheep traits — they are not optional.
 
-=== USE THESE EXACT COLOURS ===
+=== HER DESIGN — keep all of it ===
 
-  lime green armour    #A0B43C   flat painted plate colour
-  gold arcs            #C8C850   bright, glowing, thin and branching
-  cream fur and hair   #E3D6C2   with shadow at #C8B4A0
-  dark skin            #8C6B55   with deeper shadow at #78503C
-  black bodysuit       #141414
-  visor sheen          #C9A6FF   violet iridescence on the glass only
+  - Dark brown skin, bright green eyes
+  - SHEEP WOOL HAIR: thick cream-white wool in distinct rounded clumps, piled
+    high and falling past her shoulders. Drawn as separate curled lobes with
+    clean outlines, NOT as a soft formless cloud and NOT as ordinary curls.
+  - TWO SMALL HORNS curling back from her head, grey, partly buried in the wool
+  - A translucent visor pushed UP onto her forehead, violet and blue iridescent
+    glass, with thin black cables running from it down past her jaw
+  - One round glowing amber lens at her right temple
+  - A heavy SHEEP WOOL COAT worn open — the same lobed wool as her hair, with a
+    clear collar, clear lapels and a clear hem so the coat reads as a separate
+    garment and not as more hair
+  - A black bodysuit and black shorts underneath, with a belt
+  - Neon green padded wraps on her thighs and shins
+  - Cream bandage wrapping down her lower legs, with small printed text on it
 
-=== HER WEAPON — draw it carefully, it matters later ===
+IMPORTANT: her hair and her coat are the same material but must NOT merge into
+one shape. Draw a visible boundary between them. In a previous attempt they
+blended into a single enormous fluffy mass and the figure was lost inside it.
+The wool should take up roughly a third of the image, not two thirds.
 
-She carries the RAM-SPAWNER: a massive lime-green and black mechanical weapon,
-roughly as tall as she is. It is NOT a rifle — it is a melee striking weapon
-built on a heavy rectangular frame, with an open hooked head at the top, thick
-armour panels down its length in lime green #A0B43C over black #141414, exposed
-mechanical segments, white stripe markings, and heavy cables running off it.
+=== COLOURS — use these exactly ===
 
-She holds it in her right hand, planted head-down on the ground beside her like
-a heavy club resting between rounds. The whole weapon must be fully visible in
-the image, not cropped.
+  neon lime        #B4DC28   the rig frame, her leg wraps. Bright and saturated.
+  wool cream       #E3D6C2   hair and coat, shadowed at #C8B4A0
+  dark skin        #8C6B55   deeper shadow at #78503C
+  black            #141414   bodysuit, cables, rig chassis
+  visor glass      #C9A6FF   violet and blue iridescence
+  amber lens       #E8B13A   glowing
 
-Draw its panels and segments clearly and readably. This weapon gets taken apart
-in a later image, so its construction needs to be legible.
+=== THE RAM-SPAWNER — it is a gaming rig, NOT a gun ===
 
-=== HER POSE — a fighting game stance ===
+This is the part most likely to go wrong. It is not a weapon, not a cannon and
+not a rifle. It is her gaming setup, built into a frame, and it is roughly as
+tall as she is. Looking at the reference you can see it is assembled from:
 
-She stands in a loose fighting-game ready stance, side-on to the viewer's right:
+  - a GIANT SMARTPHONE forming the main black body, with its triple camera
+    array and flash clearly visible on the back
+  - a NINTENDO SWITCH docked into one side, with neon green and pink controllers
+    attached to it
+  - GREY AND SILVER PC HEATSINK PANELS, angular and finned
+  - a GAMES CONSOLE at the base
+  - a NEON LIME ROLL-CAGE FRAME over the top with a hooked loop and white stripe
+    markings
+  - a stylus and smaller devices tucked into the frame
+
+Draw it standing upright on the ground just behind her and slightly to one
+side, taking its own weight. She is not holding it and not carrying it.
+
+=== THE CABLES — there must be far more than you think ===
+
+The previous attempt had almost none. Cables are a main feature of this design,
+not a detail:
+
+  - THICK black cables looping off the top of the rig and hanging in long slack
+    curves
+  - cables running down both sides of the chassis and pooling in coils on the
+    floor around her feet
+  - a bundle running from the rig up to the visor on her forehead
+  - a cable running from the rig to the controller in her hands
+  - a few neon lime cables mixed in among the black ones
+
+Draw them as real objects with weight and slack, hanging and curling, not as
+thin straight lines.
+
+=== HER POSE — fighting stance, holding a controller ===
+
+She stands in a low fighting-game ready stance:
 
   - Weight on her back foot, front foot light and turned out
   - Knees bent, hips low, settled and springy
-  - Free left hand raised in a loose open guard near her chin
-  - Right hand down on the weapon's grip
-  - Chin slightly tucked, looking out at the viewer over her guard
-  - Fur coat hanging open and heavy, swinging a little with the stance
+  - BOTH HANDS holding a NEON LIME GAME CONTROLLER up at chest height, thumbs
+    on the sticks
+  - Elbows in close to her body
+  - Shoulders slightly hunched forward over the controller
+  - Chin down, looking up and out at the viewer
 
-She is grinning — teeth showing, cocky and delighted, like someone who is
-enjoying this and holding back on purpose.
+The joke is that she is in a serious fighting stance while holding a game
+controller, and the machine behind her is what actually fights. Both halves
+need to read.
 
 Do NOT draw her standing straight with her arms at her sides.
 Do NOT draw her in a T-pose.
-Do NOT draw her floating, flying or crouched on the ground.
+Do NOT draw her sitting, crouched, floating or flying.
+Do NOT put the rig in her hands.
+
+=== HER FACE — she is NOT smiling ===
+
+This is the single most important thing to get right, and the previous attempt
+got it wrong by drawing a grin.
+
+Her teeth are GRITTED. Build the expression from these parts:
+
+  - Lips parted, pulled back horizontally
+  - Upper and lower teeth PRESSED TOGETHER, touching along their whole length.
+    The mouth is not open. You should see a thin closed line of teeth.
+  - The jaw muscle tight and visible at the hinge
+  - Brows drawn DOWN and IN toward each other, a crease between them
+  - Eyes narrowed and fixed hard on something in front of her
+
+She is straining to hold something in. This is the face of someone two seconds
+from losing their temper and refusing to.
+
+  X Do NOT draw a grin.
+  X Do NOT draw a smile of any kind.
+  X Do NOT let the mouth corners turn upward.
+  X Do NOT draw an open shouting mouth.
 
 === PROPORTION ===
 
@@ -96,40 +162,45 @@ Tall adult woman, roughly six and a half heads, long-limbed and athletic.
 
 === RENDERING ===
 
-Flat cel shading with clean black line art. Hard-edged shadow shapes. No soft
+Flat cel shading with clean black line art, hard-edged shadow shapes. No soft
 airbrushing, no painterly blending, no texture noise. The only things that glow
-are the gold arcs and the amber lens.
+are the amber lens and the screens on the rig.
 
 Keep the number of distinct colours low — this is a flat-shaded game sprite.
 
 === BACKGROUND ===
 
-Plain flat WHITE, completely empty. No magenta, no background texture, no
-glitch pixels, no scattered fragments, no text, no logos, no UI panels, no
-second view. One figure and her weapon on white, nothing else.
+Plain flat WHITE, completely empty. No pink, no magenta, no background panels,
+no Japanese or Chinese text, no title cards, no logos, no UI frames, no second
+view. One figure and her rig on white, nothing else.
 
 === CHECK BEFORE YOU FINISH ===
 
-  1. Is the background plain white and completely empty?
-  2. Is she in a bent-kneed fighting stance, not standing straight or T-posed?
-  3. Is the whole weapon visible, uncropped, with readable panel construction?
-  4. Is her hair cream-white, voluminous and curly?
-  5. Is the fur coat thick, open, and cream?
-  6. Is the visor on with one glowing amber lens?
-  7. Are the gold arcs thin, branching and glowing?
-  8. Is she grinning?
+  1. Are her teeth gritted and pressed together, with NO smile at all?
+  2. Does the rig read as a phone, a Switch, PC parts and a console — not a gun?
+  3. Is she holding a controller in both hands, with the rig standing separately?
+  4. Are there thick cables looping, hanging and pooling on the floor?
+  5. Does her coat read as a separate garment from her hair, with a visible
+     boundary, collar and hem?
+  6. Are the two horns visible in the wool?
+  7. Is the lime a bright saturated neon #B4DC28, not a dull yellow-green?
+  8. Is she in a bent-kneed fighting stance, not standing straight or T-posed?
+  9. Is the background plain white and completely empty?
 ```
 
 ---
 
-# PROMPT 2 — ritualized, base sprite
+# PROMPT 2 v2 — ritualized, base sprite
 
-**Same chat as prompt 1. Attach: `sprites/angi/ref/ritual_form_reference_RED.jpg`**
+**Same chat as prompt 1. Attach `sprites/angi/ref/ritual_form_reference_RED.jpg`**
+
+Revised because the rig turned out to be gaming hardware. The ritualized armour
+is that hardware worn, which is a far better image than generic mech plating.
 
 ```
 Now I need her RITUALIZED form — what she turns into.
 
-The image I am attaching now is the SHAPE I want: a tall armoured mecha-angel
+The image I am attaching now is the SHAPE I want: a tall armoured angel-machine
 with a sealed helmet, long curved blade-claws, trailing antennae, and glowing
 sigils on the chest and shoulder.
 
@@ -138,23 +209,23 @@ in the same style as the sprite you just made.
 
 === WHAT THIS TRANSFORMATION ACTUALLY IS ===
 
-She MERGES WITH HER WEAPON. The RAM-SPAWNER comes apart and rebuilds itself
-around her body as armour.
+She MERGES WITH HER RIG. The RAM-SPAWNER comes apart and rebuilds itself around
+her body as armour. The gaming hardware becomes the armour, and it must still
+be recognisable as gaming hardware:
 
-So this armour is not generic mech plating. It is her weapon, unfolded:
+  - The GIANT SMARTPHONE becomes her chest plate — worn as a breastplate, its
+    camera array still visible on it, its screen edge-lit
+  - The PC HEATSINK PANELS become her shoulder plates and shin guards, fins and
+    all
+  - The SWITCH and its controllers become the armour at her forearms
+  - The CONSOLE at the rig's base becomes her backpack unit
+  - The LIME ROLL-CAGE splits and becomes the long curved blade-claws on her
+    hands and the trailing antennae above her head
+  - The CABLES now run between the armour plates, out of the backpack and
+    trailing behind her on the ground — more of them than before, not fewer
 
-  - The weapon's lime-green panels become her shoulder plates and chest plate —
-    the same panels, the same white stripe markings, now worn
-  - The weapon's long black frame becomes her spine and back structure
-  - The weapon's hooked head splits and becomes the long curved blade-claws on
-    her hands
-  - The weapon's exposed mechanical segments show at her joints — elbows, knees,
-    waist — still reading as machinery that was recently a weapon
-  - The heavy cables that hung off the weapon now run between the armour plates
-    and out behind her
-
-Someone looking at this should be able to tell it used to be the weapon from the
-previous image. She is not holding the weapon any more. She is wearing it.
+Someone looking at this should be able to say "that used to be her setup."
+She is not holding the rig any more. She is wearing it.
 
 === THE RECOLOUR — use these exact colours ===
 
@@ -162,12 +233,12 @@ previous image. She is not holding the weapon any more. She is wearing it.
   (chest star, shoulder mark,      bloom spilling onto the armour around it
   helmet face mark)
 
-  Every red armour accent       -> LIME GREEN #A0B43C, flat painted plate
-                                   colour, not glowing
+  Every red armour accent       -> NEON LIME #B4DC28, flat painted plate colour,
+                                   not glowing
 
   The dark armour mass          -> BLACK #141414, unchanged
 
-  The blade-claws               -> black at the base, grading to LIME #A0B43C
+  The blade-claws               -> black at the base, grading to LIME #B4DC28
                                    along the length, GOLD #E8B13A edge-line
 
   The trailing antennae         -> black, with thin GOLD #E8B13A light running
@@ -179,15 +250,14 @@ There must be NO RED anywhere in the final image.
 
 Three things survive, and they are the only reason this reads as Angi:
 
-1. HER HAIR. The same cream-white #E3D6C2 curls, erupting out from under and
+1. HER WOOL. The same cream-white lobed sheep wool, erupting out from under and
    around the back of the helmet in a thick mane. Not contained.
 
-2. HER FUR. A collar of the same cream fur across the shoulders and upper chest
-   of the armour — it should look like what is left of her coat after the armour
-   grew up through it.
+2. HER HORNS. The two small grey horns, now grown larger and pushing out
+   through the helmet itself, cracking it where they come through.
 
-3. HER ARCS. The gold arcs from the previous image, now far stronger. They crawl
-   across the plating, jump between the antennae, and trail off the claw tips.
+3. HER COAT. A collar of the same lobed wool across the shoulders and upper
+   chest — what is left of the coat after the armour grew up through it.
 
 Everything else human is gone. No visible skin. No face. The helmet is sealed.
 
@@ -210,6 +280,9 @@ the other raised slightly with the blades half-curled.
 Same height, same footing and same camera distance as the previous sprite, so
 the two images can be laid over each other.
 
+Her hands are empty. The controller is gone — she does not need it any more,
+and that is the point.
+
 Do NOT draw her in a T-pose. Do NOT draw her flying.
 
 === RENDERING AND BACKGROUND ===
@@ -221,12 +294,12 @@ frames, no text, no second view, no colour swatches. One figure on white.
 === CHECK BEFORE YOU FINISH ===
 
   1. Is there any red left? There must be none.
-  2. Can you tell the armour used to be the weapon from the previous image?
-  3. Are the sigils gold and glowing, the armour accents lime and flat?
-  4. Is her cream-white hair spilling out around the helmet?
-  5. Is there a cream fur collar at her shoulders?
+  2. Can you tell the armour used to be a phone, a console and PC parts?
+  3. Are the sigils gold and glowing, the armour accents neon lime and flat?
+  4. Is her lobed sheep wool spilling out around the helmet?
+  5. Are the horns pushing through and cracking the helmet?
   6. Is the halo gold, tipped downward, and broken?
-  7. Are gold arcs crawling over the plating and off the claw tips?
+  7. Are there plenty of cables running between the plates and trailing behind?
   8. Is she the same height and camera distance as the previous sprite?
   9. Is the background plain white and completely empty?
 ```
