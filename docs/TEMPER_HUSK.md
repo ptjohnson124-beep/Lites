@@ -315,3 +315,73 @@ Stance, floor line, hardware, size, camera — identical to the first sheet.
 Output: one image, 2 rows of 4, same scale and floor line as the first
 sheet, plain white background.
 ```
+
+---
+
+## The idle, built
+
+```
+python3.13 tools/husk_idle_build.py
+python3.13 tools/husk_idle_export.py
+```
+
+### A third registration method
+
+| character | stance | anchor |
+|---|---|---|
+| Maverick | stands | boot centroid |
+| Angi | floats | ground shadow |
+| **Temper Husk** | stands on talons, no shadow drawn | **talon band, bottom-centre** |
+
+Its feet never move — 435–442 px across all sixteen frames — so the talons
+are a reliable anchor.
+
+### The breath was drawn, then amplified
+
+Unlike Angi's float, the breath was genuinely there: figure height climbed
+426 → 438 across sheet 1 and width 354 → 417 as the wings and chest feathers
+spread with it. But it was under-delivered and mismatched at the loop —
+**frame 16 came back the shortest frame (416 px) while frame 1 sits
+mid-breath (427)**, though both were specified as the bottom of the breath.
+
+So the intended curve is imposed and amplified, scaling each frame
+vertically about its own talons, which is what a chest filling actually does
+to an outline:
+
+| | drawn | after |
+|---|--:|--:|
+| height range | 416–438 | **416–458** |
+| as % of figure | 5.1% | **9.7%** |
+
+### Result
+
+| | value |
+|---|--:|
+| silhouette median | 25.9 |
+| max | 40.8 |
+| CoV | 0.24 |
+| sheet join | **19.0** |
+| loop join | **40.8** |
+| interior median | 32.3 |
+| colours after lock | 83 |
+| edge density @90 | **15.37** — the cleanest sprite in the project |
+| | 16 frames × 150 ms = 2.4 s |
+
+150 ms rather than Angi's 200/220 because this is a live animal, not a person
+holding still. Each screen word is held two frames, so every word gets 300 ms
+— enough to read at a glance.
+
+**Interior motion (32.3) exceeds silhouette (25.9)**, which is right for this
+one: the screen cycling through Pat's wheel is the point, and interior motion
+costs nothing against the acceptance metric.
+
+### The loop join is the weak spot, and it is not the breath
+
+40.8, the largest step in the clip. Amplifying the breath did not move it,
+because the mismatch is in the **wings**: frame 16 is 399 px wide against
+frame 1's 354, so the feathers are still spread when they should have
+settled. Vertical scaling cannot fix a horizontal mismatch.
+
+Under the 70 ceiling and comparable to Angi's ritualized idle at 45.8, so it
+was not worth another generation — but if the loop ever reads as a hitch,
+the fix is a redrawn frame 16 with the wings closed, not a post-process.
