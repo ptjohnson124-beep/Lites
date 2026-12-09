@@ -80,71 +80,120 @@ mechanically real and the opening is a genuine beat, not decoration.
 
 ---
 
-# PROMPT 1 — base sprite
+# DIRECTION CHANGE — the Guise is eyes, not a face
+
+A face-version was generated and is kept at
+`sprites/guise/ref/guise_face_version.png`. It is good art and may serve
+later as a single Proxy. **It is not the sprite.**
+
+The sprite represents **the Guise being present as a whole**, not one of
+them. The bestiary backs that: `count: 3`, and
+
+> *"The Guise do not come with the hound this time. They come alone, **in a
+> ring**, and the whole room goes OVERWHELM until somebody breaks the ring."*
+>
+> *"THE EYE OPENS — Three bites, or under half. Everyone is READ. The Guise
+> render — OVERWHELM ON for six turns."*
+
+So: **a ring of floating eyes, with THE LENS shut at its centre.** The ring
+is not decoration — breaking it is the written mechanic.
+
+### How it keys cleanly
+
+Each eye is a **dark almond lid with a glowing iris inside it**, the way the
+face version drew them. That makes each eye its own opaque shape, so the
+whole thing keys off plain white with no dark background needed.
+
+---
+
+# PROMPT 1 — base sprite (the eyes)
 
 **New chat. Attach `guise_concept.jpg` as IMAGE A and
 `sprites/CAST_STYLE_REFERENCE.png` as IMAGE B. Nothing else.**
 
 ```
-Draw a game sprite of a creature called the Guise, on a plain white
-background.
+Draw a game sprite on a plain white background. It is not a person or a
+creature — it is a floating arrangement of EYES, and nothing else.
 
-IMAGE A is concept art for it — the mood, the colours and the eyes.
-IMAGE B shows four characters from the game it belongs to. Match their
-LINEWORK, their level of detail and their cel shading.
+IMAGE A is concept art for the mood and the colours.
+IMAGE B shows characters from the game it belongs to — match their LINEWORK,
+their cel shading and their level of detail.
 
-WHAT IT IS
+WHAT THIS IS
 
-An angel-thing that wears a human face it stole off somebody. It is only a
-HEAD AND SHOULDERS, floating upright. No arms, no body below the chest.
+A presence rather than a body. Something is watching the room, and all you
+can see of it is its eyes.
 
 RULES:
 
-1. THE STOLEN FACE. A human face, and it is WRONG. It does not fit what it
-   is on. Make it wrong in these specific ways:
-     - the two halves do not line up — one eye sits higher than the other
-     - there is a visible seam where the face meets what is underneath,
-       lifting slightly at one edge like a mask coming loose
-     - the mouth is set slightly off-centre from the nose above it
-     - the skin is grey and waxy, like something taken rather than grown
-   It should be unsettling because it is ALMOST right, not because it is
-   monstrous.
+1. NO FACE, NO HEAD, NO BODY, NO LIMBS. There is no figure here at all. Do
+   not draw a person. Just eyes floating in the air.
 
-2. THE EYES. Eyes open all over it — across the cheeks and forehead, down
-   the neck, across the shoulders, and floating loose in the dark around the
-   head. About fifteen to twenty of them, at different sizes. Each is a
-   simple almond eye with a glowing iris. They look in different directions.
-   None of them look the same way as the stolen face's own eyes.
+2. THE RING. About twenty to twenty-five eyes arranged in a rough RING,
+   wider than it is tall at the sides and open in the middle. The ring is
+   uneven — some eyes crowd together, some sit alone, a few drift slightly
+   out of formation. It should look like a circle of watchers, not a drawn
+   circle.
 
-3. THE LENS — CLOSED. At the centre of the forehead, one large eye, SHUT.
-   A heavy closed lid with a hard dark line. Around it, a black spiked
-   star-burst radiating outward in long thin points, like the one in IMAGE A.
-   It is bigger than every other eye and it is the only one not looking.
-   This is the most important element.
+3. EACH EYE is a pointed almond shape with a heavy dark lid above and below
+   it, drawn in near-black. Inside sits a glowing iris with a small dark
+   pupil. The lids are opaque and solid — each eye is its own object hanging
+   in the air, not a hole cut in something.
+   Vary them: some wide open, some half-lidded, some nearly shut, at
+   different sizes and tilted at different angles. They look in DIFFERENT
+   DIRECTIONS — no two agree.
 
-4. THE PEN. A thin black stylus about the length of a forearm floats
-   upright beside the head, point down. Nothing holds it.
+4. THE LENS — at the centre of the ring, one much larger eye, CLOSED. A
+   heavy shut lid with a single hard dark line. Around it, a black spiked
+   star-burst radiating long thin points outward, like the one in IMAGE A.
+   It is two or three times the size of any other eye and it is the only one
+   not looking. This is the most important element in the image.
 
-5. COLOUR. Almost everything is near-black and dark grey. The ONLY bright
-   things are the eyes, which glow in magenta #D812CB and violet #3F06CC —
-   some magenta, some violet, a few dim. The stolen face's skin is a dull
-   desaturated grey. No other colours.
+5. THE PEN. A thin black stylus about as long as the ring is wide floats
+   upright to one side, point down. Nothing holds it.
 
-6. IT IS VIRTUALIZED — it is rendered, not real. Add a few hard-edged
-   rectangular displacement tears at its edges, where part of it is shifted
-   sideways from where it should be. Keep these subtle and few.
+6. COLOUR. Everything structural is near-black and very dark grey. The only
+   bright things are the irises, glowing magenta #D812CB and violet #3F06CC
+   — some magenta, some violet, a few dim and nearly dead. No other colour
+   anywhere.
 
-7. RENDERING. Clean cel shading, hard-edged shadow shapes, light from the
-   upper left. Detail means STRUCTURE — the seam, the lids, the lash lines,
-   the spikes of the star. Not texture: no speckle, no grain, no noise.
+7. IT IS RENDERED, NOT REAL. A few hard-edged rectangular displacement tears
+   where parts of eyes are shifted sideways from where they should be. Keep
+   them few and subtle.
 
-8. STAGING. Straight on, eye level, flat camera like IMAGE B. The head
-   squared to the viewer. Taller than it is wide.
+8. RENDERING. Clean cel shading, hard-edged shadows, light from the upper
+   left. Detail means STRUCTURE — lid thickness, lash points, the spikes of
+   the star, the curve of each iris. Not texture: no speckle, no grain.
 
-9. Background plain flat WHITE, completely empty.
+9. COMPOSITION. Taller than it is wide. Straight on, flat camera.
 
-CHECK: head and shoulders only; the stolen face misaligned with a visible
-seam; fifteen to twenty glowing eyes looking different ways; the big forehead
-LENS CLOSED inside a black spiked star; the floating stylus; everything
-near-black except magenta and violet eyes; plain white background.
+10. Background plain flat WHITE and completely empty. The eyes float on
+    white — do NOT fill the background with black.
+
+CHECK: no face, no head, no body anywhere; twenty-plus eyes in an uneven
+ring; each eye a solid dark almond with a glowing iris; the big central LENS
+CLOSED inside a black spiked star; the floating stylus; only magenta and
+violet glow; plain white background.
 ```
+
+---
+
+# PROMPT 2 — the idle
+
+Written once the base lands. The motion is **blinking out of sync** — each
+eye on its own rhythm, so no two blink together and the ring never settles.
+The LENS stays shut throughout. A few eyes drift slowly around the ring.
+
+Silhouette step will be naturally low here (eyelids barely change an
+outline), so the life has to come from interior motion, which costs nothing
+against the acceptance metric — the same bet that worked on Angi's
+ritualized idle, where a rotating halo carried a body that drifted 12 px.
+
+# PROMPT 3 — THE EYE OPENS
+
+A one-shot, and the fight's turning point. Every lesser eye snaps to face
+front at once, then the central LENS opens.
+
+Canon: *"opens once per fight. Broken before it opens, this Proxy cannot
+READ or INDUCE."* So the closed state is mechanically real and this clip is
+the moment the encounter changes.

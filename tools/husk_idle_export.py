@@ -1,14 +1,17 @@
-"""Export the Temper Husk idle: palette lock, 150 ms.
+"""Export the Temper Husk idle: palette lock, 190 ms.
 
-Faster than Angi (200/220 ms) because this is a live animal rather than a
-person holding still. Each screen word is held two frames, so 150 ms gives
-every word 300 ms on screen -- enough to read at a glance.
+Started at 150 ms, which read as too quick for something this heavy -- a
+bird this size does not breathe at four cycles a minute. 190 ms gives a
+3.04 s cycle, still livelier than Angi's 200/220 since this is an animal
+rather than a person holding still.
+
+Each screen word is held two frames, so every word gets 380 ms on screen.
 """
 from PIL import Image
 import numpy as np
 
 SP = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/husk"
-MS = 150
+MS = 190
 
 c = np.load(f"{SP}/reg.npy")
 al = c[..., 3] > 40
