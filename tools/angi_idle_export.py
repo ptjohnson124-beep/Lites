@@ -17,8 +17,17 @@ SP = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratc
 # 200 ms for the half-ritualized float; 220 for the Cantor, which is heavier
 # and more finished and should feel slower still.
 TAG = sys.argv[1] if len(sys.argv) > 1 else "idle"
-MS = 220 if TAG == "ritual_idle" else 200
-NAME = "angi_ritualized_idle" if TAG == "ritual_idle" else "angi_idle"
+if TAG == "transform":
+    # a one-shot. It tightens as the machine closes on her, then settles and
+    # holds on the last frame, which the feed hands back to the idle from.
+    DUR = [180,150,130,120,110,110,110,110, 110,110,110,120,140,170,220,320]
+    NAME = "angi_transform"
+    LOOP = 1
+elif TAG == "ritual_idle":
+    DUR = [220]*16; NAME = "angi_ritualized_idle"; LOOP = 0
+else:
+    DUR = [200]*16; NAME = "angi_idle"; LOOP = 0
+MS = DUR[0]
 
 c = np.load(f"{SP}/reg_{TAG}.npy")
 al = c[..., 3] > 40
@@ -50,23 +59,28 @@ print("colours after lock: %d" % len(set(map(tuple, (locked[..., :3][locked[...,
 
 ims = [Image.fromarray(locked[i], "RGBA") for i in range(16)]
 ims[0].save(f"sprites/angi/{NAME}.webp", save_all=True, append_images=ims[1:],
-            duration=[MS]*16, loop=0, lossless=True)
+            duration=DUR, loop=LOOP, lossless=True)
 gi = [im.convert("RGB").quantize(colors=128, method=Image.Quantize.MEDIANCUT) for im in ims]
 gi[0].save(f"sprites/angi/{NAME}.gif", save_all=True, append_images=gi[1:],
-           duration=MS, loop=0, disposal=2, optimize=False)
+           duration=DUR, loop=LOOP, disposal=2, optimize=False)
 
 raw = open(f"sprites/angi/{NAME}.webp", "rb").read()
 w = Image.open(f"sprites/angi/{NAME}.webp"); tot = 0
 for k in range(w.n_frames):
     w.seek(k); w.load(); tot += w.info.get("duration", 0)
-print(f"webp {w.n_frames} frames, {tot} ms @ {MS} ms, ANMF {raw.count(b'ANMF')}, {len(raw)/1024:.0f} KB")
+print(f"webp {w.n_frames} frames, {tot} ms total (sum of DUR = {sum(DUR)}), ANMF {raw.count(b'ANMF')}, {len(raw)/1024:.0f} KB")
 
 def step(a, b):
     aa, ab = a[..., 3]/255., b[..., 3]/255.; mx = np.maximum(aa, ab)
     return (np.abs(aa-ab)*255*mx).sum()/mx.sum()
-s = np.array([step(locked[i].astype(float), locked[(i+1) % 16].astype(float)) for i in range(16)])
-print("final: median %.1f  max %.1f  CoV %.2f  | sheet join %.1f  loop join %.1f"
-      % (np.median(s), s.max(), s.std()/s.mean(), s[7], s[15]))
+rng = range(15) if TAG == "transform" else range(16)
+s = np.array([step(locked[i].astype(float), locked[(i+1) % 16].astype(float)) for i in rng])
+if TAG == "transform":
+    print("final: median %.1f  max %.1f  CoV %.2f  | sheet join %.1f  (one-shot, no loop)"
+          % (np.median(s), s.max(), s.std()/s.mean(), s[7]))
+else:
+    print("final: median %.1f  max %.1f  CoV %.2f  | sheet join %.1f  loop join %.1f"
+          % (np.median(s), s.max(), s.std()/s.mean(), s[7], s[15]))
 # edge density at display size, the one acceptance test that proved real
 f0 = Image.fromarray(locked[0], "RGBA")
 bg = Image.new("RGBA", f0.size, (255, 255, 255, 255))

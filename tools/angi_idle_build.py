@@ -23,7 +23,14 @@ OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scrat
 
 # which clip: "idle" (half-ritualized) or "ritual_idle" (the Cantor)
 TAG = sys.argv[1] if len(sys.argv) > 1 else "idle"
-if TAG == "ritual_idle":
+if TAG == "transform":
+    # a one-shot, not a loop. No float curve is imposed: whatever vertical
+    # motion the frames were drawn with is the animation, and the clip has to
+    # land exactly on the ritualized base at frame 16.
+    HEIGHTS = None
+    LIFT = 0.0
+    SHEETS = ["transform_sheet_1", "transform_sheet_2"]
+elif TAG == "ritual_idle":
     # she is finished and heavy: a 12 px drift, not a 34 px float
     HEIGHTS = [0,1,1,2,2,3,3,3, 3,3,3,2,2,1,1,0]
     LIFT = 12.0
@@ -32,7 +39,7 @@ else:
     HEIGHTS = [0,1,2,4,5,6,7,7, 7,7,6,5,4,2,1,0]
     LIFT = 34.0
     SHEETS = ["idle_sheet_1", "idle_sheet_2"]
-HMAX = float(max(HEIGHTS))
+HMAX = float(max(HEIGHTS)) if HEIGHTS else 1.0
 
 def key(rgb):
     """white -> alpha, preserving antialiased edges"""
@@ -103,15 +110,21 @@ def paste(dst, src, dx, dy):
     dst[dy0:dy0+hh, dx0:dx0+ww, :3] = dst[dy0:dy0+hh, dx0:dx0+ww, :3]*(1-a) + src[sy0:sy0+hh, sx0:sx0+ww, :3]*a
     dst[dy0:dy0+hh, dx0:dx0+ww, 3:4] = np.maximum(dst[dy0:dy0+hh, dx0:dx0+ww, 3:4], src[sy0:sy0+hh, sx0:sx0+ww, 3:4])
 
+# for the one-shot, keep each frame's own drawn clearance above its shadow
+if HEIGHTS is None:
+    base = cells[0]["feet"] - cells[0]["sh_top"]
+    DRAWN = [base - (c["feet"] - c["sh_top"]) for c in cells]
+
 for i, c in enumerate(cells):
-    lift = HEIGHTS[i]/HMAX*LIFT
+    lift = (DRAWN[i] if HEIGHTS is None else HEIGHTS[i]/HMAX*LIFT)
     # shadow first: shrinks and fades as she rises
-    k = 1.0 - 0.28*(HEIGHTS[i]/HMAX)
+    hf = 0.0 if HEIGHTS is None else HEIGHTS[i]/HMAX
+    k = 1.0 - 0.28*hf
     sh = Image.fromarray(c["shadow"].astype(np.uint8), "RGBA")
     nw, nh = max(1, int(sh.width*k)), max(1, int(sh.height*k))
     sh = sh.resize((nw, nh), Image.LANCZOS)
     sa = np.asarray(sh).astype(np.float32).copy()
-    sa[..., 3] *= (1.0 - 0.30*(HEIGHTS[i]/HMAX))
+    sa[..., 3] *= (1.0 - 0.30*hf)
     si_ = sa[..., 3] > 20
     sy, sx = np.nonzero(si_)
     paste(canvas[i], sa, int(round(TX - sx.mean())), int(round(GROUND - sy.mean())))
@@ -128,13 +141,15 @@ def step(a, b):
     return ((np.abs(aa-ab)*255*mx).sum()/den,
             (np.abs(a[..., :3]-b[..., :3]).mean(axis=2)*mn*mx).sum()/den)
 
-sil, inter = zip(*[step(canvas[i], canvas[(i+1) % 16]) for i in range(16)])
+pairs = range(15) if TAG == "transform" else range(16)
+sil, inter = zip(*[step(canvas[i], canvas[(i+1) % 16]) for i in pairs])
 sil = np.array(sil); inter = np.array(inter)
 print(f"\nSILHOUETTE median {np.median(sil):.1f}  max {sil.max():.1f}  CoV {sil.std()/sil.mean():.2f}")
 print(f"   (cast band 25-45, ceiling 70, CoV under 0.35)")
 print(f"INTERIOR   median {np.median(inter):.1f}  max {inter.max():.1f}")
 print(f"\n  sheet join  8->9  {sil[7]:.1f}")
-print(f"  loop join  16->1  {sil[15]:.1f}")
-for i in range(16):
+if TAG != "transform":
+    print(f"  loop join  16->1  {sil[15]:.1f}")
+for i in pairs:
     tag = "  <- sheet join" if i == 7 else ("  <- loop join" if i == 15 else "")
     print(f"  {i+1:2d}->{(i+1)%16+1:2d}  {sil[i]:5.1f}  {'#'*int(sil[i]/1.5)}{tag}")

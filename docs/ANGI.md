@@ -685,3 +685,69 @@ As generated, the float was also inverted from what was asked — sheet 1
 travelled 9 px and sheet 2 travelled 17, where the brief asked for a rise
 then a fall. The imposed `HEIGHTS` curve fixes it in the build step, the
 same way the first idle's 21 px sheet-join pop was fixed.
+
+## The transformation clip
+
+```
+python3.13 tools/angi_idle_build.py  transform
+python3.13 tools/angi_idle_export.py transform
+```
+
+A **one-shot**, so it is handled differently from the two idles:
+
+- no loop join — the step metric runs 1→15 only, and frame 16 is the end
+- **no imposed float curve.** The idles get their vertical motion overwritten
+  because the generator kept ignoring that column, but here whatever
+  clearance each frame was drawn with above its own shadow *is* the
+  animation, so it is preserved
+- **non-uniform timing**, tightening as the machine closes on her and
+  settling at the end: `180,150,130,120,110,110,110,110, 110,110,110,120,
+  140,170,220,320` ms, 2320 ms total. All multiples of 10 so GIF and WebP
+  report the same duration.
+- `loop=1` rather than `loop=0`
+
+### It actually morphs between the two forms
+
+| | aspect (w/h) |
+|---|--:|
+| half-ritualized base | 0.466 |
+| transform frame 1 | 0.514 |
+| **transform frame 16** | **0.635** |
+| ritualized base | 0.623 |
+
+Frame 16 lands within 2% of the ritualized base. Width climbs monotonically
+262 → 323 px (+23%) as the second wing unfurls, which is the clearest
+evidence the beat structure landed rather than the frames just being 16
+variations.
+
+| | value |
+|---|--:|
+| silhouette median | 38.8 |
+| max | 47.7 |
+| CoV | 0.23 |
+| sheet join | 40.5 |
+| colours after lock | 78 |
+| edge density @90 | **17.95** |
+
+### Still to do for this clip
+
+`transform` is **not a role the sprite feed knows**. It packs into the atlas
+fine and sits unused until the feed is wired to play it — most likely off
+the same trigger that flips her to her ritualized form.
+
+## Angi: state of play
+
+| | status |
+|---|---|
+| half-ritualized base | accepted |
+| half-ritualized idle | **built, 3.20 s** |
+| ritualized base | accepted |
+| ritualized idle | **built, 3.52 s** |
+| transformation | **built, 2.32 s one-shot** |
+| crowned | not started |
+| keyed into the tracker | **not started** |
+
+Keying her in still needs: pack all three clips with `bb_atlas.py`, set her
+`unit` from the **measured drawn body** so she stands taller than Neven's
+194 (not from the ratio — see the Maverick entry for why that misleads),
+register with `bb_cast.py`, and run the content-match audit.
