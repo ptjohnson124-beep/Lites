@@ -267,3 +267,352 @@ They are the join between the two sprites and the tell for what she is. The
 costume is immaculate and the girl wearing it is scraped up — the delusion
 is tidy, the person underneath is not. It also gives the two sprites a
 shared detail to register against.
+
+---
+
+# JUSTARR — BOTH BASES ACCEPTED
+
+| | sat | med lum | dark | edge@90 | aspect |
+|---|--:|--:|--:|--:|--:|
+| regular | 23.8% | 38.3 | 69.8% | **9.59** | 0.31 |
+| transformed | 34.8% | 51.7 | 60.0% | 20.98 | 0.66 |
+
+The dark-starfield call carried the transformed state from median luminance
+**159 → 51.7** and from 15% dark to **60%**. Her 34.8% saturation runs over
+the cast's 29% ceiling, which is accepted: the magenta is her signature and
+she is 60% dark, so the house rule — a dark figure with things burning on it
+— is holding. Regular is the cleanest-reading sprite in the project at 9.59.
+
+---
+
+# JUSTARR — PROMPT 2: regular idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_regular.png`. Run 2: same chat.**
+
+She is a schoolgirl standing still. The clip should be almost boring — and
+then there is one frame that is not.
+
+**The wrong frame:** she blinks normally through the clip, but on frame 11
+her eyes close and **the teal stars stay visible through the closed lids.**
+One frame, no comment, never repeated. That is the virus, and it is the only
+reason this idle exists rather than being a still image.
+
+## PROMPT 2A — frames 1 to 8
+
+```
+I am giving you a character sprite. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4, left to right, top row
+first.
+
+Same character, same design, same colours, same rendering, same size and the
+same floor line in every frame. Plain white background.
+
+She is a schoolgirl standing still, a little tired, waiting for something.
+She barely moves.
+
+=== THE MOTION TABLE ===
+
+FR | BREATH | ANTENNA STRAND | EYES        | SKIRT & BLAZER
+ 1 |   0    | lowest         | open        | settled
+ 2 |   0    | lowest         | open        | settled
+ 3 |   1    | starting up    | open        | settling
+ 4 |   2    | rising         | HALF-CLOSED | lifting slightly
+ 5 |   2    | up             | CLOSED      | lifted
+ 6 |   2    | up, tipping    | HALF-CLOSED | lifted
+ 7 |   1    | falling        | open        | falling
+ 8 |   0    | low            | open        | settling
+
+BREATH is how far her shoulders and chest rise, 0 emptied and 2 filled. Very
+small — a few pixels. Her feet, legs, head and hands do not move.
+
+ANTENNA STRAND is the single stray hair standing up from her head. It bobs
+with the breath but about three frames BEHIND it, and tips over slightly at
+the top of its arc before falling.
+
+EYES: a single slow blink across frames 4 to 6. The teal stars in her pupils
+stay the same size throughout.
+
+SKIRT & BLAZER lag behind the breath — the pleats and the blazer hem settle
+a beat after her shoulders move.
+
+=== WHAT MUST NOT CHANGE ===
+
+Her stance, feet, legs, the hand on her hip, the hanging hand, her head
+angle, her small closed-mouth smile, the scraped knees, the star pin, her
+size and the camera distance. She does not step, turn, sway or shift weight.
+
+=== FRAMES 1 AND 8 ===
+
+Frame 8 runs into a second sheet continuing this, which loops back to frame
+1. Frame 1 is the bottom of her breath and a calm frame.
+
+Output: one image, 2 rows of 4, same scale and floor line throughout, plain
+white background.
+```
+
+## PROMPT 2B — frames 9 to 16
+
+**Same chat, straight after 2A.**
+
+```
+Now frames 9 to 16, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made. Copy it, then
+carry on.
+
+FR | BREATH | ANTENNA STRAND | EYES              | SKIRT & BLAZER
+ 9 |   0    | low            | open              | settling
+10 |   0    | lowest         | HALF-CLOSED       | settled
+11 |   1    | lowest         | **CLOSED — SEE BELOW** | settled
+12 |   1    | starting up    | HALF-CLOSED       | settling
+13 |   2    | rising         | open              | lifting
+14 |   2    | up             | open              | lifted
+15 |   1    | falling        | open              | falling
+16 |   0    | low            | open              | settling
+
+=== FRAME 11 IS THE IMPORTANT ONE ===
+
+Her eyes are CLOSED in frame 11 — and the two small teal stars are STILL
+VISIBLE, shining through her closed eyelids as if the lids were not there.
+
+Draw them at the same size and position they occupy when her eyes are open.
+Everything else about frame 11 is completely ordinary.
+
+This happens once. It does not happen in any other frame, and nothing else
+in the animation reacts to it.
+
+=== THE LOOP ===
+
+Frame 16 runs back into frame 1. Both are the bottom of her breath with her
+eyes open and the antenna strand low. They must look like neighbours.
+
+=== WHAT MUST NOT CHANGE ===
+
+Stance, feet, legs, hands, head angle, smile, scraped knees, star pin, size,
+camera — identical to the first sheet.
+
+Output: one image, 2 rows of 4, plain white background.
+```
+
+---
+
+# JUSTARR — PROMPT 3: transformed idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_transformed.png`. Run 2: same chat.**
+
+The opposite of her regular idle. The twin tails are enormous and made of
+night sky, so they carry the silhouette, and the stars inside them carry the
+interior. Heavy lag on the tails — they are the biggest, slowest things on
+her.
+
+## PROMPT 3A — frames 1 to 8
+
+```
+I am giving you a character sprite. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4, left to right, top row
+first.
+
+Same character, same design, same colours, same rendering, same size and the
+same floor line in every frame. Plain white background.
+
+She is standing on rollerblades, posing, pleased with herself. Her hair is
+made of night sky and it drifts.
+
+=== THE MOTION TABLE ===
+
+FR | BREATH | TWIN TAILS   | RIBBON      | STARS       | CHEST STAR | BLADES
+ 1 |   0    | lowest       | low left    | 3 bright    | dim        | settled
+ 2 |   1    | still lowest | drifting    | 5 bright    | brightening| settled
+ 3 |   2    | starting up  | mid         | 2 bright    | bright     | tiny roll
+ 4 |   2    | rising       | rising      | 6 bright    | bright     | settled
+ 5 |   1    | still rising | high right  | 3 bright    | dimming    | settled
+ 6 |   0    | at the top   | falling     | 4 bright    | dim        | tiny roll
+ 7 |   0    | lagging up   | mid         | 2 bright    | dim        | settled
+ 8 |   1    | starting down| low left    | 5 bright    | brightening| settled
+
+BREATH is small — shoulders and chest only, 0 to 2.
+
+TWIN TAILS are the main motion. They are heavy and enormous, and they lag
+about three frames behind her body. When she rises they hang for a beat
+before following, and their tips keep travelling after the rest has stopped.
+They sway as one mass, never flapping.
+
+RIBBON floats behind her on its own slower rhythm, one full pass across
+these 8 frames, curling as it goes.
+
+STARS are the bright points inside the night-sky of her hair and ribbon.
+A DIFFERENT few of them brighten each frame, as listed. Never the same ones
+twice. The rest stay faint. The starfield itself does not move — only which
+stars are lit.
+
+CHEST STAR is the teal star on her top. It brightens and dims as listed, on
+its own rhythm, out of step with everything else.
+
+BLADES: "tiny roll" means the wheels shift a few pixels and she corrects her
+balance. Her feet stay in the same place.
+
+=== WHAT MUST NOT CHANGE ===
+
+Her pose, the raised hand, the hand on her hip, her head angle, her smile,
+the armour plating and all its panel lines, the scraped knees showing through
+the gaps, her size and the camera distance. She does not skate, step or turn.
+
+=== FRAMES 1 AND 8 ===
+
+Frame 8 runs into a second sheet, which loops back to frame 1. Frame 1 is
+calm, with the tails at their lowest.
+
+Output: one image, 2 rows of 4, same scale and floor line throughout, plain
+white background.
+```
+
+## PROMPT 3B — frames 9 to 16
+
+**Same chat, straight after 3A.**
+
+```
+Now frames 9 to 16, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made — same breath,
+same tail position, same ribbon. Copy it, then carry on.
+
+FR | BREATH | TWIN TAILS    | RIBBON      | STARS      | CHEST STAR | BLADES
+ 9 |   1    | starting down | low left    | 5 bright   | brightening| settled
+10 |   2    | falling       | drifting    | 2 bright   | bright     | tiny roll
+11 |   2    | falling       | mid         | 6 bright   | bright     | settled
+12 |   1    | nearly down   | rising      | 3 bright   | dimming    | settled
+13 |   0    | lagging down  | high right  | 4 bright   | dim        | tiny roll
+14 |   0    | lowest        | falling     | 2 bright   | dim        | settled
+15 |   1    | lowest        | mid         | 5 bright   | brightening| settled
+16 |   0    | lowest        | low left    | 3 bright   | dim        | settled
+
+Same rules. The tails still lag three frames behind the body. A different few
+stars light each frame. The chest star keeps its own rhythm.
+
+=== THE LOOP ===
+
+Frame 16 runs back into frame 1. In both, the breath is at its bottom, the
+tails are at their lowest and the ribbon is low on the left. They must look
+like neighbouring frames.
+
+=== WHAT MUST NOT CHANGE ===
+
+Pose, hands, head angle, smile, armour, panel lines, scraped knees, size,
+camera — identical to the first sheet.
+
+Output: one image, 2 rows of 4, plain white background.
+```
+
+---
+
+# JUSTARR — PROMPT 4: the transformation (one-shot, 16 frames)
+
+**Run 1: new chat, attach BOTH `ACCEPTED_regular.png` and
+`ACCEPTED_transformed.png`. Run 2: same chat.**
+
+Frame 1 is exactly the regular sprite; frame 16 is exactly the transformed
+one, so the clip can hand off to either idle.
+
+**Frame 13 is the point of the whole thing.** For one frame the
+transformation is not heroic — her head drops, her mouth opens too wide, and
+the stars in her eyes go out, leaving them black. Then she catches herself
+and the smile comes back.
+
+That is the virus. Everything else in this clip is the delusion: tidy,
+triumphant, exactly like a magical girl should look. One frame is the truth,
+and it is gone before anyone is sure they saw it. Her record is a girl whose
+sense of justice is a symptom and who believes her restraint is a choice —
+this is that, in a single frame.
+
+## PROMPT 4A — frames 1 to 8
+
+```
+I am giving you two sprites of the same character. IMAGE A is her normal
+state. IMAGE B is what she transforms into.
+
+Draw the first half of a transformation from A into B: 8 frames as a single
+image, 2 rows of 4, left to right, top row first.
+
+FRAME 1 IS EXACTLY IMAGE A. Copy it.
+
+Same camera, same scale, same floor line, same plain white background in
+every frame. She stays standing in the same spot throughout — this is a
+transformation, not a move.
+
+=== THE BEATS ===
+
+FRAME 1  Exactly IMAGE A. The schoolgirl, hand on hip, nothing happening.
+FRAME 2  She goes still and straightens. The stray antenna hair SNAPS
+         upright. Her eyes widen.
+FRAME 3  The teal stars in her pupils flare and grow until they fill both
+         irises. The star pin at her collar lights.
+FRAME 4  Light runs out from the pin along the seams of her blazer, tracing
+         every seam and lapel like a circuit.
+FRAME 5  The uniform comes apart along those seams — the blazer and skirt
+         breaking into small star-shaped fragments that lift away from her.
+         Underneath, the dark bodysuit of IMAGE B is already there.
+FRAME 6  The fragments scatter and fade. Her hair ERUPTS: night sky pours
+         out of it, dark indigo full of stars, flooding upward and outward.
+FRAME 7  The twin tails shoot out to half their length, whipping, trailing
+         stars. Her feet leave the ground by an inch.
+FRAME 8  The tails reach full length and begin to fall under their own
+         weight. She is mid-air, body bare of armour except the bodysuit.
+
+=== RULES ===
+
+She does not step, turn or lunge. She stays in the same place in frame.
+
+The starfield in her hair is DARK — near-black indigo with bright magenta
+and teal stars in it — never pastel.
+
+The light builds every frame from 2 to 8.
+
+Output: one image, 2 rows of 4, plain white background.
+```
+
+## PROMPT 4B — frames 9 to 16
+
+**Same chat, straight after 4A.**
+
+```
+Now frames 9 to 16 — the second half, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made. Copy it, then
+carry on. FRAME 16 MUST BE EXACTLY IMAGE B.
+
+=== THE BEATS ===
+
+FRAME  9  Redraw of frame 8. Mid-air, tails at full length and falling,
+          no armour yet.
+FRAME 10  Armour plates fly in from off-frame and LOCK ON: the white and
+          magenta shoulder pieces and the high collar first.
+FRAME 11  The gauntlets snap closed over both forearms. The crop top and the
+          white shorts form, and the magenta star buckle locks at her waist.
+FRAME 12  Thigh and shin plating clamps on. Her knees are still scraped and
+          the grazes show through the gaps in the armour.
+FRAME 13  **THE WRONG FRAME.** Her feet touch down. For this one frame she
+          is NOT heroic: her head drops forward, her mouth opens too wide,
+          and the stars in her eyes GO OUT — both eyes flat black. Her
+          raised hand is half-curled, like something about to take hold.
+          Everything else is already the finished costume.
+FRAME 14  She catches herself. Head coming back up, mouth closing, the teal
+          stars relighting in her eyes.
+FRAME 15  The rollerblades assemble around her feet, the last piece. Chin
+          lifting, the smile returning.
+FRAME 16  Settled. Exactly IMAGE B — pose, hand on hip, raised hand, smile,
+          tails, ribbon. The animation ends here and holds.
+
+=== RULES ===
+
+FRAME 13 IS A SINGLE FRAME. It is not built up to and it is not referred to
+again. Frames 12 and 14 are both completely normal. Someone watching at speed
+should not be sure they saw it.
+
+Her knees stay scraped in every frame from 12 onward.
+
+Same position, same scale, same floor line, plain white background.
+
+Frame 16 must match IMAGE B exactly, because the animation ends there.
+
+Output: one image, 2 rows of 4, plain white background.
+```
