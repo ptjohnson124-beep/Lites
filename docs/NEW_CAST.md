@@ -711,3 +711,97 @@ registration strategies now exist across this project — boot band, ground
 shadow, content bbox — and a fourth, the figure centroid, was needed here
 because she leans. The step metric cannot tell "the character moved" from
 "I registered it badly", and on this clip it read 170 for the second one.
+
+---
+
+# JUSTARR — KEYED IN
+
+Three clips, packed and cast. Her transformation needed no custom wiring:
+the sprite feed's own tables already describe it.
+
+```js
+const HOLD_LAST = new Set(["down","death","ragdoll","ritualized","hearing"]);
+const AFTER = { death:"dead", ritualized:"crowned", cyberpsychosis:"unchained" };
+```
+
+So `ritualized` plays once and freezes, and `crowned` takes over as the
+loop. That maps exactly onto what she is:
+
+| role | clip | what it is |
+|---|---|---|
+| `idle` | `justarr_idle` | the schoolgirl, standing still |
+| `ritualized` | `justarr_ritualized` | the transformation, one shot |
+| `crowned` | `justarr_transformed_idle` | the Starbound state, looping |
+
+Packed: cell 141x198, 7x7 grid, 48 unique cells, 0 deduped, atlas 0.54 MB
+(0.72 MB as base64). Tracker 38.47 MB, unchanged to two decimals. 20 cast
+entries, 93 clips keyed. All 91 script blocks pass `node --check`.
+`bb_audit_keys.py` matches all three by image content at 0.021–0.023,
+inside the correct-match band of 0.008–0.03.
+
+## The transformation sheet fought back
+
+Three of the four corrections in `justarr_transform_build.py` are about the
+sheet rather than the animation, and the first is new to this project.
+
+**Cross-cell bleed.** The figures are drawn past their cell boundaries, so
+neighbouring frames leak into each other — 1756 px of frame 8's left tail
+sits inside frame 7's cell, and frame 6's antenna crosses up into frame 2.
+Measured raw, that put frame 2's "feet" 18 px below frame 1's and made frame
+7 exactly one cell wide. Two rules clean it: drop any component touching a
+cell border that is not the figure, and drop any component lying entirely
+below the figure's lowest row. Her own shatter shards float free *inside*
+the cell, so both rules leave them alone.
+
+**Nothing on the body holds still.** The foot band tracks the cyan thruster
+flames once they light at frame 9; the centroid swings as the twintails
+bloom, which takes her width from 166 to 358 px — a 67% change. Her face is
+the only constant, and it is found by skin colour.
+
+**Except on one frame.** At frame 13 her eyes black out and her mouth opens,
+which breaks her face into pieces too small to find. Her bare legs are
+detectable in all 16 frames and track the face to within 8 px, so frame 13's
+face is recovered as frame 14's face displaced by the difference between the
+two frames' leg centroids — giving 180.1 against a true value near 179.
+
+A first pass appeared to work by accident: with a loose cut-off the detector
+silently picked her **midriff** on that frame, which happens to sit on her
+midline about 1 px from the right answer. Tightening the cut-off made the
+failure visible so it could be handled on purpose.
+
+## Timing carries the story
+
+One shot, 2950 ms, three accelerations and two holds:
+
+| frames | ms | |
+|---|--:|---|
+| 1–2 | 260 / 180 | standing in uniform, then registering it |
+| 3–4 | 140 / 160 | the star lights, the wireframe climbs |
+| 5–8 | 90–110 | the uniform SHATTERS, the hair blooms — fastest run in the clip |
+| 9–12 | 120–130 | thrusters light, the regalia assembles |
+| **13** | **420** | **THE SURGE** — eyes blacked out, mouth open |
+| 14–16 | 160 / 150 / 600 | she comes back and settles |
+
+Frame 13 holds three times longer than anything around it because it is the
+one frame that says the delusion is driving, not her.
+
+## Her idle, after the notes
+
+Two fixes, both requested:
+
+1. **Less bouncy, held level.** The imposed breath came out (`AMP` 14 → 0).
+   Anchored at the feet, a taller frame lifts her head up the frame, which
+   reads as bouncing — wrong for a schoolgirl standing still. Crown travel
+   15 px → 2 px, height range 3.1% → 0.4%. The uniform scale normalisation
+   stays; it removes the generator's real 5% scale step.
+2. **Slower on the eye shine.** Frames 10–12 stretched to 260 / 460 / 260
+   against 200 ms elsewhere. Her *first* blink (frames 4–6) deliberately
+   stays at normal speed: the contrast is what makes the second read as
+   wrong rather than as a stylistic choice.
+
+Then: *"its still kinda clipping to the top of the frame."* Nothing was
+actually cut — row 0 held no ink in any frame — but she sat 6 px from the
+top edge of a 487 px frame, a 1.2% gap where the rest of the cast runs
+2.5–7%, the tightest in the project. The export crop is now asymmetric,
+34 px above and 10 px elsewhere, putting her at **6.6%**, level with
+Maverick's 6.9%.

@@ -89,9 +89,9 @@ so these are proportional to what actually appears on screen.
 | Neven | 2.249 | 194.2 | adult |
 | M.C.P. | 2.735 | 227.2 | — |
 
-Three bands now, not two: children 129–151, **teen 161**, adults 168–194.
-Maverick is the only character between the groups and is drawn at ~5 heads,
-between the children's 3–4 and the adults' 6–6.5.
+Three bands now, not two: children 129–151, **teen 158–161**, adults 168–194.
+Maverick and Justarr are the only characters between the groups, drawn at
+~5 heads, between the children's 3–4 and the adults' 6–6.5.
 
 ## Where the ratios live
 
@@ -111,6 +111,7 @@ a character against the rest of the cast.
 | Cole | 146.6 | child |
 | Dahlia | 150.4 | child |
 | Vergil | 151.0 | child (tallest) |
+| **Justarr** | **158.4** | **teen** |
 | **Maverick** | 161.1 | **teen** |
 | Mrs Namesin | 167.8 | adult (shortest) |
 | Mr Namesin | 177.2 | adult |
@@ -126,3 +127,22 @@ Angi is deliberately above every other character and still below M.C.P.,
 which is not a person. Each of the three was set from its **measured drawn
 body**, never from the ratio — see the Maverick entry for why the ratio
 misleads.
+
+
+## Measuring it
+
+`tools/bb_drawn.py` does this measurement, so it never has to be done by
+hand again. It reads each packed atlas, takes the **median** body height
+over the idle clip's frames (the max would read a character's height off the
+top of their breathing bounce), divides by `unit`, and pins the scale by
+holding Maverick at the 161.1 recorded above.
+
+Run against the cast as it stood when the tool was written, it reproduced
+every published figure to within about 1 px — prime 129.7 against 129.0,
+cole 147.0 against 146.6, namesin / ralkis / neven / husk exact. That
+agreement is what makes it safe to set a new character's height from it.
+
+**Justarr** is what it was written for. She packed at `unit` 102.5, which
+drew her at **151.0** — level with Vergil, the tallest *child*, when she is
+a schoolgirl. Overriding `unit` to 97.7 puts her at **158.4**: clear of
+Vergil by 7 px, just under Maverick, unmistakably in the teen band.

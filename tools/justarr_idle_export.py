@@ -31,9 +31,13 @@ SP = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratc
 
 c = np.load(f"{SP}/reg_{TAG}.npy")
 al = c[..., 3] > 40
-ys, xs = np.nonzero(al.any(axis=0)); P = 6
-y0, y1 = max(0, ys.min()-P), min(c.shape[1], ys.max()+P+1)
-x0, x1 = max(0, xs.min()-P), min(c.shape[2], xs.max()+P+1)
+ys, xs = np.nonzero(al.any(axis=0))
+# Asymmetric crop: the regular sprite's antenna strand reaches the top of the
+# ink box, so a symmetric 6px pad read as the head touching the frame edge.
+# 34px above puts her top gap at ~6% of frame height, matching the rest of the cast.
+PT, PB, PS = (34, 10, 10) if TAG == "reg" else (18, 8, 8)
+y0, y1 = max(0, ys.min()-PT), min(c.shape[1], ys.max()+PB+1)
+x0, x1 = max(0, xs.min()-PS), min(c.shape[2], xs.max()+PS+1)
 crop = c[:, y0:y1, x0:x1]
 print("crop %dx%d" % (crop.shape[2], crop.shape[1]))
 
