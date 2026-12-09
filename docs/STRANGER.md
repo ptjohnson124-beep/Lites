@@ -48,6 +48,7 @@ blade is the man.**
 
 ## The third arm, and where it comes from
 
+
 The literal string "three arms" appears **8 times**, every one attached to
 him:
 
@@ -216,3 +217,93 @@ drawn; the coat reads as folds not as a black blob; plain white background.
 ```
 
 ---
+
+
+---
+
+# KEYED IN — THE BRACE ARM, AND THE STORM TAKING IT
+
+Three surgical edits plus one new PASS block. The tracker boots clean in
+Chromium with **0 console errors and 0 page errors**, 92 script blocks all
+passing `node --check`.
+
+## 1. The third arm is now a graft
+
+Added to his record directly after the brace it grows out of:
+
+```js
+{n:"THE BRACE ARM — third arm, off the collar",cat:"tool",damageType:"devout",
+ hp:90,hpMax:90,bonus:8,
+ st:"The brace grew a hand. It mounts between his shoulder blades, comes up over
+     the wrapped blades, and it is the arm that draws them — the other two are
+     the frame's and they are busy. Take it off and the collar carries its load
+     one mount short, and carries it worse."}
+```
+
+The GOLDEN BRACE entry gained one line: *"The third arm is part of it."*
+
+## 2. Stage 3-2 now aims at the collar, not at him
+
+The checkpoint was already GM-settable — it just maimed a generic left arm.
+Rewritten to use the engine's existing `breakGraft` effect, so no new effect
+type was needed:
+
+```js
+SC("arm", "The Guise takes the third arm", { type: "round", n: 2 },
+ [{ t: "breakGraft", to: "Mr. Stranger", match: "BRACE ARM",
+    label: "The Guise does not go for him. It goes for the collar, and takes
+            the arm off it. The storm has watched him work for years and this
+            is the first time it has had him in reach." },
+  { t: "damage", to: "Mr. Stranger", pct: 15, label: "the brace arm" },
+  { t: "status", to: "Mr. Stranger", name: "Brace Arm — Taken", rounds: 99 }],
+ { q: "Did the first bite land on Mr. Stranger? It is not aiming at him — it is
+      aiming at the collar.", btn: { ok: "YES · TAKE THE ARM", skip: "NO" } })
+```
+
+## 3. THE GRIP counts the arms he actually has
+
+The beat's tell was hard-coded to "Three arms." It now reads the live state,
+so after the loss it opens *"Two arms, where there were three. The collar is
+still smoking."*
+
+## 4. PASS 51 — the consequence
+
+Losing a 90-exo, +8 graft is a real loss the engine already handles. But the
+storm is not doing this for the damage. The brace is the only thing holding
+him at semi-ritualized, and taking a mount off it makes it hold worse:
+
+**RITUAL PRESSURE climbs 60% faster for the rest of the run.**
+
+Measured end to end in the browser:
+
+```
+ARM INTACT : engine +10 -> 10, after watcher 10   no surcharge
+ARM GONE   : engine +10 -> 20, after surcharge 26
+STABLE     : 26                                   no runaway
+TO 100     : engine put him at 96 -> surcharge carried him to 100,
+             strangerLost fired, the brace did not hold
+```
+
+That last line is the point of the mechanic: the storm maims him to move him
+toward `FULL_RITUALIZATION`, and it now actually gets there.
+
+**Why this watches the counter instead of wrapping `strangerPressure()`.**
+All five callers use the bare name, and the declaration sits in a script with
+twelve IIFEs opening before it — so whether a `window`-level wrapper would
+ever be reached depends on a scoping question that is expensive to answer and
+easy to get wrong. The block instead watches `u.ritualPressure` and charges
+the surcharge on any rise it did not cause itself, advancing its mark past
+its own contribution so it can never double-charge. Verified: no runaway.
+
+The loss is permanent across deploys, like the FIFTH STORM blade, remembered
+in `localStorage` and re-applied when he next takes the field.
+
+**GM console:**
+
+| | |
+|---|---|
+| `__bbTakeArm()` | a Guise takes the third arm, here, now |
+| `__bbRestoreArm()` | put it back and forget it happened |
+| `__bbArmGone()` | true if it is gone |
+
+So any Guise in any stage can take it, not only the Hound at 3-2.

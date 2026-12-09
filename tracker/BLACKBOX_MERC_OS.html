@@ -13059,7 +13059,8 @@ const ENEMY_TPL=[
   grafts:[
    {n:"THE MECHANICAL FRAME — Mrs. Stranger's work",cat:"tool",damageType:"blunt",hp:220,hpMax:220,bonus:14,st:"She built it around him so the sword would have hands. It is the only body he has and it is not the one he was born in."},
    {n:"THE POCKET WATCH — storm-reckoning",cat:"tool",damageType:"special",hp:40,hpMax:40,bonus:6,st:"Where a storm is, and when one starts. He worked it out alone and nobody else has reproduced it."},
-   {n:"GOLDEN BRACE — cervical, load-bearing",cat:"tool",damageType:"devout",hp:120,hpMax:120,bonus:10,st:"Gold at the throat, holding the semi-ritualized state where he can still be spoken to. It is a restraint, worn where a collar goes."},
+   {n:"GOLDEN BRACE — cervical, load-bearing",cat:"tool",damageType:"devout",hp:120,hpMax:120,bonus:10,st:"Gold at the throat, holding the semi-ritualized state where he can still be spoken to. It is a restraint, worn where a collar goes. The third arm is part of it."},
+   {n:"THE BRACE ARM — third arm, off the collar",cat:"tool",damageType:"devout",hp:90,hpMax:90,bonus:8,st:"The brace grew a hand. It mounts between his shoulder blades, comes up over the wrapped blades, and it is the arm that draws them — the other two are the frame's and they are busy. Take it off and the collar carries its load one mount short, and carries it worse."},
    {n:"FIRST STORM — MCP-taken blade",cat:"weapon",weaponType:"melee",damageType:"frequency",hp:150,hpMax:150,dmgMult:1.35,bonus:11,st:"The storm that made him, carried as the thing it made. He killed its Proxy last."},
    {n:"SECOND STORM — MCP-taken blade",cat:"weapon",weaponType:"melee",damageType:"virtual",hp:150,hpMax:150,dmgMult:1.3,bonus:11,st:"Taken off a storm that had already finished writing. He was too late for the town and not too late for the Proxy."},
    {n:"THIRD STORM — MCP-taken blade",cat:"weapon",weaponType:"melee",damageType:"mental",hp:150,hpMax:150,dmgMult:1.3,bonus:11,st:"The one that brought the dead back. He does not discuss what it brought back."},
@@ -72631,7 +72632,7 @@ try{window.CHOIR_HUSK_SPECS=CHOIR_HUSK_SPECS;}catch(e){}
   "2-2": [SC("pad", "The pad pings", [{ type: "round", n: 4 }, { type: "none", name: "^Fractal", side: "enemy", label: "Fractals" }], [{ t: "wave" }], { q: "Round 4. Bring in the errors the pad found?", btn: { ok: "BRING THEM IN", skip: "HOLD" } }),
           SC("gun", "Loriel's gun", { type: "hp", name: "^Gadget", pct: 60 }, [{ t: "say", text: "Gadget lunges for Loriel's holster. Loriel takes the gun back herself and does not say a word. No damage — play the silence." }], { q: "Run the gun beat?", btn: { ok: "RUN IT", skip: "SKIP" } }),
           SC("sleep", "She goes down", { type: "down", name: "^Gadget" }, [{ t: "flip", to: "^Gadget", heal: 30 }, { t: "say", text: "Gadget is on the party's side again, asleep. Paranosis is still on her — it clears at dawn, not before." }, { t: "end" }], { q: "Gadget is down. Flip her back and close the stage?" })],
-  "3-2": [SC("arm", "The first bite — Mr. Stranger's frame arm", { type: "round", n: 2 }, [{ t: "damage", to: "Mr. Stranger", pct: 15, label: "the frame arm" }, { t: "status", to: "Mr. Stranger", name: "Maimed Left Arm", rounds: 99 }], { q: "Did the first bite land on Mr. Stranger?", btn: { ok: "YES · TAKE THE ARM", skip: "NO" } }),
+  "3-2": [SC("arm", "The Guise takes the third arm", { type: "round", n: 2 }, [{ t: "breakGraft", to: "Mr. Stranger", match: "BRACE ARM", label: "The Guise does not go for him. It goes for the collar, and takes the arm off it. The storm has watched him work for years and this is the first time it has had him in reach." }, { t: "damage", to: "Mr. Stranger", pct: 15, label: "the brace arm" }, { t: "status", to: "Mr. Stranger", name: "Brace Arm — Taken", rounds: 99 }], { q: "Did the first bite land on Mr. Stranger? It is not aiming at him — it is aiming at the collar.", btn: { ok: "YES · TAKE THE ARM", skip: "NO" } }),
           SC("eye", "The Eye opens", { type: "hp", name: "GUISE-HOUND", pct: 50 }, [{ t: "wave" }], { q: "Under half. Open the Eye (wave 2, OVERWHELM)?" })],
   "3-1": [SC("front", "The front is quiet", [{ type: "round", n: 2 }, { type: "none", name: "^Fractal", side: "enemy", label: "Fractals" }], [{ t: "spawn", n: "Fractal", c: 2 }], { q: "Nothing is standing at the door. Send two more?" }),
           SC("done", "Zene finishes", { type: "round", n: 5 }, [{ t: "heal", to: "party", pct: 10, label: "the elixir" }, { t: "say", text: "Zene sets down the flask. One dose each. Mika is watching someone's head." }], { q: "Round 5 — the elixir is done." })],
@@ -77322,7 +77323,7 @@ T(() => {
   const under = hp(e, m) / cap(e, m);
   const afraid = party(e).filter(u => (u.fear || 0) >= 70 && !u.unafraid).length;
   return [
-   shuffle({ name: "THE GRIP", tell: (isHim ? "Three arms. Four wrapped blades on your back and one drawn. " : "He has three arms and you have two, and he is reaching in with all of them. ") + (under < 0.15 ? "It is barely rendering — it will come off with one hand." : "It is still knitting. It will take all of them."), options: ["One hand — the drawn one — the rest stay wrapped", "All three. Drop the drawn blade. The storm is the blade now", "Two on the Mouth, one on the brace"], right: under < 0.15 ? 0 : 1, yes: "the grip holds.", no: "the grip slips, and it knows." }),
+   shuffle({ name: "THE GRIP", tell: (() => { const gone = !!(window.__bbArmGone && window.__bbArmGone(h)); return isHim ? ((gone ? "Two arms, where there were three. The collar is still smoking. " : "Three arms. ") + "Four wrapped blades on your back and one drawn. ") : (gone ? "He has two arms and the stump of a third, and he is reaching in with everything that is left. " : "He has three arms and you have two, and he is reaching in with all of them. "); })() + (under < 0.15 ? "It is barely rendering — it will come off with one hand." : "It is still knitting. It will take all of them."), options: ["One hand — the drawn one — the rest stay wrapped", "All three. Drop the drawn blade. The storm is the blade now", "Two on the Mouth, one on the brace"], right: under < 0.15 ? 0 : 1, yes: "the grip holds.", no: "the grip slips, and it knows." }),
    shuffle({ name: "THE BRACE", tell: "The Choir sings at him while he is inside it — every voice it ate, at once. " + (afraid >= 3 ? "There are still " + afraid + " people in this room gone still. It sings in their voices first." : "Nobody left in the room is afraid of it. It has nothing to sing with.") + " The golden brace at his throat is the only thing that keeps the semi-ritualized state a thing he is choosing.", options: ["Let the brace take it — he stays someone you can talk to", "Open the brace. One wing. He takes the storm with the storm", "Cover his ears. Somebody shout over it"], right: afraid >= 3 ? 0 : 1, yes: "he stays himself.", no: "for a second he is not." }),
    shuffle({ name: "THE NAME", tell: "A storm is not over until it has a name. The other four are what they were doing when he ended them. This one " + (e.__lost && e.__lost.length ? "ate " + e.__lost.length + " of you, by name" : "ate nobody it could keep") + ". What does he call it?", options: ["HAVEN — the place. The one that held", "THANATOSIS — what it did to them", "THE MOUTH — what it was"], right: 0, yes: "he says it once. The room hears it.", no: "he says a word, and it is a true word, and it is not the name." })
   ];
@@ -98507,5 +98508,132 @@ T(() => {
 /* ==== END BLACKBOX PASS 45 ==== */
 </script>
 <!-- END BLACKBOX PASS 50 -->
+<!-- BEGIN BLACKBOX PASS 51 -->
+<script>
+/* THE STORM TAKES THE ARM — Mr. Stranger and the third arm.          PASS 51
+ *
+ * The third arm is not his. It is the Golden Brace: the collar is cervical
+ * and load-bearing, it already clamps his collarbones, and Mrs. Stranger ran
+ * a hand off the back of it so the sword would have one spare. It mounts
+ * between his shoulder blades, comes up over the wrapped blades, and it is
+ * the arm that draws them — the other two are the Frame's and they are busy.
+ * That is why THE GRIP counts three arms against four wrapped blades and one
+ * drawn, and asks which hand is empty.
+ *
+ * A Guise can take it. It is not attacking HIM when it does — it is
+ * attacking the collar, which is the only thing holding him at
+ * semi-ritualized. The storm has watched him end four of its own and it
+ * knows exactly what the gold is for.
+ *
+ * WHAT THE LOSS COSTS, mechanically:
+ *   - the graft itself: 90 exo and +8, handled by the engine like any graft
+ *   - RITUAL PRESSURE climbs 60% faster for the rest of the run, because the
+ *     collar is carrying its load one mount short. The storm did not maim
+ *     him for the damage. It did it to move him toward FULL_RITUALIZATION,
+ *     which is the thing the SPF was founded against.
+ *
+ * WHY THIS WATCHES THE COUNTER INSTEAD OF WRAPPING strangerPressure().
+ * All five callers of strangerPressure() use the bare name, so whether a
+ * window-level wrapper would ever be reached depends on whether that
+ * declaration sits at the top level of its script or inside one of the
+ * twelve IIFEs that open before it. Rather than depend on the answer, this
+ * block watches u.ritualPressure and charges the surcharge on any rise it
+ * did not cause itself. It cannot double-charge: the mark is advanced past
+ * its own contribution before the next read.
+ *
+ * The loss is permanent across deploys, like the FIFTH STORM blade, so it is
+ * remembered in localStorage and re-applied when he next takes the field.
+ *
+ * GM console:
+ *   __bbTakeArm()      a Guise takes the third arm, here, now
+ *   __bbRestoreArm()   put it back and forget it ever happened
+ *   __bbArmGone()      true if it is gone
+ */
+(function () { "use strict";
+ if (window.__bbBraceArm) return; window.__bbBraceArm = true;
+ const KEY = "bbBraceArmTaken";
+ const SURCHARGE = 0.6;
+ const T = (fn, d) => { try { return fn(); } catch (e) { console.error && console.error("[BRACE ARM]", e); return d; } };
+ const G = (n) => { try { return (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":undefined"))(); } catch (e) { return undefined; } };
+ const eng = () => (G("S") && G("S").eng) || null;
+ const log = (k, m) => T(() => G("addLog")(k, m));
+ const him = (e) => ((e && e.units) || []).find(u => u && /^Mr\. Stranger/.test(u.name || "") && !u.benched);
+ const armOf = (u) => ((u && u.grafts) || []).find(g => /BRACE ARM/i.test(g.n || ""));
+ const isGone = (u) => { const g = armOf(u); return !!g && (g.hp || 0) <= 0; };
+
+ const remember = (v) => T(() => v ? localStorage.setItem(KEY, "1") : localStorage.removeItem(KEY));
+ const remembered = () => T(() => localStorage.getItem(KEY) === "1", false);
+
+ window.__bbArmGone = (u) => { const t = u || him(eng()); return !!t && isGone(t); };
+
+ function takeArm(quiet) {
+  const e = eng(); const u = him(e);
+  if (!u) return "Mr. Stranger is not on the field";
+  const g = armOf(u);
+  if (!g) return "this Mr. Stranger has no brace arm to take";
+  if ((g.hp || 0) <= 0) return "the arm is already gone";
+  g.hp = 0;
+  remember(true);
+  T(() => G("pushStatus")(u, "Brace Arm — Taken", 99));
+  if (!quiet) {
+   log("hit", "[THE STORM TAKES THE ARM] It does not go for him. It goes for the collar, and takes the arm off it. " +
+               "Four wrapped blades on his back, and the hand that drew them is on the floor.");
+   log("system", "[BRACE ARM — TAKEN] The collar is one mount short. Ritual Pressure climbs " +
+               Math.round(SURCHARGE * 100) + "% faster from here. That is what it was aiming at.");
+   T(() => G("satanFlash")("THE THIRD ARM IS GONE",
+     "IT HAS WATCHED HIM END FOUR OF ITS OWN. IT KNOWS WHAT THE GOLD IS FOR."));
+  }
+  T(() => G("render")());
+  return "the brace arm is gone";
+ }
+
+ function restoreArm() {
+  const e = eng(); const u = him(e);
+  remember(false);
+  if (!u) return "forgotten — he is not on the field to mend";
+  const g = armOf(u);
+  if (g) g.hp = g.hpMax || 90;
+  if (u.statuses) u.statuses = u.statuses.filter(s => s && s.n !== "Brace Arm — Taken");
+  u.__bracePressureSaid = false;
+  log("system", "[BRACE ARM] Rebuilt. She has done it before.");
+  T(() => G("render")());
+  return "the brace arm is back";
+ }
+
+ window.__bbTakeArm = () => T(() => takeArm(false), "error");
+ window.__bbRestoreArm = () => T(() => restoreArm(), "error");
+
+ /* the surcharge, charged on any rise this block did not cause */
+ let mark = null, lastUnit = null;
+ function tick() {
+  const e = eng(); if (!e) { return; }
+  const u = him(e);
+  if (!u) { mark = null; lastUnit = null; return; }
+  if (u !== lastUnit) { lastUnit = u; mark = u.ritualPressure || 0; }
+  if (remembered() && !isGone(u) && armOf(u)) takeArm(true);
+  const now = u.ritualPressure || 0;
+  if (mark === null) { mark = now; return; }
+  if (now > mark && isGone(u) && !u.ritualized && !u.strangerLost) {
+   const extra = Math.round((now - mark) * SURCHARGE);
+   mark = now;
+   if (extra > 0) {
+    if (!u.__bracePressureSaid) {
+     u.__bracePressureSaid = true;
+     log("system", "[BRACE ARM — TAKEN] The collar is one mount short; every climb costs " +
+         Math.round(SURCHARGE * 100) + "% more than it should.");
+    }
+    T(() => G("strangerPressure")(u, extra, e));
+    mark = u.ritualPressure || mark;      /* never surcharge our own surcharge */
+   }
+  } else if (now !== mark) { mark = now; }
+ }
+ T(() => setInterval(tick, 600));
+
+ T(() => G("addLog")("system",
+   "[THE STORM TAKES THE ARM] Pass 51 loaded: Mr. Stranger carries THE BRACE ARM. " +
+   "Stage 3-2's first bite now takes it off the collar. Console: __bbTakeArm(), __bbRestoreArm()."));
+})();
+</script>
+<!-- END BLACKBOX PASS 51 -->
 </body>
 </html>
