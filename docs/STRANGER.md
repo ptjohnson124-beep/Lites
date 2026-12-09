@@ -760,3 +760,308 @@ small head at the top centre with a blank face; a spine of stacked blades
 down the middle; the gold collar broken into two horns; plain white
 background.
 ```
+
+---
+
+# BOTH FORMS ACCEPTED — first try each
+
+`ACCEPTED_semi.png` and `ACCEPTED_full.png`. The semi came back with the
+wing's gold armature reading clearly as reforged frame parts, the crescent
+open at the throat, the silver cross down his front and no third arm. The
+Ascendant came back with the crescent snapped into two gold horns, the
+spine of stacked blades, and voids drifting through black membrane.
+
+Every clip below must END on its accepted sprite frame-for-frame, because
+`AFTER` hands the one-shot straight to the loop and any mismatch pops.
+
+# PROMPT 5 — SEMI TRANSFORMATION  (role: `ritualized`)
+
+**New chat. Attach `ACCEPTED_base.png` as IMAGE A and `ACCEPTED_semi.png` as
+IMAGE B.** Frame 1 must equal IMAGE A and frame 16 must equal IMAGE B.
+
+## 5A — frames 1 to 8
+
+```
+I am giving you two sprites of the same man. IMAGE A is how he starts.
+IMAGE B is what he becomes.
+
+Draw frames 1 to 8 of a 16-frame transformation, as a single image: 2 rows
+of 4, left to right, top row first.
+
+Same art style, colour grade, linework and detail as IMAGE A. Same size and
+the SAME FLOOR LINE in every frame — his feet start on that line and he
+kneels DOWN from it. Plain white background, no text.
+
+THE STORY OF THESE 8 FRAMES: the collar he wears to hold himself together
+comes unlocked, he goes down on one knee, and his mechanical body blows
+apart.
+
+FRAME 1 MUST BE IDENTICAL TO IMAGE A.
+
+=== THE MOTION TABLE ===
+
+FR | POSE                        | COLLAR            | LIGHT                  | FRAME PIECES          | FACE
+ 1 | standing, exactly IMAGE A   | closed gold ring  | none                   | intact                | calm
+ 2 | standing, shoulders tighten | seams lit         | thin light at the seams| intact                | jaw set
+ 3 | half a step back, buckling  | ring CRACKS open  | spilling from collar   | intact                | eyes wide
+ 4 | knee giving, hand to throat | splitting apart   | collar and chest both  | first plates lift off | teeth bared
+ 5 | DROPS TO ONE KNEE, head low | open crescent     | pouring from every seam| plates tearing free   | hidden
+ 6 | kneeling, fist on the floor | open crescent     | lit from inside       | arm and shoulder plates airborne | hidden
+ 7 | kneeling, head thrown BACK  | open crescent     | the burst starts       | a cloud of fragments blowing outward | SCREAMING
+ 8 | kneeling, back arched       | open crescent     | DETONATION, white floods the frame | fragments at their widest spread | lost in the light
+
+POSE: he is still a man and his coat is still a coat. He goes down on ONE
+knee, the other foot planted. Do not move him sideways and do not change
+the floor line.
+
+COLLAR: the gold ring at his throat unlocks and opens into a crescent over
+frames 3 to 5, and stays an open crescent after that.
+
+LIGHT: cold white, from inside him, escaping through the seams of his
+clothes and the opening in his chest. It grows every frame. By frame 8 it
+is the brightest thing in the image by a wide margin.
+
+FRAME PIECES: the dark metal plates of his mechanical body and the GOLD ARM
+that sits over his shoulder in IMAGE A. They tear off and fly outward. By
+frame 8 there should be dozens of them in the air around him.
+
+FACE: frames 7 and 8 are the only time this character ever loses control of
+his face. He is screaming. Make it ugly.
+```
+
+## 5B — frames 9 to 16
+
+```
+Now frames 9 to 16 — the second half of the same transformation. 2 rows of
+4, left to right, top row first. Same style, same size, same floor line,
+plain white background, no text.
+
+THE STORY: the explosion stops in mid-air, every piece of him swings around
+behind his back, and they lock together into a wing. Then he stands up.
+
+FRAME 16 MUST BE IDENTICAL TO IMAGE B.
+
+=== THE MOTION TABLE ===
+
+FR | POSE                       | LIGHT              | FRAME PIECES                  | WING                        | FACE
+ 9 | kneeling, back arched      | blinding, at peak  | STOP DEAD, hanging in the air | none                        | lost in light
+10 | kneeling, head lowering    | draining back in   | all swinging toward his back  | first bare spars             | still
+11 | kneeling, hand to the floor| gathering behind him| locking together             | armature taking shape        | still
+12 | beginning to rise          | behind him only    | the last pieces snap in       | armature complete, bare      | eyes opening
+13 | half risen                 | steady             | gone — all of them used       | black membrane floods between the spars | calm returning
+14 | nearly upright             | dimming            | —                             | unfurling, pale voids opening through it | calm
+15 | standing, wing rising      | gone               | —                             | near full spread            | calm
+16 | standing, exactly IMAGE B  | none               | —                             | exactly as IMAGE B          | exactly as IMAGE B
+
+THE WING IS BUILT OUT OF THE PIECES. Its armature must visibly be the same
+gold and pale metal that blew off him — plates, pins and collar sections
+locked end to end. The black membrane fills in between them afterwards.
+Nothing is left over and nothing new appears.
+
+By frame 16 the gold arm is gone for good, the collar is an open crescent,
+the silver cross is on his chest and the wing is at IMAGE B's exact spread.
+```
+
+# PROMPT 6 — SEMI IDLE  (role: `crowned`)
+
+**New chat. Attach `ACCEPTED_semi.png`.** Sixteen frames, two sheets.
+
+This is NOT his normal idle. The normal one is a man holding still and
+nothing happening. This one is a man BURNING — the state costs him +7
+pressure and −2 PMF every round, and the clip should look expensive.
+
+## 6A — frames 1 to 8
+
+```
+I am giving you a sprite of a winged man. Draw an 8-frame idle animation of
+this exact character, as a single image: 2 rows of 4, left to right, top
+row first.
+
+Same design, same colours, same rendering, same size, same floor line in
+every frame. Plain white background, no text.
+
+He is holding a state that is costing him. His body stays almost still, but
+unlike a calm man he is not steady — there is a fine tremor in him. The big
+movement belongs to the WING.
+
+=== WHAT MUST NOT MOVE ===
+his feet, legs, boots, stance, the coat below the waist, the drawn sword,
+the wrapped blades on his back, his head position.
+
+=== THE MOTION TABLE ===
+
+FR | BODY            | WING                  | CRESCENT      | CHEST CROSS | WRAPS       | EYE
+ 1 | still           | lowest, folded in     | dull gold     | dim         | far left    | open
+ 2 | still           | lifting               | dull gold     | dim         | left        | open
+ 3 | fine tremor     | lifting               | first spark   | faint       | left-centre | open
+ 4 | tremor          | half spread           | sparking      | brightening | centre      | open
+ 5 | still           | spreading             | glowing       | bright      | centre-right| open
+ 6 | still           | near full spread      | bright        | bright      | right       | open
+ 7 | still           | FULL SPREAD           | PULSE — brightest | brightest | right     | narrowing
+ 8 | shoulders drop  | full, holding         | bright        | bright      | far right   | half closed
+
+WING: one single slow beat across these 8 frames. It is big and heavy — the
+membrane between the spars LAGS about two frames behind the armature, so
+when the wing opens the membrane is still catching up.
+
+CRESCENT is the open gold collar at his throat. It builds to a hard PULSE on
+frame 7 — light running through the metal. The CHEST CROSS answers it,
+brightest on the same frame.
+
+TREMOR is small and only in his upper body and the hand holding the sword.
+Not a shake. The sword tip must not move.
+```
+
+## 6B — frames 9 to 16
+
+```
+Now frames 9 to 16 of the same loop. Same rules, same floor line, plain
+white, no text.
+
+The wing comes back down and everything cools. FRAME 16 MUST MATCH FRAME 1
+so the loop closes.
+
+FR | BODY         | WING                  | CRESCENT  | CHEST CROSS | WRAPS       | EYE
+ 9 | still        | beginning to fold     | fading    | fading      | far right   | half closed
+10 | still        | folding               | dull gold | dim         | right       | opening
+11 | still        | folding               | dull gold | dim         | centre-right| open
+12 | fine tremor  | half folded           | dull gold | dim         | centre      | open
+13 | tremor       | folding further       | dull gold | dim         | centre-left | open
+14 | still        | nearly folded          | dull gold | dim         | left        | open
+15 | still        | almost home            | dull gold | dim         | left        | open
+16 | still, as f1 | lowest, exactly as f1 | dull gold | dim         | far left    | open
+
+The membrane still lags two frames behind the armature on the way down, so
+it is the last thing to settle.
+```
+
+# PROMPT 7 — FULL TRANSFORMATION  (role: `cyberpsychosis`)
+
+**New chat. Attach `ACCEPTED_semi.png` as IMAGE A and `ACCEPTED_full.png` as
+IMAGE B.** Frame 1 equals IMAGE A, frame 16 equals IMAGE B.
+
+## 7A — frames 1 to 8
+
+```
+I am giving you two sprites. IMAGE A is a winged man. IMAGE B is the thing
+he turns into when the collar holding him back finally breaks.
+
+Draw frames 1 to 8 of a 16-frame transformation: 2 rows of 4, left to
+right, top row first. Same style, colour grade and linework as IMAGE A.
+Plain white background, no text. Keep the floor line of IMAGE A for the
+frames where he is still standing on it.
+
+THE STORY: the gold collar snaps, he comes off the ground, and his own wing
+closes around him.
+
+FRAME 1 MUST BE IDENTICAL TO IMAGE A.
+
+FR | POSE                           | COLLAR                      | WING                   | FACE
+ 1 | standing, exactly IMAGE A      | crescent, light in the gap  | folded as IMAGE A      | calm
+ 2 | a shudder runs through him     | crescent whitening          | tensing                | jaw set
+ 3 | head snaps BACK                | THE CRESCENT SNAPS in two   | flares open            | mouth open
+ 4 | arms flung wide                | halves tumbling outward     | full spread            | screaming
+ 5 | rigid, heels leaving the floor | halves arcing upward        | spasming               | screaming
+ 6 | feet off the ground            | halves rising past his head | sweeping FORWARD       | losing shape
+ 7 | floating, arms still wide      | halves nearing the top      | wrapping around him    | lost
+ 8 | enclosed to the waist          | halves settling as HORNS    | shroud closing over him| hidden
+
+The two halves of the broken gold collar end up as the pair of horns at the
+top of IMAGE B. Track them frame by frame so the viewer sees where they go.
+
+He leaves the ground at frame 5 and does not touch it again.
+```
+
+## 7B — frames 9 to 16
+
+```
+Now frames 9 to 16. Same rules, plain white, no text.
+
+THE STORY: the shroud seals, the four wrapped blades off his back are drawn
+into the middle and stack into a spine, and the holes open through the
+membrane.
+
+FRAME 16 MUST BE IDENTICAL TO IMAGE B.
+
+FR | SHAPE                             | BLADES                           | SPINE        | FACE
+ 9 | enclosed to the chest             | tearing free of his back         | —            | hidden
+10 | only head and shoulders left out  | drawn into the centre line       | —            | head bowed
+11 | the almond closes                 | stacking end to end              | lower half   | still
+12 | almond settling                   | the last one locks in            | most of it   | still
+13 | almond holding                    | gone, all used                   | complete     | still
+14 | first pale voids open in the membrane | —                            | complete     | still
+15 | voids spreading, bottom points trailing out | —                      | complete     | still
+16 | exactly IMAGE B                   | —                                | exactly IMAGE B | exactly IMAGE B
+
+THE SPINE IS MADE OF HIS BLADES. The ornate column down the middle of
+IMAGE B is the four wrapped blades plus the one he was holding, unwrapped
+and stacked. Nothing new appears.
+
+His face from frame 10 is EMPTY. Not angry, not in pain. Nobody is home.
+```
+
+# PROMPT 8 — FULL IDLE  (role: `unchained`)
+
+**New chat. Attach `ACCEPTED_full.png`.**
+
+```
+I am giving you a sprite of a large winged shape with a small man at the
+top of it. Draw an 8-frame idle animation of this exact thing, as a single
+image: 2 rows of 4, left to right, top row first.
+
+Same design, colours, rendering and size in every frame. Plain white
+background, no text.
+
+THIS THING IS ENORMOUS AND IT IS BREATHING. Everything moves slowly and at
+a huge scale — except the man, who does not move at all.
+
+=== WHAT MUST NOT MOVE, IN ANY FRAME ===
+  the man's head, his hair, his face, his shoulders, the two gold horns.
+  Copy them exactly from frame to frame. He is dead weight inside it.
+
+FR | SHELL             | VOIDS                       | SPINE                 | BOTTOM POINTS
+ 1 | narrowest         | small, round                | still                 | hanging straight
+ 2 | widening          | opening                     | faint shift           | beginning to drift
+ 3 | widening          | stretching lengthways       | segments turning      | drifting
+ 4 | widest            | widest, edges thinning      | turning               | swept out
+ 5 | widest, holding   | holding                     | turning               | swept out, curling
+ 6 | starting to close | closing, edges thickening   | slowing               | falling back
+ 7 | closing           | shrinking                   | nearly still          | settling
+ 8 | nearly narrowest  | small again                 | still                 | almost straight
+
+SHELL is the whole black almond. It swells and contracts like something
+breathing — about one tenth of its own width, which at this size is a lot
+of movement.
+
+VOIDS are the pale holes through the membrane. They are liquid, like holes
+in oil. They stretch and close as the shell breathes, and they NEVER keep
+the same outline two frames running.
+
+SPINE is the column of blades down the middle. Its segments rotate slowly
+around the centre line, like the rings of an instrument. They never leave
+the line.
+
+BOTTOM POINTS are the long ragged tails. They lag three frames behind the
+shell — heavy and wet.
+```
+
+## 8B — frames 9 to 16
+
+```
+Now frames 9 to 16 of the same loop. Same rules. FRAME 16 MUST MATCH FRAME
+1 so the loop closes.
+
+FR | SHELL             | VOIDS                     | SPINE            | BOTTOM POINTS
+ 9 | narrowest         | smallest                  | still            | straight
+10 | a sharp small flinch WIDER | snapping open    | one hard turn    | kicked outward
+11 | settling back     | settling                  | still            | swinging back
+12 | narrow            | small, drifting           | still            | swinging
+13 | widening slightly | opening slowly            | faint turn       | drifting
+14 | widening          | stretching                | turning          | drifting out
+15 | narrowing again   | closing                   | slowing          | falling back
+16 | narrowest, as f1  | exactly as frame 1        | still            | exactly as frame 1
+
+FRAME 10 IS THE ONLY EVENT IN THE LOOP: the whole shape flinches, once,
+hard and small — like something turning over in its sleep. The man at the
+top still does not move. That is the point.
+```
