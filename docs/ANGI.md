@@ -642,3 +642,46 @@ plainly right. They are diagnostics for explaining a failure, not gates.
 
 Symmetry was the bug on the first sprite and is the feature here: it is what
 tells you the transformation completed.
+
+## The ritualized idle
+
+```
+python3.13 tools/angi_idle_build.py  ritual_idle
+python3.13 tools/angi_idle_export.py ritual_idle
+```
+
+Both scripts now take the clip tag as `argv[1]` — `idle` or `ritual_idle` —
+and carry that clip's own float curve and timing. Re-running `idle` after
+the refactor reproduces the original numbers exactly.
+
+| | half-ritualized | ritualized |
+|---|--:|--:|
+| float travel | 34 px | **12 px** |
+| frame time | 200 ms | **220 ms** |
+| cycle | 3.20 s | 3.52 s |
+| silhouette median | 34.8 | 34.3 |
+| max | 51.3 | 49.7 |
+| CoV | 0.15 | 0.16 |
+| sheet join | 40.1 | 39.5 |
+| loop join | 31.4 | **45.8** |
+| colours after lock | 75 | 72 |
+| edge density @90 | 19.03 | 23.12 |
+
+**The halo carries the animation.** It rotates continuously through all 16
+frames, which is why the silhouette still lands mid-band at 34.3 despite her
+body drifting only 12 px. That was the design goal: something this finished
+should be nearly still, with the life in the light rather than the pose, and
+it keeps the two idles from reading as one animation in two costumes.
+
+### The loop join is the weak point
+
+45.8 against the half-ritualized idle's 31.4. The halo turns 315° by frame
+16 and has to continue cleanly into frame 1's 0°, and the generator did not
+land the last step exactly. It is well under the 70 ceiling and did not
+justify another generation, but it is the one number worth revisiting if the
+loop ever reads as a tick.
+
+As generated, the float was also inverted from what was asked — sheet 1
+travelled 9 px and sheet 2 travelled 17, where the brief asked for a rise
+then a fall. The imposed `HEIGHTS` curve fixes it in the build step, the
+same way the first idle's 21 px sheet-join pop was fixed.

@@ -20,8 +20,19 @@ import sys
 
 REF = "/home/user/Lites/sprites/angi/ref/"
 OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/angi"
-HEIGHTS = [0,1,2,4,5,6,7,7, 7,7,6,5,4,2,1,0]   # both joins matched
-LIFT    = 34.0                                  # px of travel at full scale
+
+# which clip: "idle" (half-ritualized) or "ritual_idle" (the Cantor)
+TAG = sys.argv[1] if len(sys.argv) > 1 else "idle"
+if TAG == "ritual_idle":
+    # she is finished and heavy: a 12 px drift, not a 34 px float
+    HEIGHTS = [0,1,1,2,2,3,3,3, 3,3,3,2,2,1,1,0]
+    LIFT = 12.0
+    SHEETS = ["ritual_idle_sheet_1", "ritual_idle_sheet_2"]
+else:
+    HEIGHTS = [0,1,2,4,5,6,7,7, 7,7,6,5,4,2,1,0]
+    LIFT = 34.0
+    SHEETS = ["idle_sheet_1", "idle_sheet_2"]
+HMAX = float(max(HEIGHTS))
 
 def key(rgb):
     """white -> alpha, preserving antialiased edges"""
@@ -34,7 +45,7 @@ def key(rgb):
     return out
 
 cells = []
-for si, name in enumerate(["idle_sheet_1", "idle_sheet_2"]):
+for si, name in enumerate(SHEETS):
     A = np.asarray(Image.open(REF+name+".png").convert("RGB")).astype(np.float32)
     H, W, _ = A.shape; ch, cw = H//2, W//4
     for r in range(2):
@@ -77,7 +88,7 @@ print(f"  loop join 16->1 jump: {abs(cells[15]['feet']-cells[0]['feet'])} px")
 print(f"  sheet1 travel {max(c['feet'] for c in cells[:8])-min(c['feet'] for c in cells[:8])} px, "
       f"sheet2 travel {max(c['feet'] for c in cells[8:])-min(c['feet'] for c in cells[8:])} px")
 
-CW, CH = 760, 620
+CW, CH = 900, 620
 GROUND = 560                      # where the shadow sits, fixed
 TX = CW//2
 canvas = np.zeros((16, CH, CW, 4), np.float32)
@@ -93,14 +104,14 @@ def paste(dst, src, dx, dy):
     dst[dy0:dy0+hh, dx0:dx0+ww, 3:4] = np.maximum(dst[dy0:dy0+hh, dx0:dx0+ww, 3:4], src[sy0:sy0+hh, sx0:sx0+ww, 3:4])
 
 for i, c in enumerate(cells):
-    lift = HEIGHTS[i]/7.0*LIFT
+    lift = HEIGHTS[i]/HMAX*LIFT
     # shadow first: shrinks and fades as she rises
-    k = 1.0 - 0.28*(HEIGHTS[i]/7.0)
+    k = 1.0 - 0.28*(HEIGHTS[i]/HMAX)
     sh = Image.fromarray(c["shadow"].astype(np.uint8), "RGBA")
     nw, nh = max(1, int(sh.width*k)), max(1, int(sh.height*k))
     sh = sh.resize((nw, nh), Image.LANCZOS)
     sa = np.asarray(sh).astype(np.float32).copy()
-    sa[..., 3] *= (1.0 - 0.30*(HEIGHTS[i]/7.0))
+    sa[..., 3] *= (1.0 - 0.30*(HEIGHTS[i]/HMAX))
     si_ = sa[..., 3] > 20
     sy, sx = np.nonzero(si_)
     paste(canvas[i], sa, int(round(TX - sx.mean())), int(round(GROUND - sy.mean())))
@@ -109,7 +120,7 @@ for i, c in enumerate(cells):
           int(round(TX - c["cx"])),
           int(round(GROUND - 26 - lift - c["feet"])))
 
-np.save(f"{OUT}/reg.npy", canvas)
+np.save(f"{OUT}/reg_{TAG}.npy", canvas)
 
 def step(a, b):
     aa, ab = a[..., 3]/255., b[..., 3]/255.

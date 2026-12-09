@@ -11,10 +11,16 @@ cast band.
 from PIL import Image
 import numpy as np
 
+import sys
 SP = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/angi"
-MS = 200
 
-c = np.load(f"{SP}/reg.npy")
+# 200 ms for the half-ritualized float; 220 for the Cantor, which is heavier
+# and more finished and should feel slower still.
+TAG = sys.argv[1] if len(sys.argv) > 1 else "idle"
+MS = 220 if TAG == "ritual_idle" else 200
+NAME = "angi_ritualized_idle" if TAG == "ritual_idle" else "angi_idle"
+
+c = np.load(f"{SP}/reg_{TAG}.npy")
 al = c[..., 3] > 40
 ys, xs = np.nonzero(al.any(axis=0)); P = 6
 y0, y1 = max(0, ys.min()-P), min(c.shape[1], ys.max()+P+1)
@@ -43,14 +49,14 @@ locked = np.stack([snap(f) for f in crop])
 print("colours after lock: %d" % len(set(map(tuple, (locked[..., :3][locked[..., 3] > 0]//16)))))
 
 ims = [Image.fromarray(locked[i], "RGBA") for i in range(16)]
-ims[0].save("sprites/angi/angi_idle.webp", save_all=True, append_images=ims[1:],
+ims[0].save(f"sprites/angi/{NAME}.webp", save_all=True, append_images=ims[1:],
             duration=[MS]*16, loop=0, lossless=True)
 gi = [im.convert("RGB").quantize(colors=128, method=Image.Quantize.MEDIANCUT) for im in ims]
-gi[0].save("sprites/angi/angi_idle.gif", save_all=True, append_images=gi[1:],
+gi[0].save(f"sprites/angi/{NAME}.gif", save_all=True, append_images=gi[1:],
            duration=MS, loop=0, disposal=2, optimize=False)
 
-raw = open("sprites/angi/angi_idle.webp", "rb").read()
-w = Image.open("sprites/angi/angi_idle.webp"); tot = 0
+raw = open(f"sprites/angi/{NAME}.webp", "rb").read()
+w = Image.open(f"sprites/angi/{NAME}.webp"); tot = 0
 for k in range(w.n_frames):
     w.seek(k); w.load(); tot += w.info.get("duration", 0)
 print(f"webp {w.n_frames} frames, {tot} ms @ {MS} ms, ANMF {raw.count(b'ANMF')}, {len(raw)/1024:.0f} KB")
