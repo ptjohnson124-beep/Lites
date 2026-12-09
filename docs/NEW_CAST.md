@@ -616,3 +616,65 @@ Frame 16 must match IMAGE B exactly, because the animation ends there.
 
 Output: one image, 2 rows of 4, plain white background.
 ```
+
+---
+
+## Justarr's two idles, built
+
+```
+python3.13 tools/justarr_idle_build.py  reg | trans
+python3.13 tools/justarr_idle_export.py reg | trans
+```
+
+| | regular | transformed |
+|---|--:|--:|
+| silhouette median | 22.7 | 53.6 |
+| max | 57.2 | 68.5 |
+| CoV | 0.55 | **0.22** |
+| sheet join | 57.2 | 39.2 |
+| loop join | 46.7 | 57.3 |
+| interior median | 25.4 | 26.5 |
+| colours after lock | 58 | 92 |
+| edge density @90 | 18.48 | 19.69 |
+| timing | 16 × 200 ms = 3.20 s | 16 × 170 ms = 2.72 s |
+
+The transformed idle needed nothing: its body height was stable at 0.7% and
+its width travels **9.4%** as the twin tails swing, which is the clip.
+
+### The regular idle took three fixes, and two of them were mine
+
+It first measured a silhouette **max of 170.8 with CoV 1.21** — unusable.
+
+**1. The anchor was wrong.** Her body leans relative to her feet frame to
+frame: frame 1 spans x 223–372 and frame 3 spans 194–345, a **28 px lean on
+a 150 px figure**. Anchoring on the foot band threw the body around. Tested
+three anchors:
+
+| anchor | max | CoV |
+|---|--:|--:|
+| foot band | 170.8 | 1.21 |
+| **figure centroid** | **78.7** | 0.95 |
+| bbox centre | 78.7 | 0.83 |
+
+**2. There was a scale step, not a breath.** Heights ran 504, 505 then
+dropped to ~482 for the rest of sheet 1, and 505, 504, 505 then ~481 for
+sheet 2 — a 5% jump at frames 3 and 12. The requested breath was not drawn
+at all. Normalising and imposing the curve took it to 73.1.
+
+**3. My normalisation was wrong too.** I scaled height only, which kept the
+original width and left her the wrong aspect. The generator had drawn her at
+two different *overall* scales, so it needs a **uniform** resize first, then
+the breath as a vertical stretch on top. That took max **73.1 → 57.2**,
+under the ceiling.
+
+CoV 0.55 remains above the usual 0.35 and is left alone: this is a nearly
+motionless idle whose only real event is frame 11, so the steps are
+inherently uneven.
+
+### Lesson worth keeping
+
+**Check the anchor against the art before trusting the number.** Three
+registration strategies now exist across this project — boot band, ground
+shadow, content bbox — and a fourth, the figure centroid, was needed here
+because she leans. The step metric cannot tell "the character moved" from
+"I registered it badly", and on this clip it read 170 for the second one.
