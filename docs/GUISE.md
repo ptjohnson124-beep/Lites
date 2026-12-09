@@ -341,3 +341,76 @@ Broken before it opens, this Proxy cannot READ or INDUCE."*
 The beats: every lesser eye snaps to face front and holds, wide, unblinking —
 then the spiked star peels back and **THE LENS opens**, and whatever is behind
 it is not an eye.
+
+---
+
+## The idle, built
+
+```
+python3.13 tools/guise_idle_build.py
+python3.13 tools/guise_idle_export.py
+```
+
+### A fourth registration case
+
+| character | anchor |
+|---|---|
+| Maverick | boot centroid (stands) |
+| Angi | ground shadow (floats) |
+| Temper Husk | talon band (stands, no shadow drawn) |
+| **Guise** | **content bounding box** (no body at all; nothing moves) |
+
+It held: across all sixteen frames the bbox varies by at most 4 px, because
+the brief said the eyes never change position and only their lids, irises,
+glow and tears change.
+
+### The beats landed, measured
+
+Lit-pixel counts per frame, which is where this animation lives:
+
+| frame | lit px |
+|---|--:|
+| 3 — SNAP RIGHT | 7,756 |
+| 7 — SNAP LEFT | 11,251 |
+| 11 — SNAP UP | 12,376 |
+| 14 — most shut | **808** |
+| **15 — ALL AT THE VIEWER** | **22,560** |
+
+Frame 15 is **28× brighter than frame 14 immediately before it**. Dark,
+blaze, dark. That contrast is the whole clip.
+
+### Result
+
+| | build stage | target |
+|---|--:|---|
+| silhouette median | **43.7** | cast band 25–45 |
+| max | 62.3 | ceiling 70 |
+| CoV | 0.34 | under 0.35 |
+| interior median | 31.4 | — |
+| loop join | 45.5 | — |
+| colours after lock | 71 | — |
+| | 16 × 130 ms = 2.08 s | |
+
+The fastest clip in the project: Angi holds still at 200/220, the husk
+breathes at 190, this is frantic at 130.
+
+Closed eyes turned out to move the silhouette more than expected — a shut
+eye is physically smaller than an open one — so the snaps carry outline as
+well as interior, and the median landed at the top of the cast band rather
+than near zero as predicted.
+
+### A metric caveat worth recording
+
+**Post-palette-lock the silhouette median reads 62.0 with a max of 76.1**,
+above the 70 ceiling, while the build-stage figure is 43.7. The clip is fine;
+the measurement is not comparable across that step.
+
+The lock hard-thresholds alpha to 0 or 255. On a solid figure that barely
+matters — the husk went 24.0 → 25.9. On a sprite made of twenty small thin
+shapes, antialiased edges are a large fraction of total alpha, so binarising
+them inflates every step. **Compare clips at the build stage, not after the
+lock**, and never compare a scattered sprite to a solid one on this metric.
+
+That is the fourth time the acceptance numbers have flagged something
+plainly right. Checked at 90 px, this is the clearest-reading sprite in the
+set.
