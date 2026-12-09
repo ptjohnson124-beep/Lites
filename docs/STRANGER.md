@@ -451,3 +451,87 @@ FRAME 16 MUST MATCH FRAME 1 so the loop closes: gold arm low among the
 hilts with its fingers half open, collar dull, chest blade dim, wraps far
 left, eye open, chest at rest.
 ```
+
+
+---
+
+# THE IDLE, BUILT
+
+**The cleanest sheet pair in the project**, and that is the prompt's doing.
+It led with an explicit DO-NOT-MOVE list — feet, legs, boots, coat, both
+metal hands, the drawn sword, head, shoulders — instead of asking for
+restraint in adjectives, and the generator held every item on it:
+
+| | measured | |
+|---|---|---|
+| figure height | 480–485 | **1.0%** — every other character needed a scale normalisation pass |
+| foot line | 483–486 | 3 px |
+| foot-band x | 215.0–217.4 | 2.5 px |
+| figure width | 186–208 | 11% — the gold arm and the cloth tails, which is the whole animation |
+
+So registration was the simple case: foot band, bottom-centre, like Maverick
+and John. **Nothing normalised, nothing amplified**, on both counts
+deliberately. The 1% height drift is under 1 px at the size he is drawn, and
+resampling all sixteen frames to chase it would cost more in softness than
+it buys — the opposite calculus to Justarr, whose generator put in a real 5%
+step that read as a bounce. And no imposed breath, for John's reason: being
+nearly motionless IS the performance.
+
+```
+SILHOUETTE median 23.3  max 32.2  CoV 0.15
+INTERIOR   median 22.7  max 29.7
+```
+
+CoV **0.15** is the most even clip in the project — Justarr's regular idle,
+the previous nearest thing to a motionless clip, ran 0.64. Interior motion
+almost exactly equals silhouette motion, which is what an interior-led clip
+should look like on paper.
+
+## Timing — the slowest clip in the file
+
+220 ms base, past John's 210. Flat for seven frames, then one event:
+
+| frames | ms | |
+|---|--:|---|
+| 1–7 | 220 | nothing happens, and that is the point |
+| 8 | 200 | a slight quickening — the only tell |
+| **9** | **110** | **THE CLAMP.** Fastest frame in the clip by a factor of two |
+| **10–11** | **400 each** | **HELD.** 800 ms against a 220 ms base |
+| 12–13 | 260 / 240 | the release, easing out |
+| 14–16 | 220 | back to base; frame 16 hands off to frame 1 |
+
+Snap-then-hold: 110 ms in, 800 ms sitting in it. A clamp that eased in would
+read as him *choosing* it, and the whole point of the brace is that the
+pressure is not his choice — only whether he moves.
+
+## The legibility gap closed
+
+The base sprite's one real failure was that the sword in his ribcage — the
+image carrying *"the node IS the blade"* — was dark steel on a dark coat and
+vanished at 90 px. The idle fixes it, measured on the exported clip at
+actual play size:
+
+```
+chest mean @90px:  78 79 79 85 86 88 88 96 | 116 121 111 97 98 94 95 95
+                   \________ the climb ___/   \_ the clamp _/
+```
+
+A 55% rise peaking exactly on the clamp, and the chest max goes 178 → 254.
+At 90 px it reads as a bright vertical streak appearing down his front.
+Written for drama; it turned out to be the fix.
+
+Edge density also fell to **17.79** from the base sprite's 24.65 — he was
+the densest art in the cast and the idle sheets came back cleaner.
+
+## Keyed in
+
+Packed: cell 91×198, 4×4 grid, 16 unique cells, atlas 0.15 MB (0.20 MB as
+base64). Tracker 38.68 MB, unchanged to two decimals. **21 cast entries, 94
+clips.** All 92 script blocks pass `node --check`; the clip audits at 0.0267
+by image content.
+
+Height set from the measured body with `bb_drawn.py`, never from the ratio:
+`unit` 112.6 → **87.8**, drawn **194.8** — level with Neven's 194.2, above
+Ralkis at 190.6, below Angi at 215.5. His head sits at the top of his own
+art box, with the gold arm not exceeding it, so unlike Maverick's first pass
+the number is an honest person-height and needed no correction.
