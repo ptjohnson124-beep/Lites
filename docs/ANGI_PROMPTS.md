@@ -7,9 +7,9 @@ before it can come apart.
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
 | 1 | half-ritualized base | — | — | **DONE (take 6)** |
-| 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
+| 2 | ritualized base | new chat | accepted base + red mecha + weapon crop | **ready** |
 | 3 | half-ritualized idle | 3A new chat, 3B same chat | `ACCEPTED_half_ritual_base.png` | **ready** |
-| 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
+| 4 | ritualized idle | new chat | approved ritualized base | after 2 lands |
 | 5 | transformation | new chat | sprites 1 + 2 | needs 3 and 4 to agree |
 | 6 | crowned | same chat as 4 | ritualized idle sheet | variant of 4 |
 
@@ -175,146 +175,148 @@ sheet, plain white background.
 
 ---
 
-# PROMPT 2 v2 — ritualized, base sprite
+# PROMPT 2 — fully ritualized (the Cantor)
 
-**Same chat as prompt 1. Attach `sprites/angi/ref/ritual_form_reference_RED.jpg`**
+**New chat. Attach all three:**
 
-Revised because the rig turned out to be gaming hardware. The ritualized armour
-is that hardware worn, which is a far better image than generic mech plating.
+| | file |
+|---|---|
+| IMAGE A | `sprites/angi/ref/ACCEPTED_half_ritual_base.png` — her, and the exact style to match |
+| IMAGE B | `sprites/angi/ref/ritual_form_reference_RED.jpg` — the shape, in the wrong colour |
+| IMAGE C | `sprites/angi/ref/WEAPON_REFERENCE.png` — the hardware the armour is made of |
+
+Built on what finally worked for her base: **three references, a short
+prompt, and show rather than describe.** IMAGE A is the style anchor — its
+grade, linework and staging were accepted, so the prompt points at it instead
+of re-specifying any of that.
+
+### The design logic
+
+| | half ritualized (done) | fully ritualized |
+|---|---|---|
+| wings | **one** cable wing | **two** — the second has grown in |
+| silhouette | lopsided | **symmetrical** |
+| glitch | breaking apart, blocks drifting | **none** — the tearing finished |
+| halo | — | **complete, inverted, hanging downward** |
+| her body | visible | gone; sealed armour |
+| the machine | hanging around her on cables | **worn** |
+
+Symmetry was the tell that the first sprite was wrong. Here it is the tell
+that the transformation is *complete*, which is why the rule inverts.
+
+Canon this has to hit, from `docs/ANGI.md`: her ritualized form is a
+**Cantor**, mask colour **`#e8b13a`**, mask line *"UNDOCUMENTED. UNCONTAINED.
+UNMAKE."* Her `downQuote` is **"(halo inverts)"**.
 
 ```
-Now I need her RITUALIZED form — what she turns into.
+Draw a full-body game sprite, on a plain white background, of what the
+character in IMAGE A transforms into.
 
-The image I am attaching now is the SHAPE I want: a tall armoured angel-machine
-with a sealed helmet, long curved blade-claws, trailing antennae, and glowing
-sigils on the chest and shoulder.
+IMAGE A is Angi. Match her RENDERING, COLOUR GRADE, LINEWORK, STAGING and
+SIZE exactly — same flat eye-level camera, same cel shading, same dark muted
+palette. This must look like the same artist drew both.
 
-THAT IMAGE IS THE WRONG COLOUR. It is red. I need it in Angi's colours, drawn
-in the same style as the sprite you just made.
+IMAGE B is the SHAPE of the transformed form: a tall armoured angel-machine
+with a sealed helmet, long curved blade-claws and trailing antennae.
+IMAGE B IS THE WRONG COLOUR — it is red, and there must be NO RED in your
+drawing.
 
-=== WHAT THIS TRANSFORMATION ACTUALLY IS ===
+IMAGE C is her machine. The armour is BUILT FROM IT.
 
-She MERGES WITH HER RIG. The RAM-SPAWNER comes apart and rebuilds itself around
-her body as armour. The gaming hardware becomes the armour, and it must still
-be recognisable as gaming hardware:
+RULES:
 
-  - The GIANT SMARTPHONE becomes her chest plate — worn as a breastplate, its
-    camera array still visible on it, its screen edge-lit
-  - The PC HEATSINK PANELS become her shoulder plates and shin guards, fins and
-    all
-  - The SWITCH and its controllers become the armour at her forearms
-  - The CONSOLE at the rig's base becomes her backpack unit
-  - The LIME ROLL-CAGE splits and becomes the long curved blade-claws on her
-    hands and the trailing antennae above her head
-  - The CABLES now run between the armour plates, out of the backpack and
-    trailing behind her on the ground — more of them than before, not fewer
+1. THE RECOLOUR
+     every glowing red sigil  ->  GOLD #E8B13A, lit from within
+     every red armour accent  ->  NEON LIME #B4DC28, flat, not glowing
+     the dark armour mass     ->  BLACK #141414
+     the blade-claws          ->  black at the base, lime along the length,
+                                  a gold edge-line
+   No red anywhere.
 
-Someone looking at this should be able to say "that used to be her setup."
-She is not holding the rig any more. She is wearing it.
+2. THE ARMOUR IS HER MACHINE, WORN. Use the pieces in IMAGE C: the black
+   phone slab with its triple camera array becomes her chest plate, its
+   screen edge-lit. The grey finned heatsink becomes her shoulder plates.
+   The lime hook-frame splits into the blade-claws and the antennae. Someone
+   should be able to say "that used to be her rig."
 
-=== THE RECOLOUR — use these exact colours ===
+3. BOTH WINGS NOW. In IMAGE A she has one wing of cables on one side. Here
+   she has TWO, one from each shoulder blade, matched and symmetrical. Thick
+   black cables fanning up and then falling, heavy. The second wing growing
+   in is what says the transformation finished.
 
-  Every glowing red sigil       -> GOLD #E8B13A, lit from within, with a warm
-  (chest star, shoulder mark,      bloom spilling onto the armour around it
-  helmet face mark)
+4. NO GLITCH. IMAGE A is mid-transformation and breaking into blocks. That
+   is over. She is whole again, as something else. No fragments, no
+   displaced slices, no torn edges.
 
-  Every red armour accent       -> NEON LIME #B4DC28, flat painted plate colour,
-                                   not glowing
+5. THE HALO. Above and behind her head, a ring of hard-edged gold #E8B13A
+   light, INVERTED — tipped over and pointing downward. Complete and unbroken
+   now, not cracked. This is the single most important element.
 
-  The dark armour mass          -> BLACK #141414, unchanged
+6. WHAT PROVES IT IS STILL HER — three things survive:
+     - her cream sheep wool, erupting from under and around the helmet
+     - her two grey horns, grown larger, pushing out THROUGH the helmet and
+       cracking it where they come through
+     - a collar of the same wool across her shoulders, what is left of her
+       coat after the armour grew up through it
+   Everything else human is gone. No skin, no face, sealed helmet.
 
-  The blade-claws               -> black at the base, grading to LIME #B4DC28
-                                   along the length, GOLD #E8B13A edge-line
+7. POSE AND STAGING. Floating, feet off the ground, toes down, a dark shadow
+   below her — same as IMAGE A. Straight on, eye level, flat camera. Arms
+   loose at her sides, claws open. Same height in frame and same camera
+   distance as IMAGE A so the two images can be laid over each other.
 
-  The trailing antennae         -> black, with thin GOLD #E8B13A light running
-                                   along them like current in a wire
+8. GOLD CURRENT. Five or six thick branching arcs of #E8B13A crawling over
+   the armour and jumping between the antennae. The brightest things in the
+   picture.
 
-There must be NO RED anywhere in the final image.
+9. COLOUR. Dark, muted and worn, exactly like IMAGE A. Only the lime accents,
+   the gold sigils, the gold current and the halo are vivid.
 
-=== WHAT PROVES IT IS STILL HER ===
+10. RENDERING. Clean cel shading, light from the upper left, hard-edged
+    shadow shapes, structural detail — panel lines, seams, scuffs on the
+    plating. Not texture, not speckle.
 
-Three things survive, and they are the only reason this reads as Angi:
+11. Background plain flat WHITE, completely empty.
 
-1. HER WOOL. The same cream-white lobed sheep wool, erupting out from under and
-   around the back of the helmet in a thick mane. Not contained.
-
-2. HER HORNS. The two small grey horns, now grown larger and pushing out
-   through the helmet itself, cracking it where they come through.
-
-3. HER COAT. A collar of the same lobed wool across the shoulders and upper
-   chest — what is left of the coat after the armour grew up through it.
-
-Everything else human is gone. No visible skin. No face. The helmet is sealed.
-
-=== THE HALO — the single most important element ===
-
-Above and slightly behind her head floats a halo, and it is INVERTED:
-
-  - A ring of hard-edged gold #E8B13A light, not a soft blur
-  - Tipped over at a broken angle, pointing DOWNWARD, as if it fell and stopped
-    halfway
-  - Cracked on one side, the broken piece drifting slightly out of line
-  - A few gold motes falling from the break
-
-=== THE POSE ===
-
-Standing, facing slightly to the viewer's right, feet planted wide and firmly on
-the ground. Shoulders squared and low. One claw-hand hanging open at her side,
-the other raised slightly with the blades half-curled.
-
-Same height, same footing and same camera distance as the previous sprite, so
-the two images can be laid over each other.
-
-Her hands are empty. The controller is gone — she does not need it any more,
-and that is the point.
-
-Do NOT draw her in a T-pose. Do NOT draw her flying.
-
-=== RENDERING AND BACKGROUND ===
-
-Same flat cel shading, clean black line art and low colour count as the previous
-sprite. Plain flat WHITE background, completely empty — no warning panels, no UI
-frames, no text, no second view, no colour swatches. One figure on white.
-
-=== CHECK BEFORE YOU FINISH ===
-
-  1. Is there any red left? There must be none.
-  2. Can you tell the armour used to be a phone, a console and PC parts?
-  3. Are the sigils gold and glowing, the armour accents neon lime and flat?
-  4. Is her lobed sheep wool spilling out around the helmet?
-  5. Are the horns pushing through and cracking the helmet?
-  6. Is the halo gold, tipped downward, and broken?
-  7. Are there plenty of cables running between the plates and trailing behind?
-  8. Is she the same height and camera distance as the previous sprite?
-  9. Is the background plain white and completely empty?
+CHECK: no red anywhere; armour recognisably built from IMAGE C; TWO wings;
+no glitch fragments; inverted gold halo, complete; wool and horns breaking
+through the helmet; floating with a shadow; same size, camera and grade as
+IMAGE A.
 ```
 
 ---
 
-# PROMPTS 3-6 — not written yet, on purpose
+# PROMPT 4 — ritualized idle
 
-They are written **against the art that actually comes back**, not against
-what it is hoped to look like. Generating sixteen idle frames from a base
-with the wrong visor just produces sixteen frames of that mistake — which is
-most of what went wrong across Maverick's five takes.
+Written once the ritualized base is accepted, on the same two-sheet pattern
+as her half-ritualized idle (`tools/angi_idle_build.py`).
 
-What is already decided about each:
+One decision already made: **this idle does not bounce.** Something that
+heavy and that finished should be nearly still, with the motion living in
+the gold current, the antennae and the halo drifting. Stillness reads as more
+dangerous than movement, and it stops the two idles looking like one
+animation in two costumes.
 
-**3 — prior-state idle.** A fighting-game idle: a small continuous bounce,
-weight shifting between the feet, guard hand floating. Her coat and hair must
-**lag** behind the bounce. Cole's ponytail measured r = +0.72 at three frames
-behind versus +0.44 in sync, and her coat and hair are far heavier than his,
-so they should lag harder.
+Her half-ritualized idle runs a float of 34 px over 16 frames. This one
+should run **well under half that**, with the silhouette near the bottom of
+the cast band rather than mid-band, and the interior motion carrying it.
 
-**4 — ritualized idle.** Deliberately NOT a bounce. Something that heavy and
-that wrong should be nearly still, with the motion living in the arcs, the
-antennae and the broken halo drifting. Stillness reads as more dangerous, and
-it stops the two idles looking like one animation in two costumes.
+---
 
-**5 — transformation.** The weapon comes apart and rebuilds around her. Gated
-on 3 and 4 agreeing on height, footing and camera. Note: `transform` is not a
-role the sprite feed knows, so it packs fine but needs wiring before it plays.
+# PROMPT 5 — the transformation clip
 
-**6 — crowned.** Built the way Evie's was — her ritualized form plus an
-escalation, not a new design. The bestiary already names it: **Antenna-Crowned
-Cantor**.
+Gated on both idles existing. `transform` is not a role the sprite feed
+knows, so it packs fine but needs wiring before it will play.
+
+Her canon: she **merges with her machine** — the RAM-SPAWNER comes apart and
+rebuilds around her as the armour. So the clip is the pieces in IMAGE C
+leaving their cables and closing onto her body, the second wing unfurling,
+the glitch fragments flying back in, and the halo completing and inverting.
+
+---
+
+# PROMPT 6 — crowned
+
+Built the way Evie's crowned was: her ritualized form plus an escalation,
+not a new design. The bestiary already names it — **Antenna-Crowned Cantor**
+— so the crown is the antennae.
