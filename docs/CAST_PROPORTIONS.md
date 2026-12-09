@@ -98,3 +98,31 @@ between the children's 3–4 and the adults' 6–6.5.
 `tools/bb_atlas.py` computes `unit = idle_h * 0.596`, and on-screen height is
 `cell_h / unit`. The per-character value is overridden after packing to place
 a character against the rest of the cast.
+
+## Updated after the Angi / Husk / Guise pass
+
+| character | DRAWN | band |
+|---|--:|---|
+| Prime Distortion | 129.0 | child |
+| Mira | 131.5 | child |
+| Verdant Echo | 131.8 | child |
+| Kevanna | 132.8 | child |
+| Evie | 133.8 | child |
+| Cole | 146.6 | child |
+| Dahlia | 150.4 | child |
+| Vergil | 151.0 | child (tallest) |
+| **Maverick** | 161.1 | **teen** |
+| Mrs Namesin | 167.8 | adult (shortest) |
+| Mr Namesin | 177.2 | adult |
+| G:Wings Husk | 180.9 | adult |
+| **Guise** | **185.0** | — a presence, not a person |
+| Ralkis | 190.6 | adult |
+| Neven | 194.2 | adult |
+| **Temper Husk** | **200.1** | — a large winged creature |
+| **Angi** | **214.9** | — the tallest character in the cast |
+| M.C.P. | 227.2 | — |
+
+Angi is deliberately above every other character and still below M.C.P.,
+which is not a person. Each of the three was set from its **measured drawn
+body**, never from the ratio — see the Maverick entry for why the ratio
+misleads.
