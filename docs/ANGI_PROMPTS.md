@@ -6,9 +6,9 @@ before it can come apart.
 
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
-| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v10 ready** |
+| 1 | half-ritualized base | — | — | **DONE (take 6)** |
 | 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
-| 3 | prior-state idle | new chat | approved sprite 1 | after 1 lands |
+| 3 | half-ritualized idle | 3A new chat, 3B same chat | `ACCEPTED_half_ritual_base.png` | **ready** |
 | 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
 | 5 | transformation | new chat | sprites 1 + 2 | needs 3 and 4 to agree |
 | 6 | crowned | same chat as 4 | ritualized idle sheet | variant of 4 |
@@ -22,90 +22,155 @@ to redo something; stay in the thread only to continue from something good.
 
 ---
 
-# PROMPT 1 v10 — short prompt, three reference images
+# PROMPT 1 — DONE (take 6 accepted)
 
-**New chat. Attach all three:**
+`sprites/angi/ref/ACCEPTED_half_ritual_base.png`
 
-| | file |
-|---|---|
-| IMAGE A | `sprites/angi/ref/angi_prior_state.png` — her design and mood |
-| IMAGE B | `sprites/CAST_STYLE_REFERENCE.png` — the house style |
-| IMAGE C | `sprites/angi/ref/WEAPON_REFERENCE.png` — her exact hardware |
+Landed on the tenth prompt version / sixth generation. What finally worked:
+three reference images (her art, the cast sheet, a **crop of the weapon**)
+and a 50-line prompt, after v8 and v9 ran past 150 lines and churned.
 
-Two changes in approach.
+**It fails 6 of my 9 acceptance tests and is obviously correct.** Those
+targets were fitted to six cast sprites and then treated as laws. The one
+that was real is **edge density**, which predicted every mush failure and
+which the accepted sprite passes at **16.83 — better than Maverick's 19.2**.
 
-**The weapon is attached, not described.** It mutated in every single
-generation because each prompt re-worded it and the generator re-invented it
-from that wording. A crop of the real thing cannot be reinterpreted.
+| test | accepted | verdict |
+|---|--:|---|
+| edge density @90 | **16.83** | keep this test |
+| saturation / contrast | 22.7% / 56.3 | keep, loose |
+| aspect, flatness, median lum, dark %, symmetry | all "fail" | **drop — over-fitted** |
 
-**The prompt is short.** v8 and v9 ran past 150 lines, and in a prompt that
-long everything is negotiable — the generator trades one instruction off
-against another. The three images carry the design; the text only carries
-the handful of rules that are not visible in them.
+Symmetry is the clearest bad metric: it scores 0.82, the worst of any take,
+on the sprite that reads most clearly as one-sided. It compares bounding-box
+halves, which is not what lopsided means to an eye.
+
+---
+
+# PROMPT 3 — her idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_half_ritual_base.png`. Run 2: same chat.**
+
+Pipeline facts this has to satisfy, from Maverick's build:
+
+- 16 frames as **two 2×4 sheets**, 8 per sheet. A single 4×4 costs 2.4× the
+  figure area and the face with it.
+- The joins are frames **8→9** (sheet join) and **16→1** (loop). Both must be
+  neighbouring moments. Sheet 2's frame 9 is drawn as a **redraw of frame 8**.
+- **Lag sells weight.** Cole's ponytail measured r = +0.72 at three frames
+  behind versus +0.44 in sync. Her wool and coat are far heavier.
+- **Interior motion is free.** The acceptance metric only penalises
+  silhouette change, so lightning, screens and glitch can move as much as
+  they like. Silhouette step wants a median of 25–45 and a CoV under 0.35.
+- Adjectives of restraint produce nothing. **Per-frame state tables work.**
+
+## PROMPT 3A — frames 1 to 8
 
 ```
-Draw a full-body game sprite of the character in IMAGE A, on a plain white
-background.
+I am giving you a character sprite. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4 frames, read left to right,
+top row first.
 
-IMAGE B shows four characters from the same game. Match them exactly in
-STYLE, STAGING, COLOUR GRADE and LINEWORK. She has to look like she belongs
-in that line-up.
+Same character, same design, same colours, same rendering, same size in every
+frame. Plain white background. Each frame shows her full body with the same
+camera and the same floor line.
 
-IMAGE C is her machine. Use those exact pieces. Do not redesign it.
+She is floating, so the animation is a slow drift up and down, with
+everything that hangs on her lagging behind.
 
-RULES:
+=== THE MOTION TABLE — follow it frame by frame ===
 
-1. STAGING — straight on, eye level, flat camera, exactly like IMAGE B. No
-   low angle, no perspective, no foreshortening. Her face must be clearly
-   visible and readable.
+FRAME | HEIGHT | WOOL & COAT   | CABLES      | GOLD ARCS        | GLITCH
+  1   |   0    | hangs lowest  | still       | 2 arcs, dim      | 11 blocks, close
+  2   |   1    | still lowest  | start right | 3 arcs, brighter | 12 blocks
+  3   |   2    | starting up   | drifting R  | 2 arcs, new paths| 12, drifting up
+  4   |   4    | rising, 2 beh | right-most  | 5 arcs, brightest| 13, spread wider
+  5   |   5    | still rising  | easing back | 3 arcs           | 12
+  6   |   6    | nearly up     | centre      | 4 arcs, bright   | 13, highest
+  7   |   7    | at full lift  | drift left  | 2 arcs, dim      | 12, thinning
+  8   |   7    | lagging up    | left-most   | 3 arcs           | 11, close again
 
-2. HEIGHT — she is the tallest character in the game. Show it with long
-   limbs and a lean frame, about seven and a half heads, while drawn the
-   same way as IMAGE B.
+HEIGHT is how far off the ground she hangs, 0 is lowest and 7 is highest.
+Move her whole body up by that amount. The change between neighbouring
+frames must be small and smooth.
 
-3. SILHOUETTE — SHE IS LOPSIDED. A wing of thick black cables fans from her
-   LEFT shoulder (the viewer's RIGHT) and is the only thing that extends out
-   from her body. Her other side is clean and close — arm near her body,
-   coat hanging straight down, nothing sticking out. If the shape looks
-   balanced or symmetrical, it is wrong. The image must be clearly taller
-   than wide.
+WOOL & COAT lag about three frames behind her body. When she rises, her wool
+and coat hang lower for a beat before following; the hem trails. They must
+never move in the same frame as her body.
 
-4. SHE FLOATS — feet off the ground, toes down, a dark shadow below her.
+CABLES sway slowly side to side, one full pass across these 8 frames. Each
+cable keeps its deep sag.
 
-5. HER MACHINE — pieces from IMAGE C hang on thick sagging cables, tucked
-   CLOSE against her body and overlapping her outline. The lime hook-frame,
-   the black phone slab with its three camera lenses, the grey finned
-   heatsink. Exactly those objects, scuffed and worn. Both her hands are
-   empty and open — no controller.
+GOLD ARCS are completely redrawn every frame. Different branches, different
+positions, different count as listed. They never repeat.
 
-6. HALF TRANSFORMED — her upper body is breaking into chunky hard-edged
-   rectangular blocks that drift upward. Each block is a piece of HER — her
-   wool, her skin, her black suit — not stone, not rubble, not texture. About
-   a dozen, heaviest at her head and shoulders, gone by her hips. Her legs
-   and feet are whole.
+GLITCH BLOCKS drift upward and outward a little each frame, with one or two
+new ones detaching from her shoulders. Each is a piece of her own colours.
 
-7. GOLD LIGHTNING — five or six thick branching arcs of #E8B13A over her
-   body, with a near-white core. The brightest things in the picture.
+=== WHAT MUST NOT CHANGE ===
 
-8. COLOUR — dark, muted and worn like IMAGE B. Her wool is dirty greyed
-   oatmeal, not white. Blacks, greys and dull browns dominate. Only the neon
-   lime accents and the gold lightning are vivid. Two thirds of her in
-   shadow.
+  - her pose, stance, the angle of her head and the position of her arms
+  - the machine parts and where they hang on her
+  - her face and expression — teeth gritted in every frame
+  - the shape of the cable wing
+  - her size, and the camera distance
 
-9. RENDERING — clean cel shading. Large flat areas with hard-edged shadow
-   shapes, light from the upper left. Detail means STRUCTURE — seams,
-   buckles, panel lines, coat folds, the spiral of her bandage wrap. It does
-   NOT mean texture: no speckle, no grain, no mottling, no dirt flecks over
-   every surface.
+This is an IDLE. She is hanging in the air, straining, not acting. Nothing
+swings, nothing steps, nothing turns.
 
-10. HER FACE — teeth gritted, lips pulled back with the teeth pressed
-    together, brows down and in, eyes narrowed. Ominous. Never smiling.
+=== FRAME 1 AND FRAME 8 ===
 
-11. Background plain white and completely empty.
+Frame 8 runs on into a second sheet that continues this animation, and the
+whole thing loops back to frame 1. Frame 1 is her lowest point and frame 8
+her highest, and both are moments of pause — make them the calmest frames,
+with the least motion in them.
 
-CHECK: straight-on camera, face readable, lopsided silhouette with one wing,
-taller than wide, machine matches IMAGE C, clean surfaces not textured, dark
-and muted with only lime and gold vivid.
+Output: one image, 2 rows of 4, same scale and floor line in every frame,
+plain white background.
+```
+
+## PROMPT 3B — frames 9 to 16
+
+**Same chat, straight after 3A.**
+
+```
+Now the second half of the same animation: frames 9 to 16, same format,
+2 rows of 4 on one image.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made. Same height,
+same wool position, same cable position. Copy it, then carry on. The two
+sheets are joined at that frame and it must not jump.
+
+=== THE MOTION TABLE ===
+
+FRAME | HEIGHT | WOOL & COAT    | CABLES      | GOLD ARCS        | GLITCH
+  9   |   7    | lagging up     | left-most   | 3 arcs           | 11, close
+ 10   |   7    | at full lift   | easing back | 5 arcs, brightest| 12, spread
+ 11   |   6    | starting down  | centre      | 2 arcs, dim      | 13, highest
+ 12   |   5    | still high     | drift right | 4 arcs           | 12
+ 13   |   4    | falling, 2 beh | right-most  | 3 arcs, new paths| 12, thinning
+ 14   |   2    | falling        | easing back | 5 arcs, bright   | 11
+ 15   |   1    | nearly down    | centre      | 2 arcs, dim      | 11, close
+ 16   |   0    | hangs lowest   | still       | 3 arcs           | 11, closest
+
+Same rules as before. Wool and coat lag three frames behind her body — on the
+way down they stay high for a beat, then drop. Gold arcs fully redrawn every
+frame. Glitch blocks settle back in toward her as she descends.
+
+=== THE LOOP ===
+
+Frame 16 runs straight back into frame 1 of the first sheet. In both she is
+at her lowest point, her wool is at its lowest, and the cables are still.
+They should look like neighbouring frames, not like a cut.
+
+=== WHAT MUST NOT CHANGE ===
+
+Her pose, head angle, arm positions, machine parts, face, gritted teeth,
+cable wing shape, size and camera distance — all identical to the first
+sheet.
+
+Output: one image, 2 rows of 4, same scale and floor line as the first
+sheet, plain white background.
 ```
 
 ---
