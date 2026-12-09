@@ -531,3 +531,65 @@ and the texture broke.
 
 v10 is about 50 lines with three reference images carrying the design. The
 text should only hold what is *not visible* in the references.
+
+## The idle
+
+Built from two 2×4 sheets. `tools/angi_idle_build.py` and
+`tools/angi_idle_export.py`.
+
+### Registration had to change: she floats
+
+Maverick's pipeline anchors every frame on the **boot centroid**, which is
+correct for someone standing and wrong for someone hovering — it would
+cancel the exact motion the animation is made of.
+
+Angi registers on the **ground shadow** instead, which the generator drew in
+a consistent place in every cell. The figure and the shadow are split at the
+empty band between them, the shadow is pinned to a fixed ground line, and
+the figure is placed above it.
+
+### The float was re-timed rather than re-requested
+
+As generated, the curve was wrong in three ways:
+
+| | as generated | asked for |
+|---|--:|--:|
+| sheet 1 travel | 33 px | — |
+| sheet 2 travel | **9 px** | same as sheet 1 |
+| sheet join 8→9 | **21 px jump** | 0 |
+| loop join 16→1 | 3 px | 0 |
+
+Sheet 2 barely moved and frame 9 started 21 px below where frame 8 ended — a
+visible pop every half-cycle. But the *artwork* was right and only the
+vertical placement was wrong, so the curve is imposed in the build step
+(`HEIGHTS`, both joins matched at 7→7 and 0→0) rather than spending another
+generation on it. Knowing which faults are repairable downstream saved a
+round here.
+
+Two details added in post that the generator drew static: the shadow
+**shrinks 28% and fades 30%** as she rises, which is what a real contact
+shadow does.
+
+### Result
+
+| | value | target |
+|---|--:|---|
+| silhouette median | **34.8** | cast band 25–45 |
+| max | 51.3 | ceiling 70 |
+| **CoV** | **0.15** | under 0.35 (Maverick 0.28) |
+| sheet join | 40.1 | — |
+| loop join | 31.4 | — |
+| interior median | 32.5 | — |
+| colours after lock | 75 | — |
+| **edge density @90** | **19.03** | under 22 (Maverick 19.2) |
+
+16 frames at 200 ms, 3.2 s cycle, WebP verified at 16 ANMF chunks.
+
+200 ms rather than Maverick's 170 because this is a slow ominous float, not
+a hyperactive teenager. No post bounce was needed: Maverick's heels column
+was ignored across four generations, whereas Angi's float was drawn and then
+re-timed, so the silhouette already lands mid-band.
+
+Interior motion carries the life — interior median 32.5 against silhouette
+34.8. The gold arcs are fully redrawn every frame and cost nothing against
+the acceptance metric, which only penalises silhouette change.
