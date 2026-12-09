@@ -327,3 +327,44 @@ Deleting the left-hand machine parts from take 3 and re-cropping moved aspect
 0.75 → 0.47 and silhouette symmetry 0.726 → 0.668, and she stopped reading as
 a moth. **She was still mush.** Composition and legibility are two
 independent failures; fixing one does not touch the other.
+
+## Take 4: the two kinds of simplicity
+
+The shape budget worked. Take 4 is one-winged, taller than wide, inside the
+object count, and correctly proportioned — **2.4 faces tall against Neven's
+2.4 and Maverick's 2.7**, so head size was never the issue. It still reads as
+a cartoon, and one measurement says why:
+
+| | flatness | mid-tones |
+|---|--:|--:|
+| Maverick | **22.4%** | 37.2% |
+| Neven | **23.2%** | 68.9% |
+| Ralkis | 32.7% | 8.5% |
+| **take 4** | **53.4%** | 19.2% |
+
+Flatness = share of pixels in a completely uniform 3×3 neighbourhood, i.e.
+no modelling at all. Take 4 is **more than double** the working sprites.
+
+**The mistake was conflating two different simplicities.** Reducing the
+number of objects is what sprite scale demands. Reducing the *rendering* of
+each object is what makes something look like clip art — and v5 asked for it
+in as many words: "big simple shapes", "flat blocks of colour", "do not render
+it finely". Maverick is twenty objects and every one is fully cel-shaded with
+a lit side, a shadow side and a contact shadow.
+
+| | right lever | wrong lever |
+|---|---|---|
+| legibility at 90 px | fewer objects | less shading |
+| house style | full cel modelling | flat fills |
+
+### Acceptance tests now, cumulative
+
+Measured on the finished sprite, scaled to 90 px for the first two:
+
+| test | target | why |
+|---|---|---|
+| edge density | **< 22** | more than that is mush at display size |
+| colours @ 90 px | **< 200** | matches Maverick 176, Neven 97 |
+| **flatness** | **22–33%** | over ~45% reads as a cartoon sticker |
+| silhouette symmetry | **< 0.70** | higher reads as a moth, not a half-transformed figure |
+| aspect | **~0.5–0.65** | keeps the cell narrow; a wide cell shrinks the whole cast |

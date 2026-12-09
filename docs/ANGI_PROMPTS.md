@@ -6,7 +6,7 @@ before it can come apart.
 
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
-| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v5 ready** |
+| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v6 ready** |
 | 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
 | 3 | prior-state idle | new chat | approved sprite 1 | after 1 lands |
 | 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
@@ -22,183 +22,149 @@ to redo something; stay in the thread only to continue from something good.
 
 ---
 
-# PROMPT 1 v5 — Angi, half ritualized, SILHOUETTE FIRST
+# PROMPT 1 v6 — Angi, half ritualized: KEEP THE SHAPES, RENDER THEM PROPERLY
 
-**New chat. Attach `angi_prior_state.png` as IMAGE A and `take3_half_ritual.png`
-as IMAGE B.**
+**New chat. Attach `take4_half_ritual.png` as IMAGE A and
+`angi_prior_state.png` as IMAGE B.**
 
-Take 3 (v4) was good art and the wrong shape. Rendered at the 63–96 px the
-tracker draws at, the machine parts hanging out to her left visually balanced
-the wire wing on her right, so she read as a **symmetrical winged moth** — and
-the one-sided wing was the entire signal that she is half-transformed. Her body
-was about 18 px wide on screen.
+Take 4 fixed the composition. It is one-winged, taller than wide, correctly
+proportioned (2.4 faces tall against Neven's 2.4) and inside the shape budget.
+It reads as a cartoon, and the measurement says exactly why:
 
-Two things changed in how this is briefed:
+                flatness   mid-tones
+  Maverick        22.4%      37.2%
+  Neven           23.2%      68.9%
+  take 4        **53.4%**    19.2%
 
-- **Colour count is no longer mentioned.** Take 3 measured 1885 against a 650
-  ceiling and it does not matter — the export palette-locks it, the same way
-  Maverick went 670 → 112 with no visible loss. Asking for it wasted words.
-- **The brief now leads with the silhouette**, because that is the one thing
-  that cannot be repaired after generation.
+Flatness is the share of pixels sitting in a completely uniform neighbourhood
+— no modelling at all. Take 4 has **more than double** the working sprites.
+
+v5 confused two kinds of simplicity. **Fewer objects** was right. **Less
+rendering** was wrong, and v5 asked for it outright: "big simple shapes",
+"flat blocks of colour", "do not render it finely". Maverick is twenty
+objects and every one of them is fully shaded.
+
+v6 changes one thing: keep every shape exactly as it is, and model it.
 
 ```
-I am giving you two images of a character called Angi.
+I am giving you two images.
 
-IMAGE A is Angi as she is now: half-transformed, glitching apart, gold current
-crawling over her.
+IMAGE A is a game sprite of a character called Angi. Its DESIGN, POSE,
+COMPOSITION and SHAPES are all correct. Do not change any of them.
 
-IMAGE B is a previous attempt at this exact sprite. The ARTWORK is right — the
-design, the colours, the costume, the hardware, the mood are all correct and
-should be kept. Only its COMPOSITION is wrong, and that is what you are fixing.
+IMAGE B is earlier artwork of the same character, included to show how she
+should be SHADED.
 
-YOUR TASK: redraw IMAGE B with a different silhouette, on a plain white
-background.
+YOUR TASK: redraw IMAGE A with proper shading. Same character, same pose, same
+silhouette, same objects, same layout. Only the rendering changes.
 
-=== WHAT IS WRONG WITH IMAGE B ===
+=== WHAT IS WRONG WITH IMAGE A ===
 
-This is a game sprite displayed about 90 PIXELS TALL — smaller than a
-thumbnail. At that size IMAGE B fails, for one reason:
+It looks like a cartoon sticker, because almost every shape is a single flat
+colour with an outline around it and nothing inside. There is no form, no
+light direction and no weight.
 
-The floating machine parts spread out to her LEFT, and the cable wing spreads
-out to her RIGHT, by roughly the same amount. Shrunk down, those two balance
-each other and she reads as a SYMMETRICAL WINGED INSECT. Her actual body
-becomes a thin dark strip in the middle, too narrow to see.
+Compare IMAGE B: the same wool, the same coat, the same skin, but each form
+has a lit side and a shadowed side, so it looks solid.
 
-The whole point of this character is that she is HALF transformed — one side
-of her is becoming something else. A symmetrical silhouette destroys that.
+=== THE FIX — SHADE EVERY SHAPE ===
 
-=== THE FIX — ONE SIDE ONLY ===
+Light comes from the UPPER LEFT, slightly in front. Every single form gets a
+lit side and a shadow side. Work in CEL SHADING: hard-edged shadow shapes with
+clean boundaries, NOT soft airbrushed gradients.
 
-  - The CABLE WING stays, on her LEFT shoulder (the viewer's RIGHT). It is the
-    ONLY thing allowed to extend outward from her body.
-  - The MACHINE PARTS move IN. They now hang CLOSE against her, tucked at her
-    shoulders, chest and hips, OVERLAPPING her coat and body. They must sit
-    inside her own outline, not float out on long cables beside her.
-  - Her LEFT side (viewer's right) = winged, frayed, coming apart.
-    Her RIGHT side (viewer's left) = clean, solid, close to her body, nothing
-    sticking out.
+Give each of these at least THREE tones — a base colour, a shadow, and either
+a deeper core shadow or a highlight:
 
-Seen as a black shape with no detail, she should look like a standing figure
-with ONE wing. Lopsided. Not a butterfly.
+  EACH WOOL LOBE on her hair and coat. Right now they are flat cream circles.
+  Each one is a ball of wool: lit on its upper left, shadowed on its lower
+  right, with the lobes behind casting shadow onto the ones in front. This is
+  the single biggest change — her wool is most of the image.
 
-=== THE OVERALL SHAPE ===
+  HER SKIN. Her arms, legs, chest and face need form shadow. The underside of
+  each forearm, the inside of each thigh, under the jaw, under the collarbone.
+  Flat brown with no shading is what makes her look like a cartoon.
 
-The finished image must be clearly TALLER THAN IT IS WIDE — about two units
-wide to three units tall. IMAGE B is nearly square, which is the problem.
+  THE COAT. Hard shadow where it folds, where the lapels turn, inside the open
+  front, and where it is behind her arms. Cloth hanging has deep creases.
 
-  - Nothing extends sideways from her body by more than about half her own
-    body width, except the single wing.
-  - Nothing extends above her head by more than half a head-height.
-  - Her body should occupy at least a THIRD of the total image width. In
-    IMAGE B it is less than a fifth.
+  THE BLACK BODYSUIT. Not pure flat black — give it a lighter top surface and
+  a near-black underside so the body reads as three-dimensional.
 
-Tuck everything in tight around her.
+  THE LIME LEG WRAPS. Lit top, shadowed underside, a hard highlight line along
+  the upper edge of each padded section.
 
-=== THE SHAPE BUDGET — the hard constraint ===
+  THE MACHINE PARTS. Each is a hard-surfaced object: a bright lit face, a
+  mid-tone side face, a dark underside, and a sharp specular highlight on one
+  edge. They should look like metal and glass, not stickers.
 
-Measured against two sprites from this game that already work at 90 px:
+  THE WING CABLES. Each cable is a cylinder — a highlight line along its upper
+  length and a dark underside. Flat black noodles read as cartoon.
 
-              separate objects   noise level at 90px
-  Maverick          ~20                 19.2
-  Neven             ~15                 21.2
-  IMAGE B          300+                 36.7   <- unreadable
+  HER HORNS. Ridged and curved, lit on top, shadowed beneath, with a lighter
+  tip.
 
-IMAGE B fails not because its details are small but because there are TOO
-MANY SEPARATE THINGS. Around thirty wool lobes, forty cables, two hundred
-glitch specks, six machine parts each with internal detail.
+Add CONTACT SHADOWS: where the coat meets her shoulder, where the machine
+parts overlap her body, where her hair sits on the coat, where one wool lobe
+overlaps another.
 
-THE WHOLE IMAGE MUST CONTAIN NO MORE THAN ABOUT 35 SEPARATE VISIBLE OBJECTS.
-Count them as you draw. The budget:
+=== LINE WEIGHT ===
 
-  her body, head, two arms, two legs             6
-  wool hair, drawn as 8 ROUNDED LOBES            8
-  the coat as ONE shape with a collar and hem    2
-  two horns                                      2
-  visor and amber lens                           2
-  two neon lime leg wraps                        2
-  wing cables — 8 thick ones ONLY                8
-  glitch fragments — 12 blocks ONLY             12
-  gold arcs — 5 thick forks ONLY                 5
-  machine parts — 3 simple blocks                3
+IMAGE A's outline is the same heavy thickness everywhere, which also reads as
+cartoon. Vary it: thicker on the outer silhouette and underneath forms,
+thinner on interior detail and on edges facing the light. Let some interior
+lines break or fade entirely where a shadow already separates the shapes.
 
-Anything not on that list, do not draw. No small bolts, no panel lines, no
-cable clips, no connectors, no studs, no speckle, no dust, no texture marks,
-no extra straps. Every one of those costs budget and buys nothing at 90 px.
+=== FIX THE GLITCH FRAGMENTS ===
 
-When in doubt between two shapes and one, draw one.
+In IMAGE A they are plain red, cyan and black rectangles floating around her
+head. They look like confetti stuck on top of the picture.
 
-=== MAKE EVERY FEATURE BIGGER ===
+They are pieces of HER. Each fragment must be a block of HER OWN colours —
+wool cream, her skin brown, her black bodysuit, her lime — as though that part
+of her had been cut out and moved. A few may carry a thin cyan or warm edge
+where they tore, but the body of each fragment is her, not an abstract colour.
 
-A feature smaller than about 1/30th of her body height disappears completely.
-IMAGE B's detail is far too fine. Redraw these LARGER and FEWER:
+Keep the same number and the same sizes. Only their colour is wrong.
 
-  GLITCH FRAGMENTS — IMAGE B has hundreds of tiny specks that turn into noise.
-  Use 10 to 14 fragments TOTAL, each a hard-edged rectangle about the size of
-  her hand or bigger, each a flat block of solid colour with no detail inside.
-  Keep them close around her head and left shoulder. Add two or three
-  horizontal slices of her head shifted sideways by half a head-width.
+=== FIX THE GOLD CURRENT ===
 
-  CABLES — IMAGE B's cables are thin and read as grey fuzz. Use FEWER and much
-  THICKER. The wing is 8 to 10 cables, each as thick as her finger, fanning up
-  and then falling so it reads heavy, together making ONE bold wing shape.
+In IMAGE A the arcs are smooth zigzags like clipart lightning. Make them
+branch irregularly, with a bright near-white core and a gold #E8B13A outer
+glow, and have them cling to the surfaces they cross rather than floating over
+them.
 
-  GOLD CURRENT — IMAGE B's arcs are fine and branching and vanish at size. Use
-  5 or 6 arcs TOTAL, each thick and boldly forked.
+Keep the same number, five or six, and keep them thick.
 
-  MACHINE PARTS — use only THREE, each about the size of her head: the
-  smartphone slab with its three camera lenses as big simple circles, a grey
-  finned heatsink block, and a neon lime roll-cage section. Drop the Switch,
-  the console and the small devices — at this size they are clutter.
+=== DO NOT CHANGE ANY OF THIS ===
 
-  HER FACE — at 90 px it is two angry eye shapes, one hard brow line and one
-  gritted mouth line. Do not render it finely.
+  - the pose: floating, feet off the ground, toes down, shadow below
+  - the one-sided cable wing on the viewer's right, and nothing extending left
+  - the three machine parts tucked close against her body
+  - the number and placement of glitch fragments
+  - her proportions and the size of her head
+  - the horns, the visor, the amber lens
+  - the gritted teeth and the hard brow — she stays ominous, not cute
+  - the overall tall narrow shape of the image
+  - the empty white background
+  - both hands empty, no controller
 
-=== KEEP EVERYTHING ELSE FROM IMAGE B ===
-
-Her design in IMAGE B is correct. Keep it exactly: dark brown skin, green
-eyes, cream wool hair in big lobes, the open wool coat, the violet visor on
-her forehead, the amber lens, black bodysuit, neon lime leg wraps, cream
-bandages, the floating pose with feet off the ground and a shadow below, the
-open empty hands, the gritted teeth.
-
-TWO ADDITIONS IMAGE B IS MISSING:
-
-  1. TWO GREY HORNS curling back from her head. Draw them LARGE and clear of
-     the wool so they show in silhouette. IMAGE B has none.
-  2. Her coat must read as a separate garment from her hair — a visible collar
-     and hem, so the two cream masses do not merge.
-
-She is holding nothing. There is no game controller.
-
-=== MOOD ===
-
-Ominous and imposing. A boss. Chin down, looking up at the viewer from under
-her brow, teeth gritted, no smile of any kind.
-
-=== RENDERING ===
-
-Flat cel shading, clean black line art, hard-edged shadows, big simple shapes.
-No gradients, no airbrushing, no painted texture, no noise.
-
-=== BACKGROUND ===
-
-Plain flat WHITE and completely empty. No text, no logos, no panels, no second
-view.
+Do not add objects. Do not add bolts, panel lines, studs, straps, speckle or
+texture marks. The object count in IMAGE A is correct. Only shade what is
+already there.
 
 === CHECK BEFORE YOU FINISH ===
 
-   1. Can you count the separate objects, and is the total under about 35?
-   2. Is the image clearly taller than it is wide, about 2 wide to 3 tall?
-   3. As a black silhouette, does she read as a figure with ONE wing — lopsided,
-     not symmetrical?
-   4. Is the wing the only thing extending outward?
-   5. Are the three machine parts tucked in tight, overlapping her body?
-   6. Is her body at least a third of the total image width?
-   7. Are there only 10-14 glitch fragments, each hand-sized or bigger?
-   8. Are the wing cables thick enough to read as one bold shape?
-   9. Are the two horns visible and clear of the wool?
-  10. Are her teeth gritted with no smile?
-  11. Is the background plain white and empty?
+   1. Does every wool lobe have a lit side and a shadow side?
+   2. Does her skin have form shadow on the arms, legs and under the jaw?
+   3. Do the machine parts read as hard metal with a specular highlight?
+   4. Is each wing cable a cylinder with a highlight along its top?
+   5. Are there contact shadows where objects overlap?
+   6. Does the line weight vary instead of being uniformly thick?
+   7. Are the glitch fragments made of HER colours, not red and cyan?
+   8. Is the pose, silhouette and object count identical to IMAGE A?
+   9. Is she still ominous rather than cute?
+  10. Is the background plain white and empty?
 ```
 
 ---
