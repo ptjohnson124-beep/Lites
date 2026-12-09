@@ -751,3 +751,33 @@ Keying her in still needs: pack all three clips with `bb_atlas.py`, set her
 `unit` from the **measured drawn body** so she stands taller than Neven's
 194 (not from the ratio — see the Maverick entry for why that misleads),
 register with `bb_cast.py`, and run the content-match audit.
+
+## Role mapping corrected
+
+The feed already supports her transformation exactly, and the first packing
+pass had it wrong. From the sprite feed's own source:
+
+```
+const HOLD_LAST = new Set(["down","death","ragdoll","ritualized","hearing"]);
+const AFTER = { death:"dead", ritualized:"crowned", cyberpsychosis:"unchained" };
+```
+
+> *"The ritualization is the same shape: it **erupts once**, ending with her
+> stood on a trunk of wires under a thorned crown, and then **the crowned
+> idle takes over** and keeps weaving that crown for as long as she stays
+> ritualized."*
+
+So `ritualized` is **the transformation itself** — it plays through once and
+holds on its last drawing — and `crowned` is the looping state that follows.
+No new role and no wiring were needed; the earlier note that `transform` had
+to be wired was wrong.
+
+| role | clip | behaviour |
+|---|---|---|
+| `idle` | half-ritualized float, 3.20 s | loops |
+| `ritualized` | the transformation, 2.32 s | plays once, holds last frame |
+| `crowned` | the Cantor idle, 3.52 s | loops, forever after |
+
+This also answers the crowned question that was left open: **her Cantor idle
+IS the crowned state.** The bestiary's name for it — *Antenna-Crowned
+Cantor* — is already what the sprite shows, so no separate design is needed.

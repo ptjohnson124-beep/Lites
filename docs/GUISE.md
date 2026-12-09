@@ -333,84 +333,130 @@ Output: one image, 2 rows of 4, plain white background.
 
 ---
 
-# PROMPT 3 — THE EYE OPENS
+# PROMPT 3 — THE EYE OPENS (one-shot, 16 frames, two 2×4 sheets)
 
-A one-shot, written after the idle lands. Canon: *"opens once per fight.
-Broken before it opens, this Proxy cannot READ or INDUCE."*
+**Run 1: new chat, attach `ACCEPTED_guise_base.png`. Run 2: same chat.**
 
-The beats: every lesser eye snaps to face front and holds, wide, unblinking —
-then the spiked star peels back and **THE LENS opens**, and whatever is behind
-it is not an eye.
+Packs as the **`spec`** role — a one-shot the feed already knows, which plays
+through and hands back to the idle.
+
+Canon this is built from:
+
+> `organ THE_LENS { open(){ READ(field) -> STORM.render_rules; once_per_fight } }`
+>
+> **THE LENS — an Eye, closed.** *"opens once per fight. Broken before it
+> opens, this Proxy cannot READ or INDUCE."*
+>
+> *"IMPRINT NODE — GUISE-FIRMWARE // ILLUM-EYE_v9.x (authored, not grown;
+> **the wafer was a person once and the firmware overwrote the entry**)"*
+
+So what is behind the Lens is **not an eye**. It is the thing that overwrote
+the entry: the storm's render rules being written. The clip's payoff is that
+the biggest eye in the picture opens and there is no eye in it.
+
+## PROMPT 3A — frames 1 to 8
+
+```
+I am giving you an image of a ring of floating eyes with a large closed eye
+at its centre. Draw the first half of a one-shot animation, as a single
+picture: 2 rows of 4 frames, left to right, top row first.
+
+Same ring, same eyes, same positions, same colours, same style throughout.
+Plain white background. Nothing changes position. This is not a loop — it
+runs once, and it builds.
+
+The big closed eye at the centre is about to open. It has never opened
+before.
+
+=== THE BEATS ===
+
+FRAME 1  Exactly the image I gave you. Calm. Small eyes looking different
+         ways, the central LENS shut inside its black spiked star.
+FRAME 2  Every small eye SNAPS open and turns to face straight forward, all
+         at once. All of them. None blinking.
+FRAME 3  They hold, wide and unblinking, and brighten. Not one of them moves
+         again for the rest of this animation.
+FRAME 4  The black spiked star around the Lens begins to RETRACT — its long
+         points drawing back and shortening, like something unclenching.
+FRAME 5  The points pull back further. A thin seam of white-hot light appears
+         along the Lens's closed lid.
+FRAME 6  The seam widens into a hard line. Light leaks from it across the
+         lid and onto the spikes. The small eyes dim slightly as the centre
+         takes over.
+FRAME 7  The lid parts. A narrow slit of blinding white, too bright to see
+         into.
+FRAME 8  Open to a third. Inside there is NO IRIS and NO PUPIL — just white
+         light, with faint hard-edged glyphs and lines of text scrolling
+         across it, too fast and too small to read.
+
+=== RULES ===
+
+The small eyes never close again after frame 2 and never look anywhere but
+forward. Their job is done — they are watching you while the centre works.
+
+The light from the Lens is WHITE and much brighter than the magenta and
+violet of the small eyes. By frame 8 it should be the only thing anyone
+looks at.
+
+Nothing moves position. The ring stays exactly as it is. The floating stylus
+stays where it is.
+
+Output: one image, 2 rows of 4, identical scale and layout in every frame,
+plain white background.
+```
+
+## PROMPT 3B — frames 9 to 16
+
+**Same chat, straight after 3A.**
+
+```
+Now frames 9 to 16 — the second half, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made. Copy it, then
+carry on. This animation ENDS on frame 16 and holds there.
+
+=== THE BEATS ===
+
+FRAME  9  Redraw of frame 8. Lens open a third, white light, glyphs
+          scrolling.
+FRAME 10  Open to half. The spiked star is fully retracted now, pulled back
+          into a tight dark collar around the opening.
+FRAME 11  Open to two thirds. The glyphs inside resolve into dense columns of
+          text, still unreadable, scrolling fast.
+FRAME 12  FULLY OPEN. A wide white aperture with no eye in it at all. The
+          text fills it.
+FRAME 13  The white floods outward, washing over the nearest small eyes and
+          bleaching them pale.
+FRAME 14  At its widest and brightest. Every small eye is washed out to a
+          thin outline. The whole ring is lit from the centre.
+FRAME 15  The flood pulls back in slightly and settles. The small eyes
+          return, but their irises are now WHITE instead of magenta and
+          violet — all of them, matched.
+FRAME 16  Settled and holding. Lens wide open, white, text scrolling inside.
+          Every small eye open, facing forward, white-irised. This is the
+          last frame and the animation stays here.
+
+=== RULES ===
+
+There is NEVER an iris or a pupil inside the Lens. That is the point of this
+animation — the biggest eye in the picture opens and there is no eye in it.
+
+The colour change in frame 15 is permanent for the rest of the clip. Whatever
+it just read, it wrote into them.
+
+Nothing moves position. Plain white background throughout.
+
+Output: one image, 2 rows of 4, plain white background.
+```
 
 ---
 
-## The idle, built
+## Clip summary
 
-```
-python3.13 tools/guise_idle_build.py
-python3.13 tools/guise_idle_export.py
-```
+| role | what | behaviour |
+|---|---|---|
+| `idle` | ring watching, Lens shut | loops |
+| `spec` | **THE EYE OPENS** | one-shot, hands back to idle |
 
-### A fourth registration case
-
-| character | anchor |
-|---|---|
-| Maverick | boot centroid (stands) |
-| Angi | ground shadow (floats) |
-| Temper Husk | talon band (stands, no shadow drawn) |
-| **Guise** | **content bounding box** (no body at all; nothing moves) |
-
-It held: across all sixteen frames the bbox varies by at most 4 px, because
-the brief said the eyes never change position and only their lids, irises,
-glow and tears change.
-
-### The beats landed, measured
-
-Lit-pixel counts per frame, which is where this animation lives:
-
-| frame | lit px |
-|---|--:|
-| 3 — SNAP RIGHT | 7,756 |
-| 7 — SNAP LEFT | 11,251 |
-| 11 — SNAP UP | 12,376 |
-| 14 — most shut | **808** |
-| **15 — ALL AT THE VIEWER** | **22,560** |
-
-Frame 15 is **28× brighter than frame 14 immediately before it**. Dark,
-blaze, dark. That contrast is the whole clip.
-
-### Result
-
-| | build stage | target |
-|---|--:|---|
-| silhouette median | **43.7** | cast band 25–45 |
-| max | 62.3 | ceiling 70 |
-| CoV | 0.34 | under 0.35 |
-| interior median | 31.4 | — |
-| loop join | 45.5 | — |
-| colours after lock | 71 | — |
-| | 16 × 130 ms = 2.08 s | |
-
-The fastest clip in the project: Angi holds still at 200/220, the husk
-breathes at 190, this is frantic at 130.
-
-Closed eyes turned out to move the silhouette more than expected — a shut
-eye is physically smaller than an open one — so the snaps carry outline as
-well as interior, and the median landed at the top of the cast band rather
-than near zero as predicted.
-
-### A metric caveat worth recording
-
-**Post-palette-lock the silhouette median reads 62.0 with a max of 76.1**,
-above the 70 ceiling, while the build-stage figure is 43.7. The clip is fine;
-the measurement is not comparable across that step.
-
-The lock hard-thresholds alpha to 0 or 255. On a solid figure that barely
-matters — the husk went 24.0 → 25.9. On a sprite made of twenty small thin
-shapes, antialiased edges are a large fraction of total alpha, so binarising
-them inflates every step. **Compare clips at the build stage, not after the
-lock**, and never compare a scattered sprite to a solid one on this metric.
-
-That is the fourth time the acceptance numbers have flagged something
-plainly right. Checked at 90 px, this is the clearest-reading sprite in the
-set.
+Breaking THE LENS before it opens stops the Proxy READing, so the shut state
+in the idle is mechanically real and this clip is the fight's turning point.
