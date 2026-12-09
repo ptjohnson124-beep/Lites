@@ -158,23 +158,154 @@ background.
 
 ---
 
-# PROMPT 2 — his idle
+# BASE ACCEPTED — first try
 
-Written once the base lands, as two 2×4 sheets on the usual pattern.
+`sprites/john/ref/ACCEPTED_john_base.png`
 
-Already decided: **he barely moves, and the corruption moves constantly.**
-He is a man standing very still because moving makes it worse. So the
-silhouette step stays low and the life goes into interior motion, which costs
-nothing against the acceptance metric:
+| | John | cast |
+|---|--:|---|
+| saturation | 23.7% | 11–29 ✓ |
+| median luminance | 54.0 | 37–81 ✓ |
+| dark share | 58.5% | 34–94 ✓ |
+| **edge density @90** | **11.48** | under 22 ✓ |
+| aspect | 0.40 | tall and narrow |
+| red pixels | 4.2% | the corruption only |
 
-- the red in the crack **pulses**, brightening and dimming on its own rhythm
-- the vapour rises continuously and never repeats
-- the chest glow swells and fades like breathing, but **out of step** with his
-  actual breathing
-- the filter lenses flicker
-- the liquid in the three tubes shifts
-- his raised hand trembles slightly
-- his coat hem and the bandolier lag behind what little he does move
+The cleanest-reading sprite in the project — the husk was 15.37, Maverick
+19.2. A dark figure with one small vivid thing on it is exactly the house
+rule, and 4.2% red is about as small as "one vivid thing" gets.
 
-The thing to avoid is a normal idle bounce. He is holding still on purpose.
-MD
+---
+
+# PROMPT 2 — his idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_john_base.png`. Run 2: same chat.**
+
+## The idea: three rhythms that never agree
+
+He barely moves. The corruption moves constantly. And critically, **the thing
+in his chest does not breathe with him**:
+
+| | rhythm |
+|---|---|
+| his breath | one slow cycle across all 16 frames, tiny |
+| the chest glow | the **exact inverse** — brightest when his lungs are empty |
+| the crack | no rhythm at all, an irregular flicker |
+
+A failing seal should not keep time. Setting the chest glow against his
+breath is the whole trick: it says the reservoir has its own pulse and his
+body is just the container.
+
+Silhouette step will be very low — he is a man standing still on purpose —
+so the clip lives on interior motion, which costs nothing against the
+acceptance metric. Same bet as Angi's rotating halo and the Guise's unison
+snaps.
+
+## PROMPT 2A — frames 1 to 8
+
+```
+I am giving you a character sprite. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4 frames, left to right, top
+row first.
+
+Same character, same design, same colours, same rendering, same size, same
+floor line in every frame. Plain white background.
+
+HE BARELY MOVES. He is standing very still, because moving makes it worse.
+Everything that moves in this animation is the corruption, not the man.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FR | BREATH | CHEST GLOW | CRACK | LENSES    | HAND
+ 1 |   0    |     3      |   2   | both dim  | still
+ 2 |   0    |     3      |   4   | L bright  | still
+ 3 |   1    |     2      |   1   | both dim  | twitch
+ 4 |   1    |     2      |   3   | R bright  | still
+ 5 |   2    |     1      |   1   | both dim  | tremor
+ 6 |   2    |     1      |   4   | both brt  | still
+ 7 |   2    |     1      |   2   | L bright  | twitch
+ 8 |   1    |     2      |   3   | both dim  | still
+
+BREATH is how far his chest and shoulders rise, 0 emptied and 2 filled. This
+is VERY small — a few pixels. His feet, legs, coat and head do not move at
+all. Only his chest and shoulders.
+
+CHEST GLOW is the red light coming through his shirt and the open front of
+his coat, 0 faint and 3 bright. NOTICE IT RUNS OPPOSITE TO HIS BREATH — when
+he fills, it dims; when he empties, it burns. This is deliberate. The thing
+in his chest is not breathing with him.
+
+CRACK is how brightly the split in his mask burns, 1 low and 4 blinding. It
+does NOT follow a rhythm — it jumps around as listed, flickering like a seal
+that is failing. Never ease it; change it sharply frame to frame.
+
+LENSES are the two round filter lenses. They flicker INDEPENDENTLY of each
+other and of everything else, as listed.
+
+HAND is his raised hand near his face. "still" is no change, "twitch" is one
+or two fingers jumping, "tremor" is the whole hand shaking slightly.
+
+=== THE VAPOUR — redraw it completely every frame ===
+
+Thin red vapour rises from the crack and from the seams at his collar and
+filters. Draw it DIFFERENTLY in every single frame — different curls,
+different heights, never repeating. It drifts upward and thins out.
+
+More vapour comes out on the frames where the crack is brightest.
+
+=== WHAT MUST NOT CHANGE ===
+
+His stance, the position of his feet, legs, hips and head. His coat (except
+a very slight lag at the hem behind his small chest movement). His gloves,
+boots, belts, the three tubes, the mask itself. His size and the camera
+distance.
+
+He does not step, turn, sway or lean. He does not lower his raised hand.
+
+=== FRAMES 1 AND 8 ===
+
+Frame 8 runs into a second sheet continuing this, which loops back to frame
+1. Frame 1 is the bottom of his breath.
+
+Output: one image, 2 rows of 4, same scale and floor line throughout, plain
+white background.
+```
+
+## PROMPT 2B — frames 9 to 16
+
+**Same chat, straight after 2A.**
+
+```
+Now frames 9 to 16 of the same animation, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made — same breath,
+same chest glow, same hand. Copy it, then carry on.
+
+FR | BREATH | CHEST GLOW | CRACK | LENSES    | HAND
+ 9 |   1    |     2      |   1   | both dim  | still
+10 |   0    |     3      |   4   | R bright  | tremor
+11 |   0    |     3      |   3   | both dim  | still
+12 |   0    |     3      |   1   | L bright  | twitch
+13 |   1    |     2      |   2   | both dim  | still
+14 |   1    |     2      |   4   | both brt  | tremor
+15 |   1    |     2      |   1   | R bright  | still
+16 |   0    |     3      |   2   | both dim  | still
+
+Same rules. The chest glow still runs opposite to his breath. The crack
+still flickers with no rhythm. The vapour is still completely redrawn every
+frame.
+
+=== THE LOOP ===
+
+Frame 16 runs straight back into frame 1. In both, his breath is at its
+bottom, the chest glow is at its brightest, the crack is mid, both lenses
+are dim and his hand is still. They must look like neighbouring frames.
+
+=== WHAT MUST NOT CHANGE ===
+
+Stance, feet, legs, head, coat, gloves, boots, belts, tubes, mask, size,
+camera — identical to the first sheet.
+
+Output: one image, 2 rows of 4, same scale and floor line as the first
+sheet, plain white background.
+```
