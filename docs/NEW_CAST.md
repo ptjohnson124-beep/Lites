@@ -667,9 +667,42 @@ two different *overall* scales, so it needs a **uniform** resize first, then
 the breath as a vertical stretch on top. That took max **73.1 → 57.2**,
 under the ceiling.
 
-CoV 0.55 remains above the usual 0.35 and is left alone: this is a nearly
-motionless idle whose only real event is frame 11, so the steps are
+**4. Then the breath came out again.** The imposed 14 px breath made her
+*bounce*: anchored at the feet, a taller frame lifts her head up the frame.
+She is a schoolgirl standing still, so the added breath was wrong in the
+first place. Removing it:
+
+| | with breath | without |
+|---|--:|--:|
+| crown travel | 15 px | **2 px** |
+| height range | 3.1% | **0.4%** |
+| silhouette median | 22.7 | **17.4** |
+
+The uniform scale normalisation still runs — that removes the generator's
+real 5% scale step. Only the invented breath is gone, and her body now holds
+level while the clip is carried entirely by her eyes.
+
+CoV 0.64 remains well above the usual 0.35 and is left alone: this is a
+nearly motionless idle whose only real event is frame 11, so the steps are
 inherently uneven.
+
+### Timing: the eye shine holds
+
+The clip runs at a flat 200 ms **except across the blink at frames 10–12**,
+where the stars stay lit through her closed lids:
+
+```
+frames 1-9, 13-16   200 ms
+frame 10            260 ms   easing in
+frame 11            460 ms   THE SHINE
+frame 12            260 ms   easing out
+                    3580 ms total
+```
+
+At a flat 200 ms the one event in the animation went past before it could
+register. **Her first blink, at frames 4–6, deliberately stays at normal
+speed** — the contrast between an ordinary blink and a slow one is what makes
+the second read as wrong rather than as a stylistic flourish.
 
 ### Lesson worth keeping
 

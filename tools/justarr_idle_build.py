@@ -68,7 +68,13 @@ BREATH = [0,0,1,2,2,2,1,0, 0,0,1,1,2,2,1,0]
 # Only the regular idle needs this. The transformed one's body height was
 # already stable at 0.7% and its motion lives in the twin tails, not the
 # torso -- imposing a breath there took its max from 68.5 to 82.6.
-AMP = 14.0 if TAG == "reg" else 0.0
+# AMP was 14 px on the regular idle and it was a mistake. With the figure
+# anchored at the feet, a taller frame lifts her head up the frame, which
+# reads as bouncing -- and she is supposed to be a schoolgirl standing still.
+# The uniform scale normalisation above still runs (it removes the
+# generator's 5% scale step); only the added breath is gone. Her body now
+# holds level and the whole clip is carried by her eyes.
+AMP = 0.0
 raw = np.array([f["h"] for f in figs], float)
 base = raw.min()
 # Two stages, and the order matters. The generator drew her at two different
