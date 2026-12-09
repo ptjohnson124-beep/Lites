@@ -178,22 +178,166 @@ violet glow; plain white background.
 
 ---
 
-# PROMPT 2 — the idle
+# BASE ACCEPTED
 
-Written once the base lands. The motion is **blinking out of sync** — each
-eye on its own rhythm, so no two blink together and the ring never settles.
-The LENS stays shut throughout. A few eyes drift slowly around the ring.
+`sprites/guise/ref/ACCEPTED_guise_base.png` — first try.
 
-Silhouette step will be naturally low here (eyelids barely change an
-outline), so the life has to come from interior motion, which costs nothing
-against the acceptance metric — the same bet that worked on Angi's
-ritualized idle, where a rotating halo carried a body that drifted 12 px.
+| | value |
+|---|--:|
+| median luminance | 36.3 |
+| dark share | 79.1% |
+| aspect | 0.80 |
+| edge density @90 | 27.81 |
+| ink coverage | 26.8% |
+
+Edge density reads over the 22 target, and should be ignored here. The metric
+counts boundary contrast across the whole frame, and a ring is **73% empty
+white** with many small hard-edged eyes scattered through it. Every eye is a
+clean readable shape; there is no mush. Third time the acceptance tests have
+flagged a sprite that is plainly right — they remain diagnostics, not gates.
+
+---
+
+# PROMPT 2 — the idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_guise_base.png`. Run 2: same chat.**
+
+The design problem: twenty-odd eyes cannot be tabled individually. So the
+table works by **what the whole ring does at once**, and the frightening beat
+is the difference between the two modes:
+
+- **scattered** — every eye on its own, looking different ways, blinking out
+  of sync. This is most frames.
+- **SNAP** — every eye in the ring turns to look the same way in a single
+  frame, together. Three of these, plus one on the last beat where they all
+  turn and look at **the viewer**.
+
+The unison snap is what reads at 90 px. Twenty independent eyelids barely
+change a silhouette; twenty irises jumping to the same side is unmissable.
+
+THE LENS STAYS SHUT throughout. That is the idle. Its opening is a separate
+one-shot and the fight's turning point — the closed state is mechanically
+real, because breaking it before it opens stops the Proxy READing.
+
+## PROMPT 2A — frames 1 to 8
+
+```
+I am giving you an image of a ring of floating eyes. Draw an 8-frame idle
+animation of this exact image, as a single picture: 2 rows of 4 frames, left
+to right, top row first.
+
+Same eyes, same ring, same positions, same sizes, same colours, same style in
+every frame. Plain white background. Nothing moves position — the eyes stay
+exactly where they are. What changes is what they are DOING.
+
+They are watching a room and they are agitated.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FR | EYES SHUT | WHERE THEY LOOK        | GLOW      | GLITCH
+ 1 |     3     | scattered, all different| dim      | none
+ 2 |     5     | scattered, all different| dim      | 1 tear
+ 3 |     1     | ALL SNAP RIGHT together | FLARE    | none
+ 4 |     4     | all still right         | bright   | none
+ 5 |     6     | scattered again         | medium   | 2 tears
+ 6 |     2     | scattered, all different| medium   | 1 tear
+ 7 |     0     | ALL SNAP LEFT together  | FLARE    | none
+ 8 |     5     | all still left          | medium   | none
+
+EYES SHUT is how many of the ring's eyes are closed in that frame. Choose
+DIFFERENT ones each time — never the same eyes twice in a row. A closed eye
+is just its dark lids pressed together, no iris showing.
+
+WHERE THEY LOOK:
+  "scattered" means every open eye's iris points a different way — up, down,
+  left, right, corners. No two agree. This is the normal state.
+  "ALL SNAP" means every single open iris jumps to the same side in one
+  frame, together, as if something moved and they all caught it. This is the
+  important beat. Make it unmistakable.
+
+GLOW is how bright the irises burn. "FLARE" means much brighter than normal,
+with the light spilling onto the lids around them — it happens on the snap
+frames only.
+
+GLITCH is hard-edged rectangular displacement tears, where part of an eye is
+shifted sideways from where it should be. Put them on different eyes each
+time.
+
+=== THE LENS STAYS SHUT ===
+
+The large eye at the centre, inside the black spiked star, stays CLOSED in
+all eight frames. It does not open, not even slightly.
+
+It may tighten — its lid pressing a little harder on frames 3 and 7, as
+though it felt what the others saw. Nothing more.
+
+=== WHAT MUST NOT CHANGE ===
+
+The ring's shape, every eye's position and size, the black spiked star, the
+floating stylus, the colours, the plain white background. The eyes do not
+drift, rotate or move. Only lids, irises, glow and tears change.
+
+=== FRAMES 1 AND 8 ===
+
+Frame 8 runs into a second sheet continuing this, which loops back to frame
+1. Frame 1 is a calm scattered frame.
+
+Output: one image, 2 rows of 4, identical scale and layout in every frame,
+plain white background.
+```
+
+## PROMPT 2B — frames 9 to 16
+
+**Same chat, straight after 2A.**
+
+```
+Now frames 9 to 16 of the same animation, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made — same eyes
+shut, same leftward gaze, same glow. Copy it, then carry on.
+
+FR | EYES SHUT | WHERE THEY LOOK            | GLOW       | GLITCH
+ 9 |     5     | all still left             | medium     | none
+10 |     3     | scattered again            | dim        | 2 tears
+11 |     1     | ALL SNAP UP together       | FLARE      | none
+12 |     6     | all still up               | bright     | none
+13 |     4     | scattered                  | medium     | 3 tears
+14 |     7     | scattered, most of them shut| dim       | 1 tear
+15 |     0     | ALL LOOK STRAIGHT AT THE VIEWER | BRIGHTEST | none
+16 |     3     | scattered again            | dim        | none
+
+FRAME 15 IS THE ONE THAT MATTERS. Every eye in the ring is open and every
+iris is pointed straight out of the picture at whoever is looking. All of
+them, at once, at you. It is the brightest frame in the animation.
+
+Frame 16 is them going back to not caring.
+
+=== THE LENS ===
+
+Still CLOSED in every frame, including 15. It is the only thing in the
+picture not looking at the viewer. That is the point.
+
+=== THE LOOP ===
+
+Frame 16 runs straight into frame 1 of the first sheet. Both are calm
+scattered frames with three eyes shut and a dim glow. They must look like
+neighbouring frames.
+
+=== WHAT MUST NOT CHANGE ===
+
+Ring shape, eye positions and sizes, the spiked star, the stylus, colours,
+white background — identical to the first sheet.
+
+Output: one image, 2 rows of 4, plain white background.
+```
+
+---
 
 # PROMPT 3 — THE EYE OPENS
 
-A one-shot, and the fight's turning point. Every lesser eye snaps to face
-front at once, then the central LENS opens.
+A one-shot, written after the idle lands. Canon: *"opens once per fight.
+Broken before it opens, this Proxy cannot READ or INDUCE."*
 
-Canon: *"opens once per fight. Broken before it opens, this Proxy cannot
-READ or INDUCE."* So the closed state is mechanically real and this clip is
-the moment the encounter changes.
+The beats: every lesser eye snaps to face front and holds, wide, unblinking —
+then the spiked star peels back and **THE LENS opens**, and whatever is behind
+it is not an eye.
