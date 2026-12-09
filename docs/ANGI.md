@@ -368,3 +368,47 @@ Measured on the finished sprite, scaled to 90 px for the first two:
 | **flatness** | **22–33%** | over ~45% reads as a cartoon sticker |
 | silhouette symmetry | **< 0.70** | higher reads as a moth, not a half-transformed figure |
 | aspect | **~0.5–0.65** | keeps the cell narrow; a wide cell shrinks the whole cast |
+
+## The cast has a colour grade, and she was outside it
+
+Take 4 placed beside six cast sprites, all measured on the figure only with
+backgrounds keyed out:
+
+| | dark % | median lum | contrast | **saturation** |
+|---|--:|--:|--:|--:|
+| Ralkis | 94% | 37 | 20.1 | 29% |
+| Mrs Namesin | 86% | 43 | 35.8 | 23% |
+| Kevanna | 72% | 45 | 66.5 | **11%** |
+| Maverick | 68% | 57 | 64.0 | **11%** |
+| Neven | 51% | 70 | 40.0 | 24% |
+| Vergil | 34% | 81 | 62.0 | 16% |
+| **Angi take 4** | 49% | **83** | **82.8** | **33%** |
+
+She is the lightest, the most saturated and the highest-contrast figure in
+the cast. Kevanna and Maverick run at **11% saturation** — almost greyscale
+with small colour accents — and Angi is three times that, with near-white
+wool against pure black.
+
+**The house style is muted and grimy with one or two burning accents.** That
+is where the drama comes from: a dark figure, a little colour. A bright
+figure everywhere has no accent left to burn.
+
+### A measurement error worth recording
+
+The first pass at this reported take 4 at **28% dark** and concluded she was
+far too light. That was wrong. Take 4 is a PNG with no real alpha, so an
+`alpha > 40` mask selected the whole bounding box including the white
+background, which diluted the number. Keyed properly on non-white she is 49%.
+
+Cast atlases have genuine alpha; generated sprites arriving on white do not.
+**Key by colour, not by alpha, whenever the two sources are mixed in one
+comparison.**
+
+### Grade targets for any new sprite
+
+| | target | note |
+|---|--:|---|
+| saturation | **11–24%** | Kevanna and Maverick are 11% |
+| contrast | **35–66** | over ~70 is poster art |
+| median luminance | **45–70** | over 80 is the lightest in the cast |
+| dark share | **≥ 60%** | most of the figure sits in shadow |
