@@ -141,3 +141,177 @@ CHECK: straight-on camera; standing on talons; mostly dark and muted; the
 CRT is clearly the brightest thing; all the hardware from IMAGE A is
 present; clean surfaces not textured; plain white background.
 ```
+
+---
+
+# IT IS ANGI'S HARDWARE RUNNING PAT'S WHEEL
+
+New canon: the husk comes from **Angi and Pat, out of their frequency.**
+That explains the whole design, and it decides what the screen says.
+
+**Pat** — `"Formerly Nameless — Voltlite, Skates, Hundreds Of Junk Knives,
+One Lucky One"`, Mortal (Verge-affected), `ico:"bolt"`:
+
+> **WHEEL OF LUCK** — *"Metaphysical, not mechanical — a real spin, a real
+> range of outcomes from a genuine jackpot straight down to snake eyes that
+> hurt her instead. She doesn't control the wheel. She just rides whatever it
+> lands on."*
+>
+> **THE LUCKY KNIFE** — *"Not one of the hundreds — the one she keeps
+> separate. It's never once actually failed her, for reasons she won't fully
+> explain."*
+>
+> *"Her Soul Engine is metaphysical rather than mechanical — a real Wheel of
+> Luck, spun rather than calculated. A genuine thrill-seeker, the kind who
+> does incredibly reckless stunts because the alternative is standing still."*
+
+So: **Angi gives it the hardware, Pat gives it the gamble.** The screen is
+not flashing random words — it is a gambling machine that already lost. That
+is where RISK and FEELING LUCKY come from, and it sets the whole vocabulary:
+`GAME OVER`, `RISK`, `FEELING LUCKY?`, `SNAKE EYES`, `JACKPOT`,
+`INSERT COIN`, `CONTINUE?`, `NO CREDITS`.
+
+`GAME OVER` and `NO CREDITS` are the husk rule — the person is gone, the
+output isn't. `JACKPOT` and `SNAKE EYES` are Pat's wheel, verbatim.
+
+## Base sprite accepted, first try
+
+`sprites/temper_husk/ref/ACCEPTED_husk_base.png`
+
+| | concept | accepted | cast |
+|---|--:|--:|---|
+| saturation | 29.6% | **18.3%** | 11–29 ✓ |
+| median luminance | 135.0 | **59.0** | 37–81 ✓ |
+| dark share | 15.7% | **59.2%** | 34–94 ✓ |
+| edge density @90 | 18.81 | **18.07** | under 22 ✓ |
+
+Every cast metric passes. The brightness correction was the only thing it
+needed and one pass did it.
+
+---
+
+# PROMPT 2 — the idle (16 frames, two 2×4 sheets)
+
+**Run 1: new chat, attach `ACCEPTED_husk_base.png`. Run 2: same chat.**
+
+Unlike Angi, this one should be **loud**. She is a person holding herself
+still; this is a creature, and it breathes, ruffles and twitches. Angi's
+idles run a silhouette median around 34; this should sit higher, nearer 45,
+and the ceiling is 70.
+
+The screen is the second animation running inside the first.
+
+## PROMPT 2A — frames 1 to 8
+
+```
+I am giving you a sprite of a creature. Draw an 8-frame idle animation of
+this exact creature, as a single image: 2 rows of 4, left to right, top row
+first.
+
+Same creature, same design, same colours, same rendering, same size and the
+same floor line in every frame. Plain white background.
+
+This is a big, heavy, living animal, and it never stops moving. It breathes
+hard, its feathers ruffle, its head twitches, its tongue swings. Animate it
+generously — this should feel alive, not posed.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FR | BREATH | HEAD        | WINGS      | TONGUE      | SCREEN         | CLAWS
+ 1 |   0    | lowest      | settled    | far left    | GAME OVER      | still
+ 2 |   1    | low         | settling   | left        | GAME OVER      | twitch
+ 3 |   2    | rising      | starting up| centre-left | RISK           | grip
+ 4 |   3    | up          | rising     | centre      | RISK           | grip
+ 5 |   4    | highest     | rising     | centre-right| FEELING LUCKY? | twitch
+ 6 |   4    | up, tilt R  | at the top | right       | FEELING LUCKY? | still
+ 7 |   3    | dropping    | lagging up | far right   | SNAKE EYES     | twitch
+ 8 |   2    | low         | falling    | right       | SNAKE EYES     | grip
+
+BREATH is how far its whole chest and body swell, 0 emptied out and 4 full.
+Its shoulders rise, its chest widens and the feathers across its front lift
+and separate as it fills. This is a big visible breath, not a subtle one.
+
+HEAD is the horned monitor-head on top. It rises and falls with the breath
+but a beat behind it, and it tilts and twitches like a bird's.
+
+WINGS lag about three frames behind the breath — they are heavy. When the
+body rises, the wings stay low for a beat and then follow, and the long
+feathers at their edges trail and settle after the wing itself stops.
+
+TONGUE is the long pink tongue hanging from the mass. It swings slowly
+across, one full pass over these 8 frames, like a heavy rope — it lags, it
+overshoots at the ends, and it never moves in the same frame the body does.
+
+SCREEN is the CRT at its chest. Change the text exactly as listed, held for
+two frames each so it can be read. The text is bright sickly green on a dark
+screen, with scanlines and a flicker.
+
+CLAWS are the hands on the red controller. "grip" means the fingers close
+tighter, "twitch" means one or two fingers jump, "still" means no change.
+
+=== WEIGHT ===
+
+Everything heavy lags and overshoots:
+  - the wings lag the body, and the feather tips lag the wings
+  - the tongue swings like a weighted rope and overshoots at each end
+  - the loose cables sway, and sag more deeply when the body drops
+  - the camera and the console hanging off it swing slightly, always late
+  - the cartridges lying ON THE GROUND never move at all
+
+Nothing floats. Nothing snaps instantly into position.
+
+=== WHAT MUST NOT CHANGE ===
+
+Its stance on both talons, its position on the floor line, the hardware and
+where it all sits, its size and the camera distance. It does not step, turn,
+walk or lift off.
+
+=== FRAME 1 AND FRAME 8 ===
+
+Frame 8 runs into a second sheet continuing this animation, which loops back
+to frame 1. Frame 1 is the bottom of the breath.
+
+Output: one image, 2 rows of 4, same scale and floor line throughout, plain
+white background.
+```
+
+## PROMPT 2B — frames 9 to 16
+
+**Same chat, straight after 2A.**
+
+```
+Now frames 9 to 16 of the same animation, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made — same breath,
+same wing position, same tongue position. Copy it, then carry on.
+
+FR | BREATH | HEAD        | WINGS       | TONGUE      | SCREEN      | CLAWS
+ 9 |   2    | low         | falling     | right       | INSERT COIN | grip
+10 |   1    | low, tilt L | falling     | centre-right| INSERT COIN | twitch
+11 |   0    | lowest      | settling    | centre      | JACKPOT     | still
+12 |   0    | lowest      | settled     | centre-left | JACKPOT     | twitch
+13 |   1    | rising      | still low   | left        | CONTINUE?   | grip
+14 |   2    | rising      | starting up | far left    | CONTINUE?   | grip
+15 |   1    | dropping    | lagging     | left        | NO CREDITS  | twitch
+16 |   0    | lowest      | settling    | far left    | NO CREDITS  | still
+
+Same rules. Wings lag three frames behind the breath. The tongue completes
+its swing back and overshoots at the far left. The screen text changes every
+two frames as listed.
+
+ON FRAME 11 ONLY, the screen also shows a small spinning wheel beside the
+word, mid-spin.
+
+=== THE LOOP ===
+
+Frame 16 runs straight back into frame 1. In both, the breath is at its
+bottom, the head is lowest and the tongue is at the far left. They must look
+like neighbouring frames, not a cut.
+
+=== WHAT MUST NOT CHANGE ===
+
+Stance, floor line, hardware, size, camera — identical to the first sheet.
+
+Output: one image, 2 rows of 4, same scale and floor line as the first
+sheet, plain white background.
+```
