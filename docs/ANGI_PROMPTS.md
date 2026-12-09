@@ -6,7 +6,7 @@ before it can come apart.
 
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
-| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v8 ready** |
+| 1 | half-ritualized base | new chat | `angi_prior_state.png` + `angi_ORIGINAL_art.jpg` | **v9 ready** |
 | 2 | ritualized base | **same chat as 1** | the red mecha image | **v2 ready** |
 | 3 | prior-state idle | new chat | approved sprite 1 | after 1 lands |
 | 4 | ritualized idle | new chat | approved sprite 2 | after 2 lands |
@@ -22,195 +22,179 @@ to redo something; stay in the thread only to continue from something good.
 
 ---
 
-# PROMPT 1 v8 — CLEAN START. Do not attach take 4.
+# PROMPT 1 v9 — straight on, clean surfaces, one wing
 
 **New chat. Attach `angi_prior_state.png` as IMAGE A and
-`CAST_STYLE_REFERENCE.png` as IMAGE B. Attach NOTHING ELSE.**
+`CAST_STYLE_REFERENCE.png` as IMAGE B. Nothing else.**
 
-Takes 4 through 7 all inherited the same flat vector look because each prompt
-attached the previous attempt and asked for edits. Darkening a sticker
-produces a dark sticker. Take 4 is retired and must not be shown to the
-generator again.
+Take 5 fixed the colour grade — saturation 23%, contrast 49, median
+luminance 67, colours at 90 px 158, all inside the cast. Keep all of that.
 
-Two corrections to how this was being briefed:
+Three things broke, and the first was a bad call in v8:
 
-- **The shape budget is dropped as a hard rule.** It was right that 300
-  objects is unreadable at 90 px, but "fewer objects" got written as "draw it
-  simply", and that is what produced the cartoon. Maverick has straps,
-  buckles, panel lines, a mask and cables — he is dense, and he reads at 90 px
-  because his *value structure* is strong: one big dark mass, two bright
-  accents, detail living inside it. Detail is not the enemy. Flat vector
-  rendering is.
-- **She is TOWERING** — the tallest character in the cast, above Neven — and
-  staged from a **low angle**, looking up at her. No other cast sprite is
-  staged that way; that is deliberate, she is a boss.
+**The low camera angle has to go.** It was proposed in v8 and it does not
+survive the format. Perspective puts her legs nearest the camera, so at 90 px
+the sprite is *two enormous legs and a brown mass* — her head, the only thing
+that identifies a character, is tiny and lost in the wool. Every cast sprite
+is staged flat and eye-level for this reason. **Her size must come from being
+drawn larger, not from the camera.**
+
+**She went symmetrical again** — 0.73, worse than take 4's 0.67. Both arms
+spread equally, the coat flares both ways, and the wing stops reading as
+one-sided.
+
+**And the texture over-corrected.** Flatness 4.3% against a 22–33% target
+means almost no clean surface anywhere; every inch is grime and speckle. At
+90 px that is mush — edge density 28.7 against a target under 22. v8 asked
+for detail and got *noise*. Detail means structure — seams, buckles, panel
+lines, folds. It does not mean texture on every surface.
 
 ```
 I am giving you two images.
 
-IMAGE A is concept art of a character called Angi. It is the correct DESIGN,
-MOOD and RENDERING STYLE. Match how it is drawn: detailed, heavily shaded,
-grimy, dramatic.
+IMAGE A is concept art of a character called Angi — her design and her mood.
 
 IMAGE B shows four characters from the game she belongs to. Match their
-LEVEL OF DETAIL, their COLOUR GRADE and their LINEWORK. Notice that they are
-dense and fully rendered, mostly dark, muted and worn, with only small
-patches of strong colour.
+staging, their level of detail, their colour grade and their linework.
 
 YOUR TASK: draw Angi as a full-body game sprite on a plain white background,
-in the style of IMAGE B, in the state IMAGE A shows.
+in the style of IMAGE B.
 
-Draw this from scratch. Do not simplify. Do not flatten. This must be a
-DETAILED, GRAPHIC, DRAMATIC sprite — not a clean vector illustration and not
-a cartoon.
+=== STAGING — straight on, exactly like IMAGE B ===
 
-=== SHE IS ENORMOUS, AND THE CAMERA IS BELOW HER ===
+Draw her at EYE LEVEL, face on, from a normal straight-ahead camera, exactly
+the way the four characters in IMAGE B are drawn. No perspective, no
+foreshortening, no looking up at her, no dramatic angle. A flat character
+sheet view.
 
-Angi is the tallest character in this game. She towers.
+Her HEAD must be clearly visible and clearly readable — her face is the most
+important part of this image. Do not bury it, do not shrink it, do not tilt
+it away.
 
-Draw her from a LOW ANGLE, as if the viewer is standing on the ground looking
-steeply up at her:
+=== SHE IS THE TALLEST CHARACTER IN THE GAME ===
 
-  - Her feet and lower legs are the nearest thing to the camera and are the
-    largest part of the drawing
-  - Her body recedes upward and away, so her torso is foreshortened
-  - Her head is the furthest point and reads smaller than it would head-on
-  - Her chin and the underside of her jaw are visible; we are looking up into
-    her face
-  - The undersides of things are what we see: under the coat hem, under the
-    wool, beneath the floating machine parts, the underside of the wing
+Show this through PROPORTION, not through camera angle:
 
-Long-limbed and tall — about seven and a half heads. She should feel like she
-does not fit in the frame.
+  - very long legs and long arms
+  - about seven and a half heads tall, where the characters in IMAGE B are
+    about six and a half
+  - a narrow, lean, elongated frame
+
+She should look tall standing next to them, drawn the same way they are.
 
 === WHAT SHE IS: HALF RITUALIZED ===
 
-A transformation is tearing through her and is not finished. It eats her from
-the top down:
+A transformation is tearing through her, unfinished, eating her from the top
+down: her hair and shoulders breaking apart, her chest and arms ragged, her
+hips and legs solid, her feet whole.
 
-  - her head, hair and shoulders are breaking apart
-  - her chest and arms are ragged at the edges
-  - her hips and legs are solid
-  - her feet are whole
+She FLOATS — feet off the ground, toes hanging down, a dark shadow below.
 
-She is FLOATING, feet off the ground, toes hanging down, with a dark shadow
-on the ground far below her.
+=== THE SILHOUETTE — SHE MUST BE LOPSIDED ===
+
+This is the most important rule in this image.
+
+  - Her LEFT side (the viewer's RIGHT) has a WING of thick black cables
+    fanning up and out, then falling. It is the ONLY thing that extends away
+    from her body.
+  - Her RIGHT side (the viewer's LEFT) is CLEAN and CLOSE. Her arm hangs near
+    her body. The coat hangs straight down. NOTHING juts out on that side.
+  - Do not let the coat flare out to both sides. Do not spread both arms
+    equally. Do not balance the composition.
+
+Seen as a black shape, she must read as a tall figure with ONE wing.
+Unbalanced. If it looks symmetrical, it is wrong.
+
+The whole image should be clearly TALLER than it is wide — about two units
+wide to three tall.
 
 === HER DESIGN ===
 
   - Dark brown skin, bright green eyes
-  - Thick cream-white SHEEP WOOL hair in heavy rounded lobes, past her
-    shoulders
-  - TWO LARGE GREY HORNS curling back from her head
-  - A violet iridescent visor pushed up on her forehead, with black cables
-    running from it past her jaw
+  - Thick cream SHEEP WOOL hair in heavy rounded lobes, past her shoulders
+  - TWO GREY RAM HORNS curling back from her head — smooth and solid, like
+    real horn. Not made of blocks or stone.
+  - A violet iridescent visor pushed up on her forehead, black cables running
+    from it past her jaw
   - A round glowing amber lens at her right temple
-  - A heavy SHEEP WOOL COAT worn open, with a clear collar and hem
+  - A heavy wool COAT worn open, hanging STRAIGHT DOWN and close to her body.
+    It is a coat, not a cape — it must not flare into a wide skirt.
   - Black bodysuit and shorts, belted
-  - Neon lime armoured wraps on her thighs and shins
+  - Neon lime armoured wraps on thighs and shins
   - Cream bandage wrapping on her lower legs
 
-Her hair and coat are the same material but must not merge into one shape.
+=== HER MACHINE ===
 
-=== HER MACHINE, COILED TO HER ===
+Pieces of her weapon hang on thick cables, tucked CLOSE against her body and
+overlapping her outline: a smartphone slab with a triple camera array, a
+finned grey heatsink, a section of neon lime roll-cage. Scuffed and worn.
 
-Her weapon has come apart. Its pieces hang around her on thick black cables,
-close against her body, overlapping her outline — not floating out beside
-her. They are gaming hardware: a large smartphone slab with a triple camera
-array, a finned grey PC heatsink, and a section of neon lime roll-cage with
-white stripe markings. Scuffed, worn, screens dimly lit.
+Cables sag in real curves; each piece hangs below where its cable attaches.
 
-Thick cables coil around her arms, waist and legs, sag between the pieces,
-and trail down below her. Every cable hangs in a real curve; every piece
-hangs below where its cable attaches.
-
-SHE HOLDS NOTHING. Both hands empty and open. No game controller.
-
-=== THE WIRE WING — one side only ===
-
-From her LEFT shoulder blade (the viewer's RIGHT), a wing made of cables:
-thick black cables fanning up and out, then falling, so it reads heavy. The
-longest trail far down past her feet. Seen from below it should spread above
-the camera.
-
-Her other shoulder has NO wing. That asymmetry is the point — she is HALF
-transformed.
+Both hands are EMPTY and OPEN. No controller.
 
 === THE GLITCH ===
 
-Her upper body is breaking into hard-edged RECTANGULAR BLOCKS that detach and
-drift upward. Each block is made of HER OWN colours — a slab of her wool, her
-skin, her black suit — as though that part of her was cut out and moved. Some
-carry a thin cyan or warm edge where they tore.
+Her upper body breaks into hard-edged RECTANGULAR BLOCKS drifting upward.
+Each block is made of her own colours — her wool, her skin, her black suit —
+as though cut out and moved. Chunky, roughly hand-sized, around a dozen of
+them, heaviest at her head and shoulders and gone by her hips.
 
-Blocks are large and chunky, not fine static or speckle. Heaviest around her
-head and shoulders, thinning to nothing by her hips.
-
-Two or three horizontal SLICES of her head and shoulders are shifted sideways,
-like a torn scanline.
+They are flat blocks of HER. Not stone, not brick, not rubble, not texture.
 
 === GOLD CURRENT ===
 
-Thick gold #E8B13A lightning branching irregularly over her body, with a
-bright near-white core, clinging to the surfaces it crosses. It is brightest
-where she is breaking apart worst. These are among the brightest things in
-the picture.
+Thick gold #E8B13A lightning branching over her body, bright near-white core,
+clinging to the surfaces it crosses. Five or six arcs, bold. These are the
+brightest things in the picture.
 
-=== THE COLOUR GRADE — match IMAGE B ===
+=== THE COLOUR GRADE — this was RIGHT last time, keep it ===
 
-This is a grim, worn game. Most of the figure is DARK and MUTED.
+Dark, muted and worn, like IMAGE B. Dirty greyed-oatmeal wool, not white.
+Blacks, greys and dull browns dominate. The only vivid things are the lime
+accents and the gold current. About two thirds of her in shadow.
 
-  - Roughly two thirds of her sits in shadow
-  - The wool is a dirty greyed oatmeal, NOT white — old unwashed fleece
-  - Blacks, greys and dull browns dominate
-  - The ONLY vivid things are the neon lime accents and the gold current
-  - Add grime: scuffs on the hardware, staining at the coat hem and the ends
-    of the bandages, soot where the current burns across her
+=== RENDERING — STRUCTURE, NOT TEXTURE ===
 
-A bright figure everywhere has no accent left to burn. The drama comes from a
-dark, dirty figure with a few things glowing on it.
+This is the part to get right.
 
-=== RENDERING — DETAILED, like IMAGE B ===
+Use CLEAN CEL SHADING: flat areas of colour with hard-edged shadow shapes.
+Light from the upper left. Every form gets a lit side and a shadow side.
 
-Rich cel shading. Light from the upper left. Every form has a lit side, a
-shadow side and a core shadow. Deep folds in the cloth, form shadow on the
-skin, specular highlights on the metal, contact shadows wherever objects
-overlap.
+Each surface should have LARGE CLEAN AREAS with a crisp shadow across them —
+not noise. Do NOT cover everything in speckle, grain, dirt flecks, mottling
+or spatter. A previous attempt textured every surface and the result was
+unreadable.
 
-Linework varies in weight — heavy on the outer silhouette and under forms,
-fine on interior detail, broken where a shadow already separates two shapes.
+DETAIL MEANS STRUCTURE: seams, belt buckles, panel lines on the hardware, the
+spiral of the bandage wrap, folds in the coat, the edge of the wool lobes.
+Draw those crisply. Keep grime to a few deliberate places — the coat hem, the
+ends of the bandages, the corners of the hardware.
 
-Draw interior detail: seams, worn edges, buckles on the belt, the texture of
-the bandage wrap, panel lines on the hardware. IMAGE B's characters are dense
-with this. Do NOT reduce her to flat shapes with outlines.
+Vary the line weight: heavy on the outer silhouette, finer inside.
 
-=== HER FACE ===
+=== HER FACE — clearly visible ===
 
-Looking DOWN at the viewer from above, chin visible from underneath.
-
-Teeth GRITTED: lips parted and pulled back, upper and lower teeth pressed
-together along their whole length, jaw tight, brows drawn down and in, eyes
-narrowed. She is straining to hold something in.
-
-OMINOUS AND IMPOSING. A boss. No smile of any kind.
+Looking straight at the viewer. Teeth GRITTED: lips parted and pulled back,
+upper and lower teeth pressed together, jaw tight, brows drawn down and in,
+eyes narrowed. Ominous and imposing. No smile.
 
 === BACKGROUND ===
 
-Plain flat WHITE and completely empty. No magenta, no pink, no texture, no
-text, no logos, no panels, no second view.
+Plain flat WHITE and completely empty.
 
 === CHECK BEFORE YOU FINISH ===
 
-   1. Is it DETAILED and heavily shaded like IMAGE B — not flat or cartoonish?
-   2. Is it drawn from BELOW, looking steeply up at her?
-   3. Does she read as enormous, about seven and a half heads?
-   4. Is most of her dark and muted, with only lime and gold vivid?
-   5. Is the wool a dirty greyed oatmeal rather than white?
-   6. Is she floating with a shadow far below?
-   7. Is the cable wing on ONE side only?
-   8. Are the machine parts tucked close against her, hanging on sagging cables?
-   9. Are the glitch blocks made of her own colours and chunky, not speckle?
-  10. Are her teeth gritted, with no smile?
+   1. Is it drawn STRAIGHT ON at eye level, like IMAGE B — no low angle?
+   2. Is her face clearly visible and readable?
+   3. As a black shape, is she lopsided — a tall figure with ONE wing?
+   4. Does the coat hang straight down rather than flaring to both sides?
+   5. Is the image clearly taller than wide?
+   6. Are surfaces CLEAN with hard shadows, rather than covered in texture?
+   7. Is the detail structural — seams, buckles, folds — not speckle?
+   8. Are the horns smooth solid horn, not blocks?
+   9. Are the glitch blocks made of her own colours, not stone?
+  10. Is she dark and muted with only lime and gold vivid?
   11. Is the background plain white and empty?
 ```
 

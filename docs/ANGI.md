@@ -454,3 +454,53 @@ Consequence for keying her in later: her drawn body needs to exceed Neven's
 **194**, which means a `unit` below his 87.6. Measure the drawn body and set
 it from that, not from the ratio — see the Maverick entry for why the ratio
 misleads.
+
+## The low angle was a mistake
+
+v8 staged her from below to sell her height. It was offered as an option and
+chosen, and it does not survive the format.
+
+Perspective puts the nearest thing largest. From below, that is her legs — so
+at 90 px the sprite is two enormous bandaged legs and a brown mass, with her
+head tiny and buried in the wool. **The head is what identifies a character
+at sprite size**, and the camera angle is what destroyed it.
+
+Every cast sprite is staged flat and eye-level. That is not a stylistic
+accident; it is what survives being shrunk to a thumbnail. **A character's
+size has to come from being drawn larger and longer-limbed, never from the
+camera.**
+
+## Take 5 scorecard
+
+| test | take 5 | target | |
+|---|--:|---|---|
+| colours @90 | 158 | <200 | ✓ |
+| contrast | 48.6 | 35–66 | ✓ |
+| median luminance | 67.3 | 45–70 | ✓ |
+| saturation | 23.4% | 11–24 | ✓ |
+| dark share | 51.8% | ≥60 | close |
+| aspect | 0.66 | 0.50–0.65 | ✗ |
+| symmetry | 0.73 | <0.70 | ✗ worse than take 4 |
+| edge density @90 | 28.7 | <22 | ✗ |
+| **flatness** | **4.3%** | 22–33 | ✗ **over-corrected** |
+
+**The grade is solved.** Four of the five colour tests pass and they should
+be left alone from here.
+
+### Detail versus texture
+
+Flatness 4.3% against a 22–33% target means almost no clean surface anywhere
+— every inch carries grime, speckle or mottling. v8 asked for "detailed" and
+got *noise*, which at 90 px is mush.
+
+The distinction that was missing:
+
+| detail (wanted) | texture (ruinous at 90 px) |
+|---|---|
+| seams, buckles, panel lines | speckle, grain, dirt flecks |
+| the spiral of a bandage wrap | mottling and spatter |
+| folds and the edges of forms | noise over every surface |
+| crisp shadow shapes | broken-up surfaces |
+
+Working sprites have **large clean areas with a hard shadow across them**,
+plus structural detail. That is what 22–33% flatness measures.
