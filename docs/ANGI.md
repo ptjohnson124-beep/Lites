@@ -412,3 +412,45 @@ comparison.**
 | contrast | **35–66** | over ~70 is poster art |
 | median luminance | **45–70** | over 80 is the lightest in the cast |
 | dark share | **≥ 60%** | most of the figure sits in shadow |
+
+## Why takes 4–7 all came back flat
+
+Each prompt attached the previous attempt and asked for edits. That locks in
+the earlier rendering: darkening a sticker gives a dark sticker. It is the
+same failure that cost five takes on Maverick's face, and it was repeated
+here after being written down.
+
+**Rule: never attach a rejected generation.** Attach the concept art and the
+cast, and start over.
+
+## "Simple" was the wrong word, twice
+
+The shape budget correctly identified that take 3's ~300 objects were
+unreadable at 90 px. It was then written into the prompt as *"big simple
+shapes", "flat blocks of colour", "do not render it finely"* — and that
+produced the cartoon.
+
+Maverick disproves the inference. He has straps, buckles, panel lines, a
+mask and cables; he is dense. He reads at 90 px because his **value
+structure** is strong — one big dark mass, two bright accents, detail living
+inside it. Edge density 19.2 with all that detail present.
+
+| what actually governs legibility | what does not |
+|---|---|
+| big clear value masses | low object count |
+| a dark figure with 1–2 bright accents | flat fills |
+| strong silhouette | absence of interior detail |
+
+Detail is not the enemy. Flat vector rendering is. The budget stays as a
+diagnostic (edge density < 22) and is dropped as an instruction.
+
+## Her size
+
+**Towering — the tallest character in the cast**, above Neven, and staged
+from a **low angle looking up at her**. No other cast sprite is staged that
+way; it is deliberate, she is boss-adjacent.
+
+Consequence for keying her in later: her drawn body needs to exceed Neven's
+**194**, which means a `unit` below his 87.6. Measure the drawn body and set
+it from that, not from the ratio — see the Maverick entry for why the ratio
+misleads.
