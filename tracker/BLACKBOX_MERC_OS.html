@@ -72385,6 +72385,12 @@ try{window.CHOIR_HUSK_SPECS=CHOIR_HUSK_SPECS;}catch(e){}
            { label: "THE EYE", trigger: "Turn seven. Mode off. Everything left in the ring turns toward Vergil.", hostiles: [N("Choir Proxy — Guise", 2), N("GUISE-HOUND — Asterion, mis-logged", 1)], mode: "none" }],
    type: "boss", econ: ECON(6, 5, 5, 4, 2, 1),
    notes: "A pure survive-then-fight stage. Carmine's cameras reveal the hidden and shield; she is helping “all the children, truly.” Do not kill the Guise in the open — they are a faction now." }),
+  VST({ id: "3-4", ch: "DAY TWO · VERGIL", no: "3-4", name: "THE CRACK", lv: "Lv 45–62",
+   blurb: "The last Guise does not leave. It turns its lens on John's chest and begins to read the seal out loud. The CRACK meter climbs every round. Pin him, clear the pressure, and say the name he kept. All three in one round, or it floods.",
+   allies: ["Mr. Stranger", "John", "Lass"],
+   waves: [{ label: "THE HAIRLINE", trigger: "CRACK starts at 4 and climbs. At 8 John snaps and turns hostile. At 12 it floods. Writ-Shades render two a round; each one that reaches John adds 1 CRACK.", hostiles: [N("Choir Proxy — Guise", 1), N("Writ-Shade", 2)], mode: "none" }],
+   type: "boss", econ: ECON(6, 5, 5, 4, 2, 1),
+   notes: "Branch stage, Day Two 10:40 a.m. Subdue or stop John, never kill him. Seal needs PIN + CLEAR (CRACK 4 or under) + NAME in the same round. Lass says the name for free; Gadara can, one step harder. The GM chooses the name — do not hand it to them." }),
   VST({ id: "5-3", ch: "CONVERGENCE", no: "5-3", name: "THE DARK BETWEEN", lv: "Lv 48–66",
    blurb: "The generator is dead. The motel is the motel twice over, and the dark is full of things that only know the old way of walking. Light is a declaration. Declare it.",
    allies: ["Mr. Stranger", "Nisal Zethra", "Riv", "Tariel", "Zene", "Mika", "Jamie"],
@@ -98227,5 +98233,279 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 49 -->
 
+<!-- BEGIN BLACKBOX PASS 50 — STAGE 3-4 THE CRACK (John snaps) [ported from build _39] — injected block, delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 50 ====
+ * module TheCrack {                                   // Stage 3-4 // branch // Day Two 10:40 a.m.
+ *   track CRACK: 0..12    start 4
+ *   phase HAIRLINE (4..7) +1/rd   John is still John, on the party's side
+ *   phase CRACKED  (8..11) +2/rd  THE SNAP: John flips hostile, atk 30->44, no stun on spew, RUN THROUGH + BONE BREAK
+ *   phase FLOOD    (>=12)         OPEN THE RESERVOIR on every body; CRACK -> 8; a second flood is LOST
+ *   +1 per WRIT-SHADE that reaches him at round end   +2/rd if Lass is Down   -2 per Rev CLEAR   -1/rd while John is pinned
+ *   SEAL = PIN + CLEAR(CRACK<=4) + NAME, all in the SAME round. NAME: Lass free; Gadara one step harder (CRACK<=3)
+ *   FRACTURED: arm(-4 ATK) | leg(-6 EVA) | ribs(-2 ATK, -4 EVA, -1 action next round)   3 rounds
+ *   outcomes: CLEAN (CRACK<=2) | HARD (<=4) | LATE (a flood fired first) | LOST (second flood)
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.__bb45Build || window.__BB_STREAM) return; window.__bb45Build = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const K = window.__bb45 = Object.assign({ on: true, start: 4, snapAt: 8, floodAt: 12, floodTo: 8, hairlineGain: 1, crackedGain: 2, perShade: 1, lassDown: 2, perClear: 2, pinned: 1, shadesPerRound: 2, shadeRounds: 8, atk: 44, dmgMult: 1.35, runDmg: 1.4, ledgerHit: 6, ledgerHouse: 12, floodDmg: 55, cardMs: 5200 }, window.__bb45 || {});
+ const IMG = ""; /* loading card removed (the sprite replaces it) */
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+
+ /* ---------------------------------------------------------------- the Writ-Shade */
+ const SHADE = { g: "Choir Storm", name: "Writ-Shade", lvl: 30, sub: "Rendered off the Ledger", cat: "Angel", ico: "signal", virtualized: true, pmf: 40, mf: 60, eva: 30, atk: 1, integMax: 40, count: 1,
+  role: "a Fractal the lens renders off the House's Ledger. It does not attack. It walks at John, and if it reaches him the crack gets wider.",
+  d: "A clock, not a fight. Kill it in the corridor and the meter slows.",
+  gearBio: "IMPRINT NODE — none. // LEDGER-RENDER_v0\nmodule WritShade {\n  integrity: 40 ; attacks: NONE\n  walk(target: John) ; on_reach -> CRACK += 1 ; dissolve()\n  render: 2 per round while the Guise's lens is open\n}" };
+ T(() => { const TPL = G("ENEMY_TPL"); if (TPL && !TPL.some(x => x.name === SHADE.name)) TPL.push(SHADE); });
+
+ /* ---------------------------------------------------------------- Fractured, with a limb */
+ const LIMBS = { arm: { atk: -4, eva: 0, say: "arm — two-handed weapons unusable, −4 ATK" }, leg: { atk: 0, eva: -6, say: "leg — movement halved, −6 EVA" }, ribs: { atk: -2, eva: -4, act: 1, say: "ribs — −2 ATK, −4 EVA and −1 action next round" } };
+ function fracture(u, limb, why) {
+  if (!u) return; const L = LIMBS[limb]; if (!L) return;
+  u.statuses = u.statuses || [];
+  if (u.statuses.some(s => s && s.n === "Fractured" && s.limb === limb)) return;
+  u.statuses.push({ n: "Fractured", roundsLeft: 3, limb, tag: "crack" });
+  u.__fx = u.__fx || []; u.__fx.push({ limb, atk: L.atk, eva: L.eva, act: L.act || 0, fresh: 1 });
+  u.atk = (u.atk || 0) + L.atk; u.eva = (u.eva || 0) + L.eva;
+  u.fracCount = (u.fracCount || 0) + 1;
+  say("hit", "[FRACTURED] " + u.name + " — " + L.say + (why ? " (" + why + ")" : "") + ". Three rounds, or until someone sets it.");
+ }
+ function settleFx(e) {
+  (e.units || []).forEach(u => {
+   if (!u || !u.__fx || !u.__fx.length) return;
+   u.__fx = u.__fx.filter(f => {
+    const still = (u.statuses || []).some(s => s && s.n === "Fractured" && s.limb === f.limb);
+    if (!still) { u.atk = (u.atk || 0) - f.atk; u.eva = (u.eva || 0) - f.eva; say("system", "[FRACTURED] " + u.name + "'s " + f.limb + " is set again."); }
+    return still;
+   });
+  });
+ }
+ const pickLimb = () => ["arm", "leg", "ribs"][Math.floor(Math.random() * 3)];
+ const isDownish = (u) => !u || u.down || (u.statuses || []).some(s => s && /^Knocked Down$/.test(s.n || ""));
+ const pinnedNow = (j) => (j.statuses || []).some(s => s && /^(Grabbed|Rooted|Knocked Down|Pinned)/.test(s.n || ""));
+
+ /* ---------------------------------------------------------------- the meter */
+ const on34 = (e) => !!(e && e.proc && e.proc.id === "3-4" && !e.proc.done);
+ const C = (e) => e && e.crack;
+ const phaseOf = (c) => c.sealed ? "SEALED" : c.v >= K.floodAt ? "FLOOD" : c.snapped ? "CRACKED" : "HAIRLINE";
+ function bump(e, d, why) {
+  const c = C(e); if (!c || c.sealed === "LOST" || c.sealed && c.sealed !== "") return;
+  const was = c.v; c.v = Math.max(0, Math.min(K.floodAt, c.v + d)); c.peak = Math.max(c.peak || 0, c.v);
+  if (d && why) say("system", "[CRACK " + (d > 0 ? "+" : "") + d + "] " + why + " — " + was + " → " + c.v + "/" + K.floodAt + ".");
+ }
+ function johnOf(e) { return byName(e, /^John$/); }
+ function lassOf(e) { return byName(e, /^Lass$/); }
+
+ function init(e) {
+  if (e.crack) return;
+  e.crack = { v: K.start, peak: K.start, snapped: false, floods: 0, sealed: "", pin: 0, name: 0, nameBy: "", shadeN: 0, lastP: 5, born: e.round || 1 };
+  const j = johnOf(e); if (j) { j.reservoirPressure = Math.max(j.reservoirPressure || 0, 5); e.crack.lastP = j.reservoirPressure; }
+  say("hit", "[THE CRACK] The last Guise does not leave. Its lens opens on John's chest and a voice that is nobody's reads out the first line of a writ. CRACK 4/12. Lass puts Charity down against the wall without being asked and walks in front of him.");
+  T(() => G("satanFlash")("THE CRACK", "THE SEAL IS A MAN'S CHEST. THE LENS HAS FOUND IT."));
+  showCard();
+ }
+
+ function snap(e) {
+  const c = C(e), j = johnOf(e); if (!j || c.snapped) return; c.snapped = true;
+  say("hit", "[THE SNAP] There is a sound like a jar cracking in a cold room. The red lenses of the respirator flare, hold, go out. The seal on John's chest opens, not like a door, like a bone. The mask comes apart on his face.");
+  if (j.side === "team") T(() => G("switchUnitSide")(j));
+  j.__cracked = true; j.__atk0 = j.atk; j.atk = Math.max(j.atk || 0, K.atk); j.reservoirEmpty = false;
+  j.blackboxContractBonus = { dmgMult: K.dmgMult, roundsLeft: 99 };
+  j.customSpecs = j.customSpecs || [];
+  if (!j.customSpecs.some(s => s.n === "RUN THROUGH")) j.customSpecs.push(SP("RUN THROUGH", 10, 6, "attack", "He does not fight. He runs, the way a flooded river runs: through. Up to three bodies on the line take blunt damage, are Knocked Down and Fractured. Felix steps into it and stops it for a round.", { dmgType: "blunt", stageOnly: true }));
+  if (!j.customSpecs.some(s => s.n === "BONE BREAK")) j.customSpecs.push(SP("BONE BREAK", 8, 8, "attack", "A grab and a twist. The target is Fractured (arm, leg or ribs) and Grabbed a round. It is not anger. They were in the way.", { dmgType: "blunt", stageOnly: true }));
+  const lass = lassOf(e);
+  if (lass && live(lass)) {
+   T(() => G("facSpecDmg")(e, j, lass, Math.round(j.atk * 1.2), 1, "blunt"));
+   fracture(lass, "arm", "he puts his hand through her; she is in the way"); T(() => G("pushStatus")(lass, "Knocked Down", 2));
+   say("hit", "[THE SNAP] The arm goes in the wrong direction at the elbow with a wet crack the corridor carries both ways. Lass goes down. She is slow, and she gets up, but not this round.");
+  }
+  bump(e, 0); T(() => G("satanFlash")("HE SNAPPED", "THE SEAL OPENED LIKE A BONE."));
+  T(() => G("render")());
+ }
+
+ function runThrough(e, a, t) {
+  const felix = byName(e, /^Felix\b/); const foes = (e.units || []).filter(u => live(u) && u.side !== a.side && u !== a);
+  let hit = []; 
+  const felixOK = felix && live(felix) && felix.side !== a.side && !(felix.__fx || []).some(f => f.limb === "ribs");
+  if (felixOK) { hit = [felix]; say("hit", "[RUN THROUGH] Felix steps into his path with his arms open and is hit hard enough that his ribs go in six places. John does not slow down — but nothing behind Felix is touched this round."); fracture(felix, "ribs", "he took the run for everyone"); }
+  else { if (felix && live(felix) && felix.side !== a.side) say("hit", "[RUN THROUGH] Felix tries to step in again with his ribs already gone. He cannot take it twice. It goes through him."); hit = foes.filter(u => u !== t).sort(() => Math.random() - .5).slice(0, 2); if (t && live(t)) hit.unshift(t); say("hit", "[RUN THROUGH] He runs the way a flooded river runs: through. " + hit.map(u => u.name).join(", ") + (hit.length ? " — " : "") + "something that was a shoulder is, for a second, on the wall."); hit.forEach(u => fracture(u, pickLimb(), "run through")); }
+  hit.forEach(u => { T(() => G("facSpecDmg")(e, a, u, Math.round((a.atk || 44) * K.runDmg), 1, "blunt")); T(() => G("pushStatus")(u, "Knocked Down", 1)); });
+ }
+ function boneBreak(e, a, t) {
+  if (!t || !live(t)) return; fracture(t, pickLimb(), "BONE BREAK"); T(() => G("pushStatus")(t, "Grabbed", 1));
+  say("hit", "[BONE BREAK] " + t.name + " is taken by the arm and turned. Grabbed a round.");
+ }
+
+ function flood(e) {
+  const c = C(e), j = johnOf(e); c.floods++;
+  if (c.floods >= 2) { lost(e); return; }
+  say("hit", "[FLOOD] It opens. Everything near him takes it, allies, enemies and the girl on the floor. OPEN THE RESERVOIR on every body. CRACK drops to " + K.floodTo + " and the stage is one flood from lost.");
+  (e.units || []).filter(u => live(u) && u !== j).forEach(u => { T(() => G("facSpecDmg")(e, j || u, u, K.floodDmg, 1, "corruption")); T(() => G("pushStatus")(u, "Corroding", 3)); T(() => G("setPmf")(u, (u.pmf ?? 90) - 10, "the crack")); });
+  T(() => G("satanFlash")("FLOOD", "IT CAME OUT OF A MAN. IT WAS NEVER SUPPOSED TO FIT IN ONE."));
+  c.v = K.floodTo;
+ }
+ function lost(e) {
+  const c = C(e), j = johnOf(e); c.sealed = "LOST";
+  if (j) { j.down = true; j.benched = true; j.__cracked = false; }
+  (e.units || []).filter(u => u && u.side === "enemy" && /^(Writ-Shade|Choir Proxy)/.test(u.name || "")).forEach(u => { u.benched = true; });
+  say("hit", "[LOST] The crack stays open. John is down for the rest of the storm and Lass carries him. The Guise log it. Open the rating screen when you are ready.");
+  e.proc && (e.proc.flags = e.proc.flags || {}, e.proc.flags.crackLost = true);
+ }
+ const FLOOR = { CLEAN: 1, HARD: 2, LATE: 3 };
+ function seal(e, how) {
+  const c = C(e), j = johnOf(e); if (!j) return;
+  const twice = (e.units || []).some(u => (u.fracCount || 0) >= 2 && u.side === "team");
+  const res = c.floods > 0 ? "LATE" : (c.v <= 2 && !twice) ? "CLEAN" : "HARD";
+  c.sealed = res; j.__cracked = false; j.blackboxContractBonus = null; if (j.__atk0 != null) j.atk = j.__atk0;
+  j.customSpecs = (j.customSpecs || []).filter(s => !/^(RUN THROUGH|BONE BREAK)$/.test(s.n));
+  if (j.side === "enemy") T(() => G("switchUnitSide")(j));
+  j.reservoirPressure = FLOOR[res]; j.pressureFloor = FLOOR[res]; j.reservoirEmpty = false;
+  (e.units || []).filter(u => u && u.side === "enemy" && /^(Writ-Shade|Choir Proxy)/.test(u.name || "")).forEach(u => { u.benched = true; });
+  const tail = { CLEAN: "The respirator is gone. John is a man with a bare face and a cracked chest. Lass refits a House respirator by hand. Pressure floor 1.",
+   HARD: "The respirator is gone. One ally carries a Fracture that does not set. The GM names it. Pressure floor 2.",
+   LATE: "The flood fired first. Floor 3, and the Mad God field hangs in the south spur until Day 26." }[res];
+  say("hit", "[SEALED · " + res + "] " + how + " The crack closes. " + tail + " Open the rating screen when you are ready.");
+  e.proc && (e.proc.flags = e.proc.flags || {}, e.proc.flags.crackSealed = res);
+  T(() => G("satanFlash")("SEALED", "SOMEONE SAID THE NAME. HE STOPPED."));
+  T(() => G("render")());
+ }
+ function trySeal(e, quiet) {
+  const c = C(e), j = johnOf(e); if (!c || !j || c.sealed) return false;
+  const rd = e.round || 0, pinOK = c.pin === rd || pinnedNow(j), nameOK = c.name === rd;
+  const clearOK = c.v <= (c.nameBy === "gadara" ? 3 : 4);
+  if (!(pinOK && nameOK && clearOK)) { if (!quiet) say("system", "[THE SEAL] Not yet. PIN " + (pinOK ? "✓" : "✗") + " · CLEAR (CRACK ≤ " + (c.nameBy === "gadara" ? 3 : 4) + ") " + (clearOK ? "✓" : "✗ at " + c.v) + " · NAME " + (nameOK ? "✓" : "✗") + ". All three in the same round."); return false; }
+  seal(e, "John is held, the pressure is down, and " + (c.nameBy === "gadara" ? "Gadara takes off the disguise rig to say it" : "Lass says it from the floor, level, the way you would call a child in") + ": the name he kept. He turns his head like an animal hearing its own name for the first time in years.");
+  return true;
+ }
+
+ /* ---------------------------------------------------------------- the round tick */
+ const wrap = (name, make) => T(() => { const o = window[name]; if (typeof o !== "function" || o.__b45) return; const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b45 = true; window[name] = n; });
+ function tick(e) {
+  const c = C(e); if (!c || c.sealed) return;
+  settleFx(e);
+  /* ribs: one fewer action for the team this round */
+  if ((e.units || []).some(u => u && u.side === "team" && live(u) && (u.__fx || []).some(f => f.act && f.fresh))) { T(() => { const b = e.pools.battle; b.used = Math.min(b.max, (b.used || 0) + 1); }); say("system", "[FRACTURED] Broken ribs cost the team one action this round."); }
+  (e.units || []).forEach(u => (u.__fx || []).forEach(f => { f.fresh = 0; }));
+  /* the Writ-Shades that were not killed reach him */
+  const shades = (e.units || []).filter(u => live(u) && u.side === "enemy" && u.name === "Writ-Shade");
+  const nSh = shades.reduce((n, u) => n + Math.max(1, u.count || 1), 0);
+  if (nSh) { bump(e, K.perShade * nSh, nSh + " Writ-Shade" + (nSh > 1 ? "s" : "") + " reached him"); shades.forEach(u => { u.benched = true; }); }
+  bump(e, c.snapped ? K.crackedGain : K.hairlineGain, "the lens keeps reading");
+  const lass = lassOf(e); if (lass && isDownish(lass)) bump(e, K.lassDown, "Lass is down; the crack widens when the one thing that holds it is on the floor");
+  const j = johnOf(e); if (j && pinnedNow(j)) bump(e, -K.pinned, "John is held; the run cannot feed while he cannot run");
+  /* THE RUN — he does not fight, he runs. Every round once cracked, unless he is held. */
+  if (c.snapped && j && j.side === "enemy" && live(j)) {
+   if (pinnedNow(j)) say("hit", "[THE RUN] John is held. A flooded river that is dammed does not run; it rises. (A pinned John cannot run through anyone.)");
+   else { const tg = (e.units || []).filter(u => live(u) && u.side === "team"); const t0 = tg[Math.floor(Math.random() * tg.length)]; if (t0) runThrough(e, j, t0); }
+  }
+  /* THE LEDGER READS — only once he has snapped */
+  if (c.snapped) {
+   const pool = (e.units || []).filter(u => live(u) && u.side === "team" && u !== j);
+   const v = pool[Math.floor(Math.random() * pool.length)];
+   if (v) { const house = /^(Lass|Mr\. Namesin|Felix)/.test(v.name || ""); T(() => G("setPmf")(v, (v.pmf ?? 90) - (house ? K.ledgerHouse : K.ledgerHit), "the Ledger")); say("hit", "[THE LEDGER READS] In a clerk's cadence, a writ is read out with " + v.name + "'s name in it. PMF −" + (house ? K.ledgerHouse : K.ledgerHit) + (house ? " (they served, or were served by, the House)" : "") + "."); }
+  }
+  /* the next two Shades */
+  if (((e.round || 1) - (c.born || 1)) < K.shadeRounds) { const tpl = T(() => G("ENEMY_TPL").find(x => x.name === "Writ-Shade"), null); if (tpl) T(() => window.blackboxBoot.deployHostile(tpl, K.shadesPerRound)); say("system", "[WRIT-SHADES] The lens renders " + K.shadesPerRound + " more off the Ledger. Each one that reaches John adds 1 CRACK. Kill them in the corridor."); }
+  if (!c.snapped && c.v >= K.snapAt) snap(e);
+  if (c.v >= K.floodAt) flood(e);
+  paint();
+ }
+ wrap("nextRound", (o) => function () { const r = o.apply(this, arguments); T(() => { const e = eng(); if (on34(e) && C(e)) tick(e); }); return r; });
+
+ /* ---------------------------------------------------------------- the specs and Rev's CLEAR */
+ wrap("resolve", (o) => function () {
+  let a = null, sp = null, t = null, p0 = 0, e0 = null;
+  T(() => { e0 = eng(); if (!on34(e0) || !C(e0)) return; a = (e0.units || []).find(u => u.id === $("resActor").value); t = (e0.units || []).find(u => u.id === $("resTarget").value); const j = johnOf(e0); p0 = j ? (j.reservoirPressure || 0) : 0; if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value]; });
+  const r = o.apply(this, arguments);
+  T(() => {
+   if (!a || !on34(e0) || !C(e0)) return; const e = e0;
+   if (sp && a.__cracked && sp.n === "RUN THROUGH") runThrough(e, a, t);
+   if (sp && a.__cracked && sp.n === "BONE BREAK") boneBreak(e, a, t);
+   const j = johnOf(e);
+   if (j && /^Rev\b/.test(a.name || "") && (j.reservoirPressure || 0) < p0) bump(e, -K.perClear * (p0 - (j.reservoirPressure || 0)) / 2, "Rev's CLEAR takes pressure off the seal");
+   const c = C(e); if (c) { if (j && /^(Grabbed|Rooted|Knocked Down)/.test((j.statuses || []).map(s => s.n).join("|")) ) c.pin = e.round || 0; }
+   if (c && !c.sealed && c.snapped && c.v >= K.floodAt) flood(e);
+   paint();
+  });
+  return r;
+ });
+
+ /* ---------------------------------------------------------------- the panel and the loading card */
+ function paint() {
+  const e = eng(); let el = $("bbCrackHud");
+  if (!on34(e) || !C(e)) { if (el) el.style.display = "none"; return; }
+  const c = C(e), j = johnOf(e), lass = lassOf(e);
+  if (!el) {
+   el = document.createElement("div"); el.id = "bbCrackHud";
+   el.style.cssText = "position:fixed;left:10px;bottom:112px;z-index:9600;width:330px;background:rgba(14,6,8,.94);border:1px solid #c23a3a;border-radius:8px;padding:9px 11px;font:12px/1.35 system-ui,Segoe UI,sans-serif;color:#f1d6d6;box-shadow:0 0 18px rgba(194,58,58,.35)";
+   document.body.appendChild(el);
+  }
+  el.style.display = "block";
+  if (!el.__drag) { el.__drag = 1; let sx = 0, sy = 0, ox = 0, oy = 0, dr = false;
+   el.addEventListener("mousedown", (ev) => { if (ev.target.closest("button")) return; dr = true; sx = ev.clientX; sy = ev.clientY; const r = el.getBoundingClientRect(); ox = r.left; oy = r.top; ev.preventDefault(); });
+   window.addEventListener("mousemove", (ev) => { if (!dr) return; el.style.left = (ox + ev.clientX - sx) + "px"; el.style.top = (oy + ev.clientY - sy) + "px"; el.style.bottom = "auto"; });
+   window.addEventListener("mouseup", () => { dr = false; }); }
+  const ph = phaseOf(c), rd = e.round || 0, pinOK = c.pin === rd || (j && pinnedNow(j)), nameOK = c.name === rd, clearOK = c.v <= (c.nameBy === "gadara" ? 3 : 4);
+  const pct = Math.round(100 * c.v / K.floodAt), col = c.v >= 8 ? "#ff4d4d" : c.v >= 5 ? "#ffb347" : "#e8d27a";
+  const tick = (ok) => '<span style="color:' + (ok ? "#7be07b" : "#ff7b7b") + '">' + (ok ? "✓" : "✗") + "</span>";
+  const shades = (e.units || []).filter(u => live(u) && u.name === "Writ-Shade").reduce((n, u) => n + Math.max(1, u.count || 1), 0);
+  el.innerHTML = '<div style="display:flex;justify-content:space-between;font-weight:700;letter-spacing:.08em"><span style="color:#ff6b70">THE CRACK</span><span>' + ph + (c.floods ? " · FLOOD ×" + c.floods : "") + '</span></div>' +
+   '<div style="margin:6px 0 4px;height:10px;background:#2a1214;border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:' + pct + '%;background:' + col + '"></i></div>' +
+   '<div style="display:flex;justify-content:space-between"><span>CRACK ' + c.v + "/" + K.floodAt + '</span><span>Shades ' + shades + " · Round " + rd + '</span></div>' +
+   (c.sealed ? '<div style="margin-top:6px;font-weight:700;color:' + (c.sealed === "LOST" ? "#ff6b70" : "#7be07b") + '">' + (c.sealed === "LOST" ? "LOST — the crack stays open" : "SEALED · " + c.sealed) + "</div>" :
+   '<div style="margin-top:6px">PIN ' + tick(pinOK) + " &nbsp; CLEAR (≤" + (c.nameBy === "gadara" ? 3 : 4) + ") " + tick(clearOK) + " &nbsp; NAME " + tick(nameOK) + '</div>' +
+   '<div style="margin-top:7px;display:flex;flex-wrap:wrap;gap:5px">' +
+   '<button data-k="pin" style="' + BTN + '">PIN HELD</button>' +
+   '<button data-k="lass" style="' + BTN + (lass && !isDownish(lass) ? "" : ";opacity:.45") + '">NAME — LASS (free)</button>' +
+   '<button data-k="gad" style="' + BTN + '">NAME — GADARA (−1 step)</button></div>' +
+   '<div style="margin-top:5px;color:#b99;font-size:11px">All three in the same round. The GM picks the name; do not hand it to the table.</div>');
+  Array.prototype.forEach.call(el.querySelectorAll("button[data-k]"), (b) => { b.onclick = () => press(b.getAttribute("data-k")); });
+ }
+ const BTN = "background:#3a1519;color:#ffd9d9;border:1px solid #c23a3a;border-radius:5px;padding:4px 8px;cursor:pointer;font:11px system-ui";
+ function press(k) {
+  const e = eng(); if (!on34(e) || !C(e)) return; const c = C(e), rd = e.round || 0, lass = lassOf(e);
+  if (c.sealed) return;
+  if (k === "pin") { c.pin = rd; say("system", "[THE SEAL] John is held this round. PIN ✓."); }
+  if (k === "lass") { if (!lass || isDownish(lass) || (lass.__fx || []).some(f => f.limb === "ribs")) { say("system", "[THE SEAL] Lass cannot say it: she is down or her ribs will not give her the breath. Gadara can, one step harder."); paint(); return; } c.name = rd; c.nameBy = "lass"; say("hit", "[NAME HIM] From the floor, level, a body that should not be talking. Lass says the name he gave himself. NAME ✓ (free action)."); }
+  if (k === "gad") { const g = byName(e, /^Mr\. Namesin/); if (!g || !live(g)) { say("system", "[THE SEAL] Gadara is not standing."); paint(); return; } c.name = rd; c.nameBy = "gadara"; say("hit", "[NAME HIM] Gadara takes off his own disguise rig to say a name that is not the House's. NAME ✓. The seal now needs CRACK ≤ 3."); }
+  trySeal(e); paint(); T(() => G("render")());
+ }
+ function showCard() {
+  return; /* card removed */
+  if ($("bbCrackCard")) return; const d = document.createElement("div"); d.id = "bbCrackCard";
+  d.style.cssText = "position:fixed;inset:0;z-index:99999;background:rgba(4,0,0,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:opacity .6s";
+  d.innerHTML = '<img src="' + IMG + '" style="max-height:72vh;max-width:90vw;border:1px solid #6b1a1a;box-shadow:0 0 60px rgba(255,40,40,.35)">' +
+   '<div style="margin-top:14px;font:700 22px system-ui;letter-spacing:.35em;color:#ff5a5a">3-4 · THE CRACK</div>' +
+   '<div style="margin-top:6px;font:13px system-ui;color:#c9a0a0;letter-spacing:.12em">DAY TWO · 10:40 A.M. · SEAL THE CRACK</div>';
+  const close = () => { d.style.opacity = "0"; setTimeout(() => d.remove(), 650); };
+  d.onclick = close; document.body.appendChild(d); setTimeout(close, K.cardMs);
+ }
+
+ /* ---------------------------------------------------------------- watcher: starts the stage, keeps the panel honest */
+ setInterval(() => {
+  T(() => {
+   const e = eng(); if (!K.on) return;
+   if (on34(e)) { if (!C(e)) init(e); else { settleFx(e); paint(); } }
+   else { const el = $("bbCrackHud"); if (el) el.style.display = "none"; }
+  });
+ }, 700);
+ window.__bb45Api = { init: () => init(eng()), press, tick: () => tick(eng()), seal: () => seal(eng(), "(forced)"), snap: () => snap(eng()), bump: (d) => bump(eng(), d, "GM"), state: () => C(eng()), fracture };
+ say("system", "[THE CRACK] Pass 45 loaded: Stage 3-4 SEAL THE CRACK is on the Stage Select (Day Two, after 3-3).");
+})();
+/* ==== END BLACKBOX PASS 45 ==== */
+</script>
+<!-- END BLACKBOX PASS 50 -->
 </body>
 </html>
