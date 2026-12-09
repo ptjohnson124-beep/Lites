@@ -504,3 +504,30 @@ The distinction that was missing:
 
 Working sprites have **large clean areas with a hard shadow across them**,
 plus structural detail. That is what 22–33% flatness measures.
+
+## Why the weapon changed every single time
+
+It was described in words in every prompt, and re-worded in each new
+version. A generator re-invents from wording; it cannot re-invent from a
+picture. Five generations produced five different weapons for exactly this
+reason, after being told to keep it the same.
+
+`sprites/angi/ref/WEAPON_REFERENCE.png` crops the weapon out of both source
+artworks side by side — the lime hook-frame, the black phone slab with its
+triple camera array, the Switch with green and pink controllers, the grey
+finned heatsink panels, the cable runs. **Attach it. Do not describe it.**
+
+Generalises past Angi: **anything that must not change should be attached as
+an image, not specified in text.** Text is a request; a reference is a
+constraint.
+
+## Prompt length is itself a failure mode
+
+v8 and v9 ran past 150 lines. In a prompt that long the generator trades
+instructions off against each other, and which ones survive is arbitrary —
+which is why each take fixed the previous failure and broke something that
+had been working. The grade landed and the staging broke; the staging landed
+and the texture broke.
+
+v10 is about 50 lines with three reference images carrying the design. The
+text should only hold what is *not visible* in the references.
