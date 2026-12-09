@@ -46,10 +46,10 @@ And it says what he is:
 So the design reads cleanly: **the man is the machine's passenger, and the
 blade is the man.**
 
-## Two things the file says that are NOT in this sprite
+## The third arm, and where it comes from
 
-**1. Three arms.** The literal string "three arms" appears **8 times**, every
-one attached to him:
+The literal string "three arms" appears **8 times**, every one attached to
+him:
 
 ```
 "Mr. Stranger has three arms. Fifth Storm?"
@@ -60,10 +60,46 @@ label: "Many Blades: Clean Cut. Mr. Stranger, three arms, takes the blade off it
 st: "Haven. The first storm he carried with three arms."
 ```
 
-Author's ruling: **two arms**, the two that came with the Mechanical Frame.
-The sprite is built to that. Flagged here because **THE GRIP is a mechanic
-built on the count** — three arms, five blades, *which hand is empty* — so
-if the file is corrected to two, that puzzle needs a new answer.
+It was briefly ruled down to two, then reinstated with the right answer:
+**the third arm is the Golden Brace.**
+
+That follows from what the brace already is. It is cervical and
+load-bearing — it clamps his collarbones and holds his head on — so it
+structurally already has shoulders. An arm grown from it mounts at the back
+of the neck, between the shoulder blades, and arcs up over the shoulder the
+wrapped blades sit on. Three consequences, all of them wanted:
+
+1. **It answers THE GRIP.** Two frame hands fight; the gold one reaches back
+   and unwraps a blade. "Which hand is empty" has an answer.
+2. **The restraint becomes a limb.** The brace is what holds him at
+   semi-ritualized, and `brace.snap` is the fault condition for full
+   ritualization — so the thing keeping him human is the thing he fights
+   with, and going redline costs him the arm. That is a ritualized sprite
+   for free.
+3. **It fixes his value structure.** The figure is black coat, pale
+   wrappings and steel. Gold is the only warm element and it sits high, near
+   the head, where the eye lands. The third arm doubles as the accent that
+   stops the coat reading as a flat blob at 90px.
+
+The staging trick: **draw it as equipment and let it resolve as a limb.** At
+rest it folds back among the wrapped blades, fingers open and empty,
+alongside the hilts. First glance reads "part of the blade rig"; second
+glance reads "that is a hand." A third arm introduced as a limb looks like a
+drawing error. Introduced as hardware, it does not.
+
+So it is built like surgical armature rather than a limb — narrow segmented
+plates, four joints instead of two, thinner and a little longer than a human
+arm.
+
+Two other mounts were considered and rejected. From the **sternum**: the
+parted chest is already carrying the sword-in-ribcage image, and two ideas
+in the same 30 px of sprite is where things go to mush. From the **lower
+back**: it reads as a tail, and it is far from the face so it buys nothing.
+
+One loose end for the record: the Guise-Hound "eats Mr. Stranger's frame
+arm" in 3-2 and Missing Logs notes `frame.arm = EATEN`, while the "three
+arms" lines run through 6-2. Whether the arm is repaired between them, or
+the count is meant to drop to two after the Hound, is unresolved in the file.
 
 **2. PSALM-BREAKER is not his.** It belongs to PSALMATRON:
 `PSALM-BREAKER MkIII (RIGHT ARM) — GIGA/Kevanna composite build`, the
@@ -102,15 +138,17 @@ RULES:
    low angle, no perspective. Full body, head to feet, nothing cropped.
 
 2. POSE — standing still, weight even on both feet, shoulders level. The
-   drawn sword held point-down at his side in his right hand, as in IMAGE A.
+   drawn sword held point-down at his side, as in IMAGE A.
    Calm and contained. He is dangerous but he is NOT threatening anyone
    right now — this is a man you can still walk up to and talk to.
 
 3. KEEP EXACTLY FROM IMAGE A:
      - the long black layered coat, open down the front, belted at the waist
-     - FOUR cloth-wrapped blades slung across his back, hilts up over his
-       left shoulder, pale grey wrappings trailing loose
-     - ONE drawn sword in his right hand — long, thin, ornate cross guard
+     - FOUR cloth-wrapped blades slung across his back, hilts up over one
+       shoulder on the SAME SIDE as in IMAGE A, pale grey wrappings
+       trailing loose
+     - ONE drawn sword, held point-down in the hand on the other side,
+       the same way round as IMAGE A — long, thin, ornate cross guard
      - white-silver hair, falling over his right eye
      - dark trousers, pointed black boots
      - tall, lean, adult build
@@ -123,7 +161,23 @@ RULES:
    It is the brightest warm colour anywhere on him and it sits right under
    his jaw, so it reads instantly.
 
-5. ADD — THE COAT PARTS AT THE CHEST. Open the coat and shirt over his
+5. ADD — A THIRD ARM, AND IT IS PART OF THE BRACE. It mounts on the BACK of
+   the brace, between his shoulder blades, and arcs up and over the same
+   shoulder the wrapped blades sit on in IMAGE A. It is obviously the same
+   object as the brace, continued — same gold, same segmented plates.
+     - built like SURGICAL ARMATURE, not like a limb: narrow jointed gold
+       plates, FOUR joints along its length instead of two, thinner than a
+       human arm and a little longer
+     - it ends in a narrow gold hand with long thin fingers
+     - AT REST it folds back in among the wrapped blades, lying alongside
+       the hilts, fingers open and empty
+   Draw it so it reads as part of the blade rig at a glance and only
+   resolves as an arm on a second look.
+   ✗ Do NOT draw a flesh arm, a coat sleeve, or a bulky armoured arm.
+   ✗ Do NOT have it holding, swinging or reaching for anything.
+   ✗ Do NOT mount it on his chest, his hip or his lower back.
+
+6. ADD — THE COAT PARTS AT THE CHEST. Open the coat and shirt over his
    sternum to show what he actually is underneath: a dark metal RIBCAGE of
    machined bars, and seated vertically in the middle of it, where a heart
    would be, THE HILT AND UPPER THIRD OF A SWORD — mounted into the frame,
@@ -132,31 +186,33 @@ RULES:
    Keep the opening narrow — a parted seam from collarbone to lower ribs,
    not a bare chest.
 
-6. ADD — HIS HANDS ARE THE FRAME'S. Where each sleeve ends, the hand is
-   dark machined metal with segmented fingers and a visible wrist joint.
-   Both arms are the same. ✗ Do NOT give him a third arm. ✗ Do NOT make his
-   face or head mechanical — his head and face are human.
+7. HIS TWO ORDINARY HANDS ARE THE FRAME'S. Where each sleeve ends, the hand
+   is dark machined metal with segmented fingers and a visible wrist joint.
+   Both match each other, and both are plainly a different material from the
+   gold arm. ✗ Do NOT make his face or head mechanical — his head and face
+   are human.
 
-7. COLOUR — the cast grade from IMAGE B. His coat is near-black but NOT a
+8. COLOUR — the cast grade from IMAGE B. His coat is near-black but NOT a
    flat shape: cool grey-blue light on the shoulders and the upper folds,
    deep shadow in the lower half, the folds clearly readable. The blade
    wrappings are dirty off-white. The sword is cold steel. The gold brace is
    the single warm accent in the whole figure. His skin is pale.
 
-8. RENDERING — clean cel shading. Large flat areas with hard-edged shadow
+9. RENDERING — clean cel shading. Large flat areas with hard-edged shadow
    shapes, light from the upper left. Detail means STRUCTURE: coat folds,
    the bars of the ribcage, the plates of the brace, the wrapping on the
    blades. It does NOT mean texture — no speckle, no grain, no mottling.
 
-9. Line weight varies: heavy on the outer silhouette, finer inside.
+10. Line weight varies: heavy on the outer silhouette, finer inside.
 
-10. Background plain flat WHITE, completely empty. No signature, no text,
+11. Background plain flat WHITE, completely empty. No signature, no text,
     no logo, no watermark, no grid.
 
-CHECK: straight-on flat camera; two arms only; gold cervical brace at the
-throat; sword hilt seated in a metal ribcage through the parted coat; four
-wrapped blades on his back and one drawn; the coat reads as folds not as a
-black blob; plain white background.
+CHECK: straight-on flat camera; gold cervical brace at the throat; a THIRD
+gold arm off the back of that brace, folded in among the wrapped blades with
+an empty open hand; two dark metal frame hands; sword hilt seated in a metal
+ribcage through the parted coat; four wrapped blades on his back and one
+drawn; the coat reads as folds not as a black blob; plain white background.
 ```
 
 ---
