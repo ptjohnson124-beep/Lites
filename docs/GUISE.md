@@ -460,3 +460,49 @@ Output: one image, 2 rows of 4, plain white background.
 
 Breaking THE LENS before it opens stops the Proxy READing, so the shut state
 in the idle is mechanically real and this clip is the fight's turning point.
+
+---
+
+## THE EYE OPENS, built
+
+```
+python3.13 tools/guise_idle_build.py  spec
+python3.13 tools/guise_idle_export.py spec
+```
+
+Both scripts now take the clip tag as `argv[1]` — `idle` or `spec`. Rerunning
+`idle` reproduces its numbers exactly.
+
+### Result
+
+| | build stage |
+|---|--:|
+| silhouette median | 46.6 |
+| max | **73.7** |
+| CoV | 0.31 |
+| interior median | 31.0 |
+| sheet join | 73.1 |
+| colours after lock | 68 |
+| | 16 frames, 2640 ms |
+
+The max sits just over the 70 ceiling, at frames 7→8 and 8→9. That is
+**where the Lens cracks open**, and a one-shot transformation is exactly the
+place a silhouette should spike — the ceiling was derived from looping idles,
+where a step that large would read as a jump rather than as an event.
+
+Timing builds and then holds: `200,160,140,130,120,120,120,120, 120,120,130,
+140,160,200,260,400` ms. The feed hands a one-shot back to the resting clip
+when it finishes, so the 400 ms tail is the beat before it returns to
+watching.
+
+### Keyed in
+
+| role | clip | drawn |
+|---|---|--:|
+| `idle` | the ring watching, Lens shut, 2.08 s | 184.9 |
+| `spec` | THE EYE OPENS, 2.64 s one-shot | 189.4 |
+
+The two clips register to within 2.4% of each other, which is the Lens
+opening making the ring marginally taller — not a seating error.
+
+Content audit: idle 0.0160, spec 0.0221, both inside the 0.008–0.03 band.

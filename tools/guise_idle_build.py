@@ -19,6 +19,11 @@ once. Measured lit-pixel counts prove the beats landed:
 """
 from PIL import Image
 import numpy as np
+import sys
+
+# "idle" (the ring watching, lens shut) or "spec" (THE EYE OPENS, a one-shot)
+TAG = sys.argv[1] if len(sys.argv) > 1 else "idle"
+SHEETS = ["spec_sheet_1", "spec_sheet_2"] if TAG == "spec" else ["idle_sheet_1", "idle_sheet_2"]
 
 REF = "/home/user/Lites/sprites/guise/ref/"
 OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/guise"
@@ -33,7 +38,7 @@ def key(rgb):
     return out
 
 cells = []
-for name in ["idle_sheet_1", "idle_sheet_2"]:
+for name in SHEETS:
     A = np.asarray(Image.open(REF+name+".png").convert("RGB")).astype(np.float32)
     H, W, _ = A.shape; ch, cw = H//2, W//4
     for r in range(2):
@@ -60,7 +65,7 @@ for i, (rgba, b) in enumerate(zip(cells, boxes)):
     h, w, _ = sub.shape
     oy, ox = P+(bh-h)//2, P+(bw-w)//2
     canvas[i, oy:oy+h, ox:ox+w] = sub
-np.save(f"{OUT}/reg.npy", canvas)
+np.save(f"{OUT}/reg_{TAG}.npy", canvas)
 
 def step(a, b):
     aa, ab = a[..., 3]/255., b[..., 3]/255.
@@ -68,13 +73,15 @@ def step(a, b):
     return ((np.abs(aa-ab)*255*mx).sum()/den,
             (np.abs(a[..., :3]-b[..., :3]).mean(axis=2)*mn*mx).sum()/den)
 
-sil, inter = zip(*[step(canvas[i], canvas[(i+1) % 16]) for i in range(16)])
+pairs = range(15) if TAG == "spec" else range(16)
+sil, inter = zip(*[step(canvas[i], canvas[(i+1) % 16]) for i in pairs])
 sil = np.array(sil); inter = np.array(inter)
 print(f"\nSILHOUETTE median {np.median(sil):.1f}  max {sil.max():.1f}  CoV {sil.std()/sil.mean():.2f}")
 print(f"INTERIOR   median {np.median(inter):.1f}  max {inter.max():.1f}  <- this is the animation")
 print(f"\n  sheet join  8->9  sil {sil[7]:5.1f}  int {inter[7]:5.1f}")
-print(f"  loop join  16->1  sil {sil[15]:5.1f}  int {inter[15]:5.1f}")
-for i in range(16):
+if TAG != "spec":
+    print(f"  loop join  16->1  sil {sil[15]:5.1f}  int {inter[15]:5.1f}")
+for i in pairs:
     tag = "  <- sheet join" if i == 7 else ("  <- loop join" if i == 15 else "")
     snap = "  SNAP" if (i+2) in (3, 7, 11, 15) or (i+1) in (3, 7, 11, 15) else ""
     print(f"  {i+1:2d}->{(i+1)%16+1:2d}  sil {sil[i]:5.1f}  int {inter[i]:5.1f}  {'#'*int(inter[i]/1.5)}{tag}{snap}")
