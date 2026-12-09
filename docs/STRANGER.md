@@ -307,3 +307,147 @@ in `localStorage` and re-applied when he next takes the field.
 | `__bbArmGone()` | true if it is gone |
 
 So any Guise in any stage can take it, not only the Hound at 3-2.
+
+---
+
+# BASE ACCEPTED — first try
+
+Everything the record demanded landed: the gold cervical brace reading as
+load-bearing hardware rather than jewellery, the third arm coming off the
+BACK of that brace and lying in among the wrapped blades with its hand open
+and empty, the sword seated vertically in a machined ribcage through the
+parted coat, and both ordinary hands dark metal against the gold. Saved as
+`sprites/stranger/ref/ACCEPTED_base.png`.
+
+# PROMPT 2 — the idle (16 frames, two 2×4 sheets)
+
+**The design: the third arm is awake and he is not.**
+
+Every other idle in this cast is built on the character moving. His is built
+on the character refusing to. He is holding himself at semi-ritualized by
+choice — `passive SEMI_RITUALIZED(){ @pressure<70 ; can_be_spoken_to }` —
+and a man doing that does not fidget. So his body holds almost still, and
+the motion is given to the limb that is not his: the gold arm off the brace,
+moving on its own schedule, like something asleep on his shoulder that
+occasionally isn't.
+
+Then one event, which is the whole point of the clip: **the brace tightens.**
+`RITUAL_PRESSURE +7/round`, and the collar takes it. The gold arm locks
+rigid, the blade in his chest brightens, and his one visible eye closes
+slowly and opens again. That blink is the only human thing in the loop, and
+it is there to prove the record's line — *"He is still someone you can talk
+to"* — is true.
+
+This is John's structure (interior-led, nearly motionless) with Justarr's
+single event (one frame that is the reason the clip exists).
+
+## PROMPT 2A — frames 1 to 8
+
+```
+I am giving you a sprite of a man. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4, left to right, top row
+first.
+
+Same man, same design, same colours, same rendering, same size and the same
+floor line in every frame. Plain white background. No text anywhere.
+
+THIS IS A NEARLY MOTIONLESS IDLE. He is holding himself still on purpose and
+it costs him something. Almost nothing about HIM moves. The movement in this
+clip belongs to the GOLD ARM that comes off the back of his collar — that
+arm is not really his, and it moves on its own, like something asleep on his
+shoulder.
+
+=== WHAT MUST NOT MOVE, IN ANY FRAME ===
+  - his feet, his legs, his boots, his stance
+  - the long black coat — no flapping, no swirling, no wind
+  - his two DARK METAL hands
+  - the drawn sword — it is planted point-down and it is perfectly still
+  - his head position, his shoulders, his face
+Copy these from frame to frame. If they move, the clip is wrong.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FR | BREATH | GOLD ARM          | GOLD FINGERS | BRACE       | CHEST BLADE | WRAPS       | EYE
+ 1 |   0    | low among hilts   | half open    | dull gold   | dim         | far left    | open
+ 2 |   1    | lifting a little  | opening      | dull gold   | dim         | left        | open
+ 3 |   1    | lifted            | wide open    | dull gold   | dim         | centre-left | open
+ 4 |   2    | highest           | wide open    | dull gold   | faint glow  | centre      | open
+ 5 |   2    | tilting to hilts  | closing      | first spark | faint glow  | centre-right| open
+ 6 |   1    | lowering          | half closed  | sparking    | faint glow  | right       | open
+ 7 |   1    | near the hilts    | closing      | one notch   | brightening | far right   | open
+ 8 |   0    | touching a hilt   | nearly shut  | two notches | bright      | far right   | open
+
+BREATH is his chest only, and it is TINY — 0 is still and 2 is barely
+visible. His shoulders must not rise. Nobody should be able to point at the
+frame where he breathed.
+
+GOLD ARM is the third arm off the back of the gold collar. Over the whole
+8 frames its hand travels about ONE HAND'S WIDTH in total. It is a small,
+slow, unhurried movement. It stays in among the wrapped blades the whole
+time — it never swings out away from his body.
+
+GOLD FINGERS are the long thin fingers of the gold hand, opening and
+closing slowly, like something stretching in its sleep.
+
+BRACE is the gold collar at his throat. It starts dull. From frame 5 small
+sparks of light appear between its plates, and by frame 8 it has ratcheted
+TWO VISIBLE NOTCHES tighter around his throat — the plates have slid over
+each other and the gold is lit from inside the seams.
+
+CHEST BLADE is the sword seated in the ribcage through his open coat. It
+brightens as the brace tightens — a cold light climbing up the fuller of
+the blade toward his throat.
+
+WRAPS are the loose pale cloth tails hanging off the wrapped blades. They
+drift slowly across, one single pass over these 8 frames, LAGGING about
+three frames behind the gold arm. They never move in the same frame the arm
+changes direction.
+
+EYE is his one visible eye, the one his hair does not cover. Open in all
+eight of these frames.
+```
+
+## PROMPT 2B — frames 9 to 16
+
+```
+Now draw frames 9 to 16 — the second half of the same 8-frame-per-sheet idle
+loop, as a single image: 2 rows of 4, left to right, top row first.
+
+Same man, same design, same colours, same rendering, same size and the same
+floor line as the sheet before. Plain white background. No text anywhere.
+
+THIS HALF CONTAINS THE ONLY EVENT IN THE CLIP. The collar finishes tightening
+and holds, and he takes it without moving. Then it releases and everything
+goes back to where it started.
+
+=== WHAT MUST NOT MOVE, IN ANY FRAME ===
+  his feet, legs, boots, stance, the black coat, his two DARK METAL hands,
+  the drawn sword, his head, his shoulders. Exactly as before.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FR | BREATH | GOLD ARM         | GOLD FINGERS | BRACE          | CHEST BLADE | WRAPS       | EYE
+ 9 |   0    | STOPS DEAD, rigid | locked shut | CLAMPS, flares | brightest   | settling    | narrowing
+10 |   0    | rigid, no change  | locked shut | held, brightest| brightest   | still       | half closed
+11 |   0    | rigid, no change  | locked shut | held, bright   | bright      | still       | CLOSED
+12 |   1    | first small tremor| unlocking   | easing, fading | fading      | drifting left| opening
+13 |   1    | releasing, rising | opening     | one notch back | dim         | left        | half open
+14 |   2    | rising            | half open   | dull gold      | dim         | centre-left | open
+15 |   1    | settling back     | half open   | dull gold      | dim         | left        | open
+16 |   0    | back where it was | half open   | dull gold      | dim         | far left    | open
+
+THE CLAMP, frames 9 to 11, is the thing this animation exists for:
+  - the gold collar snaps one last notch tight and a band of white-gold
+    light runs all the way round it
+  - the GOLD ARM stops instantly, mid-movement, and goes completely rigid.
+    It is identical in frames 9, 10 and 11 — do not move it at all.
+  - the light in the chest blade reaches the top of the blade
+  - HE DOES NOT FLINCH. His head does not turn. His shoulders do not rise.
+    The only thing he does is close his one visible eye, slowly, over frames
+    9, 10 and 11, and open it again over 12 and 13. He is enduring it and
+    choosing not to move. That is the entire performance.
+
+FRAME 16 MUST MATCH FRAME 1 so the loop closes: gold arm low among the
+hilts with its fingers half open, collar dull, chest blade dim, wraps far
+left, eye open, chest at rest.
+```
