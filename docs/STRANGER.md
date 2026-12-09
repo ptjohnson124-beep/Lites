@@ -535,3 +535,228 @@ Height set from the measured body with `bb_drawn.py`, never from the ratio:
 Ralkis at 190.6, below Angi at 215.5. His head sits at the top of his own
 art box, with the gold arm not exceeding it, so unlike Maverick's first pass
 the number is an honest person-height and needed no correction.
+
+---
+
+# THE TWO RITUALIZED FORMS
+
+Concept art supplied: `ref/semi_concept.png` (single wing, opened brace) and
+`ref/full_concept.jpg` (the Ascendant, with a scale figure beside it).
+
+## The code already had the state machine
+
+```js
+"Mr. Stranger":{ tick:(e,u)=>{
+  if(u.semiRitualized){
+   strangerPressure(u,7,e);  setPmf(u,(u.pmf??90)-2,"strangerBrace");
+   if((u.ritualPressure||0)>=70&&!u.ritualized)
+    addLog("system","... the brace is still engaged. There is a point where
+                     standing down stops being an option.");
+  } else if((u.ritualPressure||0)>0&&!u.ritualized){
+   u.ritualPressure=Math.max(0,u.ritualPressure-2);   // off the brace it bleeds down. Slowly.
+  } } }
+```
+
+and at 100, `u.semiRitualized=false; triggerRitualization(u,"Ascendant")`.
+
+So: **normal → semiRitualized → Ascendant.** Three states, and the sprite
+feed has exactly two one-shot→loop chains spare:
+
+| role | clip | state |
+|---|---|---|
+| `idle` | `stranger_idle` ✅ | normal, brace locked, nothing happening |
+| `ritualized` | semi transformation | he engages the brace |
+| `crowned` | semi idle | `semiRitualized` — +7 pressure and −2 PMF every round |
+| `cyberpsychosis` | full transformation | pressure 100, `brace.snap` |
+| `unchained` | full idle | **Ascendant**, `ally/foe_unfiltered` |
+
+`AFTER = { ritualized:"crowned", cyberpsychosis:"unchained" }` wires both
+chains with no new code, the same way Angi's and Kevanna's already work.
+
+## Scale, measured off the scale sheet
+
+The Ascendant is **1.48× his standing height**, aspect **0.45** — a tall
+almond, not a wide mandorla. At his drawn 194.8 that lands near **290**,
+the largest thing in the file (M.C.P. is 228), which is correct for a
+fault-state no one survives being near. The cell comes out narrower than
+Justarr's, so `commonFigure()`'s minimum is not threatened and the rest of
+the cast does not shrink.
+
+## The design decisions underneath
+
+**The third arm becomes the wing.** The brief is *"bits of his frame
+scattering and forging the single wing"* — and the gold arm is absent from
+the semi concept. So the Mechanical Frame comes apart and reassembles as the
+wing's armature. That is where the arm goes, it is why the wing has metal in
+its joints, and it means the Guise taking the arm early has a cost that
+shows up here.
+
+**The brace opens in stages.** Locked collar (normal) → unlocked into a
+crescent, hanging open (semi) → snapped, halves flung wide (full). It is the
+single clearest read of how far gone he is, and it matches `brace.snap`
+being the fault condition rather than a gradual thing.
+
+**The chest blade comes out.** Seated in the ribcage and barely visible at
+normal; in semi it has grown out through the coat as an ornate cross down
+his front; in full it is the spine of the whole structure.
+
+**His face is the last thing to go.** The record's line is that
+semi-ritualized is the state where he `can_be_spoken_to`. So the semi form
+keeps his face, calm and cold. The Ascendant does not — `ally/foe_unfiltered`
+means there is no one left to talk to, and the art should say so by giving
+him nothing to read.
+
+---
+
+# PROMPT 3 — the SEMI form, base sprite
+
+**New chat. Attach `sprites/stranger/ref/ACCEPTED_base.png` as IMAGE A and
+`sprites/stranger/ref/semi_concept.png` as IMAGE B. Nothing else.**
+
+IMAGE A carries the house style, so the cast reference is not needed here —
+his own accepted sprite is a stronger style anchor than the line-up.
+
+```
+I am giving you two pictures of the same character.
+
+IMAGE A is how he already exists in the game. That is the art style, the
+colour grade, the linework, the level of detail and the staging you must
+match exactly.
+
+IMAGE B is a drawing of a TRANSFORMED STATE he goes into. Take the design
+from IMAGE B and draw it in IMAGE A's style, as a full-body sprite on a
+plain white background.
+
+RULES:
+
+1. STAGING — straight on, eye level, flat camera, exactly like IMAGE A.
+   Full body, head to feet, nothing cropped.
+
+2. POSE — standing, upright, weight even, shoulders level. Still holding the
+   long thin sword point-down at his side, the same way as IMAGE A. He is
+   calm. This is a man who has chosen to do this to himself.
+
+3. KEEP EXACTLY FROM IMAGE A:
+     - the long black layered coat and the belt knots
+     - the FOUR cloth-wrapped blades across his back, on the same side as
+       IMAGE A, with the pale ragged wrappings
+     - white-silver hair falling over one eye
+     - the dark metal hands, the dark trousers, the pointed black boots
+     - the drawn sword
+
+4. ADD — ONE WING, AND ONLY ONE. A single enormous bat-like wing rising
+   from his back on the OPPOSITE side to the wrapped blades. Black membrane
+   stretched over a dark armature, with smooth PALE ROUNDED VOIDS punched
+   clean through the membrane, exactly like IMAGE B. It is not feathered.
+   It reaches well above his head and its lower points hang to his knees.
+   ✗ Do NOT give him a second wing. The asymmetry is the whole point.
+
+5. THE WING IS MADE OUT OF HIM. At its joints and along its leading edge,
+   set pale metal and gold segments that plainly match the mechanical parts
+   of IMAGE A — plates, pins and collar sections, reforged into a wing. It
+   should look assembled from a body, not grown.
+
+6. THE GOLD ARM FROM IMAGE A IS GONE. There is no third arm. Its metal went
+   into the wing. Do not draw it, and do not draw a stump.
+
+7. THE GOLD COLLAR HAS OPENED. The brace at his throat is no longer a closed
+   ring — it has unlocked into a heavy gold CRESCENT, hanging open at the
+   front of his neck with its ends curving up, exactly as in IMAGE B. It is
+   still gold and still the brightest warm thing on him.
+
+8. THE CHEST BLADE HAS COME OUT. In IMAGE A a sword sits inside his ribcage
+   under the coat. Here it has grown out through the front of his clothes
+   into a long ornate silver cross running down his chest, like IMAGE B.
+
+9. COLOUR — the exact grade of IMAGE A. Near-black coat with cool grey-blue
+   light on the upper folds and deep shadow below. The wing is black with a
+   cold blue sheen on its upper surface. The gold crescent and the silver
+   chest cross are the only bright things. His skin is pale.
+
+10. RENDERING — clean cel shading like IMAGE A. Hard-edged shadow shapes,
+    light from the upper left. Detail means STRUCTURE — wing ribs, coat
+    folds, the plates of the crescent. NOT texture: no speckle, no grain.
+
+11. Background plain flat WHITE, completely empty. No text, no signature,
+    no watermark, no grid.
+
+CHECK: straight-on flat camera; ONE wing only, on the opposite side to the
+blades; metal plates visible in the wing's joints; NO gold third arm; the
+gold collar open as a crescent; a silver cross down his chest; four wrapped
+blades still on his back; sword still in hand; plain white background.
+```
+
+---
+
+# PROMPT 4 — the ASCENDANT, base sprite
+
+**Run this only once PROMPT 3 is accepted. New chat. Attach the accepted
+SEMI sprite as IMAGE A and `sprites/stranger/ref/full_concept.jpg` as
+IMAGE B.**
+
+```
+I am giving you two pictures of the same character.
+
+IMAGE A is his current form in the game — the art style, colour grade,
+linework and detail level you must match exactly.
+
+IMAGE B is a drawing of what he becomes when he loses control completely.
+There are two figures in IMAGE B: a small one on the left for scale, and the
+LARGE ONE ON THE RIGHT. Draw the LARGE ONE on the right, in IMAGE A's style,
+as a full-body sprite on a plain white background.
+
+THIS IS A MONSTER NOW. In IMAGE A he is a man who chose this. Here the
+choice is gone — there is nothing left in there to talk to, and it attacks
+anything standing.
+
+RULES:
+
+1. STAGING — straight on, eye level, flat camera, exactly like IMAGE A.
+   The whole shape, top to bottom, nothing cropped.
+
+2. SCALE AND SHAPE — the whole thing is about ONE AND A HALF TIMES the
+   height of the man in IMAGE A, and roughly half as wide as it is tall. It
+   is a tall vertical ALMOND, pointed at the top and trailing into long
+   ragged points at the bottom, like IMAGE B.
+
+3. THE WING HAS CLOSED AROUND HIM. The single wing from IMAGE A has grown
+   enormous and wrapped forward into a shroud that encloses his whole body —
+   black membrane with big smooth PALE VOIDS punched through it, the same
+   material as IMAGE A's wing, now vast.
+
+4. HE IS SMALL AND HIGH UP. His head and shoulders sit at the TOP CENTRE of
+   the shape, no bigger than in IMAGE A. Same white-silver hair. Everything
+   below his shoulders is swallowed by the structure. He should look like a
+   small thing being worn by a large one.
+
+5. HIS FACE IS EMPTY. No expression. His eyes are blank and pale with no
+   pupils, or lost in shadow. ✗ Do NOT give him an angry face, a shout, or
+   a snarl. He is not feeling anything. That is what is frightening.
+
+6. THE SPINE. Down the centre of the shape, from his throat to the bottom
+   point, runs a long ornate column built out of BLADES — cross guards,
+   pale metal segments and sword shapes stacked end to end, like IMAGE B.
+   This is the silver chest cross from IMAGE A, grown into the whole body.
+
+7. THE COLLAR IS BROKEN. The gold crescent from IMAGE A has snapped. Its two
+   halves are flung wide at the top of the structure like a pair of horns,
+   still gold, no longer holding anything shut.
+
+8. COLOUR — the grade of IMAGE A. Black and blue-black membrane, graded to a
+   cold steel blue at the bottom points. The voids through the membrane are
+   near-white. Pale metal down the spine, gold only at the broken collar.
+   ✗ No fire, no red, no lightning, no glow effects.
+
+9. RENDERING — clean cel shading like IMAGE A. Hard-edged shadow shapes,
+   large flat areas. Detail means STRUCTURE — membrane ribs, the segments
+   of the spine, the edges of the voids. NOT texture.
+
+10. Background plain flat WHITE, completely empty. No text, no signature,
+    no watermark, no grid.
+
+CHECK: straight-on flat camera; one tall almond about 1.5x a man's height
+and half as wide as tall; pale voids punched through black membrane; his
+small head at the top centre with a blank face; a spine of stacked blades
+down the middle; the gold collar broken into two horns; plain white
+background.
+```
