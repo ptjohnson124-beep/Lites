@@ -7,10 +7,10 @@ before it can come apart.
 | # | prompt | run in | attach | status |
 |---|---|---|---|---|
 | 1 | half-ritualized base | — | — | **DONE (take 6)** |
-| 2 | ritualized base | new chat | accepted base + red mecha + weapon crop | **ready** |
-| 3 | half-ritualized idle | 3A new chat, 3B same chat | `ACCEPTED_half_ritual_base.png` | **ready** |
-| 4 | ritualized idle | new chat | approved ritualized base | after 2 lands |
-| 5 | transformation | new chat | sprites 1 + 2 | needs 3 and 4 to agree |
+| 2 | ritualized base | — | — | **DONE** |
+| 3 | half-ritualized idle | — | — | **DONE — built and exported** |
+| 4 | ritualized idle | 4A new chat, 4B same chat | `ACCEPTED_ritualized_base.png` | **ready** |
+| 5 | transformation | 5A new chat, 5B same chat | both accepted bases | **ready** |
 | 6 | crowned | same chat as 4 | ritualized idle sheet | variant of 4 |
 
 Reference art lives in `sprites/angi/ref/`. Canon extraction, measured
@@ -286,32 +286,225 @@ IMAGE A.
 
 ---
 
-# PROMPT 4 — ritualized idle
+# PROMPT 4 — ritualized idle (16 frames, two 2×4 sheets)
 
-Written once the ritualized base is accepted, on the same two-sheet pattern
-as her half-ritualized idle (`tools/angi_idle_build.py`).
+**Run 1: new chat, attach `ACCEPTED_ritualized_base.png`. Run 2: same chat.**
 
-One decision already made: **this idle does not bounce.** Something that
-heavy and that finished should be nearly still, with the motion living in
-the gold current, the antennae and the halo drifting. Stillness reads as more
-dangerous than movement, and it stops the two idles looking like one
-animation in two costumes.
+Deliberately **not** her half-ritualized float. That one travels 34 px over
+16 frames with the silhouette mid-band at 34.8. This one travels **12 px**
+and puts the life in the halo, the current and the antennae instead.
 
-Her half-ritualized idle runs a float of 34 px over 16 frames. This one
-should run **well under half that**, with the silhouette near the bottom of
-the cast band rather than mid-band, and the interior motion carrying it.
+Something this finished and this heavy should be nearly still. Stillness
+reads as more dangerous than motion, and it stops the two idles looking like
+one animation in two costumes.
+
+The new idea is the **halo**: it rotates slowly and continuously through the
+whole cycle. It is the brightest, boldest shape in the sprite and it reads
+clearly at 90 px, so it can carry the animation on its own.
+
+## PROMPT 4A — frames 1 to 8
+
+```
+I am giving you a character sprite. Draw an 8-frame idle animation of this
+exact character, as a single image: 2 rows of 4 frames, left to right, top
+row first.
+
+Same character, same design, same colours, same rendering, same size in
+every frame. Plain white background, same camera and same floor line
+throughout.
+
+This character is enormous, armoured and finished. She barely moves. She
+hangs in the air almost perfectly still, and the life in this animation
+comes from the light on her, not from her body.
+
+=== THE MOTION TABLE — follow it frame by frame ===
+
+FRAME | HEIGHT | HALO TILT | WINGS      | GOLD ARCS        | CHEST SCREEN
+  1   |   0    |    0°     | still      | 2 arcs, dim      | dim
+  2   |   1    |   22°     | barely     | 4 arcs, bright   | bright
+  3   |   1    |   45°     | barely     | 2 arcs, new      | dim
+  4   |   2    |   67°     | settling   | 5 arcs, brightest| bright
+  5   |   2    |   90°     | settling   | 3 arcs           | dim
+  6   |   3    |  112°     | barely     | 2 arcs, dim      | dim
+  7   |   3    |  135°     | barely     | 4 arcs, bright   | bright
+  8   |   3    |  157°     | still      | 3 arcs           | dim
+
+HEIGHT is how far she hangs off the ground, 0 lowest and 3 highest. This is
+a VERY small drift — barely perceptible. Her whole body moves up by that
+small amount and nothing else about her pose changes.
+
+HALO TILT rotates the ring steadily around its own axis, the same amount
+each frame, like a slow turning wheel seen almost edge-on. This is the main
+motion in the animation. It never pauses and never reverses.
+
+WINGS barely move. The cables shift a few pixels and keep their deep sag.
+They do not flap. They do not spread.
+
+GOLD ARCS are completely redrawn every frame — different branches, different
+positions, the count listed above. They never repeat.
+
+CHEST SCREEN is the phone screen on her breastplate. It brightens and dims
+as listed, like something cycling behind it.
+
+=== WHAT MUST NOT CHANGE ===
+
+Her pose, the angle of her head, the position of her arms and claws, the
+armour, the wool, the horns, the shape of both wings, her size, the camera
+distance. Nothing swings, steps, turns or flaps.
+
+=== FRAME 1 AND FRAME 8 ===
+
+Frame 8 runs into a second sheet that continues this animation, and the
+whole thing loops back to frame 1. Both are calm frames.
+
+Output: one image, 2 rows of 4, same scale and floor line in every frame,
+plain white background.
+```
+
+## PROMPT 4B — frames 9 to 16
+
+**Same chat, straight after 4A.**
+
+```
+Now frames 9 to 16 of the same animation, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made — same height,
+same halo angle, same wing position. Copy it, then carry on.
+
+FRAME | HEIGHT | HALO TILT | WINGS      | GOLD ARCS        | CHEST SCREEN
+  9   |   3    |  157°     | still      | 3 arcs           | dim
+ 10   |   3    |  180°     | barely     | 5 arcs, brightest| bright
+ 11   |   3    |  202°     | barely     | 2 arcs, dim      | dim
+ 12   |   2    |  225°     | settling   | 4 arcs           | bright
+ 13   |   2    |  247°     | settling   | 3 arcs, new      | dim
+ 14   |   1    |  270°     | barely     | 2 arcs, dim      | dim
+ 15   |   1    |  292°     | barely     | 4 arcs, bright   | bright
+ 16   |   0    |  315°     | still      | 2 arcs           | dim
+
+The halo keeps turning the same way at the same rate, so that frame 16
+running back into frame 1 continues the rotation without a jump.
+
+=== THE LOOP ===
+
+Frame 16 runs straight into frame 1 of the first sheet. She is at her lowest
+in both, and the halo continues turning through the join. They must look
+like neighbouring frames, not a cut.
+
+=== WHAT MUST NOT CHANGE ===
+
+Pose, head angle, arms, claws, armour, wool, horns, both wing shapes, size
+and camera — identical to the first sheet.
+
+Output: one image, 2 rows of 4, same scale and floor line as the first
+sheet, plain white background.
+```
 
 ---
 
-# PROMPT 5 — the transformation clip
+# PROMPT 5 — the transformation (16 frames, two 2×4 sheets)
 
-Gated on both idles existing. `transform` is not a role the sprite feed
-knows, so it packs fine but needs wiring before it will play.
+**Run 1: new chat, attach BOTH accepted sprites —
+`ACCEPTED_half_ritual_base.png` and `ACCEPTED_ritualized_base.png`.
+Run 2: same chat.**
 
-Her canon: she **merges with her machine** — the RAM-SPAWNER comes apart and
-rebuilds around her as the armour. So the clip is the pieces in IMAGE C
-leaving their cables and closing onto her body, the second wing unfurling,
-the glitch fragments flying back in, and the halo completing and inverting.
+The two sprites already register: same canvas, figure heights 1408 and 1421,
+crowns within 1 px and feet within 14. So the clip can start on one and land
+on the other with no re-registration.
+
+Her canon: **she merges with her machine.** The RAM-SPAWNER comes apart and
+rebuilds around her as the armour. That is the whole clip.
+
+Note: `transform` is not a role the sprite feed knows. It packs fine and
+needs wiring before it will play.
+
+## PROMPT 5A — frames 1 to 8
+
+```
+I am giving you two sprites of the same character.
+
+IMAGE A is her BEFORE. IMAGE B is her AFTER — what she transforms into.
+
+Draw the first half of a transformation animation from A into B: 8 frames as
+a single image, 2 rows of 4, left to right, top row first.
+
+FRAME 1 IS EXACTLY IMAGE A. Copy it. Frame 8 is halfway through the change.
+
+Same camera, same scale, same floor line, same plain white background in
+every frame. She stays floating throughout and never touches the ground.
+
+=== THE BEATS ===
+
+FRAME 1  Exactly IMAGE A. Nothing has happened yet.
+FRAME 2  She snaps rigid. Head tipped back, claws of light opening at her
+         hands. Every glitch fragment around her FREEZES in place.
+FRAME 3  The frozen fragments reverse and begin flying back INTO her body.
+         The machine pieces on their cables start to swing inward.
+FRAME 4  Fragments gone, absorbed. Gold current floods across her whole body,
+         four times brighter than in IMAGE A. The cables go taut.
+FRAME 5  The phone slab swings up against her chest and LOCKS there as a
+         breastplate. Her coat begins to tear open across the front.
+FRAME 6  The grey heatsink splits in two and locks onto both shoulders. The
+         lime frame-sections begin to unfold along her arms.
+FRAME 7  Armour plating closes up her legs from the feet. Her wool coat is
+         being swallowed, leaving only the collar.
+FRAME 8  Halfway. Body armoured from the neck down, in IMAGE B's plating.
+         Her head is still bare and still hers. Her single cable wing is
+         thickening and a second has begun to push out of the other shoulder.
+
+=== RULES ===
+
+Her body stays in the same place and the same pose throughout — this is a
+transformation, not a fight move. She does not step, swing or lunge.
+
+The armour that forms is exactly IMAGE B's armour. The pieces that form it
+are the machine parts visible in IMAGE A. Nothing new appears from nowhere.
+
+The gold current gets brighter every frame from 2 to 8.
+
+Output: one image, 2 rows of 4, same scale and floor line throughout, plain
+white background.
+```
+
+## PROMPT 5B — frames 9 to 16
+
+**Same chat, straight after 5A.**
+
+```
+Now frames 9 to 16 — the second half, same format, 2 rows of 4.
+
+FRAME 9 IS A REDRAW OF FRAME 8 from the sheet you just made. Copy it, then
+carry on. FRAME 16 MUST BE EXACTLY IMAGE B.
+
+=== THE BEATS ===
+
+FRAME  9  Redraw of frame 8. Armoured body, bare head, one thick wing and a
+          second starting to emerge.
+FRAME 10  The second wing unfurls fully. Both wings now, matched.
+FRAME 11  Armour climbs her neck. The helmet begins closing over her face
+          from the jaw upward.
+FRAME 12  The helmet seals shut. Her face is gone. The faceplate sigil is
+          dark and unlit.
+FRAME 13  Her horns PUNCH OUT through the helmet, cracking it where they come
+          through. They are larger than before.
+FRAME 14  The faceplate sigil ignites gold. The chest screen comes on. Every
+          sigil on the armour lights at once.
+FRAME 15  A ring of gold light forms above her head — level at first,
+          complete and unbroken.
+FRAME 16  The halo TIPS OVER and hangs inverted, pointing downward. She
+          settles. This frame is exactly IMAGE B.
+
+=== RULES ===
+
+Same position, same scale, same floor line, same white background.
+
+The gold current peaks at frame 14 and calms down by frame 16 to match the
+level in IMAGE B.
+
+Frame 16 must match IMAGE B exactly, because the animation ends there and
+holds on it.
+
+Output: one image, 2 rows of 4, plain white background.
+```
 
 ---
 

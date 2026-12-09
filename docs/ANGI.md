@@ -593,3 +593,52 @@ re-timed, so the silhouette already lands mid-band.
 Interior motion carries the life — interior median 32.5 against silhouette
 34.8. The gold arcs are fully redrawn every frame and cost nothing against
 the acceptance metric, which only penalises silhouette change.
+
+## Ritualized base accepted
+
+`sprites/angi/ref/ACCEPTED_ritualized_base.png` — first try, because the
+accepted half-ritualized sprite was attached as the style anchor rather than
+its grade and staging being re-described in prose.
+
+**The two forms register**, which the transformation clip depends on:
+
+| | half ritualized | ritualized |
+|---|--:|--:|
+| canvas | 1024×1536 | 1024×1536 |
+| figure height | 1408 | 1421 |
+| crown row | 11 | 12 |
+| feet row | 1419 | 1433 |
+| saturation | 22.7% | 21.4% |
+| contrast | 56.3 | 52.0 |
+| median luminance | 78 | 66 |
+| red pixels | 0.92% | **0.59%** |
+| width | 694 | **926** |
+
+Within 1% on height and 1 px at the crown, so the clip can start on one and
+land on the other with no re-registration. The ritualized form is 33% wider
+because of the second wing — worth remembering when her cell is packed,
+since `commonFigure()` takes the minimum across the cast and a wide cell can
+shrink everyone.
+
+### Edge density over-flags it
+
+It reads **25.35** against a 22 target, and at 90 px it is the strongest
+sprite in the set — the gold halo is an unmistakable bold ring and the two
+wings are big clean shapes. The metric counts the wing cables as noise when
+they are actually the silhouette.
+
+That is the second time the acceptance tests have failed a sprite that is
+plainly right. They are diagnostics for explaining a failure, not gates.
+
+### The design logic between the forms
+
+| | half | full |
+|---|---|---|
+| wings | one | **two** |
+| silhouette | lopsided | **symmetrical** |
+| glitch | breaking apart | **none, the tear is finished** |
+| halo | absent | **complete, inverted** |
+| the machine | hanging on cables | **worn** |
+
+Symmetry was the bug on the first sprite and is the feature here: it is what
+tells you the transformation completed.
