@@ -309,3 +309,70 @@ camera — identical to the first sheet.
 Output: one image, 2 rows of 4, same scale and floor line as the first
 sheet, plain white background.
 ```
+
+---
+
+## The idle, built
+
+```
+python3.13 tools/john_idle_build.py
+python3.13 tools/john_idle_export.py
+```
+
+Anchors bottom-centre on the boot band, like Maverick.
+
+### Deliberately NOT amplified
+
+The husk's breath was amplified 5.1% → 9.7% of figure height because a large
+animal under-delivered it. John is the opposite case. **Being nearly
+motionless is the design**, and amplifying would have broken it.
+
+| | breath range |
+|---|--:|
+| Angi | 9.7% |
+| Temper Husk (after amplifying) | 9.7% |
+| **John** | **3.0%** |
+
+### Result
+
+| | value |
+|---|--:|
+| silhouette median | **22.1** |
+| max | 45.1 |
+| CoV | 0.44 |
+| interior median | 15.5 |
+| sheet join | 38.5 |
+| loop join | **16.0** |
+| colours after lock | 61 |
+| edge density @90 | 16.45 |
+| | 16 × 210 ms = 3.36 s |
+
+**Silhouette 22.1 is under the cast band and that is correct here** — he is
+standing still on purpose. CoV 0.44 is likewise above the usual 0.35, and
+the unevenness is the vapour churning while the man does not, which is the
+intended read rather than chop.
+
+210 ms is the slowest clip in the project (Angi 200/220, the husk 190, the
+Guise 130). Run quick, he would look like he was fidgeting rather than
+holding on.
+
+### Keyed in
+
+| | value |
+|---|--:|
+| drawn | **179.0** |
+| cell | 88×198 |
+| match | 0.0225 |
+
+Placed between Mr Namesin (177.2) and the G:Wings Husk (180.9) — a tall
+adult man, nothing more. The corruption is what makes him dangerous, not
+his size.
+
+Tracker now holds **19 cast entries and 90 clips**, all 90 script blocks
+passing `node --check`.
+
+### Still to do
+
+He has **no uncorrupted sprite.** This is Mad God Corrupted John; plain John
+does not exist as art yet. Worth knowing before anything in the engine tries
+to show him before the seal fails.
