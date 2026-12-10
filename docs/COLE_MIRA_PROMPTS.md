@@ -65,3 +65,47 @@ Frame 16's posture logic is frame 1's, so the loop joins without a pop.
 ## Prompt as sent
 
 See `cole_mira_prompt.txt` beside this file.
+
+---
+
+# v2 — the actual idle
+
+v1 was built as a scene: fumble, point, aim, glitch, pat, high five. Rotating it
+so the loop closed on the stance brought the join from 86 to 27.6, but the body of
+the clip still ran a median step of 59 with a max of 102. That is transformation-
+grade motion. An idle sits at 25-45 with a low spread, because an idle is cyclic,
+not narrative — narratives end, and a thing that ends cannot loop.
+
+v2 therefore holds the pose and moves almost nothing:
+
+**Locked:** feet, hips, shoulders, the gap between them, Cole's revolver, Mira's
+hands, both head heights, the ground line, the camera, the scale.
+
+**Cyclic, and each must return to its start by frame 16:** one slow shared breath
+(shoulders rising about an eye's width), Mira's braid, her coat hem, her holo
+panels (closed ovals), her halo (turning by exactly one dash gap over the loop),
+Cole's flame, Cole's floating arm.
+
+**Three events, two of them colour-only** — the Mika lesson, where a colour-only
+glint gave the most even clip in the project at CoV 0.15:
+
+| frames | event | silhouette cost |
+|---|---|---|
+| 5-9 | Mira tilts her head up at Cole, then tucks back into her collar | small, one head |
+| 7 | Cole's eyes flare violet, syncing to her vial light | **none** |
+| 13 | Mira's signal flickers — scan lines, washed colours, outline unchanged | **none** |
+
+Frames 7 and 13 are stated as colour changes with the outline explicitly frozen,
+so they cost nothing in the step metric while still giving the loop two beats.
+
+The canon each event rests on: `Cole: his pupils briefly sync with Mira's vial
+light — his eyes flicker faintly violet when he speaks`, and Mira as a waveform
+the storm can replay, which makes an idle-state flicker native to her rather than
+an effect laid on top.
+
+v1 is kept as `sprites/cole_mira/cole_mira_idle.*` and is a good one-shot.
+
+Frame 16 is specified as "copy frame 1 and change only the braid and the flame",
+because "almost exactly frame 1" was in the v1 prompt and did not survive the
+sheet boundary — sheet 1 was drawn before sheet 2 existed, so frame 1 could not
+be matched by a frame that did not yet exist.
