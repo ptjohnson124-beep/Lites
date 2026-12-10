@@ -47372,7 +47372,7 @@ function updateAfeedBadge(){
    real mapX/mapY, same terrain background, just scaled down. Click
    anywhere on it to jump the page to the actual full battle map. */
 /* ===== BROADCAST LAYOUT (stream only) =================================== */
-const BC_SCREENS=["map","sprites","unit"];
+const BC_SCREENS=["map","sprites","unit","field"];
 let __bcScreenIdx=0,__bcLastActor=null,__bcFocusUnit=null,__bcLastPos={},__bcHoldUntil=0,__bcUnitCycle=0,__bcMapHome=null,__bcLocalPin=null;
 function bcScreen(){
  /* A real click on a roster card is a direct, explicit ask — it wins over
@@ -47554,6 +47554,14 @@ function bcRenderScreen(scr){
    }else{const em=$("bcSpriteEmpty");if(em)em.remove();}
    bcDrawTargetPreview(e);
   }else box.innerHTML='<div class="bc-empty">No sprite feed available.</div>';
+ }else if(scr==="field"){
+  /* THE FIELD SCREEN — every fielded unit at once, animated, grouped by
+     side. All of it lives in the PASS block below so this stays one
+     line and reverts cleanly; if that block is absent the screen simply
+     says so rather than throwing. */
+  try{ if(window.__bbFieldScreen) window.__bbFieldScreen(box, e);
+       else box.innerHTML='<div class="bc-empty">Field view not loaded.</div>'; }
+  catch(err){ box.innerHTML='<div class="bc-empty">Field view error.</div>'; }
  }else{
   const fielded=(e.units||[]).filter(x=>!x.benched);
   let u=fielded.find(x=>x.id===__bcFocusUnit);
@@ -62727,6 +62735,28 @@ window.__BB={get S(){return S},set S(v){S=v},get selectedInlineRetalType(){retur
     const cell = clip.frames[0];
     const [w, h] = who.atlas.cell, cols = who.atlas.cols;
     return { img: who.img, sx: (cell % cols) * w, sy: Math.floor(cell / cols) * h, sw: w, sh: h, label: who.label };
+   } catch (e) { return null; }
+  },
+  /* frameFor hands back ONE cell. A panel that wants to animate needs the
+     whole clip, so this returns the frame list and the grid alongside the
+     same already-loaded image — still no second copy of anything, and the
+     caller does its own timing. Used by the broadcast FIELD screen, which
+     drives many canvases off a single shared requestAnimationFrame. */
+  clipFor: (unitOrId, roleWanted) => {
+   try {
+    const u = typeof unitOrId === "string" ? unitById(unitOrId) : unitOrId;
+    const who = forUnit(u);
+    if (!who || !who.ready) return null;
+    const wantDown = !!(u && (u.dead || u.down));
+    const names = [roleWanted, wantDown ? "down" : "idle", "idle", "guard",
+                   Object.keys(who.atlas.clips)[0]];
+    let clip = null, role = null;
+    for (const n of names) { if (n && who.atlas.clips[n]) { clip = who.atlas.clips[n]; role = n; break; } }
+    if (!clip || !clip.frames || !clip.frames.length) return null;
+    const [w, h] = who.atlas.cell;
+    return { img: who.img, cw: w, ch: h, cols: who.atlas.cols,
+             fps: clip.fps || 24, frames: clip.frames.slice(),
+             hold: HOLD_LAST.has(role), role: role, label: who.label };
    } catch (e) { return null; }
   },
   get subject(){ return subject && subject.label; },
@@ -98636,5 +98666,221 @@ T(() => {
 })();
 </script>
 <!-- END BLACKBOX PASS 51 -->
+<!-- BEGIN BLACKBOX PASS 52 — THE FIELD SCREEN -->
+<style>
+/* Everything here is scoped under .bb-field so it cannot reach the GM
+   console's own sprite panel, which keeps its own look. */
+.bb-field{display:flex;flex-direction:column;gap:10px;width:100%;height:100%;
+  box-sizing:border-box;padding:6px 8px;overflow:hidden}
+.bb-field-side{display:flex;flex-direction:column;gap:4px;flex:1 1 0;min-height:0}
+.bb-field-head{font-family:var(--mono);font-size:9px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim);flex:0 0 auto}
+.bb-field-head.team{color:var(--cyanb)}
+.bb-field-head.enemy{color:var(--crimb)}
+.bb-field-row{display:flex;gap:8px;align-items:flex-end;justify-content:center;
+  flex:1 1 0;min-height:0}
+.bb-field-u{display:flex;flex-direction:column;align-items:center;gap:3px;
+  min-width:0;flex:0 1 auto;height:100%;justify-content:flex-end}
+.bb-field-u canvas{display:block;image-rendering:pixelated;flex:0 1 auto;min-height:0}
+.bb-field-n{font-family:var(--mono);font-size:8.5px;letter-spacing:.06em;
+  color:var(--ice);max-width:96px;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;flex:0 0 auto}
+.bb-field-u.down .bb-field-n{color:var(--faint)}
+.bb-field-u.down canvas{filter:grayscale(1) brightness(.55)}
+.bb-field-u.act .bb-field-n{color:var(--goldb)}
+.bb-field-hp{width:46px;height:2px;background:var(--line);flex:0 0 auto}
+.bb-field-hp i{display:block;height:100%;background:var(--cyan)}
+.bb-field-u.enemy .bb-field-hp i{background:var(--crim)}
+.bb-field-empty{font-family:var(--mono);font-size:9px;color:var(--faint);
+  text-align:center;padding:4px}
+</style>
+<script>
+/* THE FIELD SCREEN — every fielded unit on one screen, animated.
+
+   WHY IT IS NOT FOUR MORE SPRITE FEEDS. The sprite feed's own comment is
+   explicit that a second preview "has no business running a whole independent
+   copy of the tick/animation engine", and that holds harder at six units than
+   at one. So this runs ONE requestAnimationFrame for the entire screen and
+   steps every canvas inside it, pulling clips through spriteFeed.clipFor()
+   off the SAME already-loaded atlases the main feed animates from. Nothing
+   here loads, decodes or holds an image of its own.
+
+   WHY THE DOM IS REBUILT ONLY ON A REAL CHANGE. renderBroadcast() runs often.
+   Rebuilding the row each time would reset every animation to frame 0 on every
+   render, so the fielded roster is reduced to a signature string and the row
+   is only rebuilt when that string actually changes. Between rebuilds the
+   render call is a no-op and the loop just keeps stepping.
+
+   WHY IT STOPS. The loop cancels itself the moment the row leaves the
+   document, so flipping to the map or unit screen costs nothing. */
+(function(){
+ "use strict";
+ if (window.__bbFieldScreen) return;
+
+ var raf = null, sprites = [], sig = "", host = null;
+
+ function fielded(e){
+  return (e && e.units || []).filter(function(u){ return u && !u.benched; });
+ }
+
+ /* A unit's own id, its side, and whether it is down - those are the three
+    things that change what gets drawn. Name is in too so a rename re-labels. */
+ function signature(list){
+  return list.map(function(u){
+   return [u.id, u.side, u.name, (u.dead?"d":u.down?"o":"u")].join(":");
+  }).join("|");
+ }
+
+ function hpOf(u){
+  try {
+   var cur = +u.hp || 0, max = +u.hpMax || 0;
+   if (!max && u.integMax) { cur = +u.integ || 0; max = +u.integMax || 0; }
+   if (!max) return null;
+   return Math.max(0, Math.min(1, cur / max));
+  } catch (err) { return null; }
+ }
+
+ function build(box, e){
+  var list = fielded(e);
+  var mine = list.filter(function(u){ return u.side !== "enemy"; });
+  var theirs = list.filter(function(u){ return u.side === "enemy"; });
+
+  box.innerHTML = "";
+  host = document.createElement("div");
+  host.className = "bb-field";
+  box.appendChild(host);
+  sprites = [];
+
+  [["enemy", "Hostiles", theirs], ["team", "Your side", mine]].forEach(function(pair){
+   var side = pair[0], head = pair[1], units = pair[2];
+   var sec = document.createElement("div");
+   sec.className = "bb-field-side";
+   sec.innerHTML = '<div class="bb-field-head ' + side + '">' + head +
+                   ' &middot; ' + units.length + '</div>';
+   var row = document.createElement("div");
+   row.className = "bb-field-row";
+   sec.appendChild(row);
+   host.appendChild(sec);
+
+   if (!units.length){
+    row.innerHTML = '<div class="bb-field-empty">none fielded</div>';
+    return;
+   }
+   units.forEach(function(u){
+    var clip = null;
+    try { clip = window.spriteFeed && window.spriteFeed.clipFor ? window.spriteFeed.clipFor(u) : null; }
+    catch (err) { clip = null; }
+
+    var cell = document.createElement("div");
+    cell.className = "bb-field-u " + side + ((u.dead || u.down) ? " down" : "");
+    if (clip){
+     var cv = document.createElement("canvas");
+     cv.width = clip.cw; cv.height = clip.ch;
+     cell.appendChild(cv);
+     sprites.push({ cv: cv, cx: cv.getContext("2d"), clip: clip, i: 0, acc: 0, drawn: -1 });
+    } else {
+     /* No art yet is a normal state for most of the roster, so it says so
+        quietly at the same size rather than collapsing the row. */
+     var ph = document.createElement("div");
+     ph.className = "bb-field-empty";
+     ph.textContent = "no sprite";
+     cell.appendChild(ph);
+    }
+    var nm = document.createElement("div");
+    nm.className = "bb-field-n";
+    nm.textContent = u.name || "?";
+    cell.appendChild(nm);
+    var frac = hpOf(u);
+    if (frac !== null){
+     var bar = document.createElement("div");
+     bar.className = "bb-field-hp";
+     bar.innerHTML = '<i style="width:' + Math.round(frac * 100) + '%"></i>';
+     cell.appendChild(bar);
+    }
+    row.appendChild(cell);
+   });
+  });
+
+  fit();
+  sprites.forEach(function(s){ paint(s); });
+ }
+
+ /* The canvases are sized in CSS pixels to whatever room the screen actually
+    has, measured after layout - the same discipline the battle map uses, and
+    for the same reason: a percentage height here resolves against a parent
+    that has not been sized yet and silently collapses. */
+ function fit(){
+  if (!host) return;
+  var rows = host.querySelectorAll(".bb-field-row");
+  rows.forEach(function(row){
+   var cells = row.querySelectorAll(".bb-field-u canvas");
+   if (!cells.length) return;
+   var avail = Math.max(1, row.clientHeight - 16);
+   var wide = Math.max(1, row.clientWidth - (cells.length + 1) * 8);
+   var per = wide / cells.length;
+   cells.forEach(function(cv){
+    var z = Math.min(avail / cv.height, per / cv.width, 2);
+    if (!isFinite(z) || z <= 0) z = 0.5;
+    cv.style.height = Math.round(cv.height * z) + "px";
+    cv.style.width = Math.round(cv.width * z) + "px";
+   });
+  });
+ }
+
+ function paint(s){
+  var c = s.clip, idx = c.frames[s.i % c.frames.length];
+  if (idx === s.drawn) return;
+  s.drawn = idx;
+  var sx = (idx % c.cols) * c.cw, sy = Math.floor(idx / c.cols) * c.ch;
+  s.cx.imageSmoothingEnabled = false;
+  s.cx.clearRect(0, 0, s.cv.width, s.cv.height);
+  try { s.cx.drawImage(c.img, sx, sy, c.cw, c.ch, 0, 0, s.cv.width, s.cv.height); }
+  catch (err) {}
+ }
+
+ var last = 0;
+ function tick(now){
+  if (!host || !host.isConnected){ raf = null; sprites = []; host = null; sig = ""; return; }
+  raf = requestAnimationFrame(tick);
+  var dt = last ? Math.min(now - last, 250) : 0;
+  last = now;
+  for (var k = 0; k < sprites.length; k++){
+   var s = sprites[k], c = s.clip, step = 1000 / (c.fps || 24);
+   s.acc += dt;
+   while (s.acc >= step){
+    s.acc -= step;
+    s.i += 1;
+    if (s.i >= c.frames.length){
+     /* A held clip - a death, a collapse - arrives and stays arrived,
+        the same rule the main feed follows for HOLD_LAST roles. */
+     if (c.hold){ s.i = c.frames.length - 1; s.acc = 0; break; }
+     s.i = 0;
+    }
+   }
+   paint(s);
+  }
+ }
+
+ window.__bbFieldScreen = function(box, e){
+  if (!box) return;
+  var list = fielded(e), next = signature(list);
+  if (next !== sig || !host || !host.isConnected || host.parentNode !== box){
+   sig = next;
+   build(box, e);
+  } else {
+   fit();
+  }
+  if (!raf){ last = 0; raf = requestAnimationFrame(tick); }
+ };
+
+ /* Exposed so the console can confirm it is live and see what it is driving. */
+ window.__bbFieldInfo = function(){
+  return { live: !!raf, canvases: sprites.length,
+           units: sig ? sig.split("|").length : 0, sig: sig };
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 52 -->
+
 </body>
 </html>
