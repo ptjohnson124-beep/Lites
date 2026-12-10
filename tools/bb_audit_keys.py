@@ -3,7 +3,12 @@
 
 Matches by IMAGE CONTENT, not by filename: every cast atlas is decoded from
 its embedded base64 data URI, three frames are sampled from each keyed clip,
-and each is matched against every same-length clip in sprites/.
+and each is matched against every clip in sprites/ of the same length -- counted
+either raw or after dedupe, because a clip that repeats a cell is packed with
+that cell stored ONCE. Brit's idle is the first such clip in the project: her
+dance plays cells 3 and 4 twice, so 38 frames pack to 36 cells, and gating on
+the raw count alone excluded her only correct candidate and reported her as
+unkeyed when she was keyed correctly.
 
 Correct matches score about 0.008 to 0.03. Anything above 0.05 is not a match.
 
@@ -36,6 +41,25 @@ def feat(im):
     al = a[..., 3]
     return np.concatenate([al.ravel(), (a[..., :3] * al[..., None]).reshape(-1)])
 
+_UNIQ = {}
+def uniq_len(key, frames):
+    """How many DISTINCT drawings a disk clip holds.
+
+    A played frame is not a drawing: a pose repeated for pacing is written out
+    once per slot in the animation but packed into the atlas once. Comparing a
+    keyed clip's cell count against a disk clip's raw frame count therefore
+    misses exactly the clips that use repeats. Exact equality is the right test
+    because the repeats come from re-emitting the same array, not from
+    redrawing -- so they are bit-identical, and a tolerance would risk
+    collapsing two genuinely different held poses into one.
+    """
+    if key not in _UNIQ:
+        seen = []
+        for f in frames:
+            if not any(np.array_equal(f, g) for g in seen): seen.append(f)
+        _UNIQ[key] = len(seen)
+    return _UNIQ[key]
+
 def main():
     html = sys.argv[1] if len(sys.argv) > 1 else sys.exit(__doc__)
     sdir = sys.argv[2] if len(sys.argv) > 2 else "sprites"
@@ -67,7 +91,8 @@ def main():
                 if g is not None: gs.append(g)
             best = (9.0, None)
             for k, frames in disk.items():
-                if not frames or len(frames) != len(ns): continue
+                if not frames: continue
+                if len(ns) not in (len(frames), uniq_len(k, frames)): continue
                 t = sum(min(np.abs(g - f2).mean() for f2 in frames) for g in gs) / max(1, len(gs))
                 if t < best[0]: best = (t, k)
             rows.append((e["key"], clip, len(ns), best[1], best[0]))
