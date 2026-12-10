@@ -10,7 +10,8 @@ toward Dahlia.
 | | |
 |---|---|
 | Height (in game) | **155** — set at pack time |
-| Legs | hare hind legs built as cyberware |
+| Legs | normal human structure, heavily armoured cyberware, visible pistons |
+| Feet | rabbit's — long, four close-set toes, soft pads |
 | Build | teenager, four and a half heads |
 
 155 puts him between Z at 152.4 and Maverick at 161.1, and just above Dahlia
@@ -29,29 +30,16 @@ The ears are prosthetic — the user's "dilate and move robotically" — but the
 prompt keeps them soft and dark as drawn and puts the machinery only in a hinged
 collar at the base. Making the ears themselves metal would lose the portrait.
 
-Legs are a hare's hind legs built as cyberware — the user's note that they are
-mechanical *because of the codex*. The first version got this wrong by
-describing machinery with a leg shape attached: a bare strut shin, an exposed
-compression spring, "narrow machine feet". The prompt now gives the anatomy
-first and the material second.
+Legs are **normal human legs** — hip, thigh, a forward-bending knee, a straight
+shin — rebuilt as heavy cyberware. The one animal part is the **foot**: long,
+roughly half again a human foot, four close-set toes, soft dark pads.
 
-The anatomy that matters is that the joint people read as a backward knee is
-really the **hock**, the ankle, and it sits high — roughly level with the knee,
-not down near the ground. The knee itself is low, points forward and is tucked
-against the thigh. Below the hock runs a **long foot**, about as long as the
-shank, ending in four close-set toes with soft pads. He stands on the toes and
-the front half of that foot with the hock lifted clear behind him, which is a
-hare's coiled stance and is what pays for the in-place hops in the idle.
-
-Only then is it made machine: smooth fitted plating that follows the muscle,
-fine seams, joint caps, a synthetic tendon through the shank, tidy cable runs,
-matte dark with a few bright accents. Explicitly refused: exposed springs,
-pistons, coils and hydraulics; skeletal or scrap-built legs; blades, hooves,
-stilts or clawed paws for feet.
-
-He is scuffed and carries **dried** blood — dark red-brown, old, on both hands
-and up the wrists and across the jacket front. Face and lenses stay clean so the
-glasses can glint.
+The machinery is the point and it should be busy: overlapping armour panels, a
+domed knee cap, **visible polished piston rods** sliding into cylinder housings
+alongside the shin and behind the thigh, hydraulic lines between the plates,
+exposed pivot bolts and rotary collars at the knee and ankle, heat vents on the
+shin. Matte dark armour with the piston rods left bright so they read as moving
+parts.
 
 ## The weapon
 
@@ -181,3 +169,23 @@ above Dahlia at 150.0.
 To apply once he is packed: `unit = median idle body px * 89.75 / 155`, written
 to both `web/rennik_atlas.json` and `web/rennik_atlas.js` from the same parsed
 object, since those two have desynced before when patched separately.
+
+## Take 3 — and where I had it wrong
+
+`ref/take3_legs_wrong.webp` — except the legs were not wrong, I was. Three
+takes running I pushed a hare's hind leg with a backward hock, and three takes
+running the user said it looked strange. It does: a hare hind leg under a
+humanoid torso reads as a drawing mistake rather than as a design. The user's
+call is normal human legs with a rabbit's **foot**, which keeps the codex
+visible in the one place it can be read at sprite scale without the silhouette
+going wrong.
+
+I also had the machinery backwards. My prompt refused "exposed springs,
+pistons, coils, shock absorbers or hydraulics" and asked for a smooth fitted
+shell — the opposite of what was wanted. Pistons are now required and specified:
+polished rods in cylinder housings, at least one per segment, left bright so
+they read as moving parts against matte armour.
+
+What take 3 did get right and is now locked: the four-and-a-half-head teenage
+build, the collar zipped high with the grin above it, and the three blades on a
+visible belt harness at waist height.
