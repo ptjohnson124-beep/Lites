@@ -353,3 +353,52 @@ He has done this before and he will do it again.
 Frame 12 is the only frame with NO blade at all — just the empty hilt in
 his hand.
 ```
+
+---
+
+# THE IDLE, BUILT
+
+**Registration: none, and that is correct rather than lazy.** He hangs from
+cables anchored above the frame, so the fixed point of the whole clip is
+where those cables enter the top edge — and the generator held it:
+
+```
+cable bundle x   226.1 - 229.7   = 3.7 px
+ink top          0 - 1           = 1 px
+head x           239.0 - 253.1   = 14.2 px   <- his head lolling and lifting
+```
+
+The cells arrive registered to better than four pixels. Correcting anything
+would be fighting noise, and correcting on the head would cancel the 14 px
+of loll that is the performance. This is the first clip in the project that
+needed no seating at all, and the reason is in the prompt: it opened with
+"HE STAYS PUT — same height, same horizontal position, the cables are
+anchored and TAUT and do not swing."
+
+## Timing — the eye is the clip
+
+| frames | ms | |
+|---|--:|---|
+| 1–4 | 200 / 200 / 180 / 160 | limp, wires slipping, tension gathering |
+| **5–6** | **320 / 280** | **HIS EYE APPEARS.** 600 ms — a fifth of the whole loop on the two frames where a person is visible |
+| **7** | **120** | it tears into bands and is gone |
+| 8 | 160 | he gets a hand on a cable |
+| 9–11 | 110 / 130 / 90 | THE PULL, then the grip slips — the fastest run in the clip |
+| 12 | 150 | dropping back |
+| 13–16 | 220–240 | limp, the wires settling |
+
+Slow to arrive, fast to lose. The pull is quick because it is panic, and it
+is over before it achieves anything.
+
+```
+SILHOUETTE median 36.7  max 95.7  CoV 0.43
+  sheet join 8->9  79.5      loop join 16->1  55.1
+edge density @90px 11.63
+```
+
+Median 36.7 sits mid-band and the edge density is the cleanest of any clip
+here. **The loop join at 55.1 is the one soft spot** — above the 36.7 median,
+because the loose wires did not quite crawl back to frame 1's arrangement.
+On a figure that is deliberately glitching it reads as part of the effect
+rather than as a seam, so it is left alone; if it ever grates, the fix is a
+repaint of frame 16 against frame 1, not a regeneration.
