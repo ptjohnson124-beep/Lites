@@ -76,6 +76,32 @@ Her expression is pinned hard, because *absorbed* is the whole character and a
 generator will reach for *cute* or *surprised*: lips parted, eyes wide and
 unfocused, brows flat. "Not happy, not sad, not surprised — simply gone."
 
+## Nisal's base — take 1, accepted
+
+`sprites/nisal/ref/ACCEPTED_base.webp`. Everything landed first time: the
+blade solid at the receiver and fading translucent toward the hooked tip with
+motes drifting inward, the four strapped canisters, the ribbon trailing off
+the haft, the sack wider than he is with pipe and cable through the tears, and
+the cracked screen carrying a blank chat thread.
+
+### The facing question, settled again from the code
+
+Asked whether he should face right, "aren't most sprites like that". He should
+not, and the file says so rather than the convention: all four `drawImage`
+calls in the tracker are straight blits, source rect to dest rect, and
+`ctx.scale`, `ctx.translate`, `ctx.setTransform` and `ctx.save` appear **zero
+times** in the whole document. The only `scaleX(-1)` is CSS on a viewport
+corner decoration. There is no facing system to face the wrong way for.
+
+It measures well too. His whole-sprite balance is **−0.4%** of width, dead
+level, because the sack on one side and the blade on the other cancel. His
+body alone leans **+7.2%**, which puts him beside Mr. Stranger at +7.1 and
+Kevanna at +6.9, in a cast already spanning −3.6 to +7.1.
+
+Facing right would only pay in a side-view game where sprites turn toward an
+opponent. This tracker shows one subject at a time, head-on, with no opponent
+in frame.
+
 ## Still to come
 
 Idles. Brit's is the interesting one — the user wants trend hand motions, the
