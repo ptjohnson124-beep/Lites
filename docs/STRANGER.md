@@ -1206,3 +1206,57 @@ SILHOUETTE median 85.5  max 107.2   INTERIOR median 38.6
 
 High, as with every transformation here: the wing goes from folded to
 enclosing the whole figure.
+
+---
+
+# SEMI IDLE, BUILT  (role: `crowned`)
+
+**The cleanest sheets in the project, and the motion table verified itself.**
+
+```
+foot line      491-492   = 1 px
+boot-band x    171-177   = 6 px
+figure height  482-492   = 10 px  (2.0%)
+figure WIDTH   229-317   = 88 px  (34%)   <- the wing, which is the animation
+gold pixels    11 -> 89                   <- the crescent, peaking on frame 7
+```
+
+That last row is the check. The prompt asked for the collar to build to a
+hard PULSE on frame 7; the gold area peaks on frame 7 at 89 px against a
+resting 11–30. The wing opens across 1–7 and folds back across 8–16, exactly
+as written. Nothing had to be inferred from looking at it.
+
+Registration corrected one pixel vertically and six horizontally. Nothing
+normalised, nothing amplified — the 2% height variation is the tremor the
+prompt asked for and is left alone.
+
+## Timing
+
+210 ms base, quicker than his normal idle's 220, because `semiRitualized` is
+an active state in a way standing still is not. But frame 7 holds **320 ms**
+and frame 8 **260**, so the one moment the collar flares is also the one
+moment the clip stops. Same snap-and-hold grammar as his other clips, scaled
+down to an idle.
+
+```
+SILHOUETTE median 32.4  max 47.0  CoV 0.27
+INTERIOR   median 24.9
+  sheet join 8->9 45.5      loop join 16->1 31.6
+edge density @90px 15.49
+```
+
+Median mid-band, max well under the 70 ceiling, and **the loop join at 31.6
+is below the clip's own median** — the tightest closure of any loop here.
+
+## He is now four clips of five
+
+| role | clip | |
+|---|---|---|
+| `idle` | normal, brace locked | ✅ |
+| `ritualized` | semi transformation | ✅ |
+| `crowned` | semi idle | ✅ |
+| `cyberpsychosis` | full transformation | ✅ |
+| `unchained` | Ascendant idle | ⬜ prompt 8 |
+
+Packing waits for the fifth, so the atlas cell is sized once and the height
+measured once rather than four times.
