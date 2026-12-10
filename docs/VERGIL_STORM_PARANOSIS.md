@@ -241,3 +241,115 @@ ports on the RIGHT half only; one purple glitch wing DROOPING and shedding
 off his LEFT shoulder; a cyan ENERGY BEAM blade hanging from a loose hand;
 NO AXE ANYWHERE; cyan vector lines under his feet; plain white background.
 ```
+
+---
+
+# BASE ACCEPTED
+
+`ref/ACCEPTED_paranosis.png`. Everything v3 asked for landed: hanging from
+taut cables that leave the top of the frame, body slack with the feet
+dangling, head forward, the face unlit with a grimace and a dark trickle
+visible under the hair, the purple wing dropping and shedding shards off
+his left shoulder, and the cyan beam blade on a skeletal emitter hilt with
+slices displaced out of true. No axe.
+
+# PROMPT 9 — THE PARANOSIS IDLE
+
+Four threads, from the brief: more wires falling out of him and coiling
+around him, his eyes flashing and then glitching away, him pulling at the
+wires to no avail, and the blade glitching between sizes.
+
+**The shape it makes is a loop of futility,** which is exactly right for a
+condition the file says only incapacitation clears. He comes up, he is
+briefly *there* — the eyes are the only moment a person is visible in this
+sprite — and then he is taken, he fights, he fails, he goes slack, and the
+same wires crawl back to where they started.
+
+**The loop closes by making the wires the same wires.** They spill, coil,
+and settle into frame 1's arrangement again. Nothing accumulates, which
+keeps it loopable and says the right thing: this has happened before and it
+will happen again.
+
+**New chat. Attach `ref/ACCEPTED_paranosis.png`.**
+
+## 9A — frames 1 to 8
+
+```
+I am giving you a sprite of a small chibi figure hanging from cables. Draw
+an 8-frame idle animation of this exact character, as a single image: 2
+rows of 4, left to right, top row first.
+
+Same design, same colours, same rendering, same size. Plain white
+background, no text.
+
+=== HE STAYS PUT ===
+He hangs in the SAME PLACE in every frame — same height, same horizontal
+position. The thick cables above him are anchored and TAUT and do not swing.
+He does not drift, sway or rotate. Only what is listed below changes.
+
+THE STORY OF THESE 8 FRAMES: he is limp. Then something in him surfaces —
+his eyes appear for the first time — and it is taken away, and he starts to
+fight it.
+
+=== THE MOTION TABLE ===
+
+FR | BODY                      | HEAD           | EYES                        | LOOSE WIRES                      | BLADE
+ 1 | hanging limp              | forward, chin low | hidden in shadow         | one new wire slips from his collar | FULL length
+ 2 | limp                      | forward        | hidden                      | it falls and coils over his shoulder | STUB, a third as long
+ 3 | fingers twitch            | starting to lift | hidden                    | a second wire out of his cuff    | TOO LONG, half again
+ 4 | shoulders tighten         | half lifted    | a faint glint in the shadow | both wires coiling down his arm  | FULL
+ 5 | coming up                 | lifted, facing out | EYES FLASH — two clear human eyes, wide and frightened, suddenly visible under the hair | still falling | TOO LONG
+ 6 | straining                 | lifted, holding | eyes wide, terrified       | coils tightening on his arm      | STUB
+ 7 | straining harder          | lifted         | EYES GLITCH — torn sideways into bands and breaking apart | tightening | STUB
+ 8 | HE GRABS A CABLE with his free hand | lifted, teeth bared | GONE — black shadow again | he starts to haul on it | FULL
+
+EYES is the one event in this clip. For frames 1 to 4 his face is shadow
+with only a grimace in it, exactly like the reference. On frame 5 two real
+human eyes appear in that shadow — not glowing, just visible, wide and
+afraid, a person surfacing. On frame 7 they tear apart sideways into glitch
+bands, and on frame 8 there is nothing there again. Everything else in this
+animation is set dressing around those four frames.
+
+BLADE: the cyan beam changes LENGTH frame to frame and nothing else about
+it changes — same hilt, same angle, same hand. FULL is the length in the
+reference, STUB is about a third of that, TOO LONG is about half again.
+It should look like a projector that cannot hold a value.
+
+LOOSE WIRES are thin, separate from the thick cables holding him up. They
+come out of his collar and cuffs, fall, and wrap around his own arms and
+chest.
+```
+
+## 9B — frames 9 to 16
+
+```
+Now frames 9 to 16 of the same loop. Same rules, same position, plain
+white, no text.
+
+THE STORY: he pulls, with everything he has, and it does not work. He drops
+back. The wires crawl back to exactly where they started.
+
+FRAME 16 MUST MATCH FRAME 1.
+
+FR | BODY                          | HEAD          | EYES  | LOOSE WIRES                     | BLADE
+ 9 | PULLING, body twisted, cable taut | thrown back | black | more wires burst from his back | TOO LONG
+10 | pulling, everything he has    | back          | black | they whip outward               | TOO LONG
+11 | HIS GRIP SLIPS                | snapping forward | black | the cable recoils, wires fly loose | STUB
+12 | dropping back, limp           | hanging forward | black | falling over him               | GONE — only the hilt
+13 | limp, swinging very slightly  | hanging       | black | coiling around his chest        | STUB, flickering
+14 | limp                          | hanging       | hidden in shadow | still coiling, settling | FULL
+15 | limp, settling                | hanging       | hidden | nearly back where they started | FULL
+16 | limp, exactly as frame 1      | exactly as frame 1 | hidden | EXACTLY as frame 1       | FULL
+
+THE PULL, frames 9 and 10, is the only time his body is tense in the whole
+loop. The cable he is hauling on goes rigid and straight, his shoulder
+drags up, his coat pulls out of line. It achieves nothing.
+
+THE WIRES MUST COME BACK. The wires that spilled out are the SAME wires:
+by frame 16 they have crawled back into exactly the arrangement of frame 1,
+so the loop closes seamlessly. Nothing is left over, nothing accumulates.
+He has done this before and he will do it again.
+
+Frame 12 is the only frame with NO blade at all — just the empty hilt in
+his hand.
+```
