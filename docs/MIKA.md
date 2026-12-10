@@ -242,3 +242,56 @@ THE DRONE DOES NOT REACT TO EITHER OF THESE. It keeps bobbing on its
 schedule and keeps showing its silly little face through both frames, as if
 nothing occurred. That is the point.
 ```
+
+---
+
+# THE IDLE, BUILT — and the generator drew a floor
+
+Every cell came with a grey horizontal ground line under the figure. Left
+in, it keys as part of her and seats the sprite on a visible shelf. **It
+took four attempts to remove, and each failure said something about it:**
+
+1. **Clear rows by ink width.** Removed the strongest rows, left antialiased
+   remnants above and below.
+2. **Measure the boots' span from a band above the bottom, clear outside
+   it.** Measured the wrong thing — the line sits *below* the boots, so the
+   "bottom of the ink" was the line itself, not her.
+3. **Drop it as a disconnected component.** It is not disconnected: the line
+   runs edge to edge *through* her boots, making it one component with the
+   entire figure.
+4. **Vertical support.** ✅ Her soles have boot above them; a drawn floor has
+   nothing above it but white. Within the bottom band, any horizontal run
+   longer than 25 px with no ink six rows above it is floor. Pixels outside
+   the boots' span go outright, which takes the line's wings and the drop
+   shadow with them.
+
+Worth keeping in the pipeline — any future sheet that arrives with a drawn
+floor can reuse `strip_floor` as written.
+
+## Measured
+
+```
+SILHOUETTE median 24.1  max 29.7  CoV 0.15
+INTERIOR   median 18.8
+  sheet join 8->9 20.9      loop join 16->1 24.7
+edge density @90px 14.76
+```
+
+CoV 0.15 ties the most even clip in the project. Nothing in this animation
+lurches, which is correct for her.
+
+## The tells
+
+**The glint landed on frame 9** — a bright specular streak across the
+headset band, with the band dull on 8, 10, 11 and 12 either side. Confirmed
+by cropping the frames side by side.
+
+**The grin cannot be confirmed from a still** and that is the design working
+as intended — it is a few pixels at one corner of her mouth, under hair, on
+a head tilted down. It is for people who look twice.
+
+Timing: 110 ms on the glint, the shortest frame in the clip, because a
+specular flash that lingers stops reading as a flash. **520 ms across the
+two grin frames**, deliberately *not* rushed — "you could miss it" is a
+property of its SIZE, not its duration, and making it both tiny and brief
+would mean nobody ever saw it at all.
