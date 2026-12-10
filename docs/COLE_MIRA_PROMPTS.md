@@ -149,3 +149,47 @@ outline but adds **a second translucent copy of her standing offset to one
 side, lagging**, held over two frames while it dissolves. Still no silhouette
 cost on her own body, far more visible, and closer to her canon — a waveform
 the storm can play more than once.
+
+
+---
+
+# v4 — the red arm, and the circuit
+
+Two problems with v3's sheets.
+
+**The red arm went to Mira.** It came back floating at the far left of every
+cell, beside her, reading as hers. It is Cole's, and it is the one piece of him
+that is detached, so a generator with two figures and one loose limb will
+attach it to whichever it likes. v4 pins it three ways: it belongs to Cole, it
+is on the VIEWER'S RIGHT which is the far side from Mira, and there is exactly
+ONE red arm in the picture and Mira has no mechanical parts at all. The
+refusals repeat it, because a single statement has not held for three versions.
+
+**The idle needed a reason to loop.** The user's beat — Mira circles him,
+glitching, and Cole does a double take to find her — is a *circuit*, which is
+exactly what an idle wants: she leaves, goes round, and comes back to where she
+started, so the loop closes because the journey closed.
+
+| frames | |
+|---|---|
+| 1–2 | home, Mira on Cole's left |
+| 3–4 | she glitches out, leaving a cyan after-image |
+| 5–6 | Cole notices the gap and turns his head the WRONG way |
+| 7–8 | she reappears on his right; he is still looking left |
+| 9 | **the double take** — head whips round mid-snap, hair trailing |
+| 10–11 | he finds her; his eyes flare violet, colour only |
+| 12 | he faces front, she settles on his right |
+| 13–14 | she glitches out again — **and this time he does not react at all** |
+| 15–16 | she reappears on his left, home, back to frame 1 |
+
+The second disappearance is the one that makes it an idle rather than a gag:
+he has stopped looking. It also costs nothing, because "Cole does not move" is
+the cheapest frame there is.
+
+Only Cole's **head** turns — his body stays square and his feet never move,
+which keeps the dead-on house standard intact through a beat that is entirely
+about him turning.
+
+The arm had to be placed deliberately for the circuit to work: it floats HIGH,
+at shoulder height and above, so that when Mira arrives on that same side there
+is room for her underneath it.

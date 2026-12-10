@@ -1,0 +1,98 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of two characters
+standing TOGETHER, pressed close. This is the SECOND HALF of a loop whose
+first half already exists.
+
+IMAGE A shows Cole and Mira and their designs. IMAGE B is Cole alone, IMAGE C
+is Mira alone. IMAGE D is the cast style reference.
+
+IMAGE E IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match it
+exactly - line weight, colours, sizes, how close the two of them stand, and
+the ground line. THE TOP-LEFT CELL OF IMAGE E IS FRAME 1, and the last cell of
+this new sheet, frame 16, must be a near-copy of it. Look at it first.
+
+===========================================================================
+READ THIS FIRST - THE RED ARM BELONGS TO COLE
+===========================================================================
+THE FLOATING RED MECHANICAL ARM IS COLE'S. IT IS NOT MIRA'S.
+- It floats beside COLE'S RIGHT SHOULDER, which is the VIEWER'S RIGHT, high,
+  at shoulder height and above, with a visible gap. Detached, never attached.
+- IT IS NEVER ON MIRA'S SIDE, never beside or above or behind her, never
+  between them. It stays on the viewer's right for all 8 frames even while
+  Mira is standing on that side - it floats HIGH, above her head.
+- THERE IS ONLY ONE RED ARM IN THE PICTURE. Mira has no mechanical arm of any
+  kind. Her arms are her own, in white coat sleeves, hands tucked in her coat.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE E
+===========================================================================
+Frame 8, the last cell of IMAGE E: Mira has glitched from Cole's left round to
+his RIGHT - the viewer's right - and is standing solid and pressed against him
+there, looking up at him. COLE IS STILL LOOKING THE WRONG WAY, his head turned
+to the VIEWER'S LEFT at the empty space where she used to be. His body is
+square to the camera and his feet have not moved.
+
+This sheet is his double take, and then her trip back.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- COLE'S FEET stay in the same two spots. He never steps, walks or turns his
+  BODY. Only his HEAD turns.
+- They stay PRESSED TOGETHER whenever they are side by side - her shoulder
+  overlapping his arm, her hair across his sleeve, outlines merging into one
+  shape.
+- Cole is 3 heads tall, head exactly 1/3 of his height. Mira is 90% of his
+  height; her crown reaches his eyebrows.
+- Both face DEAD-ON toward the viewer; only Cole's head turns.
+- MIRA HAS NO NECK - hair and raised collar are ONE unbroken mass. Her lower
+  face stays inside the collar.
+- Cole's REVOLVER stays low at his hip. Mira carries no weapon.
+- The ground line matches IMAGE E in all 8 cells. The camera never moves.
+
+===========================================================================
+FRAMES 9 TO 16
+===========================================================================
+9.  THE DOUBLE TAKE. Cole's head WHIPS from the viewer's left round to the
+    VIEWER'S RIGHT and he finds her. Catch him mid-snap: head turning, hair
+    trailing behind the movement, eyes wide. Mira is pressed against his right
+    side, looking up at him, perfectly calm.
+10. He has found her. Head fully turned to the viewer's right, looking down at
+    her. She is looking up at him. Both still, the beat landing.
+11. COLE'S EYES FLARE BRIGHT VIOLET, syncing to the light from her vial. This
+    is a COLOUR change only - his head and body do not move at all from frame
+    10, only the brightness of his eyes.
+12. He faces FRONT again, head straightening back to the camera, eyes dimming
+    back to normal. Mira stays pressed against his right, settling in, face
+    tucking back down into her collar.
+13. MIRA GLITCHES OUT AGAIN, this time from the VIEWER'S RIGHT. Horizontal
+    scan bands, offset sideways. COLE DOES NOT REACT AT ALL - he is facing
+    front, unbothered, and does not turn his head. He has given up.
+14. She is GONE from the viewer's right. A flat translucent CYAN AFTER-IMAGE
+    of her fades there. Cole still facing front, still not reacting. His red
+    arm still floating high on the viewer's right, now alone.
+15. MIRA REAPPEARS BACK ON THE VIEWER'S LEFT, her home side, assembling out of
+    scan bands with a thin cyan arrival seam, pressing in against Cole's left
+    exactly as she stands in frame 1. Cole has not moved.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE E. Mira solid and settled
+    against Cole's LEFT, the viewer's left. Cole facing front. Red arm high on
+    the viewer's right. Breath low, flame low, braid centred, panels back at
+    their frame-1 positions, halo turned by one dash gap. The ONLY differences
+    from that cell are that the braid is a few pixels off dead centre and the
+    flame is a touch lower. Draw this frame by copying the top-left cell of
+    IMAGE E and changing only those two things.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT put the red arm on Mira's side, or give Mira any mechanical arm.
+  Exactly one red arm, on the viewer's right, Cole's, floating high.
+- Do not leave a gap between them whenever they are side by side.
+- Do not let Cole turn his BODY or move his feet. Only his head turns.
+- Do not have Mira walk or step. She GLITCHES between positions.
+- Do not have Cole react in frames 13 and 14. Not reacting is the joke.
+- Do not draw the after-image as a second character. It is a flat, featureless,
+  translucent cyan silhouette.
+- Do not give Mira a neck or expose her mouth and chin.
+- Do not move anything but the eye colour in frame 11.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.
