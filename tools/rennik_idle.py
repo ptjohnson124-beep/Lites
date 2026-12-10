@@ -86,30 +86,16 @@ def shift_y(f, dy):
 TARGET = 408
 F = [shift_y(f, TARGET - int(boots(f)[1])) for f in F]
 
-ORDER = [7,8,9,10,11,12,13,14,15,16,1,2,3,4,5,6]
-# Re-timed faster. He is impatient, so the clip should feel restless; the
-# first pass ran 3760 ms and read as measured rather than twitchy. Frames in
-# the middle of a slow change are cut shortest, poses held before an ear snap
-# keep a little more so the snap registers, and the two scratch frames and the
-# frame before the loop join keep the most, since those are the only moments
-# he is actually still.
-# The glasses gesture runs positions 14, 15, 16 and 1 - measured as skin
-# pixels in the upper third, which peak at 935, 711, 932 and 791 against a
-# ~500 baseline - so it carries straight across the loop join. Position 15 is
-# the adjust itself: its largest lens blob drops to 263px against ~600
-# elsewhere, so the glint genuinely changes there and was simply too brief to
-# read. Those four frames now hold 1070 ms between them instead of 740.
-# The twitchy ear section is trimmed to pay for most of it, so the clip only
-# grows 170 ms overall and still reads restless. Position 16 can afford the
-# longest hold of all because it is the loop join, the stillest step at 4.84.
-# Positions 8 to 12 are a SPRING, found by measuring head-to-ground height
-# rather than the figure's bottom - his toes never leave the ground, so the
-# bottom is flat at 405-411 and says nothing, while his head travels 363 ->
-# 394 -> 378, a 31px range, 8.1% of his height. Timed as a spring: the
-# compressed frame HOLDS to load, the extension is the fastest frame in the
-# clip at 90 ms so it snaps, and the apex HOLDS so the top of it registers.
-DUR   = [200,130,120,130,150,150,140,200, 90,190,130,150,150,240,300,330]
-assert len(ORDER) == len(DUR) == 16 and all(d % 10 == 0 for d in DUR)
+# The spring is carried by exactly TWO drawn frames. Measured as head-to-
+# ground height against a 384px baseline, every frame sits within +/-6 except
+# drawn 14 at -22 (the compression) and drawn 16 at +10 (the extension). So
+# removing it needs no regeneration: drop those two cells and the head range
+# falls from 31px to 8px, which is ordinary breathing. The loop join is
+# untouched at 4.84 and the worst step actually improves, from 71.4 to 62.3,
+# because the extended frame was what caused it.
+ORDER = [7,8,9,10,11,12,13,15,1,2,3,4,5,6]
+DUR   = [200,130,120,130,150,150,150,150,150,150,150,240,300,330]
+assert len(ORDER) == len(DUR) and all(d % 10 == 0 for d in DUR)
 S = [F[i-1] for i in ORDER]
 
 def step(a,b):
@@ -120,10 +106,11 @@ def step(a,b):
 
 print(f'\n{"pos":>4}{"drawn":>7}{"ms":>6}{"sil":>8}{"int":>8}')
 sils=[]
-for i in range(16):
-    j=(i+1)%16
+N=len(S)
+for i in range(N):
+    j=(i+1)%N
     s,it = step(S[i],S[j]); sils.append(s)
-    tag='  <-- LOOP JOIN' if i==15 else ''
+    tag='  <-- LOOP JOIN' if i==N-1 else ''
     print(f'{i+1:4d}{ORDER[i]:7d}{DUR[i]:6d}{s:8.2f}{it:8.2f}{tag}')
 a=np.array(sils)
 print(f'\nmedian {np.median(a):.2f}  max {a.max():.2f}  CoV {a.std()/a.mean():.2f}  total {sum(DUR)} ms')

@@ -106,3 +106,28 @@ Both lenses glint in every frame, 2018–2603 white pixels with no variation, so
 he never shows an eye in the clip while his approved base shows one lens
 glinting and one eye reading. Not fixable in the pipeline — painting an eye
 back in is beyond what the keying pass should attempt — and left standing.
+
+## The spring removed, without a rebuild
+
+The user wanted it gone. It did not need new sheets, because the spring is
+carried by exactly **two** drawn cells.
+
+Measured as head-to-ground height against a 384px baseline, every frame sits
+within ±6 except **drawn 14 at −22** (the compression) and **drawn 16 at +10**
+(the extension). Dropping those two leaves 14 frames whose head height runs
+382–386 with one dip to 378 — a range of **8px against the spring's 31**,
+which is ordinary breathing rather than a jump.
+
+Three things get better rather than worse:
+
+- the loop join is untouched at **4.84**
+- the worst step in the clip **improves from 71.4 to 62.3**, because the
+  extended frame was what caused it
+- the median falls from 38.07 to **35.38**
+
+Final: 14 frames, 2500 ms, 179 ms a frame, top gap 6.4%.
+
+The lesson is the same one as the bad measurement that preceded it: knowing
+*which* frames carry a beat is worth measuring before deciding what to do
+about the beat. "Remove the hop" sounded like a regeneration and was two
+deletions.
