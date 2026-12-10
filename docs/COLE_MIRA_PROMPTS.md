@@ -193,3 +193,36 @@ about him turning.
 The arm had to be placed deliberately for the circuit to work: it floats HIGH,
 at shoulder height and above, so that when Mira arrives on that same side there
 is room for her underneath it.
+
+
+## v4 sheet 1 — the arm, and why it is a repaint
+
+The frames themselves came back right: Mira glitches out leaving a cyan
+after-image, Cole turns his head the wrong way, she reappears on his far side
+while he is still looking left. That is the beat, and it works.
+
+The arm is still wrong, but differently from before. It is on the correct side
+now. What it does instead is *move*, measured across the eight cells:
+
+| | |
+|---|---|
+| pixel count | 1157 – 1546, a **30.6%** swing |
+| horizontal centroid | 359.8 – 420.5, **60.7px** of slide |
+| vertical centroid | 71.7 – 190.9, **119.2px** — cell 8 jumps it up bodily |
+| bbox | 27–56px wide, 55–101px tall |
+
+And in several cells its shoulder cap sits on top of Cole's hair rather than
+clear of him, which is the "clipping" read.
+
+Part of that is my fault: v4's prompt said the arm floats "HIGH, at shoulder
+height and above", so that Mira would have room underneath when she arrived on
+that side. The generator applied it only in the cell where she is there, which
+is exactly the instruction producing exactly the jump.
+
+Because the frames are good, the fix is a **repaint of this sheet** rather than
+a regeneration — the Z-corkscrew pattern. `cole_mira_v4_ARM_REPAINT.txt` holds
+everything constant and changes only the arm: same size, same shape, same
+position in all eight cells, a visible gap of about a third of a head's width
+between it and Cole, and — the correction to my own instruction — **it does not
+move out of Mira's way**. Where she crosses it, she is simply drawn in front
+and the arm is partly hidden behind her.
