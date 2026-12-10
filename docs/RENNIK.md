@@ -26,10 +26,25 @@ The ears are prosthetic — the user's "dilate and move robotically" — but the
 prompt keeps them soft and dark as drawn and puts the machinery only in a hinged
 collar at the base. Making the ears themselves metal would lose the portrait.
 
-Legs are machine from mid-thigh: plated thigh shell, a knee that bends
-**backward**, a bare strut shin, and a compression spring at the ankle, standing
-on the balls of narrow machine feet with the heels off the ground. That is what
-pays for the in-place hops in the idle.
+Legs are a hare's hind legs built as cyberware — the user's note that they are
+mechanical *because of the codex*. The first version got this wrong by
+describing machinery with a leg shape attached: a bare strut shin, an exposed
+compression spring, "narrow machine feet". The prompt now gives the anatomy
+first and the material second.
+
+The anatomy that matters is that the joint people read as a backward knee is
+really the **hock**, the ankle, and it sits high — roughly level with the knee,
+not down near the ground. The knee itself is low, points forward and is tucked
+against the thigh. Below the hock runs a **long foot**, about as long as the
+shank, ending in four close-set toes with soft pads. He stands on the toes and
+the front half of that foot with the hock lifted clear behind him, which is a
+hare's coiled stance and is what pays for the in-place hops in the idle.
+
+Only then is it made machine: smooth fitted plating that follows the muscle,
+fine seams, joint caps, a synthetic tendon through the shank, tidy cable runs,
+matte dark with a few bright accents. Explicitly refused: exposed springs,
+pistons, coils and hydraulics; skeletal or scrap-built legs; blades, hooves,
+stilts or clawed paws for feet.
 
 He is scuffed and carries **dried** blood — dark red-brown, old, on both hands
 and up the wrists and across the jacket front. Face and lenses stay clean so the

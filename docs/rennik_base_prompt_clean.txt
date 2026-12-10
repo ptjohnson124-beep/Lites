@@ -42,19 +42,39 @@ HIS FACE AND HEAD - copy IMAGE A exactly
   Not cheerful, not bubbly, not wide-eyed, not sad, not angry.
 
 ===========================================================================
-HIS LEGS - reverse-jointed prosthetics
+HIS LEGS - rabbit cyberware
 ===========================================================================
-Both legs are machine from the mid-thigh down and they are REVERSE-JOINTED,
-bending BACKWARDS at the knee the way a hare's hind legs do.
-- Mid-thigh: a plated armour shell over the top of the limb.
-- The joint bends BACKWARD, not forward. This is the most important thing about
-  his legs and it must be obvious at a glance.
-- Below it, a bare metal shin strut, thin and exposed, with visible cabling.
-- At the ankle, a COMPRESSION SPRING or piston, clearly visible, built to
-  launch him.
-- He stands on the balls of narrow machine feet, heels OFF the ground, the way
-  an animal that is about to jump stands.
-Everything above mid-thigh is an ordinary body in dark clothes.
+His legs are a HARE'S HIND LEGS, built as cyberware. His codex is a rabbit and
+these legs are the reason. They must read as a real animal's legs first and as
+machinery second - not as machinery with a leg shape bolted onto it.
+
+GET THE ANATOMY RIGHT FIRST. Draw a hare's hind leg:
+- A thick powerful UPPER THIGH, the heaviest, roundest part of the whole leg,
+  held close against his body.
+- The KNEE sits LOW and points FORWARD, mostly tucked against the thigh and
+  barely visible.
+- Below it, a long slim SHANK.
+- High up at the back is the HOCK - the ankle. THIS is the joint that bends
+  BACKWARD, and it is the one that makes a hare's leg look reverse-jointed.
+  It sits roughly level with his knee, not down near the ground.
+- Below the hock, a LONG FOOT, about as long as the shank, running down and
+  forward to the ground. This long foot is the most rabbit thing about him.
+- At the end of the foot, FOUR DISTINCT TOES, close together, the shape of a
+  rabbit's toes. Soft dark pads underneath.
+He stands on the toes and the front half of the long foot, with the hock lifted
+clear behind him - a hare's coiled resting stance, ready to push off.
+
+NOW MAKE IT CYBERWARE. The shape above never changes; only the material does:
+- SMOOTH FITTED PLATING over the thigh and the long foot, in clean panels that
+  follow the muscle the way good armour follows a limb. Curved, not boxy.
+- FINE SEAM LINES between the plates, and neat joint caps at the knee and hock.
+- Through the shank, a slim SYNTHETIC TENDON running taut from hock to toes,
+  and one or two tidy cable runs tucked along the bone line.
+- Matte dark material with a few bright accent panels. It should look like a
+  limb somebody paid good money for, not like salvage.
+- The toes are plated and articulated, with the soft dark pads kept underneath.
+The plating starts at the mid-thigh. Everything above that is an ordinary body
+in dark clothes.
 
 ===========================================================================
 HIS WEAPONS - three of them, behind his waist
@@ -100,8 +120,15 @@ REFUSALS - do none of these
 - Do not make him cute, sweet, bubbly or wide-eyed.
 - Do not make the rabbit ears stand up. They hang DOWN, as in IMAGE A.
 - Do not turn the ears into metal. Only the joint at their base is mechanical.
-- Do not bend his knees forward. They bend BACKWARD.
-- Do not give him normal feet, boots or shoes.
+- Do not bend the HOCK forward. It bends BACKWARD. The knee above it points
+  forward, low and tucked.
+- Do not give him normal feet, boots or shoes. The foot is LONG, like a
+  rabbit's, with toes.
+- Do not make the legs skeletal, scrappy, improvised or bolted together.
+- Do not put exposed springs, pistons, coils, shock absorbers or hydraulics on
+  them. The plating is smooth and fitted.
+- Do not turn the feet into blades, hooves, stilts, points or paws with claws.
+- Do not make the legs thin sticks. The thigh is thick and powerful.
 - Do not give him fewer or more than three blades, and do not put them at his
   hip or over his shoulder. They go behind his waist.
 - Do not draw the weapon as a plain katana. Without the orange motor housing it
