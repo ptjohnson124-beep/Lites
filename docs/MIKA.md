@@ -125,3 +125,120 @@ a tall funnel collar and GREEN PIPING on every seam; one hand in the
 kangaroo pocket; a small floating drone with one camera lens and a pale blue
 holographic emoticon; NO glow, NO aura, NO drama; plain white background.
 ```
+
+---
+
+# BASE ACCEPTED
+
+`ref/ACCEPTED_base.png`. Slouched, looking down at the phone, one hand in
+the kangaroo pocket, barcode and serial on her cheek, oversized grey anorak
+with green piping on every seam, headset band, and the drone projecting a
+blue holographic emoticon. No glow, no aura, nothing dramatic. She reads as
+a bored logistics worker, which is the brief.
+
+Her ink centroid sits +4.0% of width off the bbox centre, inside the cast's
+existing spread (Kevanna +6.9%, Mr. Stranger +7.1%), so she stages correctly
+despite the downward look.
+
+# PROMPT — Mika's idle (16 frames, two 2×4 sheets)
+
+**The machine is busy and she is not.** The drone carries all the visible
+motion — bobbing, tracking, cycling its little emoticon — while Mika does
+almost nothing: two thumb-scrolls and a slow blink. Same structural trick as
+Mr. Stranger's gold arm, and it keeps her sprite from ever looking like it
+is trying.
+
+**Then two tells, and both are deniable.** A sharp glint off her headset
+band on frame 9, and on frames 10–11 a grin so small you could miss it.
+Her record is that her real power *stays hidden here too* — so the idle gets
+to hint exactly once, at a size that most people will never catch.
+
+**The eyes must not change during the grin.** A mouth that moves while the
+eyes stay flat is unsettling; a mouth and eyes that move together is just a
+smile, and a smile would give the game away. **And the drone never reacts** —
+it keeps bobbing with its silly face through both tells. That obliviousness
+is what makes the moment land.
+
+At 90 px the glint is the part that reads. The grin is the reward for
+looking closely, and that is the correct distribution for her.
+
+## MIKA-A — frames 1 to 8
+
+```
+I am giving you a sprite of a green-haired girl with a small floating drone.
+Draw an 8-frame idle animation of this exact character, as a single image:
+2 rows of 4, left to right, top row first.
+
+Same design, same colours, same rendering, same size and the SAME FLOOR
+LINE in every frame. Plain white background, no text except the serial
+digits under the barcode on her cheek.
+
+=== WHAT MUST NOT MOVE, IN ANY FRAME ===
+  her feet, her legs, her stance, her hips, her shoulders, her head
+  position and angle, the coat, the phone, and the hand in her pocket.
+  Copy all of it frame to frame. She is standing at work, bored, barely
+  moving. The DRONE does the moving.
+
+=== THE MOTION TABLE ===
+
+FR | HER                      | FACE              | DRONE            | HOLOGRAM
+ 1 | thumb resting on phone   | neutral, looking down | at its LOWEST | emoticon A
+ 2 | THUMB SCROLLS once       | neutral           | rising           | emoticon A
+ 3 | still                    | neutral           | rising           | emoticon A
+ 4 | still                    | slow blink CLOSING| at its HIGHEST   | changes to emoticon B
+ 5 | still                    | eyes CLOSED       | highest, drifting a little sideways | emoticon B
+ 6 | still                    | eyes opening      | falling          | emoticon B
+ 7 | THUMB SCROLLS once       | neutral           | falling          | emoticon B
+ 8 | still                    | neutral           | at its LOWEST    | changes to emoticon C
+
+DRONE is the small sphere beside her head. It HOVERS — it rises and falls
+in a slow smooth bob over these 8 frames, about half its own height, and
+drifts a little sideways at the top. Its single camera lens stays pointed
+the same way. The blue holographic cone under it moves with it.
+
+HOLOGRAM is the little cartoon face inside that blue cone. Use three
+different simple emoticons across the loop and change between them on the
+frames listed. They are just a work assistant's idle faces.
+
+HER FACE stays NEUTRAL and bored the whole way through these eight frames.
+The only thing it does is one slow blink on frames 4-6.
+```
+
+## MIKA-B — frames 9 to 16
+
+```
+Now frames 9 to 16 of the same loop. Same rules, same floor line, plain
+white background.
+
+THIS HALF CONTAINS TWO VERY SMALL EVENTS. Both must be easy to miss.
+
+FRAME 16 MUST MATCH FRAME 1 so the loop closes.
+
+FR | HER                | FACE                                   | HEADSET BAND        | DRONE   | HOLOGRAM
+ 9 | still              | neutral                                | A SHARP GLINT runs across it | lowest | emoticon C
+10 | still              | ONE CORNER OF HER MOUTH LIFTS slightly | fading              | rising  | emoticon C
+11 | still              | that tiny lift is still there          | dull again          | rising  | emoticon C
+12 | still              | gone — neutral again                   | dull                | highest | changes to emoticon A
+13 | THUMB SCROLLS once | neutral                                | dull                | highest, drifting | emoticon A
+14 | still              | neutral                                | dull                | falling | emoticon A
+15 | still              | neutral                                | dull                | falling | emoticon A
+16 | still, exactly as f1 | neutral, exactly as f1               | dull                | at its LOWEST, as f1 | emoticon A, as f1
+
+THE GLINT, frame 9: a short bright highlight slides across the dark headset
+band on the side of her head — a single hard specular streak, there and
+gone. Nothing else on frame 9 changes.
+
+THE GRIN, frames 10 and 11: the corner of her mouth lifts A FEW PIXELS.
+That is all.
+  ✗ HER EYES DO NOT CHANGE. Same half-lidded bored eyes, same lashes, same
+    eyebrows, exactly as every other frame. Do NOT let her eyes smile.
+  ✗ She does not look up. She does not look at the viewer. She does not
+    turn her head. She is still looking down at the phone.
+  ✗ It is not a smirk, not a grin, not an expression. It is the smallest
+    possible change to one corner of her mouth, and by frame 12 it is gone.
+  Someone watching casually should not notice it happened.
+
+THE DRONE DOES NOT REACT TO EITHER OF THESE. It keeps bobbing on its
+schedule and keeps showing its silly little face through both frames, as if
+nothing occurred. That is the point.
+```
