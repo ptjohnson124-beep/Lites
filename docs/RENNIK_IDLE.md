@@ -47,9 +47,27 @@ what broke Cole and Mira's first attempt.
 
 ## What came back, and what was kept
 
-The sheets dropped the hop, the foot tap and the one-lens glint. The user chose
-to **drop the hop** rather than re-roll for it — "looks kinda odd" — which
-makes these sheets final, since there was never a hop in them to remove.
+The sheets dropped the foot tap and the one-lens glint. **They did not drop
+the hop** — I reported that they had, and I was wrong.
+
+The error was measuring the wrong thing. I tracked the figure's lowest ink
+row, which sits flat at 405–411 across all sixteen cells, and concluded his
+feet never leave the ground. They do not. But a spring does not need them to:
+measured as **head-to-ground height** he runs
+
+| position | height |
+|---|---|
+| 8 | **363** — deepest compression |
+| 9 | 385 |
+| 10 | **394** — fully extended, tallest |
+| 11 | 386 |
+| 12 | 378 — settling |
+
+a 31px range, **8.1% of his height**. He loads and springs up with his toes
+still down. The bottom of a figure says nothing about whether it jumped when
+the jump is a leg extension.
+
+So the sheets are final, and not because a beat was abandoned.
 
 What did come back is an ear-driven idle with the crouch held throughout and a
 head-scratch-into-glasses gesture. Played as drawn the loop had to close
@@ -74,6 +92,13 @@ section trimmed to pay for most of it. Total 2780 ms, only 170 ms more than
 the fast pass. Position 16 takes the longest hold of all at 330 ms because it
 is the loop join — the stillest step in the clip at 4.84, so a long hold there
 is free.
+
+### Timing the spring
+
+Positions 8 to 12 are now timed as one: the compressed frame **holds at
+200 ms** to load, the extension is the **fastest frame in the clip at 90 ms**
+so it snaps rather than drifts, and the apex **holds at 190 ms** so the top of
+it registers. Total 2800 ms.
 
 ### The one real mismatch left
 

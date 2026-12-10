@@ -102,7 +102,13 @@ ORDER = [7,8,9,10,11,12,13,14,15,16,1,2,3,4,5,6]
 # The twitchy ear section is trimmed to pay for most of it, so the clip only
 # grows 170 ms overall and still reads restless. Position 16 can afford the
 # longest hold of all because it is the loop join, the stillest step at 4.84.
-DUR   = [200,130,120,130,150,150,140,150,150,150,150,140,150,240,300,330]
+# Positions 8 to 12 are a SPRING, found by measuring head-to-ground height
+# rather than the figure's bottom - his toes never leave the ground, so the
+# bottom is flat at 405-411 and says nothing, while his head travels 363 ->
+# 394 -> 378, a 31px range, 8.1% of his height. Timed as a spring: the
+# compressed frame HOLDS to load, the extension is the fastest frame in the
+# clip at 90 ms so it snaps, and the apex HOLDS so the top of it registers.
+DUR   = [200,130,120,130,150,150,140,200, 90,190,130,150,150,240,300,330]
 assert len(ORDER) == len(DUR) == 16 and all(d % 10 == 0 for d in DUR)
 S = [F[i-1] for i in ORDER]
 
