@@ -9,11 +9,14 @@ toward Dahlia.
 
 | | |
 |---|---|
-| Height (in game) | 147 as first chosen; **155 recommended** now he is a teenager |
-| Legs | reverse-jointed rabbit prosthetics |
+| Height (in game) | **155** — set at pack time |
+| Legs | hare hind legs built as cyberware |
+| Build | teenager, four and a half heads |
 
-Dahlia draws at 150.0, so at 147 he reads as her younger half-brother without
-being one of the small children (Prime 129.7, Mira 131.9, Evie 134.2).
+155 puts him between Z at 152.4 and Maverick at 161.1, and just above Dahlia
+at 150.0 — a younger half-brother who has outgrown his older sister, which is
+an ordinary thing for a teenager to have done and reads better than standing
+level with Cole at 147.
 
 ## Design
 
@@ -167,11 +170,14 @@ now states outright that if the leg runs straight down from knee to ground it
 is wrong, and describes the shank slanting back above the hock and the foot
 slanting forward below it.
 
-### On the in-game height
+### In-game height: 155, settled
 
-This is a pack-time number, not a property of the artwork — `unit` in the
-manifest is set by hand after packing, so it can be anything regardless of what
-comes back. 147 was chosen while he was framed as a child and leaves him level
-with Cole, which reads oddly for a teenager. 155 would sit him between Z at
-152.4 and Maverick at 161.1, still under Dahlia at 150.0's older-sibling
-footprint being only a nominal gap. Free to change whenever.
+A pack-time number rather than a property of the artwork — `unit` in the
+manifest is set by hand after packing, so it holds whatever the sheet comes
+back at. 147 was chosen while he was framed as a child and left him level with
+Cole. At 155 he sits between Z at 152.4 and Maverick at 161.1, and a little
+above Dahlia at 150.0.
+
+To apply once he is packed: `unit = median idle body px * 89.75 / 155`, written
+to both `web/rennik_atlas.json` and `web/rennik_atlas.js` from the same parsed
+object, since those two have desynced before when patched separately.
