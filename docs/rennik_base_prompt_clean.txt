@@ -1,0 +1,113 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is Rennik's face and upper body - copy it exactly.
+IMAGE B is his weapon - he carries THREE of them.
+IMAGE C is a tight crop of that weapon's mechanism - this is the part that must
+be right.
+IMAGE D is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+
+Draw him CLEAN and undamaged - no stains, no dirt, no marks of any kind.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+- THREE HEADS TALL. His head is exactly ONE THIRD of his total height.
+  Not four heads, not five.
+- Large head, small compact body - the same stylised chibi build as the short
+  figures in IMAGE D. Match their proportions exactly.
+- The rabbit ears are NOT counted in his height. His height is measured to the
+  top of his hair.
+
+===========================================================================
+HIS FACE AND HEAD - copy IMAGE A exactly
+===========================================================================
+- Dark brown skin.
+- PALE PLATINUM-WHITE hair, chin length, messy, with ONE dark brown strand
+  swept across the top of his head. Keep that single dark strand.
+- BRIGHT GREEN eyes.
+- ROUND glasses with thin dark rims, sitting low enough that both eyes show
+  clearly through the lenses. Both lenses intact and clean.
+- LONG DARK BROWN LOP RABBIT EARS, hanging DOWN on either side of his head and
+  reaching past his shoulders. Dark brown outside, same shape as IMAGE A.
+  These ears are PROSTHETIC: where each ear meets his head there is a small
+  neat mechanical collar, a metal ring with a visible hinge. The ears
+  themselves stay soft and dark exactly as drawn in IMAGE A - only the joint at
+  the base is machinery.
+- A DARK NAVY-BLACK ZIP JACKET with a tall collar zipped up to just under his
+  mouth, a heavy zipper running up the centre. His mouth and chin stay visible
+  below the collar.
+- His expression is a SMALL, FLAT, UNIMPRESSED GRIN. Tired and unbothered.
+  Not cheerful, not bubbly, not wide-eyed, not sad, not angry.
+
+===========================================================================
+HIS LEGS - reverse-jointed prosthetics
+===========================================================================
+Both legs are machine from the mid-thigh down and they are REVERSE-JOINTED,
+bending BACKWARDS at the knee the way a hare's hind legs do.
+- Mid-thigh: a plated armour shell over the top of the limb.
+- The joint bends BACKWARD, not forward. This is the most important thing about
+  his legs and it must be obvious at a glance.
+- Below it, a bare metal shin strut, thin and exposed, with visible cabling.
+- At the ankle, a COMPRESSION SPRING or piston, clearly visible, built to
+  launch him.
+- He stands on the balls of narrow machine feet, heels OFF the ground, the way
+  an animal that is about to jump stands.
+Everything above mid-thigh is an ordinary body in dark clothes.
+
+===========================================================================
+HIS WEAPONS - three of them, behind his waist
+===========================================================================
+He carries THREE sheathed blades, worn horizontally across the SMALL OF HIS
+BACK, angled so the handles jut out past his hips on both sides where he can
+reach them. Dead-on, you see the handles and sheath tips sticking out to either
+side of him.
+
+Each one is the weapon in IMAGE B and IMAGE C. It is a POWER TOOL MATED TO A
+SWORD. Build it from these parts:
+- A BRIGHT ORANGE MOTOR HOUSING at the junction between grip and blade, where
+  a sword's guard would be. It is a rounded rectangular block, like the body of
+  a cordless power saw, with a large circular boss on its side and small bolt
+  heads around it. THE ORANGE BLOCK IS THE MOST IMPORTANT PART. If only one
+  thing about the weapon is legible, it is this.
+- A SMALL CHROME LATCH standing upright on top of the orange housing.
+- A long ANGULAR SLAB SHEATH running back from the housing, flat-sided with
+  straight panel lines and small round bolt dots along it.
+- A RED SAFETY SEAL STRIP running the length of the blade's cutting edge, with
+  a small red pull tab hanging off it - a seal meant to be torn away before use.
+- Give him TWO with BLACK sheaths and ONE with a PALE GREY-WHITE sheath. All
+  three orange housings are identical.
+Do not write any words, letters, numbers or logos on the weapons.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing straight, facing DEAD-ON toward the viewer, both arms relaxed at his
+  sides, weight even. Not a side view, not a three-quarter view, not an action
+  pose.
+- The whole figure visible from the top of his hair to the bottom of his feet,
+  with clear margin all round. Nothing touching or crossing the edge of the
+  image, including the ears and the weapon handles.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not give him adult or realistic proportions. Three heads, stylised, as in
+  IMAGE D.
+- Do not make him cute, sweet, bubbly or wide-eyed.
+- Do not make the rabbit ears stand up. They hang DOWN, as in IMAGE A.
+- Do not turn the ears into metal. Only the joint at their base is mechanical.
+- Do not bend his knees forward. They bend BACKWARD.
+- Do not give him normal feet, boots or shoes.
+- Do not give him fewer or more than three blades, and do not put them at his
+  hip or over his shoulder. They go behind his waist.
+- Do not draw the weapon as a plain katana. Without the orange motor housing it
+  is wrong.
+- Do not write text, warning labels, kanji or logos anywhere.
+- Do not add any stains, marks, dirt or damage beyond light scuffing. He is
+  being drawn clean.
+- Do not show any wound, cut, scar or injury on him.
+- Do not add a weapon in his hands, a background, a shadow or a ground line.

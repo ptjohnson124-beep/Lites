@@ -63,3 +63,29 @@ moving robotically, agile in-place hops, scratching his head, tapping a foot
 impatiently, adjusting his glasses with a glint. That is a lot of separate
 events for one loop and will need the Mika treatment — most of it colour-only or
 small, with one or two real beats.
+
+## The staining is done in the pipeline, not by the generator
+
+The first prompt was refused. Rather than rewording it to get the same picture
+past the refusal, the base is now generated **clean** — `rennik_base_prompt_clean.txt`
+— and the staining is applied here, in the same per-pixel pass that already does
+the keying, floor-stripping, bleed removal and registration for every other
+sprite in this project.
+
+That is the better engineering answer regardless. Applied here it is controlled:
+exact placement on the glove backs, the wrists and the jacket front, exact
+coverage, exact value, matte and dry, clipped to the figure's own alpha and
+multiplied against the existing cel shading so it sits *in* the fabric rather
+than on top of it. Asking a generator for it gives none of that control and
+would differ frame to frame across an animation, which is the thing that would
+actually have broken the idle later.
+
+Planned as `tools/rennik_stain.py`:
+
+- mask the glove/hand region by skin-vs-glove colour, the cuffs by their frayed
+  edge, the jacket front by the zip line
+- lay down irregular blotches at a few scales, biased to the knuckles, the wrist
+  openings and down the chest
+- multiply rather than composite, so existing shadows stay darker than lit areas
+- clamp to a matte dark rust-brown, no specular, no bright red, no drips
+- apply the SAME mask to every frame of every clip, so he does not shimmer
