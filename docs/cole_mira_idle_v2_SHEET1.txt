@@ -1,19 +1,19 @@
-Two sprite sheets for a 16-frame LOOPING IDLE of two characters standing together.
-This is a quiet standing loop, not a scene. Nothing happens. They stand together
-and breathe, and three very small things occur.
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of two characters
+standing together. This is a quiet standing loop, not a scene. Nothing happens.
+They stand together and breathe, and two very small things occur.
 
 IMAGE A is the pair reference: this exact drawing of the two of them, side by side,
-is the pose to hold for all 16 frames. Copy it. IMAGE B is Cole alone and IMAGE C is
+is the pose to hold in all 8 cells. Copy it. IMAGE B is Cole alone and IMAGE C is
 Mira alone, for detail only.
 
 ===========================================================================
 DO NOT MOVE ANY OF THESE, IN ANY FRAME
 ===========================================================================
-Copy IMAGE A exactly and keep all of the following locked in all 16 cells:
+Copy IMAGE A exactly and keep all of the following locked in all 8 cells:
 - Both characters' FEET. Both soles stay flat on the ground, in the same spot,
   in every frame. Nobody steps, shifts weight, lifts a foot or turns.
 - The GAP BETWEEN THEM. Mira on the viewer's left, Cole on the viewer's right,
-  the same distance apart in all 16 cells.
+  the same distance apart in every cell.
 - Both characters' HIPS and SHOULDER POSITIONS. No leaning, no twisting, no
   turning toward each other, no crouching.
 - Cole's REVOLVER, held low at his hip, pointing down, in the same place always.
@@ -21,9 +21,9 @@ Copy IMAGE A exactly and keep all of the following locked in all 16 cells:
 - Mira's hands, tucked into the front of her coat, in the same place always.
   She never points, reaches, waves or gestures.
 - Both heads stay at the same height. Mira's head turns ONLY as described in
-  frames 5 to 9, and by a small amount.
+  frames 5 to 8, and by a small amount.
 - Both face DEAD-ON toward the viewer. No side views, no back views, no mirroring.
-- The ground line is identical in all 16 cells. The camera never moves or zooms.
+- The ground line is identical in all 8 cells. The camera never moves or zooms.
 - The pair's size never changes between cells.
 
 Proportions, which must not drift:
@@ -31,37 +31,37 @@ Proportions, which must not drift:
 - Mira's total height is 90% of Cole's. Her crown reaches his eyebrows.
 - MIRA HAS NO NECK. Her green hair and raised white collar are ONE unbroken mass
   from crown to shoulders. Her lower face stays inside the collar at all times
-  except where frames 6 to 8 say otherwise, and even then only her eyes show.
+  except in frames 6 to 8, and even then only her eyes show.
 - Cole's RED MECHANICAL ARM IS NOT ATTACHED. It floats beside his right shoulder
-  with a visible gap, in all 16 frames.
+  with a visible gap, in all 8 frames.
 
 ===========================================================================
-WHAT DOES MOVE — and it must all return to its start
+WHAT MOVES ACROSS THESE 8 FRAMES
 ===========================================================================
-This is a loop. Everything that moves has to come back to exactly where it began,
-so that frame 16 runs into frame 1 without a jump.
+This sheet is the first half of a loop. Everything that moves is partway through
+a cycle that completes in the second half, so none of it returns to its start here.
 
-1. BREATH, the carrier. Both characters rise and fall ONCE across the 16 frames.
-   The rise is small: shoulders and chest lift by about the width of one eye, no
-   more. Lowest at frames 1 and 16, highest at frames 6 to 8.
-2. MIRA'S BRAID sways gently left, then back, then right, then back to centre,
-   finishing centred at frame 16 exactly as it starts at frame 1.
-3. MIRA'S COAT HEM lifts slightly on the breath and falls again.
-4. MIRA'S FLOATING HOLO PANELS each drift in a small closed oval and return to
-   their exact starting positions by frame 16. They do not fly around her, change
-   count, change size, or pass in front of either character.
-5. MIRA'S HALO of cyan dashes rotates slowly and steadily in one direction. Over
-   the 16 frames it turns by EXACTLY the spacing between two dashes, so frame 16
-   flows into frame 1 seamlessly. It never changes size or position.
-6. COLE'S FLAME licks and flickers, tallest at frames 5 to 7, lowest at 14 to 16,
-   and its shape at frame 16 is nearly identical to frame 1.
-7. COLE'S FLOATING RED ARM bobs gently up and back down, highest around frame 4,
-   lowest around frame 12, back to its starting height at frame 16.
+1. BREATH, the carrier. Lowest at frame 1, rising through 2 to 5, at its highest
+   at frames 6 and 7, beginning to fall at frame 8. The rise is small: shoulders
+   and chest lift by about the width of one eye, no more.
+2. MIRA'S BRAID starts centred at frame 1, sways out to the viewer's LEFT by
+   frame 3, and is on its way back toward centre by frame 8. It does not reach
+   the right side on this sheet.
+3. MIRA'S COAT HEM lifts slightly as the breath rises and begins to fall again.
+4. MIRA'S FLOATING HOLO PANELS each drift slowly along a small closed oval. On
+   this sheet they travel the first half of that oval. They do not fly around
+   her, change count, change size, or pass in front of either character.
+5. MIRA'S HALO of cyan dashes rotates slowly and steadily in one direction. Across
+   these 8 frames it turns by exactly HALF the spacing between two dashes. It
+   never changes size or position.
+6. COLE'S FLAME is low at frame 1, rises, and is at its tallest at frames 5 to 7.
+7. COLE'S FLOATING RED ARM starts at a middle height, bobs UP to its highest at
+   frame 4, and is drifting back down by frame 8.
 
 Nothing else moves. No other limb changes position at any point.
 
 ===========================================================================
-SHEET FORMAT — both sheets identical
+SHEET FORMAT
 ===========================================================================
 - Pure white background, #FFFFFF.
 - 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
@@ -72,7 +72,7 @@ SHEET FORMAT — both sheets identical
 - Both characters appear in every single cell, at the same size, in the same spot.
 
 ===========================================================================
-SHEET 1 — frames 1 to 8
+FRAMES 1 TO 8
 ===========================================================================
 1. The base pose, exactly IMAGE A. Breath at its lowest. Braid centred. Flame low.
    Red arm at its middle height. Mira's face down in her collar.
@@ -89,43 +89,17 @@ SHEET 1 — frames 1 to 8
    nothing about him moves, not his head, not his eyes' position, only their
    brightness.
 8. Breath beginning to fall. Cole's eyes still violet but dimming. MIRA IS
-   STARTING TO TUCK BACK DOWN into her collar.
-
-===========================================================================
-SHEET 2 — frames 9 to 16
-===========================================================================
-9.  Breath falling. Mira tucking down, nearly back in her collar. Cole's eyes
-    back to their normal pale colour.
-10. Breath falling. Mira fully back in her collar, face hidden as at frame 1.
-    Braid now swaying to the viewer's right. Flame mid. Red arm drifting down.
-11. Breath falling. Braid out to the right. Flame low.
-12. Breath low. Braid starting to return to centre. Red arm at the bottom of its
-    drift.
-13. MIRA'S SIGNAL FLICKERS. Flat cyan horizontal scan lines sweep across her body
-    and her colours wash out pale for this one frame only. HER OUTLINE AND POSE DO
-    NOT CHANGE AT ALL - she does not come apart, does not move, does not go
-    anywhere. It is a one-frame flicker in the picture of her, nothing more. Cole
-    is completely unchanged from frame 12 and has not noticed.
-14. Mira is back to normal, identical to frame 12 again. Breath at its lowest.
-    Flame lowest. Braid returning toward centre.
-15. Braid almost centred. Red arm rising back toward its starting height.
-16. ALMOST EXACTLY FRAME 1. Same pose, same breath low, same flame, braid centred,
-    red arm back at its starting height, panels back at their starting positions,
-    halo turned by one dash gap. The ONLY difference from frame 1 is that the
-    braid is a few pixels off dead centre and the flame is a touch lower. Draw
-    this frame by copying frame 1 and changing only those two things.
+   STARTING TO TUCK BACK DOWN into her collar. Braid heading back toward centre.
 
 ===========================================================================
 REFUSALS — do none of these
 ===========================================================================
 - Do not tell a story. Nobody points, aims, reaches, high fives, stumbles,
   teleports, fights, walks or reacts to anything.
-- Do not move their feet, hips, shoulders or arms. The only pose change in the
-  whole loop is Mira's small head tilt in frames 5 to 9.
+- Do not move their feet, hips, shoulders or arms. The only pose change on this
+  sheet is Mira's small head tilt in frames 5 to 8.
 - Do not make the breath large. It is shoulders rising by about an eye's width.
 - Do not let Mira leave her spot or go behind Cole. She stays on his left.
-- Do not break Mira apart in frame 13. Her outline is unchanged; only her colours
-  flicker.
 - Do not change Cole's eye SHAPE or direction in frame 7, only their brightness.
 - Do not expose Mira's mouth, chin or neck at any point.
 - Do not attach Cole's red arm to his shoulder.
