@@ -1,0 +1,4 @@
+{"clips": {
+  "idle":     {"src": "cole_idle.webp"},
+  "together": {"src": "../cole_mira/cole_mira_idle.webp", "scale": 1.056}
+}}
