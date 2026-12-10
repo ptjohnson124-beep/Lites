@@ -104,3 +104,30 @@ Planned as `tools/rennik_stain.py`:
 - multiply rather than composite, so existing shadows stay darker than lit areas
 - clamp to a matte dark rust-brown, no specular, no bright red, no drips
 - apply the SAME mask to every frame of every clip, so he does not shimmer
+
+## Take 1 — the legs did not fit
+
+`ref/take1_legs_wrong.webp`. The face, ears, jacket and weapons all landed; the
+legs did not. They came back as long, slim, tapering *human* robot legs — hip,
+forward knee, straight shin, flat human foot with five spread toes on the
+ground — with no hock anywhere.
+
+The cause was a gap in the prompt, not a misreading of it. The anatomy was
+described but **no length was ever given**, so the generator sized the legs like
+an adult's: hip to ground came out close to twice the torso. Describing a
+rabbit's leg does not constrain how long it is drawn.
+
+The fix is a number, the same lesson as Vergil's head count. In a three-head
+chibi the head is the top third, the torso the middle third and the legs the
+bottom third, so **hip to ground is exactly one head height**, and the three
+segments of the hare leg fold into a Z inside that. The thigh is stated as two
+thirds of the head's width so they cannot taper to poles, and the hock is placed
+explicitly at mid-leg height at the back, because "reverse-jointed" on its own
+got drawn as an ordinary knee.
+
+Two other things drifted in the same take and are now pinned:
+
+- the jacket collar came back open at the throat with the neck showing, when it
+  should be zipped to just under his mouth
+- the three blades floated unattached at chest height, so they are now on a
+  named harness at waist height, level with the jacket hem, with visible straps

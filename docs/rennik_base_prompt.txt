@@ -33,55 +33,69 @@ HIS FACE AND HEAD - copy IMAGE A exactly
   neat mechanical collar, a metal ring with a visible hinge. The ears
   themselves stay soft and dark exactly as drawn in IMAGE A - only the joint at
   the base is machinery.
-- A DARK NAVY-BLACK ZIP JACKET with a tall collar zipped up to just under his
-  mouth, a heavy zipper running up the centre. His mouth and chin stay visible
-  below the collar.
+- A DARK NAVY-BLACK ZIP JACKET. Its COLLAR IS TALL AND ZIPPED ALL THE WAY UP,
+  standing up around his neck and reaching to just under his mouth, so no neck
+  shows at all. The heavy zipper runs right up the centre to the top of that
+  collar. His mouth and chin stay visible above it. Do not leave the jacket
+  open at the throat, do not fold the collar down, do not show his neck.
 - His expression is a SMALL, FLAT, TIRED GRIN. He is jaded and hardened, not
   cheerful and not cute. A child who has seen too much and finds it slightly
   funny. Do not make him sweet, do not make him sad, do not make him angry.
 
 ===========================================================================
-HIS LEGS - rabbit cyberware
+HIS LEGS - rabbit cyberware, and they must FIT HIS BODY
 ===========================================================================
-His legs are a HARE'S HIND LEGS, built as cyberware. His codex is a rabbit and
-these legs are the reason. They must read as a real animal's legs first and as
-machinery second - not as machinery with a leg shape bolted onto it.
+THE SIZE OF THE LEGS IS THE MOST IMPORTANT THING ON THIS PAGE. Get it wrong and
+nothing else matters.
 
-GET THE ANATOMY RIGHT FIRST. Draw a hare's hind leg:
-- A thick powerful UPPER THIGH, the heaviest, roundest part of the whole leg,
-  held close against his body.
-- The KNEE sits LOW and points FORWARD, mostly tucked against the thigh and
-  barely visible.
-- Below it, a long slim SHANK.
-- High up at the back is the HOCK - the ankle. THIS is the joint that bends
-  BACKWARD, and it is the one that makes a hare's leg look reverse-jointed.
-  It sits roughly level with his knee, not down near the ground.
-- Below the hock, a LONG FOOT, about as long as the shank, running down and
-  forward to the ground. This long foot is the most rabbit thing about him.
-- At the end of the foot, FOUR DISTINCT TOES, close together, the shape of a
-  rabbit's toes. Soft dark pads underneath.
-He stands on the toes and the front half of the long foot, with the hock lifted
-clear behind him - a hare's coiled resting stance, ready to push off.
+He is three heads tall. His HEAD is the top third. His TORSO is the middle
+third. His LEGS are the BOTTOM THIRD.
+- From where the leg leaves his body down to the ground is EXACTLY ONE HEAD
+  HEIGHT. The same height as his head. NOT one and a half. NOT two.
+- The legs are SHORT AND THICK. Each thigh at the top is about two thirds as
+  wide as his head is wide. They do not taper away to thin poles.
+- Think of the back legs on a chibi drawing of a rabbit: stubby, chunky,
+  folded up tight. NOT long slim robot legs.
 
-NOW MAKE IT CYBERWARE. The shape above never changes; only the material does:
-- SMOOTH FITTED PLATING over the thigh and the long foot, in clean panels that
-  follow the muscle the way good armour follows a limb. Curved, not boxy.
-- FINE SEAM LINES between the plates, and neat joint caps at the knee and hock.
-- Through the shank, a slim SYNTHETIC TENDON running taut from hock to toes,
-  and one or two tidy cable runs tucked along the bone line.
-- Matte dark material with a few bright accent panels. It should look like a
-  limb somebody paid good money for, not like salvage.
-- The toes are plated and articulated, with the soft dark pads kept underneath.
-The plating starts at the mid-thigh. Everything above that is an ordinary body
-in dark clothes.
+INSIDE that one head of height the leg folds into a Z - three SHORT segments:
+1. THIGH, angled down and FORWARD from the hip. Thick and rounded, the heaviest
+   part of the leg.
+2. SHANK, angled down and BACKWARD. Where 1 meets 2 is the KNEE, low and toward
+   the FRONT, half buried in the thigh.
+3. FOOT, angled down and FORWARD to the ground. Where 2 meets 3 is the HOCK -
+   the ankle - and it sits at the BACK of the leg, about HALFWAY UP it, sticking
+   out behind him. The hock is the backward-bending joint. It is NOT down near
+   the ground.
+Drawn dead-on from the front this Z is foreshortened, so what you see is: a
+thick plated thigh, a shorter plated shin below it, a long foot on the ground,
+and the hock bulging out at the back of each leg at about mid-height.
+
+THE FOOT is LONG - about as long as the shank - and lies flat along the ground
+pointing forward. He stands on the FRONT HALF of it, with the back end of the
+foot angled UP off the ground. It ends in FOUR short close-set toes with soft
+dark pads underneath. This is a rabbit's foot. It is NOT a human foot: no human
+ankle, no heel resting on the ground, no five spread human toes.
+
+NOW MAKE IT CYBERWARE. The shape and size above never change; only the material:
+- SMOOTH FITTED PLATING over the thigh and the long foot, in curved panels that
+  follow the muscle the way good armour follows a limb. Not boxy.
+- FINE SEAM LINES between the plates, neat joint caps at the knee and the hock.
+- A slim SYNTHETIC TENDON through the shank, taut from hock to toes, and one or
+  two tidy cable runs tucked along it.
+- Matte dark material with a few bright accent panels. A limb somebody paid good
+  money for, not salvage.
+The plating starts at the hip, right under the jacket hem. There is no bare skin
+and no fabric between the jacket and the plating.
 
 ===========================================================================
 HIS WEAPONS - three of them, behind his waist
 ===========================================================================
-He carries THREE sheathed blades, worn horizontally across the SMALL OF HIS
-BACK, angled so the handles jut out past his hips on both sides where he can
-reach them. Dead-on, you see the handles and sheath tips sticking out to either
-side of him.
+He carries THREE sheathed blades on a HARNESS ACROSS THE SMALL OF HIS BACK,
+stacked one above another. They sit LOW, at WAIST HEIGHT, level with the bottom
+hem of his jacket - NOT up at his chest. Visible straps or clamps hold them to
+the harness; they must not look like they are floating in the air beside him.
+Drawn dead-on they run horizontally behind him, the handles jutting out past
+one hip and the sheathed tips past the other.
 
 Each one is the weapon in IMAGE B and IMAGE C. It is a POWER TOOL MATED TO A
 SWORD. Build it from these parts:
@@ -129,15 +143,22 @@ REFUSALS - do none of these
 - Do not make him cute, sweet, bubbly or wide-eyed. He is jaded.
 - Do not make the rabbit ears stand up. They hang DOWN, as in IMAGE A.
 - Do not turn the ears into metal. Only the joint at their base is mechanical.
-- Do not bend the HOCK forward. It bends BACKWARD. The knee above it points
-  forward, low and tucked.
-- Do not give him normal feet, boots or shoes. The foot is LONG, like a
-  rabbit's, with toes.
+- DO NOT MAKE THE LEGS LONG. Hip to ground is ONE head height, the bottom third
+  of him. Legs longer than his torso are wrong.
+- DO NOT MAKE THE LEGS THIN. They are thick and stubby all the way down.
+- DO NOT GIVE HIM HUMAN LEGS. A thigh, a forward knee, a straight shin and a
+  flat foot is a human leg with plating painted on it, and it is wrong. There
+  must be a visible HOCK sticking out behind each leg at mid-height.
+- Do not bend the hock forward. It bends BACKWARD.
+- Do not rest his heel on the ground. He stands on the front of a long foot
+  with the back of it lifted.
+- Do not give him five spread human toes, normal feet, boots or shoes.
 - Do not make the legs skeletal, scrappy, improvised or bolted together.
 - Do not put exposed springs, pistons, coils, shock absorbers or hydraulics on
   them. The plating is smooth and fitted.
 - Do not turn the feet into blades, hooves, stilts, points or paws with claws.
-- Do not make the legs thin sticks. The thigh is thick and powerful.
+- Do not leave a gap of fabric, shorts, tights or bare skin between the jacket
+  hem and the top of the leg plating.
 - Do not give him fewer or more than three blades, and do not put them at his
   hip or over his shoulder. They go behind his waist.
 - Do not draw the weapon as a plain katana. Without the orange motor housing it
