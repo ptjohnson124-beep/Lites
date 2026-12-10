@@ -26,6 +26,19 @@ collarbone in the open collar and a seam on the neck. The shirt covers the
 rest. A sprite that opened his torso would spend its whole silhouette on a
 detail his own file keeps quiet.
 
+**The blade's parts were corrected from a tight close-up** before sending.
+Written from the full concept sheet, the prompt called the things strapped
+across the blade "a short spike or rod jutting out sideways". Cropping the
+rendered version out and enlarging it shows they are **short dark cylindrical
+canisters clamped under four straps**, each strap with a yellow fitting, and
+that the two items drawn floating beside the weapon are spare canisters of the
+same kind rather than separate components. The haft also carries a pale ribbon
+trailing in loose curls, and the receiver has a protruding cylinder, a hooked
+lever and a trigger-guard loop. That crop goes in as its own reference image.
+
+This is the Cole-arm lesson applied before it costs anything: describe what a
+tight crop actually shows, not what a busy sheet suggests.
+
 **The blade is mid-manifest**, the user's pick of four. Haft and receiver
 solid, the lower blade solid, the upper blade fading translucent, the hooked
 tip barely there, motes drifting inward. It is also the only light source on

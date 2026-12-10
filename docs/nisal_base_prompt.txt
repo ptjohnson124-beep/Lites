@@ -2,8 +2,11 @@ A single full-body character sprite, standing still, facing DEAD-ON toward the
 viewer. One figure only, on a pure white background.
 
 IMAGE A is Nisal's face, hair and shirt - copy them exactly.
-IMAGE B is his weapon, the segmented cleaver on the long haft.
-IMAGE C is the cast style reference - match its line weight, flat cel shading
+IMAGE B is his weapon on its concept sheet.
+IMAGE C is a TIGHT CLOSE-UP of that same weapon - build it from this one,
+part for part. Ignore the two loose parts drawn floating beside it; those are
+spare canisters, and they are already clamped onto the blade in the straps.
+IMAGE D is the cast style reference - match its line weight, flat cel shading
 and outline colour exactly.
 
 ===========================================================================
@@ -50,15 +53,21 @@ THE SOUL BLADE - caught part-way through manifesting
 He holds the weapon from IMAGE B in his other hand, planted with its haft butt
 resting on the ground beside him, standing taller than he does.
 
-Build it from these parts:
-- A LONG THIN HAFT, like a spear shaft, with a wrapped grip and a cord or
-  tassel hanging from the lower end.
-- At the top of the haft, a COMPLEX MECHANICAL RECEIVER: an angular metal
-  clamp or breech assembly, the busiest part of the weapon.
-- Above that, a LARGE HEAVY CLEAVER BLADE, broad and slab-sided, with a
-  distinctive FORWARD-CURVING HOOKED TIP at the very top.
-- THREE OR FOUR BANDS wrapped across the blade at intervals, each with a small
-  YELLOW marking and a short spike or rod jutting out sideways.
+Build it from these parts, copying IMAGE C:
+- A LONG THIN HAFT, like a spear shaft, pale grey-green. A WRAPPED SECTION
+  partway down it, a small metal fitting at the very bottom end, and a PALE
+  RIBBON tied around it that trails away in loose curling lengths.
+- At the top of the haft, a COMPLEX MECHANICAL RECEIVER: an angular pale-grey
+  assembly, the busiest part of the whole weapon, with a short cylinder
+  protruding from one side, a hooked lever on the other, and a loop beneath it
+  like a trigger guard.
+- Above that, a LARGE HEAVY SLAB BLADE: tall, straight-sided, DARK GREY, flat
+  like a cleaver, with a lighter bevel down one edge. Its top CURVES FORWARD
+  into a hooked point.
+- FOUR STRAPS wrapped across the blade at even intervals. Each strap has a
+  YELLOW FITTING at one end, and each one CLAMPS A SHORT DARK CYLINDRICAL
+  CANISTER that juts out sideways from the blade - cartridges or flares
+  carried on the weapon itself. They are canisters, not spikes and not blades.
 
 IT IS MID-MANIFEST. It is not finished forming:
 - The HAFT and the RECEIVER are fully SOLID - real, matte metal.
@@ -106,8 +115,10 @@ REFUSALS - do none of these
 - Do not hide his face behind the phone or his hair.
 - Do not draw the whole blade solid, and do not draw the whole blade
   transparent. It is solid at the bottom and unfinished at the top.
-- Do not make the blade a plain sword or katana. It is a heavy cleaver with a
-  forward-hooked tip on a long haft.
+- Do not make the blade a plain sword or katana. It is a heavy flat slab with
+  a forward-hooked tip, on a long haft.
+- Do not draw the canisters as spikes, blades, barrels or gun parts. They are
+  short smooth cylinders clamped under straps.
 - Do not shrink the sack. It must look too heavy to lift.
 - Do not put the sack on his back as a worn rucksack. It sits on the ground.
 - Do not write readable text, letters or numbers anywhere, including on the
