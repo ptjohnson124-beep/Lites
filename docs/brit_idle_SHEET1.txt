@@ -1,0 +1,93 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of ONE character
+and a translucent copy of herself.
+
+IMAGE A is Brit, already drawn and approved. This exact drawing is the home
+pose - copy her from it. IMAGE B is the cast style reference - match its line
+weight, flat cel shading and outline colour.
+
+She can erase and replay time, and she uses it to film herself doing a trend.
+A time-echo of her steps out, does the gesture, and collapses back.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- BRIT'S FEET stay in the same two spots on the ground. She never steps,
+  turns, leans or shifts her weight. Her body stays square to the camera.
+- She faces DEAD-ON toward the viewer. No side view, no three-quarter view,
+  no mirroring.
+- SHE HOLDS THE PHONE UP in the same hand, at the same height, in every single
+  frame. It never lowers and she never puts it away. The screen keeps its
+  ghosted, doubled, overlapping-clock-face look throughout.
+- Her hair, her headset and its green lights, her cropped hoodie and its
+  yellow lining, her shorts and their grey panels, her hanging suspender
+  straps and her tall white boots are identical in every frame.
+- HER EXPRESSION IS HAPPY THE WHOLE TIME. A small, real, delighted smile,
+  bright engaged eyes, relaxed brows. She is enjoying this. She is never
+  bored, blank, annoyed, tired or unimpressed - not for one frame.
+- The ground line is identical in all 8 cells. The camera never moves.
+
+===========================================================================
+THE TIME-ECHO
+===========================================================================
+- It is a COPY OF BRIT, same outfit, same hair, same everything, drawn
+  TRANSLUCENT in pale cyan-white - you can see through it to the white
+  background behind. It is never solid and never fully opaque.
+- It stands BESIDE HER, on the viewer's LEFT, clear of her body. IT NEVER
+  OVERLAPS HER and never touches her.
+- It is lit from within and throws a faint cold glow onto her nearest side.
+- It is not a second character. It has no separate expression and no phone -
+  it is a replay of her, so it wears the same small smile she does.
+- When it forms and when it goes, it does so in HORIZONTAL SCAN BANDS offset
+  sideways from one another, the way a frame tears.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Neither Brit's hair nor the echo may touch or
+  cross a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 1 TO 8
+===========================================================================
+1. HOME. Exactly IMAGE A - Brit alone, phone up, watching it, smiling. NO
+   ECHO AT ALL. The space on the viewer's left is empty. This is the pose the
+   loop returns to.
+2. THE CHRONOLITE FIRES. A sharp pale cyan flash blooms in the empty space on
+   the viewer's left, lighting Brit's near side. No shape in it yet. Brit's
+   smile widens slightly - she knows what is coming.
+3. THE ECHO ASSEMBLES out of horizontal scan bands - a torn, half-formed
+   translucent Brit, bands offset sideways, not yet a whole figure.
+4. THE ECHO IS THERE. A complete translucent cyan-white copy of Brit standing
+   beside her, clear of her, arms down at its sides. Brit has turned her eyes
+   to it, phone still up.
+5. THE GESTURE BEGINS. The echo brings BOTH HANDS up in front of its chest,
+   PALMS UP AND OPEN, elbows bent, held apart - like someone weighing one
+   thing against the other. Both hands level with each other.
+6. The echo's hand on the VIEWER'S LEFT rises while the hand on the VIEWER'S
+   RIGHT drops - a clear, obvious tilt, as if one side outweighs the other.
+   Palms stay up and open throughout.
+7. Both hands pass back through LEVEL.
+8. Now the other way: the echo's VIEWER-RIGHT hand rises while the
+   VIEWER-LEFT hand drops. Brit is watching it, delighted, phone still up.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let Brit step, turn, lean or lower the phone.
+- Do not let the echo overlap, touch or stand in front of Brit. It stays
+  beside her, clear of her, on the viewer's left.
+- Do not draw the echo solid or opaque. It is translucent the whole time.
+- Do not give the echo a phone, a different outfit, a different hairstyle or
+  a different expression.
+- Do not make the echo walk, step or move from its spot. Only its arms move.
+- Do not make Brit look bored, blank, annoyed, tired or unimpressed in any
+  frame. She is enjoying herself throughout.
+- Do not turn the palms over. They stay UP and OPEN for the whole gesture.
+- Do not add a second echo, a third, or a trail of them. There is ONE.
+- Do not write readable text, letters, numbers or app icons anywhere.
+- Do not add text, borders, gridlines, backgrounds, shadows, speed lines or
+  sparkles.
