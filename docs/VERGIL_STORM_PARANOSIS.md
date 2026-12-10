@@ -48,87 +48,155 @@ the purple, or the design loses its link to the rest of him.
 
 ---
 
-# PROMPT — Storm Paranosis Vergil
+# TAKE 1 REJECTED — and most of it was the prompt's fault
 
-**New chat. Attach `ref/vergil_current.png` as IMAGE A and
-`ref/mask_reference.jpg` as IMAGE B.**
+Four things wrong, and three of them trace to how the prompt was written.
+
+**1. The mask did not resemble the reference.** The prompt said to use the
+mecha image "ONLY for the SHAPE of the plating — the hard angular panels,
+the layered edges, the little vents." That is an *impression*, and the
+project's own lesson says impressions produce nothing: name the structure.
+The reference has a specific face — a smooth domed helmet shell, a V-shaped
+visor slot with a lit strip in it, and a cluster of small round recessed
+lit ports below. None of that was named, so none of it was drawn.
+
+**2. The proportions were wrong, and they are measurable.**
 
 ```
-I am giving you two pictures.
+his real sprite : head 221px of 574px body  =>  2.6 heads tall  (head = 38% of him)
+take 1          : head 422px of 1303px body =>  3.1 heads tall  (head = 32% of him)
+```
 
-IMAGE A is a game character. That is the art style, colour grade, linework,
-level of detail, proportions and staging you must match exactly. It is a
-small, compact character and he must stay that shape.
+"Same proportions as IMAGE A" was not enough. The number goes in the prompt.
 
-IMAGE B is a piece of mechanical design. Use it ONLY for the SHAPE of the
-plating — the hard angular panels, the layered edges, the little vents and
-markings. DO NOT use its colours. Nothing in this drawing is grey-and-yellow.
+**3. The blade was drawn as a steel katana with lightning on it.** It is not
+a physical sword. The supplied weapon sheet shows the unsheathed form in its
+bottom strip — *Whirrrr → CLICK → SHINGGG!!* — and what comes out is a long
+curved **cyan energy beam projected from a thin mechanical emitter**, with
+crescent sparks shedding off it. The prompt pointed at the whole poster
+instead of at that panel, so the generator read the big sheathed hero image
+and drew a sword. The panel is now cropped out as its own reference:
+`ref/blade_unsheathed.png`.
 
-Draw IMAGE A's character in a corrupted state, as a full-body sprite on a
-plain white background.
+**4. The axe rig was kept.** It should not be there at all in this state,
+and the prompt explicitly asked to keep "the big dark blade", which is that
+axe. Straightforwardly my error.
 
-RULES:
+And one thing the brief had that the prompt never carried at all: **he is
+floating on vectors.**
 
-1. STAGING — straight on, eye level, flat camera, full body, head to feet,
-   nothing cropped. Same proportions as IMAGE A.
+What take 1 got right and is worth keeping: the glitch-shard wing, the
+blacked-out face with a single purple gleam, and the loose cables spilling
+out of his collar and cuffs.
 
-2. KEEP FROM IMAGE A: the long tan coat, the dark red turtleneck, the dark
-   gloves, the black trousers and boots, the black hair with its pale
-   streak, and the big dark blade with the CYAN CRYSTAL SHARDS hanging off
-   it. The cyan crystals must survive — they are the only cool colour he
-   keeps.
+## References staged
 
-3. HALF A MASK. The right half of his face is covered by a hard mechanical
-   mask plate, built in the panel language of IMAGE B — angular, layered,
-   with a sharp edge running down the centre line of his face. The other
-   half of his face is bare. The mask is dark metal with pale purple light
-   in its seams. ✗ NOT grey and yellow. ✗ Not a full helmet.
+| file | use |
+|---|---|
+| `ref/vergil_current.png` | IMAGE A — proportions, coat, palette, style |
+| `ref/mask_reference.jpg` | IMAGE B — the mask, now described by structure |
+| `ref/blade_unsheathed.png` | IMAGE C — the beam blade, cropped tight |
 
-4. HIS FACE IS SHADOWED OUT. The bare half of his face is in heavy shadow —
-   almost black — and his eye in it is a bright PALE PURPLE gleam shining
-   out of that shadow. You should be able to read the shape of his head and
-   almost nothing else of his features.
+---
 
-5. WIRES LEAKING OUT OF HIM. Thin dark cables spill from under his collar,
-   from the cuffs of his coat, and from the seam where the mask meets his
-   face. They hang loose and trail toward the floor. Some of them spark with
-   small purple arcs. They look like they are coming OUT of him, not plugged
-   into him.
+# PROMPT v2 — Storm Paranosis Vergil
 
-6. THE BLADE IS DRAWN. The weapon is UNSHEATHED — a long bare blade held
-   out and down, with the empty sheath still slung across his back. Along
-   the blade, purple-white electrical ARCS jump between the edge and the
-   air, bending in curves rather than straight lines.
+**New chat — do NOT continue the old one, it will drift back to its own last
+answer. Attach `ref/vergil_current.png` as IMAGE A,
+`ref/mask_reference.jpg` as IMAGE B and `ref/blade_unsheathed.png` as
+IMAGE C.**
 
-7. A PHANTOM WING ON HIS LEFT SHOULDER. One single wing made of light and
-   broken image, growing out of his LEFT shoulder only. It is not solid and
-   it is not feathered — it is built from flat glitching shards, scan-line
-   bands and torn fragments that look like a picture failing. Pale purple
-   and white, semi-transparent, with pieces of it displaced sideways as if
-   the image has been cut and shifted. It should look like a wing that is
-   still loading.
-   ✗ Only ONE wing, only on his LEFT. ✗ No wing on the right.
+```
+I am giving you three pictures.
 
-8. GLITCH THROUGH THE WHOLE FIGURE. In a few places, thin horizontal slices
-   of him are shifted sideways by a small amount and edged in purple, as if
-   the drawing has slipped. Use this sparingly — three or four places, not
-   everywhere.
+IMAGE A is a game character. Match his art style, colour grade, linework and
+PROPORTIONS exactly.
+IMAGE B is a mechanical head design. It is the reference for a MASK.
+IMAGE C shows a sword being drawn. The glowing blade in it is his weapon.
 
-9. COLOUR — IMAGE A's grade, pushed darker and colder. The coat keeps its
-   tan but duller. The only bright colours anywhere are the PALE PURPLE of
-   the gleam, the wing and the arcs, and the CYAN of the crystals.
+Draw IMAGE A's character in a corrupted state, full body, on plain white.
 
-10. RENDERING — clean cel shading like IMAGE A. Hard-edged shadow shapes.
-    Detail means STRUCTURE — mask panels, cable runs, the shards of the
-    wing. NOT texture: no speckle, no grain, no noise overlay.
+=== PROPORTIONS. READ THIS FIRST, IT IS THE MOST IMPORTANT RULE ===
+He is a SMALL CHIBI FIGURE, about two and a half heads tall. His head, from
+the top of his hair down to his collar, is roughly 40% OF HIS ENTIRE HEIGHT.
+His body and legs together are only about one and a half head-heights. Short
+stubby limbs, big head, small hands and feet.
+✗ Do NOT draw a teenager. ✗ Do NOT make him 3 or 4 heads tall. If he looks
+like a normal person with a big head, it is wrong — measure it.
 
-11. Background plain flat WHITE, completely empty. No text, no signature,
-    no watermark, no UI, no frame.
+=== THE MASK — copy these features from IMAGE B specifically ===
+The RIGHT half of his face is covered by a mask built from IMAGE B's design:
+  - a smooth rounded HELMET SHELL capping his brow and temple, with a sharp
+    raised ridge running down its centre
+  - a V-SHAPED / chevron VISOR SLOT cut where his eye would be, with a
+    bright narrow light strip glowing inside the slot
+  - a CLUSTER OF SMALL ROUND RECESSED PORTS on the cheek and jaw — four to
+    six little circular lenses, each with a glowing ring
+  - a swept pointed FIN off the side of the temple, angled back like a blade
+  - fine slot vents and tiny printed tally marks on the plates
+  - plates layered and overlapping, with the edges clearly visible
+The plating is DARK GUNMETAL. The lit parts — the visor strip and the port
+rings — are CYAN.
+✗ Not grey-and-yellow. ✗ Not a smooth featureless plate. ✗ Not a full helmet
+— the LEFT half of his face has no mask on it.
 
-CHECK: straight-on flat camera; same small proportions as IMAGE A; half a
-dark mask on one side of his face; the bare half in near-black shadow with
-one purple eye-gleam; wires spilling out of his collar and cuffs; the blade
-UNSHEATHED with curved purple arcs along it and the empty sheath on his
-back; ONE glitching light wing on his LEFT shoulder only; cyan crystals
-still on the weapon; plain white background.
+=== HIS FACE ===
+The unmasked left half is in near-black shadow. One bright PALE PURPLE eye
+gleams out of that shadow. You should read the shape of his head and almost
+nothing else.
+
+=== THE WEAPON — this is NOT a metal sword ===
+He holds a thin mechanical EMITTER HILT: a skeletal grey frame of rods,
+clamps and a small housing, like the handle in IMAGE C.
+Projected out of it is a long, curved, SEMI-TRANSPARENT CYAN ENERGY BLADE,
+exactly like the glowing blade in IMAGE C — bright white-hot along its core,
+cyan at its edges, with small crescent sparks shedding off it.
+The blade is VIRTUAL and it is FAILING: run hard horizontal scan-line bands
+across it, and displace two or three slices of it sideways so the beam does
+not line up with itself. Thin purple arcs jump off the broken edges.
+✗ No steel blade. ✗ No solid metal katana. The blade is light.
+
+=== THINGS THAT ARE GONE ===
+✗ NO AXE. The big dark axe-head weapon in IMAGE A is NOT in this picture at
+all. Do not draw it, not on his back, not in his hand, nowhere.
+He wears only a slim empty dark scabbard slung across his back.
+✗ Do not keep the cyan crystal shards that hang off that axe — they are gone
+with it.
+
+=== HE IS FLOATING ON VECTORS ===
+His feet are OFF THE GROUND and he hangs in the air, toes pointed slightly
+down. Underneath and around his feet, draw flat GEOMETRIC VECTOR GRAPHICS:
+thin bright cyan lines, a wireframe grid plane in perspective, small arrows,
+angle ticks and corner brackets — as if the world is still drawing the floor
+he should be standing on and has not finished. These are FLAT GRAPHIC LINES,
+not glow, not smoke, not magic circles.
+
+=== KEEP FROM IMAGE A ===
+The long tan coat, the dark red turtleneck, dark gloves, black trousers and
+boots, black hair with its pale streak.
+
+=== ALSO ON HIM ===
+  - thin dark CABLES spilling loose out of his collar, his cuffs and the
+    seam where the mask meets his face, trailing down and sparking purple
+  - ONE phantom wing on his LEFT shoulder only, made of flat purple glitch
+    shards, scan-line bands and torn displaced fragments — a wing that is
+    still loading. No wing on the right.
+  - three or four places on his body where a thin horizontal slice of him is
+    shifted sideways and edged in purple. Sparingly.
+
+=== RENDERING ===
+Clean cel shading exactly like IMAGE A. Hard-edged shadow shapes. Detail
+means STRUCTURE — mask plates, cable runs, wing shards, the frame of the
+hilt. NOT texture: no speckle, no grain, no noise.
+Only two bright colours in the whole image: CYAN for the blade, the visor
+and the vectors; PURPLE for the eye-gleam, the wing and the arcs.
+Background plain flat WHITE, empty. No text, no signature, no watermark.
+
+CHECK: TWO AND A HALF HEADS TALL with a head 40% of his height; a domed
+helmet shell with a V-visor slot and a cluster of round lit ports on the
+RIGHT half of his face only; the left half black with one purple gleam; a
+CYAN ENERGY BEAM blade with scan-lines and displaced slices, held on a
+skeletal emitter hilt; NO AXE ANYWHERE; feet off the ground with flat cyan
+vector lines and a wireframe plane under them; one purple glitch wing on the
+LEFT shoulder; plain white background.
 ```
