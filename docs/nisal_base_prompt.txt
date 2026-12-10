@@ -1,0 +1,117 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is Nisal's face, hair and shirt - copy them exactly.
+IMAGE B is his weapon, the segmented cleaver on the long haft.
+IMAGE C is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+- An adult man, SIX AND A HALF HEADS TALL, his head about 15% of his total
+  height. Near-realistic adult proportions, the same build as the adult
+  figures in IMAGE C. He is NOT chibi and NOT a child.
+- WIRY AND WORN DOWN. Lean, a little underfed, narrow through the shoulders.
+  Not muscular, not heroic, not heavy.
+
+===========================================================================
+HIS FACE AND CLOTHES - copy IMAGE A exactly
+===========================================================================
+- Tan brown skin. Messy SILVER-GREY hair, medium length, falling over his
+  forehead in uneven strands.
+- GOLD-AMBER eyes, half-lidded and tired. A flat, blank, worn-out expression -
+  not sad, not angry, not smiling. The look of someone who stopped expecting
+  anything a long time ago.
+- A DARK RED-MAROON CAMP SHIRT with a black botanical leaf print all over it,
+  collar open at the throat, sleeves to the elbow or rolled. Loose on him.
+- Plain dark trousers and worn boots below it.
+- CYBER ORGANS, shown only as a HINT: a short line of small dark metal PORTS
+  set into the skin just below his collarbone, visible in the open collar, and
+  a faint seam running down one side of his neck. Nothing else is exposed - the
+  shirt covers the rest. Do not open the shirt, do not show his torso.
+
+===========================================================================
+THE PHONE - he is looking at it, and that is the whole point of him
+===========================================================================
+- He holds a PHONE in one hand, up at chest height, and he is LOOKING DOWN AT
+  IT. His head tips down toward it, eyes cast down to the screen.
+- Keep his face fully visible and readable. Tip the head, do not hide the face,
+  and do not foreshorten it. His body stays square to the viewer.
+- THE SCREEN IS BADLY CRACKED: a spiderweb of fracture lines spreading from one
+  corner across the whole screen, catching the light in thin bright lines.
+- Behind the cracks the screen glows faintly, showing a column of MESSAGE
+  BUBBLES - a chat thread. The bubbles are blank shapes with no readable text.
+- The phone is old, scuffed, with a worn case.
+
+===========================================================================
+THE SOUL BLADE - caught part-way through manifesting
+===========================================================================
+He holds the weapon from IMAGE B in his other hand, planted with its haft butt
+resting on the ground beside him, standing taller than he does.
+
+Build it from these parts:
+- A LONG THIN HAFT, like a spear shaft, with a wrapped grip and a cord or
+  tassel hanging from the lower end.
+- At the top of the haft, a COMPLEX MECHANICAL RECEIVER: an angular metal
+  clamp or breech assembly, the busiest part of the weapon.
+- Above that, a LARGE HEAVY CLEAVER BLADE, broad and slab-sided, with a
+  distinctive FORWARD-CURVING HOOKED TIP at the very top.
+- THREE OR FOUR BANDS wrapped across the blade at intervals, each with a small
+  YELLOW marking and a short spike or rod jutting out sideways.
+
+IT IS MID-MANIFEST. It is not finished forming:
+- The HAFT and the RECEIVER are fully SOLID - real, matte metal.
+- The LOWER PART of the blade, just above the receiver, is solid too.
+- Going UP the blade it becomes progressively LESS SOLID: the upper half fades
+  toward translucent, lit from within, and the HOOKED TIP is barely there at
+  all - a bright luminous outline you can see straight through to whatever is
+  behind it.
+- Loose MOTES OF LIGHT drift inward toward the unfinished upper edge, as if
+  the blade is still pulling itself together out of them.
+- The glow is a cold pale colour, and it is the only light source on him.
+
+===========================================================================
+THE SALVAGE SACK - enormous, and he drags it everywhere
+===========================================================================
+- A HUGE BULGING SACK of scavenged scrap sits ON THE GROUND BEHIND HIM and off
+  to one side, so it is clearly visible past his body rather than hidden.
+- IT IS MASSIVE - as tall as he is from the waist down, and WIDER THAN HE IS.
+  It should look genuinely too heavy to carry, which is why it is dragged.
+- Coarse dirty sack cloth, lumpy and overstuffed, lashed shut at the neck with
+  rope, with bits of SALVAGE poking out through gaps and tears: a bent pipe, a
+  cracked panel, a length of cable, a broken housing.
+- A thick ROPE runs from the sack's neck up over his shoulder and across his
+  chest, where it has worn a groove into the shirt. He is not holding it; it
+  is slung and it stays slung.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer, weight on both feet, head
+  tipped down to the phone. Not a side view, not a three-quarter view, not
+  mirrored, not an action pose.
+- The whole figure visible from the top of his hair to the bottom of his boots,
+  WITH THE SACK AND THE FULL LENGTH OF THE BLADE INSIDE THE IMAGE, and clear
+  margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not make him muscular, heroic, clean or well-rested. He is lean and worn.
+- Do not make him smile or look distressed. The expression is flat and tired.
+- Do not have him look at the viewer. He looks at the phone.
+- Do not hide his face behind the phone or his hair.
+- Do not draw the whole blade solid, and do not draw the whole blade
+  transparent. It is solid at the bottom and unfinished at the top.
+- Do not make the blade a plain sword or katana. It is a heavy cleaver with a
+  forward-hooked tip on a long haft.
+- Do not shrink the sack. It must look too heavy to lift.
+- Do not put the sack on his back as a worn rucksack. It sits on the ground.
+- Do not write readable text, letters or numbers anywhere, including on the
+  phone screen.
+- Do not open his shirt or expose his torso. The cyber organs are only a few
+  ports at the collarbone and a seam on the neck.
+- Do not add a background, a shadow, a ground line or a second figure.
