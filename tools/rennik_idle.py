@@ -38,7 +38,7 @@ def cells(path, rows=2, cols=4):
     H, W = a.shape[:2]; ch, cw = H//rows, W//cols
     return [hybrid_key(a[r*ch:(r+1)*ch, c*cw:(c+1)*cw]) for r in range(rows) for c in range(cols)]
 
-F = cells('sprites/rennik/SRC_idle_s1.png') + cells('sprites/rennik/SRC_idle_s2.png')
+F = cells('sprites/rennik/ref/SRC_idle_s1.png') + cells('sprites/rennik/ref/SRC_idle_s2.png')
 for i, f in enumerate(F, 1):
     r = drop_bleed(f)
     if r: print(f'  f{i}: dropped {r}px bleed')
@@ -87,7 +87,13 @@ TARGET = 408
 F = [shift_y(f, TARGET - int(boots(f)[1])) for f in F]
 
 ORDER = [7,8,9,10,11,12,13,14,15,16,1,2,3,4,5,6]
-DUR   = [280,240,300,280,120,260,120,240,110,240,110,260,300,280,300,320]
+# Re-timed faster. He is impatient, so the clip should feel restless; the
+# first pass ran 3760 ms and read as measured rather than twitchy. Frames in
+# the middle of a slow change are cut shortest, poses held before an ear snap
+# keep a little more so the snap registers, and the two scratch frames and the
+# frame before the loop join keep the most, since those are the only moments
+# he is actually still.
+DUR   = [130,140,130,140,170,170,150,160,160,170,160,150,170,190,200,220]
 assert len(ORDER) == len(DUR) == 16 and all(d % 10 == 0 for d in DUR)
 S = [F[i-1] for i in ORDER]
 
