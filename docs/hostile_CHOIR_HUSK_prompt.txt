@@ -1,0 +1,69 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A shows the CHOIR HUSK - the silhouette and the burst to copy.
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour.
+
+===========================================================================
+WHAT A CHOIR HUSK IS
+===========================================================================
+It is what a storm leaves where a person was standing: the SHAPE of them,
+rendered out of choir-static. Not a body, not a ghost - a person-shaped
+absence with a signal coming out of the head. It is barely holding a shape,
+and the signal keeps trying to finish a sentence it started decades ago.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- Roughly SIX AND A HALF HEADS TALL, head about 15% of total height, matching
+  the adult figures in IMAGE B. An ordinary human outline, nothing exaggerated.
+- Narrow and slightly stooped, shoulders rounded forward.
+
+===========================================================================
+HOW IT IS BUILT
+===========================================================================
+- THE BODY IS A FLAT BLACK SILHOUETTE. Solid, filled, featureless - no face,
+  no clothing detail, no limbs picked out, no shading inside it at all. Just
+  the dark shape of a person.
+- ITS EDGES ARE RAGGED AND UNFINISHED, breaking into loose trailing strands
+  and torn wisps, especially at the shoulders, the hem and the hands. It is
+  coming apart at the outline while holding together in the middle.
+- FROM THE HEAD, A BURST OF LONG STRAIGHT RAYS fires outward in every
+  direction - dozens of them, hard-edged, of uneven length, the longest
+  reaching further than the figure is wide. Some black, some ACID YELLOW-GREEN.
+  This burst is the loudest thing in the drawing and it replaces the face
+  entirely: you never see a head, only the point the rays come from.
+- A FEW LOOSE CURLING LINES drift among the rays - thin, wandering, like
+  handwriting that never resolved.
+- SMALL SPIRAL MARKS scattered sparsely around the burst, acid yellow-green,
+  the same colour as the rays.
+- COLOURS: black and ACID YELLOW-GREEN only, plus the white background.
+  Nothing else - no blues, no reds, no skin tones, no greys.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing upright, square and DEAD-ON to the viewer, arms hanging at its
+  sides, slightly stooped. Not a side view, not a three-quarter view, not
+  mirrored, not an action pose.
+- The whole figure visible, WITH THE FULL REACH OF THE RAYS INSIDE THE IMAGE,
+  and clear margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No water, no floor, no shadow, no horizon,
+  no background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not give it a face, eyes or a mouth. The rays come from where the head
+  would be and that is all there is.
+- Do not put any detail, shading, texture or highlight inside the black body.
+  It is a flat fill.
+- Do not make the rays soft, glowing, feathered or blurred. They are hard
+  straight lines with clean edges.
+- Do not draw water, ripples, reflections or the dark background from IMAGE A.
+  The background is pure white and nothing is standing in anything.
+- Do not add any colour beyond black and acid yellow-green.
+- Do not make it a robot, a skeleton, an animal or an insect.
+- Do not add clothing, armour, weapons or gear.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

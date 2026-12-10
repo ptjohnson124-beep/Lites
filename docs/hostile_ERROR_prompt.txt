@@ -1,0 +1,69 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A shows several ERROR forms - the colours, the construction and the
+wrongness to copy. Build ONE figure in that language; do not copy any single
+one of them exactly.
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour.
+
+===========================================================================
+WHAT AN ERROR IS
+===========================================================================
+It is a torn-off piece of a storm, rendering wrong where a body should hold
+shape. Choir-static given just enough form to stand. It is not a creature, not
+a robot and not a ghost - it is a FAILED RENDER of a person, still upright.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- Roughly SIX AND A HALF HEADS TALL, head about 15% of total height - adult
+  proportions, matching the tall figures in IMAGE B.
+- UNNATURALLY THIN. Long limbs, narrow torso, no bulk anywhere. It reads as a
+  figure drawn from a skeleton outward and abandoned partway.
+
+===========================================================================
+HOW IT IS BUILT - this is the whole character
+===========================================================================
+- Its body is assembled from FLAT BLOCKS OF HARD NEON COLOUR with no shading
+  inside them: hot pink, electric cyan, acid yellow, violet, bright orange,
+  spring green. The blocks DO NOT MATCH each other and do not follow the
+  body's real divisions - a forearm might be one colour and half the upper arm
+  another, with the seam in the wrong place.
+- RIBS AND BONES ARE DRAWN ON THE OUTSIDE, as bright stripes and bars laid
+  over the torso where a ribcage would be, like a diagram printed on the body
+  rather than anatomy under it.
+- LIMBS THAT DO NOT FINISH RENDERING. At least one arm or leg ends in a blunt
+  unfinished stump of flat colour instead of a hand or foot. Another ends in
+  long thin splayed fingers with too many joints.
+- THE HEAD HAS NO FACE. It is a smooth blank wedge of flat colour, with a
+  CROWN OF SHARP SPIKES radiating from it - angular, uneven, like a shattered
+  halo that came out wrong.
+- Hard black outlines everywhere, drawn confidently, the way the cast is drawn.
+  The wrongness is in the construction, not in sloppy linework.
+- It is OPAQUE and solid. It is not transparent, not glowing and not a ghost.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing upright, body square and DEAD-ON to the viewer, arms hanging at its
+  sides, weight even. Not a side view, not a three-quarter view, not mirrored,
+  not an action pose.
+- The whole figure visible from the top of its spikes to the bottom of its
+  legs, with clear margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not give it a face, eyes, a mouth or an expression. The head is blank.
+- Do not make it a robot, a machine, a skeleton, an insect or an animal.
+- Do not make it transparent, glowing, smoky or ghostly. It is solid colour.
+- Do not make the colours harmonise or gradient into each other. They are
+  flat, hard-edged and clashing.
+- Do not finish all four limbs. At least one ends unrendered.
+- Do not add armour, clothing, straps, weapons or gear of any kind.
+- Do not draw it on a black background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows, speed lines or
+  sparkles.
