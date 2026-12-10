@@ -181,10 +181,10 @@ C = [np.concatenate([np.zeros((gap, cx1-cx0+1, 4), np.float32), f[y0:cy1+1, cx0:
 print(f'crop {C[0].shape[1]}x{C[0].shape[0]}  top gap {gap} ({100*gap/C[0].shape[0]:.1f}%)')
 
 ims = [Image.fromarray(np.clip(f,0,255).astype(np.uint8), 'RGBA') for f in C]
-ims[0].save('sprites/brit/brit_idle.webp', save_all=True, append_images=ims[1:],
+ims[0].save('sprites/brit/brit_idle_b.webp', save_all=True, append_images=ims[1:],
             duration=DUR, loop=0, lossless=True, quality=100, method=4)
 gif = [Image.alpha_composite(Image.new('RGBA', im.size, (255,255,255,255)), im).convert('P', palette=Image.ADAPTIVE, colors=255) for im in ims]
-gif[0].save('sprites/brit/brit_idle.gif', save_all=True, append_images=gif[1:],
+gif[0].save('sprites/brit/brit_idle_b.gif', save_all=True, append_images=gif[1:],
             duration=DUR, loop=0, disposal=2, optimize=True)
-np.save('sprites/brit/frames.npy', np.stack(C))
-print('wrote brit_idle.webp / .gif')
+np.save('sprites/brit/frames_b.npy', np.stack(C))
+print('wrote brit_idle_b.webp / .gif')

@@ -1,4 +1,7 @@
-# Brit — idle
+# Brit — idles
+
+She gets **two**, alternating.
+
 
 The user's idea, and it is load-bearing canon rather than a gag added on. Her
 engine erases time. Her spec is **BRAIN-ROTTED BY THE USE**. Her passive keeps
@@ -16,6 +19,34 @@ tragic.
 | 12 | arms down, her smile at its widest: she got the shot |
 | 13–15 | the echo tears apart and the space empties |
 | 16 | home again |
+
+## B — the summon (built)
+
+The table above is the SECONDARY idle, built as
+`sprites/brit/brit_idle_b.*`: the echo arrives, performs and leaves.
+
+## A — the recording (primary)
+
+The one the user actually wanted, and the better one. The echo is **present
+the whole time**, running its gesture steadily and never arriving or leaving.
+Brit **films it** — phone up and turned toward it, camera pointing at it, back
+of the phone to us — and the arc belongs to her:
+
+| frames | |
+|---|---|
+| 1–2 | filming, smile widening |
+| 3–5 | she starts laughing, then **full laugh** — eyes shut, head back |
+| 6–7 | her grip goes and **the phone slips** |
+| 8 | the scramble, both hands snatching after it |
+| 9 | **the catch**, clutched to her chest |
+| 10–12 | relief, grinning, shaking her head at herself |
+| 13–15 | the phone goes back up and turns, filming again |
+| 16 | home |
+
+The echo **never reacts to any of it** — it completes exactly two full cycles
+across the sixteen frames and has no idea she nearly dropped the phone. That
+obliviousness is the joke, and it is also what makes the loop close: the echo
+is a clean cyclic carrier underneath an arc that resolves.
 
 ## Why the gesture suits a loop
 

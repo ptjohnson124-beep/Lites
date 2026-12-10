@@ -1,0 +1,121 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of ONE character
+and a translucent copy of herself. This is the SECOND HALF of a loop whose
+first half already exists.
+
+IMAGE A is Brit, already drawn and approved - copy her from it. IMAGE B is the
+cast style reference - match its line weight, flat cel shading and outlines.
+
+IMAGE C IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match it
+exactly - line weight, colours, sizes, where the echo stands, the cell spacing
+and the ground line. THE TOP-LEFT CELL OF IMAGE C IS FRAME 1, and the last
+cell of this new sheet, frame 16, must be a near-copy of it.
+
+She can replay time, and she is using it to FILM herself doing a trend. The
+echo performs; she records it, and she finds it so funny she nearly drops the
+phone.
+
+===========================================================================
+SHE IS RECORDING. THIS IS THE WHOLE POINT.
+===========================================================================
+- She holds the phone UP AND OUT in front of her, TURNED TOWARD THE ECHO so
+  its camera points at it. You see the phone from its BACK or its EDGE, not
+  its screen. It is obvious she is filming the thing beside her.
+- Her eyes are on the echo, not on the phone and never on the viewer.
+- The phone stays in the SAME HAND throughout, except where frames below say
+  she loses it and catches it.
+
+===========================================================================
+THE TIME-ECHO - present in every frame, never arriving, never leaving
+===========================================================================
+- A COPY OF BRIT, same outfit, same hair, drawn TRANSLUCENT in pale cyan-white
+  so you can see through it to the background. Never solid.
+- It stands BESIDE HER on the viewer's LEFT, clear of her body. IT NEVER
+  OVERLAPS HER and never touches her, in any frame.
+- It is already there in frame 1 and still there in frame 16. It does not
+  assemble, dissolve, flicker or go anywhere.
+- It has no phone. It is a replay of her, so it wears the same happy face.
+- IT RUNS THE GESTURE CONTINUOUSLY AND EVENLY: both hands out in front of its
+  chest, PALMS UP AND OPEN, elbows bent, held apart - like weighing one thing
+  against another. One hand rises as the other falls, then they swap. It
+  completes exactly TWO FULL CYCLES across the sixteen frames, so by frame 16
+  its hands are back exactly where they are in frame 1. Steady and even, never
+  pausing, never reacting to anything Brit does - including while she is
+  fumbling the phone. It has no idea any of that is happening.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- BRIT'S FEET stay in the same two spots. She never steps, turns or leans.
+  Her body stays square to the camera.
+- She faces DEAD-ON toward the viewer. No side view, no three-quarter view,
+  no mirroring.
+- Her hair, her headset and its green lights, her cropped hoodie and yellow
+  lining, her shorts and their grey panels, her hanging suspender straps and
+  her tall white boots are identical in every frame.
+- The ground line matches IMAGE C in all 8 cells. The camera never moves.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE C
+===========================================================================
+Frame 8, the last cell of IMAGE C: the phone has slipped out of Brit's hand
+and is falling in front of her. BOTH her hands are snatching down after it,
+her face caught between laughing and panic. She has NOT caught it yet. The
+echo beside her is mid-gesture and completely oblivious.
+
+This sheet is the catch, and her getting it together again.
+
+===========================================================================
+SHEET FORMAT - identical to IMAGE C
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- EVENLY SPACED, matching IMAGE C. Each figure group sits the same distance
+  from its cell's left edge, with the same gap between every pair of cells.
+  Do not let the spacing drift tighter across the row.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 9 TO 16 - the catch
+===========================================================================
+9.  THE CATCH. She has it - both hands clamped around the phone, clutched in
+    low against her chest, elbows tucked. Her eyes are wide and her mouth is
+    open, somewhere between a gasp and a laugh. The echo keeps going.
+10. RELIEF. She has not let go. She is looking DOWN at the phone in both
+    hands, checking it, shoulders dropping, the laugh breaking out of her
+    again now that it is safe.
+11. She is grinning down at it and shaking her head slightly at herself.
+    Still both hands, still held in close.
+12. She starts bringing it back UP. One hand releases; the other takes the
+    phone again. Her eyes come back off it and over toward the echo.
+13. The phone is rising back toward where it started, turning as it goes so
+    its camera comes back round toward the echo. She is watching the echo
+    again, still grinning.
+14. Nearly back. The phone is almost up and almost turned, her free hand
+    dropping back to her side.
+15. FILMING AGAIN. Phone up and turned toward the echo, free hand down, the
+    grin settling back toward her usual small delighted smile.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE C. Brit filming, phone up and
+    turned toward the echo, small delighted smile, free hand at her side, the
+    echo's hands LEVEL exactly as they are there. The ONLY difference from
+    that cell is that her hair sits a few pixels differently where it settled
+    after the fumble. Draw this frame by copying the top-left cell of IMAGE C
+    and changing only that.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let Brit step, turn, lean or move her feet, even while she fumbles.
+- Do not let the echo overlap, touch, or stand in front of Brit.
+- Do not draw the echo solid or opaque.
+- Do not let the echo assemble, dissolve, flicker or leave. It is simply there.
+- Do not let the echo react to the fumble, pause, or break its gesture.
+- Do not give the echo a phone or a different expression.
+- Do not let the phone hit the ground or leave the picture. She catches it.
+- Do not turn the phone's screen toward the viewer in frames 13 to 16. She is
+  filming with it again.
+- Do not make Brit look bored, blank, annoyed or unimpressed in any frame.
+- Do not write readable text, letters, numbers or app icons anywhere.
+- Do not add text, borders, gridlines, backgrounds, shadows, speed lines or
+  sparkles.
