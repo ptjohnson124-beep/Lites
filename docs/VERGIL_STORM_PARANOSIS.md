@@ -99,10 +99,20 @@ out of his collar and cuffs.
 
 ---
 
-# PROMPT v2 — Storm Paranosis Vergil
+# PROMPT v3 — Storm Paranosis Vergil
 
-**New chat — do NOT continue the old one, it will drift back to its own last
-answer. Attach `ref/vergil_current.png` as IMAGE A,
+Three changes from v2, and together they change what the sprite *means*.
+v2 was a power-up: feet off the ground, wing spread, an eye burning through
+the dark. v3 is a casualty. **The wires hold him up**, his **wing is
+dropping**, and the **glowing eye is gone** in favour of a face that is
+plainly suffering. Paranosis is a viral condition that only incapacitation
+clears — it is not a state anyone wins. The sprite should say that.
+
+The vector floor stays, because it now reads better than it did: he hangs
+above a floor the world has not finished drawing. If that is not wanted, it
+is one bullet to cut.
+
+**New chat. Attach `ref/vergil_current.png` as IMAGE A,
 `ref/mask_reference.jpg` as IMAGE B and `ref/blade_unsheathed.png` as
 IMAGE C.**
 
@@ -124,33 +134,68 @@ stubby limbs, big head, small hands and feet.
 ✗ Do NOT draw a teenager. ✗ Do NOT make him 3 or 4 heads tall. If he looks
 like a normal person with a big head, it is wrong — measure it.
 
+=== THE POSE. HE IS NOT STANDING AND HE IS NOT FLYING ===
+HE IS HANGING, HELD UP BY HIS OWN CABLES, LIKE A PUPPET ON STRINGS.
+  - thick dark CABLES come out of his back, his shoulders and the base of
+    his skull, rise UP out of the top of the picture, and go taut. They are
+    taking his whole weight.
+  - his body hangs SLACK underneath them. Shoulders pulled up and inward by
+    the cables, chest sagging between them.
+  - his feet dangle clear of the ground with the toes hanging down. His legs
+    are limp and slightly apart, not braced, not posed.
+  - his head hangs FORWARD and tipped to one side, chin low.
+  - the arm holding the weapon hangs loose and heavy at his side. He is not
+    gripping it so much as failing to drop it.
+✗ He is NOT floating under his own power. ✗ He is NOT in a fighting stance.
+He looks like something being held up by the thing that is using him.
+
+=== HIS FACE — NO GLOW. HE IS IN DISTRESS ===
+There is NO glowing eye anywhere. Nothing on his face is lit.
+The unmasked LEFT half of his face is in shadow, but light enough that you
+can clearly READ WHAT IS HAPPENING TO HIM:
+  - his visible eye is a real human eye, open too wide, bloodshot, staring
+    at nothing
+  - his brow is strained and his jaw is clenched, teeth showing a little
+  - a thin dark trickle runs from the corner of that eye down his cheek
+  - skin drained of colour, pale and grey
+He is a frightened person being ridden by something. That has to be legible
+on his face.
+✗ No glowing eye. ✗ No empty black hole where the face should be.
+✗ Not angry, not smug, not cool. Suffering.
+
 === THE MASK — copy these features from IMAGE B specifically ===
 The RIGHT half of his face is covered by a mask built from IMAGE B's design:
   - a smooth rounded HELMET SHELL capping his brow and temple, with a sharp
     raised ridge running down its centre
   - a V-SHAPED / chevron VISOR SLOT cut where his eye would be, with a
-    bright narrow light strip glowing inside the slot
+    narrow light strip glowing inside the slot
   - a CLUSTER OF SMALL ROUND RECESSED PORTS on the cheek and jaw — four to
     six little circular lenses, each with a glowing ring
   - a swept pointed FIN off the side of the temple, angled back like a blade
   - fine slot vents and tiny printed tally marks on the plates
   - plates layered and overlapping, with the edges clearly visible
 The plating is DARK GUNMETAL. The lit parts — the visor strip and the port
-rings — are CYAN.
-✗ Not grey-and-yellow. ✗ Not a smooth featureless plate. ✗ Not a full helmet
-— the LEFT half of his face has no mask on it.
+rings — are CYAN. The mask is the only lit thing on his head, and it looks
+like it was put there by someone else.
+✗ Not grey-and-yellow. ✗ Not a smooth featureless plate. ✗ Not a full
+helmet — the LEFT half of his face has no mask on it.
 
-=== HIS FACE ===
-The unmasked left half is in near-black shadow. One bright PALE PURPLE eye
-gleams out of that shadow. You should read the shape of his head and almost
-nothing else.
+=== THE WING IS DROPPING ===
+ONE wing on his LEFT shoulder only, made of flat purple glitch shards,
+scan-line bands and torn displaced fragments.
+IT IS NOT SPREAD. It hangs DOWN and inward, folded over and sagging, with
+its lower shards breaking off and drifting away as they fall. It is a wing
+that is losing its render — half of it has already gone. The tips nearest
+the ground are the most broken up.
+✗ No wing on the right. ✗ Not raised, not open, not triumphant.
 
 === THE WEAPON — this is NOT a metal sword ===
 He holds a thin mechanical EMITTER HILT: a skeletal grey frame of rods,
 clamps and a small housing, like the handle in IMAGE C.
 Projected out of it is a long, curved, SEMI-TRANSPARENT CYAN ENERGY BLADE,
 exactly like the glowing blade in IMAGE C — bright white-hot along its core,
-cyan at its edges, with small crescent sparks shedding off it.
+cyan at its edges, with small crescent sparks shedding off it. It hangs
+point-down from his loose hand.
 The blade is VIRTUAL and it is FAILING: run hard horizontal scan-line bands
 across it, and displace two or three slices of it sideways so the beam does
 not line up with itself. Thin purple arcs jump off the broken edges.
@@ -160,27 +205,23 @@ not line up with itself. Thin purple arcs jump off the broken edges.
 ✗ NO AXE. The big dark axe-head weapon in IMAGE A is NOT in this picture at
 all. Do not draw it, not on his back, not in his hand, nowhere.
 He wears only a slim empty dark scabbard slung across his back.
-✗ Do not keep the cyan crystal shards that hang off that axe — they are gone
-with it.
+✗ Do not keep the cyan crystal shards that hang off that axe.
 
-=== HE IS FLOATING ON VECTORS ===
-His feet are OFF THE GROUND and he hangs in the air, toes pointed slightly
-down. Underneath and around his feet, draw flat GEOMETRIC VECTOR GRAPHICS:
-thin bright cyan lines, a wireframe grid plane in perspective, small arrows,
-angle ticks and corner brackets — as if the world is still drawing the floor
-he should be standing on and has not finished. These are FLAT GRAPHIC LINES,
-not glow, not smoke, not magic circles.
+=== THE FLOOR IS NOT FINISHED ===
+Under his dangling feet, draw flat GEOMETRIC VECTOR GRAPHICS: thin bright
+cyan lines, a wireframe grid plane in perspective, small arrows, angle ticks
+and corner brackets — the floor he should be standing on, still being drawn.
+FLAT GRAPHIC LINES, not glow, not smoke, not magic circles.
 
 === KEEP FROM IMAGE A ===
 The long tan coat, the dark red turtleneck, dark gloves, black trousers and
-boots, black hair with its pale streak.
+boots, black hair with its pale streak. The coat and his hair hang straight
+DOWN, because he is suspended.
 
 === ALSO ON HIM ===
-  - thin dark CABLES spilling loose out of his collar, his cuffs and the
-    seam where the mask meets his face, trailing down and sparking purple
-  - ONE phantom wing on his LEFT shoulder only, made of flat purple glitch
-    shards, scan-line bands and torn displaced fragments — a wing that is
-    still loading. No wing on the right.
+  - besides the thick cables holding him, thinner loose wires spill from his
+    cuffs and from the seam where the mask meets his face, trailing down and
+    sparking purple
   - three or four places on his body where a thin horizontal slice of him is
     shifted sideways and edged in purple. Sparingly.
 
@@ -188,15 +229,15 @@ boots, black hair with its pale streak.
 Clean cel shading exactly like IMAGE A. Hard-edged shadow shapes. Detail
 means STRUCTURE — mask plates, cable runs, wing shards, the frame of the
 hilt. NOT texture: no speckle, no grain, no noise.
-Only two bright colours in the whole image: CYAN for the blade, the visor
-and the vectors; PURPLE for the eye-gleam, the wing and the arcs.
+Only two bright colours: CYAN for the blade, the visor and the vectors;
+PURPLE for the wing, the arcs and the glitch slices.
 Background plain flat WHITE, empty. No text, no signature, no watermark.
 
-CHECK: TWO AND A HALF HEADS TALL with a head 40% of his height; a domed
-helmet shell with a V-visor slot and a cluster of round lit ports on the
-RIGHT half of his face only; the left half black with one purple gleam; a
-CYAN ENERGY BEAM blade with scan-lines and displaced slices, held on a
-skeletal emitter hilt; NO AXE ANYWHERE; feet off the ground with flat cyan
-vector lines and a wireframe plane under them; one purple glitch wing on the
-LEFT shoulder; plain white background.
+CHECK: TWO AND A HALF HEADS TALL with a head 40% of his height; HANGING from
+taut cables that leave the top of the picture, body slack, feet dangling,
+head lolling forward; NO GLOWING EYE — a bloodshot human eye, strained brow,
+a trickle down the cheek; a domed helmet shell with a V-visor and round lit
+ports on the RIGHT half only; one purple glitch wing DROOPING and shedding
+off his LEFT shoulder; a cyan ENERGY BEAM blade hanging from a loose hand;
+NO AXE ANYWHERE; cyan vector lines under his feet; plain white background.
 ```
