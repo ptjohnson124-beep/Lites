@@ -2,8 +2,8 @@ ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of two chibi
 characters standing together.
 
 IMAGE A shows Cole and Mira - copy their faces, hair, clothes and colours.
-IMAGE B IS A CLOSE-UP OF COLE AND HIS THIRD ARM. It is the most important
-reference on this page. Copy the arm from it exactly.
+IMAGE B IS A TIGHT CLOSE-UP OF THE THIRD ARM AND ITS MOUNT. It is the most
+important reference on this page. Copy the arm from it exactly, part for part.
 IMAGE C is the cast style reference - line weight, flat cel shading, outlines.
 
 ===========================================================================
@@ -13,17 +13,24 @@ Cole has THREE arms. The third is a red and black mechanical limb and IT IS
 BOLTED TO HIS BACK. It is NOT floating, NOT detached, NOT separate, and there
 is NO gap between it and him. It is part of his body and it goes where he goes.
 
-HOW IT IS BUILT, from IMAGE B:
-- It MOUNTS AT HIS SHOULDER BLADE on the side where his own forearm is covered
-  in a RED CRACKED LATTICE pattern - the hand that holds his revolver. A RED
-  ARMOURED PAULDRON sits on that shoulder, half hidden behind his hair. That
-  pauldron is the join.
-- From the pauldron the limb ARCS UP AND OUT: a curved RED SHOULDER CAP with a
-  dark circular PIVOT JOINT, rising past the side of his head. The top of that
-  arc is about level with the TOP OF HIS HAIR.
-- From the pivot the limb hangs DOWN the outside of his body: a BLACK UPPER
-  SECTION with pale TAN DIAMOND-SHAPED INLAYS, then RED LOWER SECTIONS, ending
-  in a dark articulated HAND hanging about level with his hip.
+HOW IT IS BUILT - copy IMAGE B, which is a close-up of exactly this:
+- IT MOUNTS AT HIS SHOULDER BLADE, on the side where his own forearm is
+  covered in a RED CRACKED LATTICE pattern - the hand that holds his revolver.
+  A RED ARMOURED PAULDRON sits on that shoulder, half hidden behind his hair.
+  The limb runs up from behind that shoulder; the pauldron is the visible part
+  of the join.
+- TOP: a big curved RED SHOULDER CAP, like a helmet shell, with a dark
+  cylindrical PIVOT JOINT of concentric circles set into its inner face. The
+  top of this cap sits about level with the TOP OF HIS HAIR, outboard of his
+  head.
+- UPPER SECTION, hanging down and outward from the cap: MATTE BLACK, with TWO
+  pale TAN ELONGATED DIAMOND inlays set into it.
+- FOREARM: RED, with black accents, a long narrow slot cut through it and two
+  small dark rivet dots.
+- HAND: red and black, with slim ARTICULATED BLACK FINGERS, hanging open about
+  level with his hip.
+- The whole limb makes a long shallow S from the cap down to the hand. It
+  hangs at rest and never grips, points or gestures.
 
 WHERE IT IS, AND IT NEVER CHANGES:
 - On COLE'S OUTER SIDE - the VIEWER'S FAR LEFT, the side of the picture away
