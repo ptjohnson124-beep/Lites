@@ -44,7 +44,11 @@ sizes and the loop keeps stepping.
 
 ## What it shows
 
-Hostiles above, your side below, each headed with a live count. Per unit: the
+Hostiles above, your side below, each headed with a live count. **The hostiles
+band is the smaller of the two** (flex 0.58 against 1, so 127px against 218px
+in a 1280x800 window) because there are usually fewer of them and the party is
+what players want to look at. Both still flex rather than taking a fixed pixel
+height, so neither collapses on a short window. Per unit: the
 animated sprite, the name, and a thin HP bar (integrity for hostiles, HP
 otherwise). Down and dead units go greyscale and dim. A unit with no sprite art
 yet says "no sprite" at the same size rather than collapsing the row — most of

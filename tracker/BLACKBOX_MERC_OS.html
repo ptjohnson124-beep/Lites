@@ -98672,7 +98672,12 @@ T(() => {
    console's own sprite panel, which keeps its own look. */
 .bb-field{display:flex;flex-direction:column;gap:10px;width:100%;height:100%;
   box-sizing:border-box;padding:6px 8px;overflow:hidden}
-.bb-field-side{display:flex;flex-direction:column;gap:4px;flex:1 1 0;min-height:0}
+/* Hostiles get the smaller share: there are usually fewer of them, and the
+   party is what players want to look at. Both still flex, so neither is a
+   fixed pixel height that breaks on a short window. */
+.bb-field-side{display:flex;flex-direction:column;gap:4px;min-height:0}
+.bb-field-side.enemy{flex:0.58 1 0}
+.bb-field-side.team{flex:1 1 0}
 .bb-field-head{font-family:var(--mono);font-size:9px;letter-spacing:.14em;
   text-transform:uppercase;color:var(--dim);flex:0 0 auto}
 .bb-field-head.team{color:var(--cyanb)}
@@ -98754,7 +98759,7 @@ T(() => {
   [["enemy", "Hostiles", theirs], ["team", "Your side", mine]].forEach(function(pair){
    var side = pair[0], head = pair[1], units = pair[2];
    var sec = document.createElement("div");
-   sec.className = "bb-field-side";
+   sec.className = "bb-field-side " + side;
    sec.innerHTML = '<div class="bb-field-head ' + side + '">' + head +
                    ' &middot; ' + units.length + '</div>';
    var row = document.createElement("div");
