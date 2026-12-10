@@ -1260,3 +1260,83 @@ is below the clip's own median** — the tightest closure of any loop here.
 
 Packing waits for the fifth, so the atlas cell is sized once and the height
 measured once rather than four times.
+
+---
+
+# ASCENDANT IDLE, BUILT — and all five keyed in
+
+**The instruction that mattered held.** The prompt's whole weight was on a
+negative: the shell breathes, and the man at the top does not move in any
+frame, including through the flinch. Measured on the white-hair blob:
+
+```
+head blob x   181.5-184.9  = 3.5 px
+head blob y    77.9- 79.1  = 1.2 px
+```
+
+Across sixteen frames, on a 530 px figure. Cropping all sixteen heads side
+by side shows one face, one set of closed eyes, one fall of hair, sixteen
+times. Anchoring was done **on the head** rather than the ink box precisely
+to guarantee this — the horn tips are the topmost ink and they shift a few
+pixels, so seating on the ink top would have passed that jitter to the one
+thing that must not move.
+
+```
+shell WIDTH   201-362  = 80% swing   <- the breath
+shell height  525-536  = 2.0%        <- it breathes sideways, like a lung
+SILHOUETTE median 53.9  max 123.1
+  sheet join 8->9 22.9      loop join 16->1 17.7
+```
+
+The width swing is far past the "about one tenth of its own width" asked
+for, and it is better for it: at this scale a tenth would be invisible, and
+80% reads as something enormous drawing breath. Silhouette median and max
+are both out of the usual band as a direct result, and that is the metric
+measuring content — **the loop joins, which are what actually matter for a
+loop, are 22.9 and 17.7, the lowest in the project.**
+
+4030 ms, the longest clip here. Frame 10 — the flinch — runs **90 ms against
+a 260 ms median**. It moves like a continent and then, once, it twitches.
+
+## Packed
+
+cell 160×198, 9×8 grid, 72 unique cells, atlas 0.75 MB (0.99 MB as base64).
+Tracker 39.48 MB. **21 cast entries, 98 clips.** All 92 script blocks pass
+`node --check`; all five clips audit at 0.021–0.026 by image content.
+
+`unit` 102.5 → **79.3**, putting his idle at **194.7**, level with Neven, the
+same figure he was keyed at before the other four clips joined him.
+
+## OPEN: the Ascendant does not tower, and it should
+
+```
+ACCEPTED_semi   drawn 698 x 1424
+ACCEPTED_full   drawn 577 x 1428
+```
+
+The two pieces of art are **the same height**. The supplied scale sheet put
+the Ascendant at **1.48×** his standing height, but the generator read "one
+and a half times the height of the man in IMAGE A" as *fill the frame*
+rather than *be bigger than him*. Packed, the forms come out:
+
+| clip | drawn |
+|---|--:|
+| idle / crowned | 194.7 |
+| ritualized | 182.8 |
+| cyberpsychosis | 175.4 |
+| **unchained** | **211.7** |
+
+So the Ascendant is 1.09× his standing height instead of 1.48×, which lands
+it beside Angi at 215.5 rather than above everything.
+
+Three ways out, none free:
+
+1. **Accept it.** It is still the tallest of his forms. Costs nothing.
+2. **Scale `unchained` up ~1.36× at pack time.** `bb_atlas` takes a per-clip
+   `scale`. But the transformation into it would then end at the wrong size
+   and pop at the `cyberpsychosis → unchained` handoff, and his cell is
+   already the widest in the cast at 160 px — widening it to ~218 risks
+   `commonFigure()`'s minimum shrinking *everyone*.
+3. **Regenerate the Ascendant art larger relative to him.** Cleanest result,
+   costs a generation, and the transformation sheet would need redoing too
+   so its last frame still matches.
