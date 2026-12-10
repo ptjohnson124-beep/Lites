@@ -1,0 +1,131 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of a single
+character, standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is the ELITE CANTOR, hooked build, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+IMAGE C is sheet 1 of this same animation - frames 1 to 8, already drawn.
+Match it exactly: same size, same framing, same palette, same line weight.
+FRAME 16 MUST LEAD BACK INTO FRAME 1 OF IMAGE C. Look at that first cell and
+land on it, so the loop closes without a jump.
+
+It is trying to get up. It has been trying to get up for a very long time, it
+cannot, and it has not worked out that it cannot. Every cycle of this loop is
+one more attempt that goes nowhere.
+
+===========================================================================
+LOCKED - these do not change in any cell
+===========================================================================
+- IT NEVER RISES. Its knee stays on the ground and its grounded hand stays
+  flat on the ground in exactly the same spot in every single cell. However
+  hard it strains, nothing is ever further from the ground than in frame 1.
+- The hook, the chain and the halo ring it hangs through are drawn identically
+  in every cell. The chain does not swing, rattle, stretch or slacken, and the
+  links are in the same places throughout. It is the fixed point.
+- The folded plate wings stay folded and dragging. They never lift, open,
+  spread or rustle. Identical in every cell.
+- The stamped scripture marks on the chest and shin plates are identical in
+  every cell.
+- Its head stays level and facing forward. It never looks up at the hook,
+  never looks down, never tilts.
+- It faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, never zooms and never tilts. Every cell is framed
+  identically, with the figure at the same size in the same place.
+- Pure white background, #FFFFFF, in every cell. No floor, no shadow, no
+  horizon, no background prop, no text, no frame, no border, no cell numbers
+  and no dividing lines between cells.
+
+===========================================================================
+HOW IT MOVES - STRAIN, FAIL, RESET - AND A FACE THAT RUNS SEPARATELY
+===========================================================================
+The single idea: THE BODY RUNS A FAILED CYCLE while the head runs something
+else entirely, and the two never sync up. Twice through the body's cycle
+across the sixteen frames.
+
+1. THE STRAIN BUILDS IN STAGES. Over four cells the frame TENSES: the shoulder
+   plates draw up and in, the grounded arm's elbow locks straighter, the
+   spine blocks compress together, the plates over the ribs close their gaps.
+   Four fixed stages, hard cuts between them, each visibly tighter than the
+   last. Nothing actually lifts.
+2. THEN IT GIVES. In ONE cell everything releases at once and drops back
+   slacker than it began - shoulders down, gaps open, elbow bent. One cell
+   only. No partial collapse.
+3. THEN IT HANGS SLACK for the next three cells, barely different between
+   them, before the next strain begins. The dead time is as important as the
+   strain; do not fill it.
+4. THE RAISED HAND CLOSES BY ONE FINGER PER CELL, from spread to fist over
+   five cells, then springs open in one. It runs on its own and is NOT in step
+   with the strain - during a strain it may be opening, during the slack it
+   may be closing.
+5. THE JAW CHATTERS, FAST AND WRONG. The hinged jaw snaps fully open and fully
+   shut, alternating EVERY SINGLE CELL for all sixteen cells, with no
+   intermediate opening and no pause, regardless of what the body is doing.
+   Open on odd cells, shut on even. Its milled teeth show every other cell.
+
+===========================================================================
+THE FREQUENCY AROUND IT
+===========================================================================
+THE BLUE LINE-ENDS SWEEP LIKE A SCAN. The flat blue lines that run off the
+ends of the conduits do not stay still: each cell every line-end SWINGS by one
+fixed increment about the point where its conduit stops, all of them in the
+same direction, like several hands of the same gauge. They sweep out and round
+over eight cells and snap back to their starting angle in one. The lines never
+change length, never bend and never touch anything. Additionally, the single
+green eye-slot STEPS sideways across the eye socket, one step per cell, left
+to right over five cells and then back to the left in a single cut - a scan
+that finds nothing and starts again.
+
+===========================================================================
+FRAME BY FRAME
+===========================================================================
+9.  SLACK, the last dead cell. Hand closes a second finger. Jaw OPEN.
+    Eye-slot steps. Line-ends reach their furthest and SNAP BACK to the start
+    angle in this cell.
+10. STRAIN STAGE 1 again. Hand closes a third. Jaw SHUT. Eye-slot at far
+    right. Line-ends swing from the start.
+11. STRAIN STAGE 2. Hand closes the fourth; fist. Jaw OPEN. Eye-slot CUTS to
+    far left.
+12. STRAIN STAGE 3. Hand SPRINGS OPEN. Jaw SHUT. Eye-slot steps right.
+13. STRAIN STAGE 4, tightest. Hand closes one finger. Jaw OPEN. Eye-slot
+    steps.
+14. IT GIVES again - one cell, everything slack. Hand closes a second. Jaw
+    SHUT. Eye-slot steps.
+15. SLACK. Hand closes a third. Jaw OPEN. Eye-slot steps to far right.
+16. SETTLING TO FRAME 1 - the frame returns to exactly the slack of IMAGE A,
+    hand SPREAD, jaw SHUT so that frame 1's OPEN continues the alternation,
+    eye-slot one step short of the far left, line-ends one increment short of
+    their start angle. The next cell after this one is frame 1 again.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let it stand, rise, lift its knee or get its grounded hand off the
+  ground. It fails every time.
+- Do not move, swing or rattle the chain, the hook or the halo ring.
+- Do not open, lift or spread the wings.
+- Do not let it look up at the hook, or look anywhere. The head stays level
+  and forward.
+- Do not ease the strain in or out. Four hard stages, then one cell of
+  release, then dead time.
+- Do not fill the slack cells with little motions. They are nearly identical
+  and the emptiness is the point.
+- Do not sync the jaw or the hand to the strain. They run on their own counts.
+- Do not add sparks, fluid, steam, dust or energy effects.
+- Do not animate SMOOTHLY. Nothing here eases in or out, and nothing travels
+  through the positions between its poses. Every change is a hard cut from
+  one held pose to the next.
+- Do not add digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration, no VHS
+  artefacts. The wrongness is in how the BODY behaves, not in the picture.
+- Do not change the design between cells. The build, palette and proportions
+  stay exactly as IMAGE A.
+- Do not change the figure's overall size or position in the frame.
+- Do not add motion blur, speed lines, trails, afterimages or ghosting.
+- Do not add gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges throughout.
+- Do not let anything cross or touch a cell edge.
+- Do not draw a dark background. Every cell is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

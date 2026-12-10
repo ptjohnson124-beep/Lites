@@ -1,0 +1,126 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is the CHOIR HUSK, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+It is the shape a person left behind, and it cannot keep hold of whose shape
+it was. It keeps re-forming as somebody slightly different, and none of them
+are coming back.
+
+===========================================================================
+LOCKED - these do not change in any cell
+===========================================================================
+- IT HAS NO INTERIOR DETAIL IN ANY CELL. One flat fill of pure black, #000000,
+  with no face, no hands, no feet, no clothing, no folds, no shading, no
+  highlight, no second tone and no line work inside the outline. Whatever
+  changes between cells, this never does.
+- It never steps and never travels. Its centre line stays in the same place in
+  every cell and the base of its tatters stays at the same height.
+- Its overall height never changes.
+- The burst always radiates from the SAME single point at the centre of the
+  skull, and that point never moves.
+- Only three colours appear: black, flat pale acid-green, and the white of the
+  background. No others, in any cell.
+- It faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, never zooms and never tilts. Every cell is framed
+  identically, with the figure at the same size in the same place.
+- Pure white background, #FFFFFF, in every cell. No floor, no shadow, no
+  horizon, no background prop, no text, no frame, no border, no cell numbers
+  and no dividing lines between cells.
+
+===========================================================================
+HOW IT MOVES - A SILHOUETTE THAT KEEPS BEING SOMEBODY ELSE
+===========================================================================
+The single idea: THE OUTLINE ITSELF IS THE ANIMATION. It is not a figure that
+moves - it is a figure that is REDRAWN AS A DIFFERENT PERSON, holding each one
+for a beat.
+
+1. THE BUILD CHANGES. Every third cell the silhouette becomes a different
+   adult: broader shoulders then narrow, a longer neck then almost none, arms
+   held closer then further out, a heavier middle then a thin one. The same
+   HEIGHT and the same CENTRE every time, so it reads as one thing being
+   re-formed rather than as different characters being shown.
+2. IT HOLDS BETWEEN CHANGES. For the two cells after each change the outline
+   is IDENTICAL - traced exactly, not redrawn slightly differently. The
+   stillness is what makes the change land.
+3. THE TATTERS FLICK. The ragged strips below the waist rearrange EVERY cell -
+   different lengths, different widths, a different count between thirty and
+   forty - even in the cells where the build is holding. So the top half can
+   be frozen while the bottom half never settles.
+4. ONE CELL PER SHEET IS NEARLY RIGHT. In exactly one cell the silhouette
+   resolves into a clean, specific, unmistakably human outline - a real
+   person's shoulders and head, better defined than any other cell - and in
+   the very next cell it is wrong again. It never fades into or out of this.
+5. THE LOOSE STRANDS DRIFT. The six to eight thin wandering black lines move
+   slowly and continuously, unlike everything else here - they are the only
+   thing in this loop that is not snapping. They must return to their frame 1
+   curves.
+
+===========================================================================
+THE FREQUENCY AROUND IT
+===========================================================================
+THE BURST IS THE FREQUENCY, AND IT RUNS AS A TRAVELLING WAVE. The rays do not
+flicker at random. Think of them numbered around the circle: each cell, the
+wave advances by two rays, and any ray the wave is on is drawn at its FULL
+length while the rays behind it shorten by stages back to a stub. So a band of
+long rays sweeps round and round the figure. Rays never move, bend or change
+angle - only their LENGTH changes, and only in four fixed steps: stub, short,
+mid, full. The green circle sitting among them stays whole, the same size and
+in the same place, in every cell. It is the one thing that holds still, and
+the only reason the sweep is readable.
+
+===========================================================================
+FRAME BY FRAME
+===========================================================================
+1. HOME POSE, exactly as IMAGE A. Burst wave band at the top. Strands as
+   drawn.
+2. Outline IDENTICAL to 1. Tatters rearranged. Wave advances two rays.
+   Strands drift.
+3. Outline IDENTICAL to 1 and 2. Tatters rearranged. Wave advances.
+4. BUILD CHANGE - broader shoulders, shorter neck, arms closer to the body.
+   Tatters rearranged. Wave advances.
+5. Outline IDENTICAL to 4. Tatters rearranged. Wave advances.
+6. Outline IDENTICAL to 4 and 5. Tatters rearranged. Wave advances.
+7. THE NEARLY-RIGHT CELL - a clean, specific, unmistakably human outline,
+   crisper than any other cell on this sheet. Tatters rearranged. Wave
+   advances.
+8. WRONG AGAIN - narrow sloping shoulders, a neck too long, one arm held
+   further out than the other. Tatters rearranged. Wave advances.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not put ANY detail inside the black. No face, no eyes, no hands, no feet,
+  no clothing, no folds, no shading, no highlight, no second tone, in any cell.
+- Do not let it walk, step, drift sideways, grow or shrink.
+- Do not redraw the outline slightly differently in the cells that are meant
+  to be identical. Trace it exactly.
+- Do not make the nearly-right cell fade in or out. It is clean for one cell
+  and wrong the next.
+- Do not move, bend or re-angle the rays. Only their lengths change, in four
+  fixed steps.
+- Do not flicker the rays at random. The wave advances two rays per cell,
+  always the same direction.
+- Do not break, move, resize or glow the green circle.
+- Do not use any colour but black, pale acid-green and white.
+- Do not snap the loose strands. They are the one thing that moves smoothly.
+- Do not animate SMOOTHLY. Nothing here eases in or out, and nothing travels
+  through the positions between its poses. Every change is a hard cut from
+  one held pose to the next.
+- Do not add digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration, no VHS
+  artefacts. The wrongness is in how the BODY behaves, not in the picture.
+- Do not change the design between cells. The build, palette and proportions
+  stay exactly as IMAGE A.
+- Do not change the figure's overall size or position in the frame.
+- Do not add motion blur, speed lines, trails, afterimages or ghosting.
+- Do not add gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges throughout.
+- Do not let anything cross or touch a cell edge.
+- Do not draw a dark background. Every cell is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.
