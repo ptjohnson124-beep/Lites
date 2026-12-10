@@ -72,9 +72,20 @@ that never finished. It is the only light on her face.
 **152** is the "reads much younger than her level suggests" option, level with
 Z. Six heads, so adult proportions on a short frame rather than chibi.
 
-Her expression is pinned hard, because *absorbed* is the whole character and a
-generator will reach for *cute* or *surprised*: lips parted, eyes wide and
-unfocused, brows flat. "Not happy, not sad, not surprised — simply gone."
+### The expression was mine to get wrong, and I got it wrong
+
+The first prompt pinned her as *"not happy, not sad, not surprised — simply
+gone"*, and that is what came back: flat brows, blank eyes, reading as
+unamused. It contradicts the first line of her own record — **"a scavenger who
+showed up at the motel in a genuinely good mood"**. I read "mind fairly
+thoroughly scrambled" as vacant and dropped the good mood, which is the half of
+her that makes the other half funny.
+
+She is **cheerfully fried**: delighted by whatever is on the screen, completely
+checked out of the room, having a nice time while she is gone. The repaint asks
+for a small real smile, bright engaged eyes lit from below, and relaxed slightly
+raised brows. The absorption stays — what changes is that she is absorbed in
+something she *likes*.
 
 ## Nisal's base — take 1, accepted
 
