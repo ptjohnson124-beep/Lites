@@ -1143,3 +1143,66 @@ Measured at play size, mean luminance over the figure goes **106 → 184** at
 the blast, a 73% jump, so it flashes at 90 px and not just full size.
 Palette raised to 160 colours: the blast needs a long white-to-grey ramp and
 the gold armature needs its own, and at 128 the two fight.
+
+---
+
+# FULL TRANSFORMATION, BUILT — and it is eight frames
+
+Two files were supplied and they are **byte-identical** — same SHA-256, same
+length, zero differing pixels. So only one sheet exists.
+
+That turned out not to matter, because **the sheet completes the whole arc
+on its own.** It opens on the semi form and frame 8 is the Ascendant:
+
+```
+1  the semi form standing, crescent intact
+2  the crescent whitens, head starting back
+3  THE SNAP — the crescent breaks into two horns, mouth open
+4  arms flung wide, horns tumbling clear, the wing opening
+5  off the ground, the wing sweeping forward
+6  wrapping, the shroud coming round him
+7  nearly closed, the almond taking shape
+8  the ASCENDANT
+```
+
+A second sheet of "frames 9–16" would have to continue past the final
+shape. So this is an 8-frame clip by design, not by compromise. `bb_atlas`
+expresses per-frame durations as repeats against a fixed fps, so a clip of
+any length packs without special handling.
+
+## Anchor
+
+The white-hair head blob is unusable here: the pale voids punched through
+the wing membrane match it on both brightness and saturation, so head
+tracking jumped **180 px** between frames. The ink bottom is stable to
+**7 px** across all eight (435–442), because the wing's lower points come
+down to roughly where his boots were. That is the anchor. Horizontal is left
+cell-aligned, as on the semi transformation — the 22 px of drift is the wing
+growing asymmetrically and then closing symmetrically, which is content.
+
+The hybrid flood-fill key is reused: frames 2 and 3 put bright gold-white
+light at his throat, and a plain white-key would hand it back at partial
+alpha.
+
+## Timing — it slows down, on purpose
+
+| frame | ms | |
+|---|--:|---|
+| 1 | 380 | standing in it |
+| 2 | 220 | the crescent whitens |
+| **3** | **110** | **THE SNAP** — fastest frame in the clip |
+| 4 | 160 | arms fling wide |
+| 5–7 | 240 / 260 / 300 | the shroud closes, **decelerating** |
+| 8 | 800 | the Ascendant, holding |
+
+A transformation that accelerated into its finish would read as *him doing
+it*. This one is being done to him, so after the snap it gets slower and
+heavier the closer it comes to shut — inevitable rather than quick. That is
+the opposite shape to his semi transformation, which detonates and rebuilds.
+
+```
+SILHOUETTE median 85.5  max 107.2   INTERIOR median 38.6
+```
+
+High, as with every transformation here: the wing goes from folded to
+enclosing the whole figure.
