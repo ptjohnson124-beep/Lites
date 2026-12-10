@@ -11,10 +11,15 @@ and outline colour exactly.
 ===========================================================================
 PROPORTIONS - these are numbers, not suggestions
 ===========================================================================
-- He is a CHILD. THREE HEADS TALL. His head is exactly ONE THIRD of his total
-  height. Not four heads, not five, not a teenager, not a small adult.
-- His head is large and his body is small, the same build as the other children
-  in IMAGE D.
+He is a TEENAGER. Not a small child, not a toddler, not a chibi mascot, and
+not a grown adult either.
+
+- FOUR AND A HALF HEADS TALL. His head is about 22% of his total height.
+  NOT three heads. Three heads is a small child and is wrong.
+- Head : torso : legs reads roughly 1 : 1.5 : 2. He has a long enough body and
+  long enough legs to look his age.
+- He is SLIM and a little lanky, the way a teenager is. Narrow shoulders, no
+  adult muscle, but no baby fat and no stubby limbs either.
 - The rabbit ears are NOT counted in his height. His height is measured to the
   top of his hair.
 
@@ -43,40 +48,39 @@ HIS FACE AND HEAD - copy IMAGE A exactly
   funny. Do not make him sweet, do not make him sad, do not make him angry.
 
 ===========================================================================
-HIS LEGS - rabbit cyberware, and they must FIT HIS BODY
+HIS LEGS - rabbit cyberware
 ===========================================================================
-THE SIZE OF THE LEGS IS THE MOST IMPORTANT THING ON THIS PAGE. Get it wrong and
-nothing else matters.
+His legs are a HARE'S HIND LEGS, built as cyberware. His codex is a rabbit and
+these legs are the reason. They must read as a real animal's legs first and as
+machinery second - not as a human leg with plating painted onto it.
 
-He is three heads tall. His HEAD is the top third. His TORSO is the middle
-third. His LEGS are the BOTTOM THIRD.
-- From where the leg leaves his body down to the ground is EXACTLY ONE HEAD
-  HEIGHT. The same height as his head. NOT one and a half. NOT two.
-- The legs are SHORT AND THICK. Each thigh at the top is about two thirds as
-  wide as his head is wide. They do not taper away to thin poles.
-- Think of the back legs on a chibi drawing of a rabbit: stubby, chunky,
-  folded up tight. NOT long slim robot legs.
+LENGTH FIRST:
+- From where the leg leaves his body down to the ground is TWO HEAD HEIGHTS,
+  a little under half his total height. He is a teenager and his legs are
+  long enough to show it.
+- They are SLIM but not spindly, with a clearly thicker thigh than shank.
 
-INSIDE that one head of height the leg folds into a Z - three SHORT segments:
-1. THIGH, angled down and FORWARD from the hip. Thick and rounded, the heaviest
-   part of the leg.
-2. SHANK, angled down and BACKWARD. Where 1 meets 2 is the KNEE, low and toward
-   the FRONT, half buried in the thigh.
+SHAPE SECOND. Across those two head heights the leg folds into a Z - three
+segments, and all three are clearly visible:
+1. THIGH, angled down and FORWARD from the hip. The thickest part of the leg.
+2. SHANK, angled down and BACKWARD. Where 1 meets 2 is the KNEE, toward the
+   FRONT and fairly high, close under the jacket hem.
 3. FOOT, angled down and FORWARD to the ground. Where 2 meets 3 is the HOCK -
-   the ankle - and it sits at the BACK of the leg, about HALFWAY UP it, sticking
-   out behind him. The hock is the backward-bending joint. It is NOT down near
-   the ground.
-Drawn dead-on from the front this Z is foreshortened, so what you see is: a
-thick plated thigh, a shorter plated shin below it, a long foot on the ground,
-and the hock bulging out at the back of each leg at about mid-height.
+   the ankle - and it sits at the BACK of the leg, roughly HALFWAY between hip
+   and ground, sticking out behind him.
 
-THE FOOT is LONG - about as long as the shank - and lies flat along the ground
-pointing forward. He stands on the FRONT HALF of it, with the back end of the
-foot angled UP off the ground. It ends in FOUR short close-set toes with soft
-dark pads underneath. This is a rabbit's foot. It is NOT a human foot: no human
-ankle, no heel resting on the ground, no five spread human toes.
+THE HOCK IS THE WHOLE POINT. It is the backward-bending joint that makes a
+hare's leg a hare's leg. Drawn dead-on from the front you must still see it
+bulging out behind each leg at mid-height, and you must see the shank slanting
+BACKWARD above it and the foot slanting FORWARD below it. If his legs go
+straight down from knee to ground they are human legs and the drawing is wrong.
 
-NOW MAKE IT CYBERWARE. The shape and size above never change; only the material:
+THE FOOT is LONG - roughly as long as the shank - lying along the ground and
+pointing forward. He stands on the FRONT HALF of it with the back end angled UP
+off the ground. It ends in FOUR short close-set toes with soft dark pads
+underneath. No human ankle, no heel on the ground, no five spread human toes.
+
+NOW MAKE IT CYBERWARE. The size and shape above never change; only the material:
 - SMOOTH FITTED PLATING over the thigh and the long foot, in curved panels that
   follow the muscle the way good armour follows a limb. Not boxy.
 - FINE SEAM LINES between the plates, neat joint caps at the knee and the hock.
@@ -143,12 +147,13 @@ REFUSALS - do none of these
 - Do not make him cute, sweet, bubbly or wide-eyed. He is jaded.
 - Do not make the rabbit ears stand up. They hang DOWN, as in IMAGE A.
 - Do not turn the ears into metal. Only the joint at their base is mechanical.
-- DO NOT MAKE THE LEGS LONG. Hip to ground is ONE head height, the bottom third
-  of him. Legs longer than his torso are wrong.
-- DO NOT MAKE THE LEGS THIN. They are thick and stubby all the way down.
-- DO NOT GIVE HIM HUMAN LEGS. A thigh, a forward knee, a straight shin and a
-  flat foot is a human leg with plating painted on it, and it is wrong. There
-  must be a visible HOCK sticking out behind each leg at mid-height.
+- DO NOT MAKE HIM A SMALL CHILD. Four and a half heads, teenage build. Three
+  heads is wrong and so is anything stubby or toddler-shaped.
+- DO NOT MAKE THE LEGS SHORT OR STUMPY. Hip to ground is TWO head heights.
+- DO NOT GIVE HIM HUMAN LEGS. A thigh, a forward knee, a straight shin down to
+  a flat foot is a human leg with plating painted on it, and it is wrong. There
+  must be a visible HOCK sticking out behind each leg at mid-height, with the
+  shank slanting back above it and the foot slanting forward below it.
 - Do not bend the hock forward. It bends BACKWARD.
 - Do not rest his heel on the ground. He stands on the front of a long foot
   with the back of it lifted.

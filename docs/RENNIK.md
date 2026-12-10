@@ -9,7 +9,7 @@ toward Dahlia.
 
 | | |
 |---|---|
-| Height | **147**, level with Cole |
+| Height (in game) | 147 as first chosen; **155 recommended** now he is a teenager |
 | Legs | reverse-jointed rabbit prosthetics |
 
 Dahlia draws at 150.0, so at 147 he reads as her younger half-brother without
@@ -131,3 +131,47 @@ Two other things drifted in the same take and are now pinned:
   should be zipped to just under his mouth
 - the three blades floated unattached at chest height, so they are now on a
   named harness at waist height, level with the jacket hem, with visible straps
+
+## Take 2 — stumpy
+
+`ref/take2_stumpy.webp`. The length fix worked and then overshot: at three heads
+with legs of one head height he came back a toddler. The user's read was "he's
+like a teenager, he should look bigger, he's stumpy", and that is correct.
+
+Three heads was never right for him. Measured off the packed atlases, the cast
+runs:
+
+| | heads |
+|---|---|
+| Cole | 2.96 |
+| Prime | 3.23 |
+| Z | 3.72 |
+| Guise | 4.72 |
+| Maverick | 4.97 |
+| the adults | 6.3–6.8 |
+
+(The method finds the neck as the narrowest row in the upper body, so it fails
+on anyone without a neck — Mira, Mika, Vergil and the Wings Husk all read ~1.9
+and are excluded rather than believed.)
+
+Three heads put him at Cole's build, a small child. A teenager belongs between
+Z and Maverick, so he is now **four and a half heads, head at 22% of height,
+head : torso : legs of 1 : 1.5 : 2**, with hip to ground at **two head
+heights**. That also gives the hare leg's three segments room to read as a Z
+instead of being crammed into one head, which should fix the natural look at
+the same time as the age.
+
+Still not fixed after two takes: **the hock**. Both takes drew a human leg —
+thigh, forward knee, straight shin, flat foot — with plating on it. The prompt
+now states outright that if the leg runs straight down from knee to ground it
+is wrong, and describes the shank slanting back above the hock and the foot
+slanting forward below it.
+
+### On the in-game height
+
+This is a pack-time number, not a property of the artwork — `unit` in the
+manifest is set by hand after packing, so it can be anything regardless of what
+comes back. 147 was chosen while he was framed as a child and leaves him level
+with Cole, which reads oddly for a teenager. 155 would sit him between Z at
+152.4 and Maverick at 161.1, still under Dahlia at 150.0's older-sibling
+footprint being only a nominal gap. Free to change whenever.
