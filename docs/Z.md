@@ -281,3 +281,108 @@ Do not change her pose, her face, her eyes, the mask, the zipper, the
 pull-tab, the jacket, the gloves, the drill, either leg, the chains, the
 exhaust, the colours or the background. ONLY add the second corkscrew.
 ```
+
+---
+
+# BASE ACCEPTED
+
+`ref/ACCEPTED_base.png` — both corkscrews, the glossy yellow leg with its
+smoking vent port, chain, chrome exhaust and orange-red honeycomb foot, the
+jacket off both shoulders with giant zip trim, spiked knuckles and flared
+plate cuffs, a real drill, striped stocking and spike-toed boot, dead-on
+staging.
+
+# PROMPT — Z's idle (16 frames, two 2×4 sheets)
+
+**The event is the leg venting.** Every idle in this project has exactly one
+thing happen in it, and for her it has to be the Pyrelite — it is her whole
+identity, and the canon says Pyrelite burns its carrier
+(`dtypeSelf:"burn"`, `activateVentPyreliteArm`). So heat builds across the
+first half, the port blows a billow of smoke, the exhaust kicks, the chains
+jump from the jolt, and it settles.
+
+**And she barely reacts.** Her only response to her own leg detonating next
+to her is a slow bored blink, one beat late. *"She wound a live Pyrelite
+core by hand and walks on it, so there is very little on anybody else's body
+she considers difficult."* The deadpan is the characterisation.
+
+## IDLE-A — frames 1 to 8
+
+```
+I am giving you a sprite of an orange-haired engineer girl. Draw an 8-frame
+idle animation of this exact character, as a single image: 2 rows of 4,
+left to right, top row first.
+
+Same design, same colours, same rendering, same size and the SAME FLOOR
+LINE in every frame. Plain white background, no text.
+
+=== WHAT MUST NOT MOVE, IN ANY FRAME ===
+  her feet, her legs, her stance, her hips, her shoulders, her head
+  position, the jacket, the corset, the belts, the two corkscrews on her
+  mask, the drill, and the arm holding it.
+  Copy all of it frame to frame. She is standing still.
+
+THE STORY OF THESE 8 FRAMES: her mechanical leg is getting hot. Nothing
+else happens.
+
+=== THE MOTION TABLE ===
+
+FR | LEG CORE        | SMOKE                  | CHAINS          | PONYTAIL      | EYES
+ 1 | dim amber       | one thin wisp          | hanging still   | lowest        | open
+ 2 | dim amber       | thin wisp              | hanging still   | drifting back | open
+ 3 | warming         | wisp thickening        | barely swaying  | back          | open
+ 4 | warmer          | a small puff           | swaying         | highest back  | open
+ 5 | brighter        | puffing steadily       | swaying         | falling       | open
+ 6 | bright          | thicker puffs          | swaying forward | falling       | open
+ 7 | very bright     | building, held in      | nearly still    | lowest        | open
+ 8 | WHITE-HOT       | swollen, about to blow | still           | lowest        | open
+
+LEG CORE is the round glowing port at the top of her yellow leg. Over these
+8 frames it goes from a dull amber to WHITE-HOT, and the warm light it
+throws onto her coat hem and the underside of her jaw gets stronger with it.
+
+SMOKE comes out of that port in rounded cartoon billows, the same style as
+the reference. It starts as one thin wisp and builds.
+
+CHAINS are the loops hanging off the yellow leg. They are HEAVY — they sway
+slowly and they LAG about two frames behind anything else.
+
+PONYTAIL is heavy too. It drifts back and falls in a slow cycle, and it
+never floats or flares.
+```
+
+## IDLE-B — frames 9 to 16
+
+```
+Now frames 9 to 16 of the same loop. Same rules, same floor line, plain
+white, no text.
+
+THE STORY: the leg VENTS — hard, once — and she does not care.
+
+FRAME 16 MUST MATCH FRAME 1 so the loop closes.
+
+FR | BODY                  | LEG CORE   | SMOKE                      | EXHAUST PIPE      | CHAINS                  | EYES
+ 9 | a jolt goes through her | FLARES white | A BIG BILLOW bursts out  | KICKS a puff      | JUMP, flung outward     | open
+10 | weight shifts a little off that leg | still bright | billow rolling up and out | a second smaller puff | at their widest, starting to fall | HALF CLOSED
+11 | settling back         | cooling    | smoke breaking apart       | quiet             | swinging back through   | CLOSED — a slow blink
+12 | weight back on the leg | cooling   | thinning                   | quiet             | swinging the other way  | opening
+13 | still                 | dim amber  | wisps                      | quiet             | a smaller swing         | open
+14 | still                 | dim amber  | one wisp                   | quiet             | smaller still           | open
+15 | still                 | dim amber  | thin wisp                  | quiet             | almost still            | open
+16 | still, exactly as f1  | as frame 1 | exactly as frame 1         | quiet             | hanging still, as f1    | open
+
+FRAME 9 IS THE EVENT. The port blows a big rounded billow of orange-brown
+smoke, the core flares white and throws hard warm light up onto her jacket
+and jaw, the chrome exhaust pipe kicks its own puff, and the chains are
+thrown outward by the jolt.
+
+HER REACTION IS ALMOST NOTHING. Her weight shifts slightly off that leg on
+frame 10 and comes back on 12. Her only other response is ONE SLOW BLINK,
+closing on frame 11 and opening on 12 — a beat LATE, like someone who has
+had this happen a thousand times. ✗ She does not flinch. ✗ She does not
+look down at it. ✗ Her expression does not change.
+
+THE CHAINS CARRY THE WEIGHT. They are flung out on 9, widest on 10, swing
+back through the middle on 11-12, and damp down over 13-15 in smaller and
+smaller swings until they hang still again on 16.
+```
