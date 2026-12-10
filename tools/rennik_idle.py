@@ -93,7 +93,16 @@ ORDER = [7,8,9,10,11,12,13,14,15,16,1,2,3,4,5,6]
 # keep a little more so the snap registers, and the two scratch frames and the
 # frame before the loop join keep the most, since those are the only moments
 # he is actually still.
-DUR   = [130,140,130,140,170,170,150,160,160,170,160,150,170,190,200,220]
+# The glasses gesture runs positions 14, 15, 16 and 1 - measured as skin
+# pixels in the upper third, which peak at 935, 711, 932 and 791 against a
+# ~500 baseline - so it carries straight across the loop join. Position 15 is
+# the adjust itself: its largest lens blob drops to 263px against ~600
+# elsewhere, so the glint genuinely changes there and was simply too brief to
+# read. Those four frames now hold 1070 ms between them instead of 740.
+# The twitchy ear section is trimmed to pay for most of it, so the clip only
+# grows 170 ms overall and still reads restless. Position 16 can afford the
+# longest hold of all because it is the loop join, the stillest step at 4.84.
+DUR   = [200,130,120,130,150,150,140,150,150,150,150,140,150,240,300,330]
 assert len(ORDER) == len(DUR) == 16 and all(d % 10 == 0 for d in DUR)
 S = [F[i-1] for i in ORDER]
 
