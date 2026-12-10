@@ -4,47 +4,39 @@ and a translucent copy of herself.
 IMAGE A is Brit, already drawn and approved - copy her from it. IMAGE B is the
 cast style reference - match its line weight, flat cel shading and outlines.
 
-She can replay time, and she is using it to FILM herself doing a trend. The
-echo performs; she records it, and she finds it so funny she nearly drops the
-phone.
+She can replay time, and she uses it to film herself doing a trend. On this
+sheet she calls the copy up, films it, laughs too hard, and drops her phone.
 
 ===========================================================================
-SHE IS RECORDING. THIS IS THE WHOLE POINT.
+THE TIME-ECHO
 ===========================================================================
-- She holds the phone UP AND OUT in front of her, TURNED TOWARD THE ECHO so
-  its camera points at it. You see the phone from its BACK or its EDGE, not
-  its screen. It is obvious she is filming the thing beside her.
-- Her eyes are on the echo, not on the phone and never on the viewer.
-- The phone stays in the SAME HAND throughout, except where frames below say
-  she loses it and catches it.
-
-===========================================================================
-THE TIME-ECHO - present in every frame, never arriving, never leaving
-===========================================================================
-- A COPY OF BRIT, same outfit, same hair, drawn TRANSLUCENT in pale cyan-white
-  so you can see through it to the background. Never solid.
+- A COPY OF BRIT - same outfit, same hair, same everything - drawn TRANSLUCENT
+  in pale cyan-white so you can see through it to the background. Never solid.
 - It stands BESIDE HER on the viewer's LEFT, clear of her body. IT NEVER
   OVERLAPS HER and never touches her, in any frame.
-- It is already there in frame 1 and still there in frame 16. It does not
-  assemble, dissolve, flicker or go anywhere.
-- It has no phone. It is a replay of her, so it wears the same happy face.
-- IT RUNS THE GESTURE CONTINUOUSLY AND EVENLY: both hands out in front of its
-  chest, PALMS UP AND OPEN, elbows bent, held apart - like weighing one thing
-  against another. One hand rises as the other falls, then they swap. It
-  completes exactly TWO FULL CYCLES across the sixteen frames, so by frame 16
-  its hands are back exactly where they are in frame 1. Steady and even, never
-  pausing, never reacting to anything Brit does.
+- When it arrives it does so in HORIZONTAL SCAN BANDS offset sideways from one
+  another, the way a frame tears.
+- Until frame 8 it is a replay of her and wears the same happy face she does.
+
+===========================================================================
+SHE IS FILMING IT. THIS IS THE POINT.
+===========================================================================
+- She holds the phone UP AND OUT, TURNED TOWARD THE ECHO so its camera points
+  at it. You see the phone from its BACK or EDGE, not its screen.
+- Her eyes are on the echo, never on the viewer.
 
 ===========================================================================
 LOCKED - these do not change in any frame
 ===========================================================================
-- BRIT'S FEET stay in the same two spots. She never steps, turns or leans.
-  Her body stays square to the camera.
+- BRIT'S FEET stay in the same two spots. She never steps, turns or leans,
+  even while she fumbles. Her body stays square to the camera.
 - She faces DEAD-ON toward the viewer. No side view, no three-quarter view,
   no mirroring.
 - Her hair, her headset and its green lights, her cropped hoodie and yellow
   lining, her shorts and their grey panels, her hanging suspender straps and
   her tall white boots are identical in every frame.
+- BRIT IS NEVER BORED, BLANK, ANNOYED OR UNIMPRESSED. She is enjoying herself
+  the whole way through, even when it goes wrong.
 - The ground line is identical in all 8 cells. The camera never moves.
 
 ===========================================================================
@@ -52,50 +44,51 @@ SHEET FORMAT
 ===========================================================================
 - Pure white background, #FFFFFF.
 - 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
-- EVENLY SPACED. Each figure group sits in the same place inside its own cell,
-  the same distance from the cell's left edge, with the same gap between every
-  pair of cells. Do not let the spacing drift tighter across the row.
+- EVENLY SPACED. Each figure group sits the same distance from its cell's left
+  edge, with the same gap between every pair of cells. Do not let the spacing
+  drift tighter across the row.
 - NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
 - Wide margin inside every cell. Nothing touching or crossing a cell edge.
 - No floor, shadow, horizon, platform or background prop.
 
 ===========================================================================
-FRAMES 1 TO 8 - she starts laughing
+FRAMES 1 TO 8
 ===========================================================================
-1. HOME. Brit filming, phone up and turned toward the echo, watching it with a
-   small delighted smile. The echo's hands are LEVEL. This is the pose the
-   loop returns to.
-2. The echo tilts - one palm rising, the other dropping. Brit's smile widens,
-   her shoulders beginning to lift.
-3. The echo passes back through LEVEL. BRIT STARTS TO LAUGH - mouth open now,
-   eyes crinkling at the corners, head tipping back a little.
-4. The echo tilts the other way. Brit is laughing properly, shoulders up,
-   chin lifting, the phone still up but no longer held straight.
-5. The echo passes through LEVEL. FULL LAUGH - her eyes are squeezed SHUT, her
-   head is tipped back, her shoulders are high and her whole body is in it.
-   She is not looking at the echo any more because she cannot.
-6. Still laughing hard, eyes still shut. HER GRIP IS GOING - the phone has
-   tilted over in her fingers, no longer level, starting to slide.
-7. THE PHONE SLIPS. It is out of her hand and FALLING, below where it was, at
-   an angle. Her fingers are splayed open where it was. Her eyes are flying
-   open - she has felt it go.
+1. HOME. Brit ALONE - NO ECHO AT ALL, the space on the viewer's left empty.
+   Phone up and turned outward, ready to film, small delighted smile. This is
+   the pose the loop returns to.
+2. THE ECHO ARRIVES, tearing into place out of horizontal scan bands beside
+   her on the viewer's left. A pale cyan flash lights her near side.
+3. THE ECHO IS THERE, complete and translucent, and BEGINS THE GESTURE: both
+   hands out in front of its chest, PALMS UP AND OPEN, elbows bent, held apart
+   like someone weighing one thing against another. Hands level.
+4. The echo tilts - one palm rising, the other dropping. Brit's smile widens.
+5. The echo passes back through LEVEL. BRIT STARTS TO LAUGH - mouth open, eyes
+   crinkling, head tipping back a little. Phone still up.
+6. The echo tilts the other way. FULL LAUGH - her eyes are squeezed SHUT, head
+   back, shoulders high, her whole body in it. HER GRIP IS GOING: the phone
+   has tilted over in her fingers and is starting to slide.
+7. THE PHONE SLIPS. It is out of her hand and FALLING in front of her, at an
+   angle, her fingers splayed open above it. Her eyes are flying open. The
+   echo is still mid-gesture and has not noticed.
 8. THE SCRAMBLE. The phone is lower still and BOTH her hands are snatching
-   down after it, arms crossing toward it, her face caught mid-laugh and
-   mid-panic at once. She has not caught it yet.
+   down after it, arms crossing, her face caught between laughing and panic.
+   She has NOT caught it yet. THE ECHO'S HANDS HAVE STOPPED, frozen where they
+   were, and its head has begun to TURN TOWARD HER. It has noticed.
 
 ===========================================================================
 REFUSALS
 ===========================================================================
 - Do not let Brit step, turn, lean or move her feet, even while she fumbles.
-- Do not let the echo overlap, touch, or stand in front of Brit. It stays
-  beside her, clear of her, on the viewer's left, in every frame.
+- Do not let the echo overlap, touch or stand in front of Brit. It stays
+  beside her, clear of her, on the viewer's left.
 - Do not draw the echo solid or opaque.
-- Do not let the echo assemble, dissolve, flicker or leave. It is simply there.
-- Do not let the echo react to Brit, pause, or break its gesture.
-- Do not give the echo a phone or a different expression.
-- Do not turn the phone's screen toward the viewer. She is filming with it.
+- Do not give the echo a phone on this sheet. It has empty hands.
+- Do not turn Brit's phone screen toward the viewer. She is filming with it.
 - Do not let the phone hit the ground or leave the picture.
 - Do not make Brit look bored, blank, annoyed or unimpressed in any frame.
+- Do not turn the echo's palms over. They stay UP and OPEN while it gestures.
+- Do not add a second echo, a third, or a trail of them. There is ONE.
 - Do not write readable text, letters, numbers or app icons anywhere.
 - Do not add text, borders, gridlines, backgrounds, shadows, speed lines or
   sparkles.

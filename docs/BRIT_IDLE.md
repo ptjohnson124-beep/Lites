@@ -27,26 +27,37 @@ The table above is the SECONDARY idle, built as
 
 ## A — the recording (primary)
 
-The one the user actually wanted, and the better one. The echo is **present
-the whole time**, running its gesture steadily and never arriving or leaving.
-Brit **films it** — phone up and turned toward it, camera pointing at it, back
-of the phone to us — and the arc belongs to her:
+The user's beat, and it is better than the one I wrote. She films the echo,
+laughs too hard, drops her phone — **and the echo reacts.** It stops the
+gesture, turns to her, produces its own translucent phone, films *her*, gives
+her a slow thumbs down, and vanishes still holding it. Total aura loss.
 
 | frames | |
 |---|---|
-| 1–2 | filming, smile widening |
-| 3–5 | she starts laughing, then **full laugh** — eyes shut, head back |
-| 6–7 | her grip goes and **the phone slips** |
-| 8 | the scramble, both hands snatching after it |
-| 9 | **the catch**, clutched to her chest |
-| 10–12 | relief, grinning, shaking her head at herself |
-| 13–15 | the phone goes back up and turns, filming again |
-| 16 | home |
+| 1 | Brit alone, phone up, ready to film |
+| 2–3 | the echo tears into place and starts the gesture |
+| 4–6 | she films it, laughs, then **full laugh** — grip going |
+| 7–8 | **the phone slips**, the scramble — and the echo's hands stop, head turning |
+| 9 | **the catch** — and the echo is facing her, happy face gone |
+| 10–11 | it produces its own phone and **films her** |
+| 12 | she realises, caught, an embarrassed grin |
+| 13 | **the thumbs down** |
+| 14–15 | it dissolves still holding it — the thumb is the last thing readable |
+| 16 | Brit alone again |
 
-The echo **never reacts to any of it** — it completes exactly two full cycles
-across the sixteen frames and has no idea she nearly dropped the phone. That
-obliviousness is the joke, and it is also what makes the loop close: the echo
-is a clean cyclic carrier underneath an arc that resolves.
+**The inversion is the joke.** Brit is never bored, blank, annoyed or
+unimpressed in any frame of either idle — it is the first thing locked in both
+prompts. Her echo is the only thing in the clip that ever is. A replay of her
+that stops being a replay and starts having opinions.
+
+**It also fixes the loop.** Because the echo must be gone by the end, it cannot
+be present at the start, so the clip opens with her alone and closes with her
+alone. The journey closes, so the loop closes — rather than frame 16 being
+argued into resembling frame 1.
+
+No caption is drawn. "Total aura loss" is carried by the thumbs down and the
+walk-out, and the refusals forbid written words anywhere, since text at sprite
+scale is noise.
 
 ## Why the gesture suits a loop
 
