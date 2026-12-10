@@ -71,7 +71,47 @@ Justarr 1427->764   John 1525->868   Mr. Stranger 1409->940   Angi 1488->1040
 
 ---
 
-# PROMPT — "Z", base sprite
+# TAKE 1 — what the prompt got wrong
+
+**Orientation, answered with the file rather than a guess.** There is no
+sprite flipping anywhere in the feed — the only `scaleX(-1)` is a CSS corner
+decoration and every "facing" hit is prose. And the cast is staged dead-on:
+ink centroid against bbox centre is −0.3 px for Maverick, −0.7 for Neven,
++0.2 for John, +2.1 and +2.6 for the Namesins and Justarr. **Straight at the
+viewer is the house standard**, so the take's slight three-quarter turn is
+the deviation, not the fix.
+
+**The gear was described from memory of the concept, not from the concept.**
+Zooming it shows:
+
+| | what is actually there |
+|---|---|
+| mask | dark gaiter over nose, mouth AND neck; chunky zipper across the mouth; a LONG RECTANGULAR pull-tab hanging down with a loop at its end; **a row of small spikes down one side edge**, cheek to collar |
+| gloves | **sharp spikes standing up off the knuckles**; a cuff of 4–5 OVERLAPPING PLATES flaring away from the wrist, with a single silver rivet |
+| torso | a glossy olive-green corset top with grommets and lacing, suspender straps — not a camo tank |
+| arms | one arm in the spiked plated glove, the other in pale bandage wrapping with metal fingertip caps |
+
+The first prompt said "steel gauntlets with ridged knuckles" and "striped
+wrapping on one limb", which is a memory of a glance. Named structure beats
+remembered impression every time, and this is the same failure as Mr.
+Stranger's mask reference.
+
+**The toolbox read as a plate stuck on her thigh.** A jumble of handles
+sticking out of a flat panel is not what an engineer who built her own leg
+would make. It needs to look *engineered*: a recessed compartment with a
+real hinge and latch, cracked open, tools in a fitted rack.
+
+**The legs.** The Pyrelite leg needs actual mechanical structure — socket,
+knee hinge, shin struts, ankle, foot — rather than a vague greeble. And her
+ordinary leg is bare: it wants **hanging chains and exhaust stubs**, which
+also solves something the canon implies. Pyrelite vents (`dtypeSelf:"burn"`,
+`activateVentPyreliteArm`), so the heat has to go somewhere — she plumbed it
+ACROSS to the other leg and out. That is exactly the kind of thing the
+person who wound a live core by hand would do.
+
+---
+
+# PROMPT v3 — "Z", base sprite
 
 **New chat. Attach `sprites/z/ref/z_concept.png` as IMAGE A and the rebuilt
 `sprites/CAST_STYLE_REFERENCE.png` as IMAGE B.**
@@ -81,115 +121,125 @@ Draw a full-body game sprite of the orange-haired girl in IMAGE A, on a
 plain white background.
 
 IMAGE B shows four characters from the game she belongs to. Match them in
-STAGING, COLOUR GRADE, LINEWORK and level of detail. She has to look like
-she belongs in that line-up.
+STAGING, COLOUR GRADE, LINEWORK and level of detail.
 
-IMAGE A is busy concept art with two views of her and a lot of background.
-Take only the GIRL and her gear from it. Ignore the machine, the background
-and the second smaller drawing.
+IMAGE A is busy concept art with TWO views of her. The small seated figure
+in it shows her gear most clearly — use that for the details below. Ignore
+the machine and the background.
 
-SHE IS A TEENAGE ENGINEER and she is the person everyone brings their
-broken hardware to. She built her own leg. Nothing anybody is carrying
-frightens her. She should look capable and slightly impatient, like you are
-interrupting her.
+SHE IS A TEENAGE ENGINEER who built her own leg and is the person everyone
+brings broken hardware to. Capable, unbothered, slightly impatient.
 
-RULES:
+1. STAGING — STRAIGHT AT THE VIEWER, eye level, flat camera, exactly like
+   every figure in IMAGE B. BOTH SHOULDERS SQUARE TO THE FRONT.
+   ✗ Do NOT turn her body to a three-quarter angle. ✗ Do not angle her to
+   one side. Full body, head to feet, nothing cropped.
+   She is CHILD-SIZED — smaller and lankier than anyone in IMAGE B, with a
+   slightly large head for her body.
 
-1. STAGING — straight on, eye level, flat camera, exactly like IMAGE B.
-   Full body, head to feet, nothing cropped. She is a CHILD-SIZED figure —
-   smaller and lankier than everyone in IMAGE B, with a slightly large head
-   for her body.
+2. WEIGHT — everything on her is heavy and must look it:
+     - weight carried ON THE STEEL LEG, hip pushed out over it, the flesh
+       leg relaxed and slightly bent. She trusts it completely.
+     - the gloves are heavy: her arms hang slightly forward, shoulders
+       pulled down under them
+     - her coat is thick canvas, hanging in straight folds, dragged visibly
+       LOWER on the side her tools are on
+     - the ponytail falls and swings BACK behind her shoulder, never floats
+     - every strap and pouch sags under its load
+   ✗ Nothing floats or flares for drama.
 
-2. WEIGHT. This is as important as anything she is wearing. Everything on
-   her is HEAVY and it has to look heavy:
-     - She stands with her weight ON THE STEEL LEG, hip pushed out over it,
-       the flesh leg relaxed and slightly bent. She trusts it completely.
-     - The steel leg is planted flat and solid. The boot on the other foot
-       is scuffed and turned out a little.
-     - Her GAUNTLETS are heavy, so her arms hang slightly forward and her
-       shoulders pull down a little under them.
-     - Her work coat is thick canvas. It HANGS — straight folds falling
-       from the shoulders, pulled visibly LOWER on the side where her tools
-       are, dragging that whole side of the coat down.
-     - Her ponytail has real weight: it falls and swings back behind her
-       shoulder rather than floating out.
-     - Every strap and pouch SAGS under what is in it.
-   ✗ Nothing floats. ✗ Nothing is weightless or flared for drama.
+3. THE MOUTHPIECE — copy this exactly from IMAGE A:
+     - a dark gaiter covering her nose, mouth AND neck, pulled up high so
+       it sits right under her eyes. She never takes it off.
+     - a heavy ZIPPER straight across the mouth, chunky square silver teeth,
+       closed
+     - a LONG RECTANGULAR METAL PULL-TAB hanging down from it, with a small
+       loop at its bottom end — long and flat, like a dog tag, NOT a ring
+     - A ROW OF SHORT SHARP SPIKES down ONE SIDE EDGE of the mask, running
+       from her cheek to her collar
+   Above it her eyes are heavy-lidded, sharp and bored, looking straight
+   out. A smear of grease on one cheekbone.
 
-3. HER FACE AND THE BANDANNA. She keeps her face covered and she does not
-   take it off:
-     - a dark BANDANNA pulled up high over her nose and mouth, sitting
-       right under her eyes
-     - across it runs a heavy INDUSTRIAL ZIPPER, closed, with oversized
-       silver teeth and a chunky ring pull-tab hanging off it. This zipper
-       is unique to her and it must be clearly readable.
-     - above it, her eyes are sharp and direct, looking straight out at the
-       viewer, slightly narrowed. A smear of grease on one cheekbone.
+4. THE GLOVES — copy this exactly from IMAGE A:
+     - dark grey-black gloves
+     - SHARP TRIANGULAR SPIKES standing up off the KNUCKLES, three or four
+       per hand
+     - at each wrist a CUFF BUILT OF 4-5 OVERLAPPING PLATES that flare
+       outward away from the arm, stacked like a fan, with a single silver
+       RIVET on the largest plate
+   ✗ Not smooth gauntlets. ✗ Not ridged tubes.
 
-4. KEEP EXACTLY FROM IMAGE A:
-     - long orange-copper hair in a HIGH SPIKY PONYTAIL, loose strands
-       either side of her face
-     - big steel GAUNTLETS with ridged knuckles over dark sleeves
-     - a tan-orange heavy work coat, open, over black clothing
-     - striped grey-and-white wrapping on one limb
-     - heavy black boot on her ordinary foot
+5. KEEP FROM IMAGE A: long orange-copper hair in a HIGH SPIKY PONYTAIL with
+   thick separated strands; a glossy olive-green corset top with metal
+   grommets and lacing; suspender straps over it; an open burnt-orange
+   canvas work coat; pale bandage wrapping on the forearm that has no
+   glove; a heavy laced boot on her ordinary foot.
 
-5. THE PYRELITE LEG — the thing she is known for, and it must be
-   unmistakable. ONE leg, from mid-thigh down, is a mechanical prosthetic
-   SHE BUILT HERSELF:
-     - dark steel frame with exposed rods and cabling, visibly hand-made
-       and MISMATCHED — different metals, salvaged plates, one bolt that
-       does not match the others, a weld line that is strong but ugly
-     - AT THE KNEE, a live PYRELITE CORE: a round housing holding a molten
-       orange-white light. It is the single brightest thing in the sprite.
-     - narrow VENT SLOTS down the shin, glowing orange from inside, with a
-       little heat shimmer. It runs hot. It burns her.
-   ✗ Not two mechanical legs. ✗ Not factory-made or sleek — this is good
-   work done with bad parts.
+6. THE PYRELITE LEG — the thing she is known for. ONE leg, replaced from
+   mid-thigh down, built BY HER. Give it real mechanical structure:
+     - a SOCKET CUP at the thigh where metal meets flesh, strapped on with
+       two buckled bands
+     - a visible KNEE HINGE — a proper pivot joint with a round housing on
+       its outer face
+     - inside that housing, the live PYRELITE CORE: a molten orange-white
+       light behind a slotted grille. THE BRIGHTEST THING IN THE SPRITE.
+     - a SHIN built from two parallel steel struts with cabling and hydraulic
+       lines running between them, not a solid tube
+     - narrow VENT SLOTS down the outer strut, glowing orange from inside,
+       with a little heat shimmer
+     - an ANKLE HINGE, then a heavy plated mechanical FOOT with a thick
+       treaded sole, same height as her boot
+     - it is HAND-MADE: mismatched metals, salvaged plates, one bolt that
+       does not match the others, a weld line that is strong but ugly,
+       scrapes along the shin where it has been knocked
+   ✗ Not two mechanical legs. ✗ Not sleek or factory-made.
 
-6. THE TOOLBOX IS IN HER LEG. Set into the THIGH of the steel leg is a
-   hinged TOOL COMPARTMENT — a latched panel, slightly ajar, with the
-   handles of her tools standing up out of it: screwdrivers, pliers, a
-   small spanner, a couple of spare drill bits. The panel edge is worn
-   bright from being opened a thousand times.
+7. THE TOOL COMPARTMENT — in the OUTER THIGH of the steel leg, and it must
+   look ENGINEERED, not stuck on:
+     - a RECESSED panel set flush into the thigh plate, with a visible
+       PIANO HINGE down one edge and a sprung LATCH on the other
+     - the lid cracked open a hand's width, showing a FITTED RACK inside
+       with two or three tool handles seated in shaped slots — a
+       screwdriver, a small spanner, spare drill bits
+     - the lid's edge worn bright from being opened a thousand times
+   ✗ Not a flat plate bolted on the outside. ✗ Not a loose jumble of tools
+   sticking out at angles.
 
-7. THE HAND DRILL. She holds a chunky HAND DRILL loosely in her free hand,
-   down at her side, grip in her fist and the bit pointing at the floor.
-   It is scuffed, well used, and heavy enough to pull that arm straight.
-   A welding torch hangs clipped at her belt, unlit.
+8. HER ORDINARY LEG — it is not bare:
+     - a thigh harness of buckled straps, with two or three lengths of
+       CHAIN hanging from it down past the knee, swinging slightly
+     - a pair of short EXHAUST STUBS running down the outside of that
+       thigh, dull scorched metal, venting the Pyrelite's heat away from
+       her body — she plumbed the heat across to the other side
+     - a striped black-and-white stocking below the knee into the boot
 
-8. WEAR AND USE — she works for a living and it shows:
-     - heat discolouration, blue-brown, on the gauntlets and around the
-       vent slots
-     - scuffs and scrapes along the steel leg's shin where it has been
-       knocked
-     - a greasy rag tucked through her belt
-     - the coat's cuffs frayed, one pocket sagging open
+9. THE HAND DRILL — a chunky, scuffed, well used hand drill hanging loosely
+   in her free hand, down at her side, bit pointing at the floor, heavy
+   enough to pull that arm straight. A welding torch clipped at her belt,
+   unlit. A greasy rag through the belt.
 
-9. COLOUR — the cast grade from IMAGE B: grimy, worn, desaturated. Her coat
-   is a DULL burnt orange, not bright. Everything else is dark grey and
-   black. The ONLY vivid colour anywhere is the molten orange-white of the
-   Pyrelite core and its vents. Her hair is a duller copper than IMAGE A.
+10. COLOUR — the cast grade from IMAGE B: grimy, worn, desaturated. Coat a
+    DULL burnt orange. Everything else dark grey and black. The ONLY vivid
+    colour is the molten orange-white of the core and its vents. Her hair is
+    a duller copper than IMAGE A.
 
-10. RENDERING — clean cel shading like IMAGE B. Large flat areas with
-    hard-edged shadow shapes, light from the upper left, PLUS a second warm
-    light thrown UPWARD onto her thigh, the coat hem and the underside of
-    her jaw by the core at her knee. Detail means STRUCTURE: the teeth of
-    the zipper, the rods of the leg, the slots of the vents, the tool
-    handles, the ridges of the gauntlets. NOT texture — no speckle, no
-    grain, no soot smeared over everything.
+11. RENDERING — clean cel shading like IMAGE B, hard-edged shadow shapes,
+    light from upper left, PLUS a warm light thrown UPWARD onto her thigh,
+    coat hem and the underside of her jaw from the core at her knee. Detail
+    means STRUCTURE: zipper teeth, knuckle spikes, the plates of the cuff,
+    the struts of the shin, the hinge of the compartment. NOT texture — no
+    speckle, no grain, no soot smeared over everything.
 
-11. Line weight varies: heavy on the outer silhouette, finer inside.
+12. Line weight varies: heavy on the outer silhouette, finer inside.
+    Background plain flat WHITE, empty. No text, no signature, no watermark.
 
-12. Background plain flat WHITE, completely empty. No text, no signature,
-    no watermark, no machine, no sparks in the air.
-
-CHECK: straight-on flat camera; child-sized and lanky; weight carried ON
-the steel leg with the hip out; bandanna up under her eyes with a big
-closed zipper and ring pull; high spiky orange ponytail; steel knuckled
-gauntlets; coat hanging heavy and lower on the tool side; ONE hand-built
-mechanical leg with a glowing PYRELITE CORE AT THE KNEE as the brightest
-thing in the image; a latched TOOL COMPARTMENT in that thigh with tool
-handles sticking out; a hand drill hanging in her free hand; plain white
+CHECK: facing STRAIGHT AT THE VIEWER with both shoulders square; child-sized
+and lanky; weight on the steel leg with the hip out; gaiter up under her
+eyes with a zipper, a LONG rectangular pull-tab, and SPIKES down one side;
+gloves with SPIKED KNUCKLES and FLARED STACKED-PLATE CUFFS; olive corset top
+with grommets; ONE mechanical leg with socket, knee hinge, glowing core,
+twin-strut shin, ankle hinge and plated foot; a RECESSED hinged tool
+compartment in that thigh, cracked open on a fitted rack; CHAINS and EXHAUST
+STUBS on the other thigh; hand drill hanging in her free hand; plain white
 background.
 ```
