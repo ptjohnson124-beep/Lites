@@ -386,3 +386,48 @@ THE CHAINS CARRY THE WEIGHT. They are flung out on 9, widest on 10, swing
 back through the middle on 11-12, and damp down over 13-15 in smaller and
 smaller swings until they hang still again on 16.
 ```
+
+---
+
+# THE IDLE, BUILT
+
+**The motion table verified itself.** Measuring the orange-brown billow's
+pixel area per frame, without reference to what was drawn:
+
+```
+smoke px  7138 6900 7371 7737 8037 8502 9249 9959 | 14726 11413 9721 8513 8387 7883 7823 7930
+          \________ the build across sheet 1 ____/   \_ VENT _/\______ the decay ______/
+```
+
+It climbs 40% across the first eight frames, nearly doubles on frame 9, and
+is back to its starting value by 16. The white-hot core area peaks on frame
+9 too. The event landed exactly where the table put it, and none of that had
+to be confirmed by eye.
+
+**The 55 px of horizontal "drift" is not drift.** Boot-band x reads
+221.6 / 203.3 / 187.1 / 168.4 across row one, then 222.4 / 204.9 / 186.9 /
+169.5 across row two — the same descending step of ~17.7 px per column,
+repeating. That is not the character moving; the sheet's figures sit on a
+pitch narrower than 1448/4, so each lands further left inside its nominal
+cell. Per-frame boot anchoring removes it entirely. Vertically the sheet is
+near-perfect: **the foot line varies one pixel across all sixteen frames.**
+
+## Timing — the joke needs the hold
+
+190 ms base. The vent is **90 ms**, the sharpest frame in the clip. Then it
+*slows* into the aftermath: 220, **240**, 220.
+
+Frame 11 is the longest beat in the whole loop, and frame 11 is **her
+blink**. The leg detonates, and the longest moment in the animation is her
+shutting her eyes for a second, one beat late. That is the character.
+
+```
+SILHOUETTE median 21.2  max 37.9  CoV 0.26
+INTERIOR   median 23.0
+  sheet join 8->9 37.9      loop join 16->1 20.1
+edge density @90px 15.98
+```
+
+Interior motion exceeds silhouette motion, which is right for a clip whose
+event is smoke and light rather than movement. The loop join sits below the
+median, so it closes clean.
