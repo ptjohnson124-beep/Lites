@@ -156,13 +156,15 @@ slightly impatient.
    feet, nothing cropped. ✗ No three-quarter turn. ✗ No angling to one side.
    She is CHILD-SIZED — smaller and lankier than anyone in IMAGE B.
 
-2. THE MASK SPIKE — see IMAGE C, top left. A single LARGE SILVER CORKSCREW
-   projects from the SIDE of her mask: a helical ribbon of metal wound
-   around a shaft, like a giant auger or drill flight, tapering to a sharp
-   needle point, angled forward and slightly down past her jaw. It is as
-   long as her forearm.
-   ✗ NOT a row of small triangular studs. ✗ NOT straight spikes. It is a
-   SPIRAL and it is the first thing you notice about her face.
+2. THE MASK SPIKES — see IMAGE C, top left. TWO LARGE SILVER CORKSCREWS,
+   ONE ON EACH SIDE of her mask, a matched symmetrical pair. Each is a
+   helical ribbon of metal wound around a shaft, like a giant auger or
+   drill flight, tapering to a sharp needle point, angled forward and
+   slightly down past her jaw, each about as long as her forearm. The one
+   on her left side sits partly behind the strands of hair falling there.
+   ✗ NOT a row of small triangular studs. ✗ NOT straight spikes. ✗ NOT just
+   one — there are TWO, and they are SPIRALS, and they are the first thing
+   you notice about her face.
 
 3. THE MASK ITSELF — a black gaiter over nose, mouth AND neck, pulled right
    up under her eyes. A chunky silver ZIPPER straight across the mouth,
@@ -234,11 +236,48 @@ slightly impatient.
 13. Line weight varies: heavy on the outer silhouette, finer inside.
     Background plain flat WHITE, empty. No text, no signature, no watermark.
 
-CHECK against IMAGE C: a big SILVER CORKSCREW off the side of her mask;
+CHECK against IMAGE C: TWO big SILVER CORKSCREWS, one off each side of her
+mask;
 GLOSSY YELLOW leg grading to ORANGE-RED at the foot with chains over it,
 a smoking round vent and a chrome exhaust pipe; jacket OFF BOTH SHOULDERS
 with giant zip trim and bare shoulders; gloves with spiked knuckles and
 flared plate cuffs; a REAL DRILL with grip, chuck and twist bit; striped
 stocking and spike-toed boot on the other leg; facing STRAIGHT AT THE
 VIEWER; plain white background.
+```
+
+
+---
+
+# TAKE 3 — one corkscrew, not two
+
+Everything else landed: the yellow leg with its smoke vent, chain, chrome
+exhaust and orange-red honeycomb foot; the jacket off both shoulders with
+giant zip trim; spiked knuckles and flared plate cuffs; a real drill with
+grip, chuck and twist bit; striped stocking and spike-toed boot; dead-on
+staging.
+
+**There are TWO corkscrews, one on each side of the mask** — the right-hand
+one is partly hidden behind her hair in the concept, which is why it was
+described as a single spike. Rule 2 above is corrected.
+
+Because the rest of the take is right, this is a **repaint, not a
+regeneration** — the record's own lesson. Repaint instruction, same chat:
+
+```
+Keep this image exactly as it is. Change one thing only.
+
+She has a silver corkscrew auger projecting from the LEFT side of her mask
+(our left). There should be a MATCHING SECOND ONE on the RIGHT side of her
+mask, mirrored.
+
+Add it: the same helical ribbon of metal wound around a shaft, the same
+length and thickness, tapering to the same sharp needle point, angled
+forward and slightly down past her jaw on that side — a symmetrical pair.
+It sits partly behind the strands of hair falling on that side, so the hair
+crosses in front of part of it.
+
+Do not change her pose, her face, her eyes, the mask, the zipper, the
+pull-tab, the jacket, the gloves, the drill, either leg, the chains, the
+exhaust, the colours or the background. ONLY add the second corkscrew.
 ```
