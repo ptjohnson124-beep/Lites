@@ -92,7 +92,12 @@ ORDER = list(range(1,17))
 BEATS = ['HOME','scroll','scroll','top of thread','he has read it before','starts to lower',
          'looking past it','phone at waist','the pause','STILL NOTHING','gives in','coming up',
          'reading again','thumb returns','settled','~frame 1']
-DUR   = [ 340, 170, 170, 300, 480, 220, 240, 320, 360, 520, 200, 190, 260, 220, 320, 340]
+# Cut ~30% from 4650 ms. The first pass leaned too hard on "he has been
+# standing here a while" and read as dragging rather than tired. The holds
+# took the deeper cut, since they were what dragged, but the two beats where
+# he is doing nothing are still the two longest frames in the clip - that
+# relationship is the point, not their absolute length.
+DUR   = [ 240, 130, 130, 200, 320, 160, 170, 220, 240, 340, 150, 140, 180, 160, 220, 240]
 assert len(ORDER) == len(DUR) == len(BEATS) == 16 and all(d % 10 == 0 for d in DUR)
 F = [F[i-1] for i in ORDER]
 

@@ -1,6 +1,6 @@
 # Nisal's idle — built
 
-16 frames, 4650 ms, 16 ANMF, 304x457, top gap 6.6%.
+16 frames, 3240 ms, 16 ANMF, 304x457, top gap 6.6%.
 
 | | |
 |---|---|
@@ -14,10 +14,20 @@ problem: the brief was a man who has been standing in one spot for a while.
 Mika's calm idle runs a median of 24.1, Cole and Mira's quiet v2 ran 17.3.
 Nisal runs 12.6.
 
-It is also the slowest — 4650 ms against Mika's 3720 — with the two longest
-frames on the two beats that are him doing nothing: **480 ms** on "he has read
-all of this before" and **520 ms** on the pause where he has neither put the
-phone away nor looked back at it. Those two frames are the clip.
+## Re-timed down from 4650 ms
+
+The first pass ran 4650 ms and dragged. I had leaned too hard on "he has been
+standing here a while" and produced something slow rather than tired — the
+longest clip in the project by a distance.
+
+Cut 30% to **3240 ms**, 202 ms a frame against 291. The holds took the deeper
+cut, since the holds were what dragged, but **the two beats where he is doing
+nothing are still the two longest frames in the clip** — 320 ms on "he has
+read all of this before" and 340 ms on the pause, against 130–240 for
+everything else. That relationship is the point, not their absolute length.
+
+Project pace, ms per frame: Rennik 179, Z 190, **Nisal 202**, Mika 232,
+Cole and Mira 259. Unhurried, no longer dragging.
 
 ## What the generator got right without being corrected
 
