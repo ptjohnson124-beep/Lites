@@ -111,6 +111,7 @@ a character against the rest of the cast.
 | Cole | 146.6 | child |
 | Dahlia | 150.4 | child |
 | Vergil | 151.0 | child (tallest) |
+| **"Z"** | **152.4** | **child (tallest), tall for her age** |
 | **Justarr** | **158.4** | **teen** |
 | **Maverick** | 161.1 | **teen** |
 | Mrs Namesin | 167.8 | adult (shortest) |

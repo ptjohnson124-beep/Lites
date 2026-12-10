@@ -431,3 +431,42 @@ edge density @90px 15.98
 Interior motion exceeds silhouette motion, which is right for a clip whose
 event is smoke and light rather than movement. The loop join sits below the
 median, so it closes clean.
+
+---
+
+# KEYED IN
+
+Packed: cell 99×198, 4×4 grid, 16 unique cells, atlas 0.16 MB (0.21 MB as
+base64). Tracker 39.69 MB. **22 cast entries, 99 clips.** All 92 script
+blocks pass `node --check`; her clip audits at 0.0219 by image content.
+
+`unit` 112.6 → **111.6**, drawn **152.4** — a hair over Vergil's 151.6,
+making her the tallest child in the cast and well under Justarr's teen
+158.4. "Tall for a kid", measured.
+
+## The facing question, settled from the code
+
+Asked twice, so answered properly. The sprite feed's entire draw call is:
+
+```js
+ctx.drawImage(frame.img, frame.sx, frame.sy, frame.sw, frame.sh, 0, 0, cv.width, cv.height);
+```
+
+`ctx.scale`, `ctx.translate` and `ctx.save()` appear **zero times in the
+whole file**. No transform is ever applied — a sprite is drawn exactly as it
+sits in its atlas cell. There is no facing system, no mirroring and no
+direction flag. **Whatever the art faces is what shows**, which is why the
+house standard is dead-on and why every character is staged that way.
+
+Measured as the ink centroid's offset from the bbox centre, as a share of
+width:
+
+```
+maverick -0.4%   neven -1.2%   john +0.3%   angi -0.8%   ralkis -3.6%
+namesin  +3.0%   justarr +4.9%   kevanna +6.9%   stranger +7.1%
+Z        +2.2%   Mika    +4.0%
+```
+
+Both new characters sit inside the cast's existing spread. Mika's head
+tilting down to her phone does not change her body facing, so she keys in as
+drawn.
