@@ -12,6 +12,7 @@ toward Dahlia.
 | Height (in game) | **155** — set at pack time |
 | Legs | normal human structure, heavily armoured cyberware, visible pistons |
 | Feet | rabbit's — long, four close-set toes, soft pads |
+| Face | collar over the mouth; one lens a solid glint hiding that eye |
 | Build | teenager, four and a half heads |
 | Stance | low coiled jump-ready crouch, square to camera |
 
@@ -224,3 +225,33 @@ so pinning `unit` off a crouch would scale him up and he would look oversized
 the moment he straightened. Calibrate off the **head** instead: the prompt sets
 the head at 22% of standing height, so standing height = head px / 0.22, and
 `unit = (head px / 0.22) * 89.75 / 155`.
+
+## Take 5 — the base, pending four fixes
+
+`ref/take5_good_base.webp`. The crouch, the legs, the harness and the build all
+landed. Four things asked for on top:
+
+**The collar now covers his mouth.** It rises past the chin to about mid-nose,
+so only nose, eyes and hair show. That removes the grin from the drawing, so
+the expression note changed with it — it reads entirely from the eyes now:
+lids slightly lowered, flat and a little amused. The grin is still him, it is
+just behind the collar, which is a better fit for him anyway.
+
+**One lens is a glint.** A hard flat white diagonal flash filling the lens on
+the viewer's left, opaque, hiding that eye completely while the other shows
+sharply. Specified as the flat anime glasses-flash with clean edges, not a soft
+blur, because a gradient at sprite scale reads as a smudge.
+
+**Trousers detailed and purpose-built.** The previous version only said
+"fitted" and came back as plain black. They now carry articulated panelling and
+darted seams over the hip and thigh, a flapped cargo pocket, thigh adjustment
+straps with buckles, topstitching, and — the part that makes them *his* —
+a reinforced cuff with press studs or a clamp ring that seals onto the top of
+the armour plating, so the fabric and the machine join deliberately instead of
+the fabric just stopping.
+
+**Blades scaled down.** They were spanning nearly his full height. Now pinned
+at one and a half head heights each, handle end to tip, reaching only a little
+past his hips: short swords, closer to a machete than a katana. A number
+rather than "smaller", for the same reason every other size in this file is a
+number.

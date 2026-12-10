@@ -30,19 +30,25 @@ HIS FACE AND HEAD - copy IMAGE A exactly
 - PALE PLATINUM-WHITE hair, chin length, messy, with ONE dark brown strand
   swept across the top of his head. Keep that single dark strand.
 - BRIGHT GREEN eyes.
-- ROUND glasses with thin dark rims, sitting low enough that both eyes show
-  clearly through the lenses. Both lenses intact and clean.
+- ROUND glasses with thin dark rims. ONE LENS CATCHES THE LIGHT: the lens on
+  the VIEWER'S LEFT is filled with a hard bright white GLINT - an opaque
+  diagonal flash of reflection that completely HIDES the eye behind it, so
+  that eye cannot be seen at all. The other lens is clear and that eye shows
+  through it sharply. This is the flat anime glasses-flash, a solid white
+  shape with clean edges, not a soft blur and not a gradient.
 - LONG DARK BROWN LOP RABBIT EARS, hanging DOWN on either side of his head and
   reaching past his shoulders. Dark brown outside, same shape as IMAGE A.
   These ears are PROSTHETIC: where each ear meets his head there is a small
   neat mechanical collar, a metal ring with a visible hinge. The ears
   themselves stay soft and dark exactly as drawn in IMAGE A - only the joint at
   the base is machinery.
-- A DARK NAVY-BLACK ZIP JACKET. Its COLLAR IS TALL AND ZIPPED ALL THE WAY UP,
-  standing up around his neck and reaching to just under his mouth, so no neck
-  shows at all. The heavy zipper runs right up the centre to the top of that
-  collar. His mouth and chin stay visible above it. Do not leave the jacket
-  open at the throat, do not fold the collar down, do not show his neck.
+- A DARK NAVY-BLACK ZIP JACKET. Its COLLAR IS TALL AND ZIPPED ALL THE WAY UP
+  AND IT COVERS HIS MOUTH. The collar rises past his chin to about the middle
+  of his nose, so his mouth and jaw are completely hidden behind it and only
+  his nose, eyes and hair show above. The heavy zipper runs right up the
+  centre to the top of that collar. Do not leave the jacket open at the
+  throat, do not fold the collar down, do not show his neck, his chin or his
+  mouth.
 - His expression is a SMALL, FLAT, TIRED GRIN. He is jaded and hardened, not
   cheerful and not cute. A child who has seen too much and finds it slightly
   funny. Do not make him sweet, do not make him sad, do not make him angry.
@@ -84,18 +90,32 @@ THE MACHINERY - these legs should look HEAVILY ENGINEERED
 This is a serious piece of military prosthetics: busy with visible mechanism,
 NOT a smooth featureless shell.
 
-WHERE THE LEGS MEET HIS CLOTHES: he wears PROPER FITTED DARK TROUSERS over his
-hips and upper thighs - real trousers with a visible waistband, cut close, the
-belt harness buckled over them. They end in a clean hemmed CUFF partway down
-the thigh, and the armour plating begins neatly below that cuff. It must look
-like trousers deliberately tailored to sit over prosthetics. He must NOT look
-like he is in shorts, briefs, a swimsuit or bare-legged, and there must be no
-gap of bare skin anywhere between the jacket and the plating.
+WHERE THE LEGS MEET HIS CLOTHES - trousers BUILT FOR THESE PROSTHETICS, and
+detailed enough to show it. Not plain black fabric.
+- Fitted dark TACTICAL TROUSERS with a visible waistband and a proper belt.
+- ARTICULATED PANELLING: shaped seams and darted panels over the hip and the
+  front of the thigh, cut so the fabric can move with a machine joint.
+- A CARGO POCKET with a buttoned flap on the outer thigh, and a smaller
+  utility pocket on the other leg.
+- ADJUSTMENT STRAPS with small buckles wrapping the thigh, pulled snug.
+- The leg tapers down to a REINFORCED CUFF partway down the thigh, and that
+  cuff is PURPOSE-MADE TO MEET THE PROSTHETIC: a thick hemmed band with press
+  studs or a clamp ring that seals onto the top of the armour plating, so the
+  fabric and the machine join deliberately rather than just stopping.
+- Visible topstitching along the seams, and a little fabric fold and wear
+  where the cuff grips the plating.
+He must NOT look like he is in shorts, briefs, a swimsuit or bare-legged, and
+there must be no bare skin anywhere between the jacket and the plating.
 
 ===========================================================================
 HIS WEAPONS - three of them, behind his waist
 ===========================================================================
-He carries THREE sheathed blades on a HARNESS ACROSS THE SMALL OF HIS BACK,
+THEY ARE SHORT BLADES, and keeping them small matters. Each one, handle end to
+tip, is about ONE AND A HALF HEAD HEIGHTS long overall - short swords, closer
+to a machete than a katana. Sheathed, they reach only a little past his hips on
+each side. They must NOT span as wide as he is tall or dominate the drawing.
+
+He carries THREE of them on a HARNESS ACROSS THE SMALL OF HIS BACK,
 stacked one above another. They sit LOW, at WAIST HEIGHT, level with the bottom
 hem of his jacket - NOT up at his chest. Visible straps or clamps hold them to
 the harness; they must not look like they are floating in the air beside him.
@@ -190,6 +210,13 @@ REFUSALS - do none of these
 - Do not extend the piston rods. They are compressed under the load.
 - Do not give him fewer or more than three blades, and do not put them at his
   hip or over his shoulder. They go behind his waist.
+- DO NOT DRAW THE BLADES LARGE. One and a half head heights each, reaching
+  only a little past his hips. They are short swords, not greatswords.
+- Do not show his mouth or chin. The collar covers them.
+- Do not leave both lenses clear. One lens is a solid white glint hiding the
+  eye behind it.
+- Do not draw the trousers as plain featureless fabric. They need panelling,
+  pockets, straps and a reinforced cuff that meets the plating.
 - Do not draw the weapon as a plain katana. Without the orange motor housing it
   is wrong.
 - Do not write text, warning labels, kanji or logos anywhere.
