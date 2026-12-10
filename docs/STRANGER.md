@@ -1065,3 +1065,81 @@ FRAME 10 IS THE ONLY EVENT IN THE LOOP: the whole shape flinches, once,
 hard and small — like something turning over in its sleep. The man at the
 top still does not move. That is the point.
 ```
+
+---
+
+# SEMI TRANSFORMATION, BUILT
+
+Two things in this clip were new to the pipeline.
+
+## The key had to change
+
+Every previous clip was keyed by distance from white, which is exact as long
+as nothing in the art IS white. This one detonates. Frames 7–10 are white
+light on white paper, and a white-key reads that light as background and
+returns it at partial alpha — composited on black, the brightest part of
+frame 8 came back grey and soft.
+
+So the background is found by **flood fill** instead: near-white pixels
+**connected to the cell border** are background, near-white pixels enclosed
+by the figure are light. That alone gives hard aliased edges, so the two are
+combined — the flood interior, eroded two pixels, is forced to full opacity
+and keeps its raw colour, while the white-key supplies the soft boundary
+everywhere else. Full-strength light, antialiased silhouette.
+
+## Horizontal is deliberately NOT corrected
+
+Four anchors were measured across the clip:
+
+| anchor | drift |
+|---|--:|
+| dark-mass centroid | 50 px |
+| dark bbox centre | 52 px |
+| white-hair blob | 65 px |
+| the sword | 89 px |
+
+None is stable, and that is the finding: **none of the drift is error.** He
+staggers back, shifts his weight, kneels and reaches. Correcting any of it
+would cancel the performance. The cells are a regular grid and the generator
+composed him inside them, so cell-aligned placement is its own staging,
+kept.
+
+**Vertically it is the opposite** — the ground must not move, and there the
+drift IS error. Sheet 1's kneeling frames rest their coat hem at row 459;
+sheet 2's sit 28 px higher, while both sheets' *standing* frames agree to
+within 4 px. Sheet 2's kneel was simply drawn smaller. Each frame is seated
+on its own floor, measured from the large dark masses only (components over
+1500 px below luminance 140) so the measurement ignores both the debris,
+which is small, and the glow, which is bright. At frame 8 the blast leaves
+almost no dark pixels at all, which is why a stricter boot-only threshold
+had to be abandoned.
+
+```
+SILHOUETTE median 90.7  max 108.3
+INTERIOR   median 34.1  max 50.5
+```
+
+High, and correctly so: the metric is counting a cloud of debris, which is
+the content. The under-70 guide is for loops — Justarr's transformation ran
+to 103 on the same measure.
+
+## Timing: a bomb, shaped like one
+
+| frames | ms | |
+|---|--:|---|
+| 1 | 280 | a beat of nothing, so the fall has something to fall from |
+| 2–4 | 220 / 160 / 130 | the collar cracks and his knee goes, accelerating |
+| 5–7 | 110 / 100 / 90 | down on one knee, light climbing out of him |
+| **8** | **70** | **THE DETONATION** — the shortest frame in the project. A blast you can read is not a blast. |
+| **9** | **320** | **THE PEAK**, held 4.6× as long as the frame that caused it |
+| 10–12 | 150 | the pieces stop, turn, swing back toward his spine |
+| 13–15 | 160 / 180 / 220 | the wing locks together and he stands, decelerating |
+| 16 | 600 | the new shape, holding, ready to hand to `crowned` |
+
+Snap-then-hold again — the same shape as his idle's collar clamp, two orders
+of magnitude apart. The same man, the same mechanism.
+
+Measured at play size, mean luminance over the figure goes **106 → 184** at
+the blast, a 73% jump, so it flashes at 90 px and not just full size.
+Palette raised to 160 colours: the blast needs a long white-to-grey ramp and
+the gold armature needs its own, and at 128 the two fight.
