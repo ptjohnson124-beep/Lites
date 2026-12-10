@@ -109,3 +109,43 @@ Frame 16 is specified as "copy frame 1 and change only the braid and the flame",
 because "almost exactly frame 1" was in the v1 prompt and did not survive the
 sheet boundary — sheet 1 was drawn before sheet 2 existed, so frame 1 could not
 be matched by a frame that did not yet exist.
+
+
+---
+
+# v3 — the middle, and pressed together
+
+v2 measured beautifully and looked like nothing was happening. That is my
+error, not the generator's: after v1 came in at a median step of 59 I wrote
+amplitudes like *"shoulders lift by about the width of one eye"* and locked
+feet, hips, shoulders, hands and heads. The result runs a median of 17.3 and
+reads as a still image with a breath on it.
+
+So v1 was a scene, v2 was a held pose, and v3 aims between them. Two changes.
+
+**They overlap.** The user wants them almost on top of each other, and that is
+not just composition — it is what makes the motion work. Two touching figures
+can share one movement, so the main beat of v3 is a **shared weight shift**:
+their hips drift half a head width one way and then the other across the loop,
+shoulders counter-leaning, the pair moving as a single body. Apart, that reads
+as two people swaying; pressed together it reads as one unit breathing. Their
+outlines are specified to merge into a single shape rather than two silhouettes
+with air between them.
+
+**Amplitudes are given as numbers, and the numbers are bigger.** Half a head
+width for the breath and the lean, a full braid swing, the flame doubling in
+height, the red arm drifting a head height, the panels orbiting around and
+behind Cole rather than hovering. Each one is still cyclic and still returns to
+its frame-1 position, so the loop closes — but none of them is invisible.
+
+**The beats got reciprocal.** v2 had Mira glance up and Cole's eyes flare. In
+v3 she leans in and looks up, and then *Cole tips his head down toward her* —
+the first time he moves his head in any version. Two-way, and it costs one
+frame.
+
+**The glitch got bigger.** v2's was a one-frame colour wash with the outline
+frozen, which was cheap and read as almost nothing. v3 keeps the frozen
+outline but adds **a second translucent copy of her standing offset to one
+side, lagging**, held over two frames while it dissolves. Still no silhouette
+cost on her own body, far more visible, and closer to her canon — a waveform
+the storm can play more than once.
