@@ -13,6 +13,7 @@ toward Dahlia.
 | Legs | normal human structure, heavily armoured cyberware, visible pistons |
 | Feet | rabbit's — long, four close-set toes, soft pads |
 | Build | teenager, four and a half heads |
+| Stance | low coiled jump-ready crouch, square to camera |
 
 155 puts him between Z at 152.4 and Maverick at 161.1, and just above Dahlia
 at 150.0 — a younger half-brother who has outgrown his older sister, which is
@@ -189,3 +190,37 @@ they read as moving parts against matte armour.
 What take 3 did get right and is now locked: the four-and-a-half-head teenage
 build, the collar zipped high with the grin above it, and the three blades on a
 visible belt harness at waist height.
+
+## Take 4 — the legs landed
+
+`ref/take4_legs_right.webp`. Normal human structure, heavy overlapping plating,
+visible piston rods in cylinder housings with yellow accent panels, hydraulic
+lines, exposed pivot hardware, heat vents on the shin, and long four-toed
+rabbit feet. This is the leg design; it is locked.
+
+Two changes requested on top of it.
+
+**Trousers.** The old wording — "the plating starts at the hip, right under the
+jacket hem, no fabric between" — produced a bare stretch of thigh that reads as
+briefs. He now wears fitted dark trousers with a visible waistband, the belt
+harness buckled over them, ending in a hemmed cuff partway down the thigh with
+the plating beginning below it: clothing deliberately tailored over prosthetics
+rather than clothing that ran out.
+
+**Stance.** No longer standing. A low coiled crouch, the instant before a jump:
+knees deeply bent, head at about three quarters of standing height, weight
+forward onto the toes of both long feet with the backs lifted, torso pitched
+slightly forward, arms loose at knee height, head up and level. Still square to
+camera, both feet on the same ground plane.
+
+The piston detail pays for itself here — the rods are specified as **compressed
+into their housings** under the load, which is what a loaded actuator actually
+does and sells the crouch as coiled rather than merely low.
+
+### A calibration note for pack time
+
+A crouched base measures short. `bb_drawn.py` takes the median figure height,
+so pinning `unit` off a crouch would scale him up and he would look oversized
+the moment he straightened. Calibrate off the **head** instead: the prompt sets
+the head at 22% of standing height, so standing height = head px / 0.22, and
+`unit = (head px / 0.22) * 89.75 / 155`.

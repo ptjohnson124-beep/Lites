@@ -85,8 +85,13 @@ THE MACHINERY - these legs should look HEAVILY ENGINEERED
 This is a serious piece of military prosthetics: busy with visible mechanism,
 NOT a smooth featureless shell.
 
-The plating starts at the hip, right under the jacket hem. There is no bare
-skin and no fabric between the jacket and the plating.
+WHERE THE LEGS MEET HIS CLOTHES: he wears PROPER FITTED DARK TROUSERS over his
+hips and upper thighs - real trousers with a visible waistband, cut close, the
+belt harness buckled over them. They end in a clean hemmed CUFF partway down
+the thigh, and the armour plating begins neatly below that cuff. It must look
+like trousers deliberately tailored to sit over prosthetics. He must NOT look
+like he is in shorts, briefs, a swimsuit or bare-legged, and there must be no
+gap of bare skin anywhere between the jacket and the plating.
 
 ===========================================================================
 HIS WEAPONS - three of them, behind his waist
@@ -115,11 +120,31 @@ SWORD. Build it from these parts:
 Do not write any words, letters, numbers or logos on the weapons.
 
 ===========================================================================
-POSE AND FRAMING
+POSE - a low, coiled, jump-ready crouch
 ===========================================================================
-- Standing straight, facing DEAD-ON toward the viewer, both arms relaxed at his
-  sides, weight even. Not a side view, not a three-quarter view, not an action
-  pose.
+He is NOT standing up straight. He is crouched low and loaded, the instant
+before a jump.
+
+- KNEES DEEPLY BENT and hips dropped, so the top of his head sits at roughly
+  three quarters of his full standing height. Low to the ground.
+- Feet planted apart, a little wider than his shoulders.
+- WEIGHT FORWARD onto the toes and the front of both long rabbit feet, with the
+  back of each foot lifted clear of the ground.
+- Torso pitched slightly FORWARD over his knees, back straight, not hunched.
+- Arms hanging loose and low, elbows slightly bent, hands open and relaxed near
+  the height of his knees - ready, not reaching for anything.
+- Head UP and level, looking straight at the viewer over the top of his collar.
+- THE PISTONS ARE COMPRESSED. The polished rods are pushed down into their
+  cylinder housings because the legs are loaded and about to fire. Show them
+  shorter than they would be standing.
+
+He still faces DEAD-ON toward the viewer. Crouched, but square to camera - not
+a side view, not a three-quarter view, not turned, not mirrored.
+Both feet stay flat to the ground plane and level with each other.
+
+===========================================================================
+FRAMING
+===========================================================================
 - The whole figure visible from the top of his hair to the bottom of his feet,
   with clear margin all round. Nothing touching or crossing the edge of the
   image, including the ears and the weapon handles.
@@ -143,8 +168,15 @@ REFUSALS - do none of these
 - Do not make the legs skeletal or scrap-built - this is clean, expensive,
   well-made hardware.
 - Do not turn the feet into blades, hooves, stilts, points or paws with claws.
-- Do not leave a gap of fabric, shorts, tights or bare skin between the jacket
-  hem and the top of the leg plating.
+- Do not leave him in shorts, briefs, a swimsuit, tights or bare-legged. He
+  wears proper fitted trousers with a waistband and a hemmed cuff.
+- Do not leave any bare skin between the jacket and the leg plating.
+- Do not stand him up straight. He is crouched low, knees deeply bent.
+- Do not turn him sideways or into three-quarter view. The crouch is square to
+  the camera.
+- Do not put him mid-air, mid-leap, kneeling, sitting, or down on one knee. He
+  is crouched on both feet, about to jump, still on the ground.
+- Do not extend the piston rods. They are compressed under the load.
 - Do not give him fewer or more than three blades, and do not put them at his
   hip or over his shoulder. They go behind his waist.
 - Do not draw the weapon as a plain katana. Without the orange motor housing it
