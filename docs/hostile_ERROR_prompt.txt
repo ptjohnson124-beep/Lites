@@ -1,69 +1,98 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH ONLY IMAGE A AND IMAGE B. ===
+
 A single full-body character sprite, standing still, facing DEAD-ON toward the
 viewer. One figure only, on a pure white background.
 
-IMAGE A shows several ERROR forms - the colours, the construction and the
-wrongness to copy. Build ONE figure in that language; do not copy any single
-one of them exactly.
-IMAGE B is the cast style reference - match its line weight, flat cel shading
-and outline colour.
+IMAGE A is the ERROR reference sheet - several forms of the same thing. Build
+ONE figure from it, in the manner of the four standing figures. Do not draw
+the sheet, do not draw several figures, do not copy the portrait at the top.
+IMAGE B is the cast style reference - match its line weight, its FLAT CEL
+shading and its outline colour.
 
 ===========================================================================
 WHAT AN ERROR IS
 ===========================================================================
-It is a torn-off piece of a storm, rendering wrong where a body should hold
-shape. Choir-static given just enough form to stand. It is not a creature, not
-a robot and not a ghost - it is a FAILED RENDER of a person, still upright.
+A torn-off piece of the Choir Storm, rendering wrong where a body should hold
+shape. A shard of choir-static given just enough shape to stand.
+
+It is categorised as an ANGEL. It is not a creature and not a machine: it is a
+FAILED RENDER OF A PERSON, and every design decision below serves that one
+sentence. Somebody looking at it should be able to say "that was going to be a
+person" and "it did not finish".
+
+===========================================================================
+THE RENDERED STATE OF BEING - THE MOST IMPORTANT SECTION
+===========================================================================
+This thing is only half-resolved, and the drawing must SHOW the half, not
+imply it. Four specific devices, all of them required:
+
+1. UNRENDERED LIMBS. At least one limb - pick an arm - stops before it ends.
+   It does not taper, bleed or fade: it STOPS, on a clean flat edge, like a
+   model whose mesh was never finished. The stump face is a flat plate of one
+   solid colour, slightly lighter than the limb.
+2. PLACEHOLDER COLOUR. The body is divided into large FLAT BLOCKS of pure
+   unmixed colour that do not agree with each other or follow the anatomy -
+   one thigh hot magenta, the opposite shin cyan, a forearm plain white, a
+   shoulder yellow. These are untextured placeholder surfaces, not clothing,
+   not markings and not lighting. Hard edges between blocks. NO blending.
+3. EXPOSED STRUCTURE. Across the ribs and one shoulder, the surface is simply
+   ABSENT and what shows through is a bank of flat parallel bars - evenly
+   spaced, mechanical, all the same width - standing in for a ribcage that was
+   never drawn. Bars, not bones. Flat, not shaded.
+4. WRONG SEAMS. Where two body parts meet - hip to thigh, neck to shoulder -
+   the parts are OFFSET, as if positioned by something working from a bad
+   description. Shifted sideways by a clear margin and left that way.
+
+===========================================================================
+THE ANGELIC PART - ALSO REQUIRED
+===========================================================================
+It is an Angel, and that has to read at a glance even though nothing about it
+is holy:
+- A HALO, built WRONG. A ring of long straight white SPIKES radiating flat
+  from behind the skull, like a sunburst flattened into a disc - about one and
+  a half head-widths across. Hard-edged, pure white, no glow, no gradient.
+  It is a halo that was rendered as geometry instead of as light.
+- WING STUBS. Two short angular plates at the shoulder blades, visible past
+  the body on both sides. They are the ROOTS of wings and nothing more - the
+  wings themselves were never rendered. Flat, plated, unfeathered.
+- The head is a smooth featureless mask with ONE eye marking only, placed off
+  centre. No nose, no mouth, no second eye.
 
 ===========================================================================
 PROPORTIONS
 ===========================================================================
-- Roughly SIX AND A HALF HEADS TALL, head about 15% of total height - adult
-  proportions, matching the tall figures in IMAGE B.
-- UNNATURALLY THIN. Long limbs, narrow torso, no bulk anywhere. It reads as a
-  figure drawn from a skeleton outward and abandoned partway.
-
-===========================================================================
-HOW IT IS BUILT - this is the whole character
-===========================================================================
-- Its body is assembled from FLAT BLOCKS OF HARD NEON COLOUR with no shading
-  inside them: hot pink, electric cyan, acid yellow, violet, bright orange,
-  spring green. The blocks DO NOT MATCH each other and do not follow the
-  body's real divisions - a forearm might be one colour and half the upper arm
-  another, with the seam in the wrong place.
-- RIBS AND BONES ARE DRAWN ON THE OUTSIDE, as bright stripes and bars laid
-  over the torso where a ribcage would be, like a diagram printed on the body
-  rather than anatomy under it.
-- LIMBS THAT DO NOT FINISH RENDERING. At least one arm or leg ends in a blunt
-  unfinished stump of flat colour instead of a hand or foot. Another ends in
-  long thin splayed fingers with too many joints.
-- THE HEAD HAS NO FACE. It is a smooth blank wedge of flat colour, with a
-  CROWN OF SHARP SPIKES radiating from it - angular, uneven, like a shattered
-  halo that came out wrong.
-- Hard black outlines everywhere, drawn confidently, the way the cast is drawn.
-  The wrongness is in the construction, not in sloppy linework.
-- It is OPAQUE and solid. It is not transparent, not glowing and not a ghost.
+- SIX HEADS TALL. Head about 16% of total height.
+- Emaciated and elongated: very narrow shoulders, a long thin neck, long thin
+  arms that hang past mid-thigh, long thin legs. Almost no muscle.
+- Hands are long and spindly. Feet are flat simple slabs.
 
 ===========================================================================
 POSE AND FRAMING
 ===========================================================================
-- Standing upright, body square and DEAD-ON to the viewer, arms hanging at its
-  sides, weight even. Not a side view, not a three-quarter view, not mirrored,
-  not an action pose.
-- The whole figure visible from the top of its spikes to the bottom of its
-  legs, with clear margin all round. Nothing touching or crossing the edge.
+- Standing upright, square and DEAD-ON to the viewer, arms hanging at its
+  sides, weight on both feet. Not a side view, not a three-quarter view, not
+  mirrored, not an action pose.
+- Whole figure visible INCLUDING the full spiked halo, with clear margin all
+  round. Nothing touching or crossing the edge.
 - Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
   background prop, no text, no frame, no border.
 
 ===========================================================================
 REFUSALS
 ===========================================================================
-- Do not give it a face, eyes, a mouth or an expression. The head is blank.
-- Do not make it a robot, a machine, a skeleton, an insect or an animal.
-- Do not make it transparent, glowing, smoky or ghostly. It is solid colour.
-- Do not make the colours harmonise or gradient into each other. They are
-  flat, hard-edged and clashing.
-- Do not finish all four limbs. At least one ends unrendered.
-- Do not add armour, clothing, straps, weapons or gear of any kind.
-- Do not draw it on a black background. The background is pure white.
-- Do not add text, numbers, borders, gridlines, shadows, speed lines or
-  sparkles.
+- Do not render it as a complete, finished body. The unrendered stump, the
+  mismatched flat colour blocks, the bar-ribs and the offset seams are the
+  character. Leaving any of the four out fails the brief.
+- Do not use gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture ANYWHERE. Every surface is flat cel colour with a hard edge.
+- Do not draw digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration. The failure
+  is in the MODEL, not in the picture of it.
+- Do not give it feathered wings, or wings of any kind beyond the two stubs.
+- Do not give it a face, a mouth, teeth or two matching eyes.
+- Do not make the halo a soft ring of light. It is hard white geometry.
+- Do not add clothing, armour, weapons or gear.
+- Do not make it muscular, armoured, bestial, horned or winged like a demon.
+- Do not draw several figures, a line-up, a turnaround or a reference sheet.
+- Do not draw a dark background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.
