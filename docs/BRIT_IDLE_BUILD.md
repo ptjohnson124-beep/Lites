@@ -1,46 +1,38 @@
-# Brit's idle — built
+# Brit's idles — built
 
-16 frames, 2910 ms, 16 ANMF, 347x455, top gap 6.6%, loop join 28.30,
-median step 23.65.
+| | frames | ms | loop join | median step |
+|---|---|---|---|---|
+| **A — the recording** (primary) | 16 | 3270 | 29.58 | 34.20 |
+| **B — the summon** (secondary) | 16 | 2910 | 28.30 | 23.65 |
 
-Brit's own position holds to **0.8px** across the clip while the echo arrives,
-performs and leaves.
+Brit's own height holds to **1px** and her position to **0.8px** across A.
 
-## The grid was not a grid
+## Two things were wrong with the sheets, and neither was visible by eye
 
-Sheet 2 came back with its figures at a **408px pitch inside a 1774px sheet**,
-where an even quarter is 443. Cutting on an even four-way split walked the
-figure 35px further left in every cell across a row — and the dark-mass
-measurement showed it plainly, marching 277 → 241 → 205 → 168 twice, once per
-row, while sheet 1 sat steady at ~272.
+**The sheets were drawn at different scales.** Sheet 1 came back 1536x1024 and
+sheet 2 1448x1086, with Brit herself **444px tall in the first and 484px in the
+second**. Played straight she grows 9% the instant the clip crosses the sheet
+join, and the ground line sat 456 against 496.
 
-Left alone this would have been read as Brit sliding, and "correcting" it would
-have shifted real content by a growing amount. So `cells()` now finds the
-columns with no ink and cuts down the middle of them, falling back to an even
-split when the gaps are not clean:
+Her *own* height is the thing to measure, not the cell and not the pair's
+bounding box — the echo is a second full figure that is present in some cells
+and absent in others, so any bbox measure swings with it. She is also the only
+object in frame with dark pixels, the echo being pale cyan and her boots white,
+so her dark mass finds her columns and the ink in those columns is her.
+Scaling sheet 2 by 0.9174 took the height range from 40px to 1px and the loop
+join from 47.9 to 29.6.
 
-```
-SRC_idle_s1.webp: cut on content gaps at [404, 852, 1295]  (even: 444, 887, 1330)
-SRC_idle_s2.webp: cut on content gaps at [409, 818, 1226]  (even: 444, 887, 1330)
-```
+**The grid was not a grid, again.** Sheet 1's content sits at a 383px pitch
+where an even quarter is 384 — close, but its cuts land 13px off. Sheet 2
+produced five gaps rather than three, because frame 15 is nearly empty and
+opens a gap of its own, so it correctly fell back to an even split; its dark
+centroid confirms that was right, holding within 4px across the row.
 
-Gap-cut cells are not all the same width, so each is padded to the widest
-before registration.
+## Timing
 
-**Both sheets were off**, including the one that looked fine — sheet 1's cuts
-are 40px from the even split too. It only read as stable because its pitch
-happened to be near-constant.
+The punchline gets the longest frame in the clip: **380 ms on the thumbs
+down**, against 110 for the phone slipping and 130 for the echo dissolving.
+The two fast frames are impacts and should snap; the verdict should sit there.
 
-## Anchoring on the only dark thing in the cell
-
-Brit is the only object in frame with dark pixels: the echo is pale cyan
-throughout and her boots are white. So her black hoodie and shorts give an
-anchor the echo cannot pollute, where a bbox or a ground-line measure would
-swing wildly as a second full figure appears and vanishes beside her.
-
-## The two large steps are the content
-
-Frame 1 → 2 is 132 and frame 13 → 14 is 98. Those are the Chronolite firing
-and the echo tearing apart — both meant to be sudden, and both timed at 110 ms
-so they snap rather than smear. The CoV of 0.88 is high for an idle and is
-simply what a clip that alternates between one figure and two measures at.
+The largest step, 128.9, is the echo tearing apart at frame 14. That is a
+whole second figure leaving in one frame and is meant to be abrupt.
