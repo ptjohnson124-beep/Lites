@@ -170,12 +170,23 @@ _b = [boots(f) for f in F]
 F = [shift_x(shift_y(f, TARGET_Y - b[1]), int(round(TARGET_X - d[0])))
      for f, b, d in zip(F, _b, _d)]
 
-ORDER = list(range(1,17))
-BEATS = ['HOME, alone','echo arrives','gesture starts','she smiles','laughing','FULL LAUGH',
-         'PHONE SLIPS','the scramble','THE CATCH','echo gets its phone','echo films her',
-         'she realises','THUMBS DOWN','echo dissolving','nearly empty','~frame 1']
-DUR   = [ 280, 110, 180, 160, 180, 220, 110, 140, 260, 160, 240, 280, 380, 130, 140, 300]
-assert len(ORDER) == len(DUR) == len(BEATS) == 16 and all(d % 10 == 0 for d in DUR)
+# The play order REPEATS the two gesture cells. The echo's motion is cyclic by
+# construction - level, tilt, level, tilt - so playing cells 3 and 4 twice
+# reads as it doing the gesture twice, at a natural pace, and costs no new
+# art. Holding those two cells longer instead would have made the dance last
+# the same time while looking laboured, which is not what "longer" meant.
+# Repeats are free downstream too: bb_atlas stores unique cells once and the
+# manifest is a list of indices.
+ORDER = [1, 2, 3, 4, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+BEATS = ['HOME, alone','echo arrives','gesture','tilt','gesture','tilt',
+         'laughing','FULL LAUGH','PHONE SLIPS','the scramble','THE CATCH',
+         'echo gets its phone','echo films her','she realises','THUMBS DOWN',
+         'echo dissolving','nearly empty','~frame 1']
+# The phone slip was 110ms and went by before you saw it - now 220. The thumbs
+# down was 380 and is now 620, the longest frame in the clip by a distance,
+# because it is the punchline and it should sit there.
+DUR   = [ 300, 120, 200, 200, 200, 200, 260, 300, 220, 200, 300, 200, 280, 300, 620, 150, 160, 320]
+assert len(ORDER) == len(DUR) == len(BEATS) and all(d % 10 == 0 for d in DUR)
 F = [F[i-1] for i in ORDER]
 
 def step(a, b):
@@ -186,10 +197,11 @@ def step(a, b):
 
 print(f'\n{"#":>3} {"beat":<16} {"ms":>5} {"sil":>7} {"int":>7}')
 sils = []
-for i in range(16):
-    j = (i+1) % 16
+N=len(F)
+for i in range(N):
+    j = (i+1) % N
     s, it = step(F[i], F[j]); sils.append(s)
-    tag = '  <-- LOOP JOIN' if i == 15 else ('  <-- sheet join' if i == 7 else '')
+    tag = '  <-- LOOP JOIN' if i == N-1 else ('  <-- sheet join' if i == 7 else '')
     print(f'{i+1:3d} {BEATS[i]:<16} {DUR[i]:5d} {s:7.2f} {it:7.2f}{tag}')
 a = np.array(sils)
 print(f'\nmedian {np.median(a):.2f}  max {a.max():.2f}  CoV {a.std()/a.mean():.2f}  total {sum(DUR)} ms')

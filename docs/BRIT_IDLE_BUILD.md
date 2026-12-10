@@ -2,7 +2,7 @@
 
 | | frames | ms | loop join | median step |
 |---|---|---|---|---|
-| **A — the recording** (primary) | 16 | 3270 | 29.58 | 34.20 |
+| **A — the recording** (primary) | 18 slots / 16 cells | 4530 | 29.58 | 35.13 |
 | **B — the summon** (secondary) | 16 | 2910 | 28.30 | 23.65 |
 
 Brit's own height holds to **1px** and her position to **0.8px** across A.
@@ -28,11 +28,29 @@ produced five gaps rather than three, because frame 15 is nearly empty and
 opens a gap of its own, so it correctly fell back to an even split; its dark
 centroid confirms that was right, holding within 4px across the row.
 
-## Timing
+## Timing, second pass
 
-The punchline gets the longest frame in the clip: **380 ms on the thumbs
-down**, against 110 for the phone slipping and 130 for the echo dissolving.
-The two fast frames are impacts and should snap; the verdict should sit there.
+The first pass ran 3270 ms and three things were wrong with it.
+
+**The dance was too short.** Only two drawn cells carry the echo's gesture
+before Brit starts laughing. Holding them longer would have made the section
+last longer *while looking laboured* — a hand gesture at 300 ms a frame reads
+as slow, not as more. Instead the play order **repeats those two cells**:
+`1, 2, 3, 4, 3, 4, 5, 6, ...`. The gesture is cyclic by construction — level,
+tilt, level, tilt — so playing them twice reads as the echo doing it twice, at
+200 ms a frame, which is a natural pace. The dance now runs **800 ms over four
+slots from two cells**, and no new art was needed.
+
+Repeats cost nothing downstream either: `bb_atlas` stores unique cells once
+and the manifest is a list of indices, so an 18-slot sequence over 16 cells
+packs exactly as 16 cells.
+
+**The phone slip went by before you saw it** — 110 ms, now **220**.
+
+**The punchline needed to land.** The thumbs down was 380 ms and is now
+**620**, the longest frame in the clip by 300 ms. Impacts snap; verdicts sit.
+
+Total 4530 ms.
 
 The largest step, 128.9, is the echo tearing apart at frame 14. That is a
 whole second figure leaving in one frame and is meant to be abrupt.
