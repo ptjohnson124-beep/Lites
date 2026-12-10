@@ -185,7 +185,12 @@ BEATS = ['HOME, alone','echo arrives','gesture','tilt','gesture','tilt',
 # The phone slip was 110ms and went by before you saw it - now 220. The thumbs
 # down was 380 and is now 620, the longest frame in the clip by a distance,
 # because it is the punchline and it should sit there.
-DUR   = [ 300, 120, 200, 200, 200, 200, 260, 300, 220, 200, 300, 200, 280, 300, 620, 150, 160, 320]
+# Two different fixes for two different problems. The DANCE is motion, so it
+# gets repeated cells (above) - holding a gesture looks laboured. The ECHO
+# FILMING HER is stillness: it holds the camera steady and she is caught in
+# it, so that beat gets long HOLDS instead. Repeating those cells would
+# re-play her noticing after she had already noticed.
+DUR   = [ 300, 120, 200, 200, 200, 200, 260, 300, 220, 200, 300, 200, 460, 440, 620, 150, 160, 320]
 assert len(ORDER) == len(DUR) == len(BEATS) and all(d % 10 == 0 for d in DUR)
 F = [F[i-1] for i in ORDER]
 

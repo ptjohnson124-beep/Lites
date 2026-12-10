@@ -2,7 +2,7 @@
 
 | | frames | ms | loop join | median step |
 |---|---|---|---|---|
-| **A — the recording** (primary) | 18 slots / 16 cells | 4530 | 29.58 | 35.13 |
+| **A — the recording** (primary) | 18 slots / 16 cells | 4850 | 29.58 | 35.13 |
 | **B — the summon** (secondary) | 16 | 2910 | 28.30 | 23.65 |
 
 Brit's own height holds to **1px** and her position to **0.8px** across A.
@@ -50,7 +50,18 @@ packs exactly as 16 cells.
 **The punchline needed to land.** The thumbs down was 380 ms and is now
 **620**, the longest frame in the clip by 300 ms. Impacts snap; verdicts sit.
 
-Total 4530 ms.
+**The echo filming her needed room too**, and it took the opposite fix. That
+beat is *stillness* — the echo holds the camera steady and she is caught in it
+— so it gets long holds, **460 + 440 = 900 ms** across its two cells against
+580 before. Repeating those cells would have re-played her noticing after she
+had already noticed.
+
+That is the rule the two fixes land on: **repeat cells for motion, hold cells
+for stillness.** The dance got repeats because a held gesture looks laboured;
+the filming got holds because a repeated reaction looks like a stutter.
+
+Total 4850 ms, with the four beats at 800 (dance), 220 (slip), 900 (filming)
+and 620 (thumbs down).
 
 The largest step, 128.9, is the echo tearing apart at frame 14. That is a
 whole second figure leaving in one frame and is meant to be abrupt.
