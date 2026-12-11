@@ -1,7 +1,14 @@
-ONE sheet of SIX frames of a LOOPING full-screen alert texture, laid out as a
-grid THREE WIDE and TWO TALL, read left to right, top row then bottom row.
-Every cell is the same size and WIDESCREEN, about 3 wide to 2 tall. No gaps,
-no gutters, no borders and no frame numbers.
+CREATE A NEW IMAGE, painted from scratch. The attached picture is a BLANK
+NEAR-BLACK CANVAS and nothing else -- it carries no content to preserve, keep
+or work around. It is attached only because the generator requires a starting
+image, and it is there to set two things: the SIZE AND SHAPE of the sheet, and
+how dark the result should be. Paint the entire design described below over
+the whole of it. This is not an edit, a retouch or a variation of the canvas.
+
+What to paint: ONE sheet of SIX frames of a LOOPING full-screen alert texture,
+laid out as a grid THREE WIDE and TWO TALL, read left to right, top row then
+bottom row. Every cell is the same size and WIDESCREEN, about 3 wide to 2
+tall. No gaps, no gutters, no borders and no frame numbers.
 
 It is called SYSTEM BREAK. It plays at round 20, when the structured economy
 is suspended -- the grid everything else runs on stops holding.
@@ -95,3 +102,6 @@ REFUSALS
 - Do not vary the framing, zoom or perspective between cells. The camera is
   fixed and flat-on; only the content changes.
 - Do not number the frames or label the sheet.
+- Do not return the attached canvas unchanged, lightly tinted, or with
+  only a small part of it painted. Every one of the six cells is filled
+  with the design.
