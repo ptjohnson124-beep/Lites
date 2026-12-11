@@ -71088,6 +71088,13 @@ try{window.CHOIR_HUSK_SPECS=CHOIR_HUSK_SPECS;}catch(e){}
  window.__bbMix = Object.assign({ engine: 1.5, tactic: 1.4, rep: 0.5, floor: 0.3, variety: 0.45, vfloor: 0.4 }, window.__bbMix);
  window.__bbMix.max = Math.max(window.__bbMix.max || 0, 0.96); window.__bbMix.basic = Math.max(window.__bbMix.basic || 0, 0.88); window.__bbMix.probe = Math.max(window.__bbMix.probe || 0, 0.93); window.__bbMix.punish = Math.max(window.__bbMix.punish || 0, 0.72);
  const MS = window.__bbMixStats = { top: {}, kit: 0, held: {}, fired: 0, none: 0, famPick: {} };
+ /* EXPORTED FOR PASS 63. aiControlled lives in this closure, so anything
+    outside it asking "is this body the brain's?" got undefined and silently
+    answered no -- which disabled AI stance-picking, Mira's Protocol and
+    Yaviel's fabrication the moment they were written, with no error
+    anywhere. Replicating the test outside would have drifted: it reads
+    ALWAYS_PLAYERS and the GM's configured player list, both in here too. */
+ try { window.aiControlled = aiControlled; } catch (e) {}
  function mixPick(u, list, r) {
   const K = window.__bbMix; if (!K || !K.on || !list.length) return null;
   const top = list[0]; const kl = klass(top); MS.top[kl] = (MS.top[kl] || 0) + 1; if (kl === "other") return null;
@@ -101293,6 +101300,197 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 })();
 </script>
 <!-- END BLACKBOX PASS 62 -->
+
+<!-- BEGIN BLACKBOX PASS 63 — THE AI LEARNS THE NEW MOVES -->
+<script>
+/* Everything added in PASSES 54-62 that a BRAIN has to choose, wired to the
+ * brain. The passive systems needed nothing -- Frequency Tension, subjugation,
+ * maiming and the litany all ride on damage or on the round turning, and they
+ * apply to an AI body exactly as they apply to a player's. What needed doing
+ * is the four things that are DECISIONS:
+ *
+ *   STANCES          nobody was ever in one. An AI body now picks the stance
+ *                    that answers what the other side actually deals, which
+ *                    it works out by reading their weapons rather than by
+ *                    being told.
+ *   CLASHING         the reaction ranker priced `clash` the way it always
+ *                    had and never saw the new odds. It now prices it off
+ *                    __bbClash.odds and promotes it when it genuinely beats
+ *                    the alternative -- which, with the new floor, is often.
+ *   MF DEFLECTION    answering a signal with a signal, when the body has
+ *                    something to answer with.
+ *   MIRA             an AI-run Mira never touched the Protocol.
+ *   FABRICATION      an AI-run Yaviel built works but never made anything
+ *                    anyone could carry.
+ *
+ * All of it is gated so the AI cannot do what a player could not: the same
+ * Scrap, the same precedents, the same MF.
+ */
+(function(){
+ "use strict";
+ var T = function(fn,d){ try { return fn(); } catch(e){ return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var live = function(u){ return u && !u.dead && !u.down && !u.benched; };
+ var aiRun = function(u){ return T(function(){ return window.aiControlled ? window.aiControlled(u) : false; }, false); };
+
+ /* ---- 1. STANCES: answer what they actually deal --------------------- */
+ function theirTypes(side){
+  var e = eng(); if (!e) return {};
+  var tally = {};
+  (e.units||[]).filter(function(u){ return u.side !== side && live(u); }).forEach(function(u){
+   ((u.equipped)||[]).concat((u.grafts)||[]).forEach(function(w){
+    if (!w) return;
+    var t = String(w.damageType || "").toLowerCase();
+    if (t) tally[t] = (tally[t]||0) + 1;
+   });
+   if (u.soulEngineType) tally.frequency = (tally.frequency||0) + 1;
+  });
+  return tally;
+ }
+ function bestStance(u){
+  var tally = theirTypes(u.side);
+  var top = Object.keys(tally).sort(function(a,b){ return tally[b]-tally[a]; })[0];
+  if (!top) return "neutral";
+  var opts = T(function(){ return window.__bbClash.stances().map(function(s){ return s.id; }); }, []);
+  var best = "neutral", bestScore = -1e9;
+  opts.forEach(function(st){
+   var was = u.stance; u.stance = st;
+   var o = T(function(){ return window.__bbClash.odds("\u0000none", u.name, top); }, null);
+   /* odds() needs an attacker; score against the loudest hostile instead. */
+   if (!o){
+    var e = eng();
+    var foe = (e.units||[]).filter(function(x){ return x.side !== u.side && live(x); })[0];
+    o = foe ? T(function(){ return window.__bbClash.odds(foe.name, u.name, top); }, null) : null;
+   }
+   u.stance = was;
+   if (!o) return;
+   var score = o.win * 1.0 + o.lock * 0.5 - o.lose * 0.7;
+   if (score > bestScore){ bestScore = score; best = st; }
+  });
+  return best;
+ }
+ function stanceRound(){
+  var e = eng(); if (!e || !window.__bbClash) return;
+  (e.units||[]).forEach(function(u){
+   if (!live(u) || !aiRun(u)) return;
+   var st = T(function(){ return bestStance(u); }, "neutral");
+   if (u.stance === st) return;
+   u.stance = st;
+   log("[STANCE — " + u.name + "] takes " +
+       T(function(){ return window.__bbClash.stances().find(function(s){ return s.id===st; }).label; }, st) +
+       " — it reads what the other side is carrying.");
+  });
+ }
+
+ /* ---- 2 & 3. the reaction ranker sees clash and deflect -------------- */
+ T(function(){
+  var n = window.nemesis; if (!n || typeof n.defence !== "function") return;
+  var base = n.defence;
+  n.defence = function(name){
+   var list = base.apply(this, arguments) || [];
+   T(function(){
+    var e = eng(); if (!e || !window.__bbClash) return;
+    var me = (e.units||[]).find(function(u){ return (u.name||"") === name || (u.name||"").indexOf(name)>=0; });
+    if (!me) return;
+    var foe = (e.units||[]).filter(function(u){ return u.side !== me.side && live(u); })[0];
+    if (!foe) return;
+    var dmgType = T(function(){
+     var w = ((foe.equipped)||[]).find(function(x){ return x && x.cat==="weapon"; });
+     return (w && w.damageType) || "slash"; }, "slash");
+    var o = T(function(){ return window.__bbClash.odds(foe.name, me.name, dmgType); }, null);
+    if (!o) return;
+    /* What a clash is actually worth now: it wins outright, or it locks and
+       pays, or it takes 85% instead of everything. Compare that against
+       whatever the ranker put first. */
+    var worth = (o.win/100) * 1.0 + (o.lock/100) * 0.55 + (o.lose/100) * 0.15;
+    var head = list[0];
+    var headWorth = head ? ((head.stopped||0) + (head.back||0)*0.5) * (head.land==null?1:head.land) : 0;
+    var ci = list.findIndex(function(x){ return x && (x.id === "clash" || /clash/i.test(x.label||"")); });
+    if (worth > headWorth && ci > 0){
+     var c = list.splice(ci,1)[0];
+     c.why = "clash reads " + o.win + "/" + o.lock + "/" + o.lose + " with " +
+             o.implement.name + " against " + dmgType;
+     list.unshift(c);
+    }
+    /* Deflection: only worth promoting against a signal, and only if this
+       body has something to answer with. */
+    var di = list.findIndex(function(x){ return x && /deflect|reflect|reverse/i.test((x.label||"")+(x.id||"")); });
+    var sig = /frequency|special|devout/.test(String(dmgType)) || !!foe.soulEngineType;
+    if (di > 0 && sig){ var d = list.splice(di,1)[0]; list.unshift(d); }
+   });
+   return list;
+  };
+  log("[NEMESIS] The reaction ranker now prices the clash and the deflection.");
+ });
+
+ /* ---- 4 & 5. per-body, right before it thinks ----------------------- */
+ var prevPre = window.__bbAiPre;
+ window.__bbAiPre = function(u){
+  T(function(){ if (prevPre) prevPre(u); });
+  T(function(){
+   if (!u || !live(u) || !aiRun(u)) return;
+   var e = eng(); if (!e) return;
+
+   /* MIRA. Gated hard: once a round, a real trigger, and she pays exactly
+      what a player pays. The Sister-Line only comes out when the field is
+      actually lost, because an AI that opens with its boss move wastes it. */
+   if (/^Mira\b|Mira /.test(u.name||"") && window.__bbMira){
+    var st = window.__bbMira.state();
+    if (st && st.precedents > 0 && u.__miraRound !== e.round){
+     var mine = (e.units||[]).filter(function(x){ return x.side===u.side && !x.benched; });
+     var downed = mine.filter(function(x){ return x.dead || x.down; }).length;
+     var foes = (e.units||[]).filter(function(x){ return x.side!==u.side && live(x); }).length;
+     var pick = null, at = null;
+     if (downed >= 2 && st.precedents >= 3) pick = "sisterline";
+     else if (downed >= 1){ pick = "unsay";
+      at = (mine.find(function(x){ return x.dead || x.down; })||{}).name; }
+     else if (foes >= 4 && st.precedents >= 2) pick = "neverwas";
+     if (pick){
+      u.__miraRound = e.round;
+      var r = window.__bbMira.use(pick, at);
+      if (r && r.ok) log("[NEMESIS — MIRA] She edits it rather than fight it. " +
+        st.precedents + " precedent(s) before, " + r.precedentsLeft + " after.");
+     }
+    }
+   }
+
+   /* YAVIEL. She already builds. This is the carried half: if she is sitting
+      on Scrap with nothing to spend it on, somebody on her side gets made
+      something. */
+   if (/yaviel|leivay/i.test(u.name||"") && window.__bbFab && window.__bbWorks){
+    if ((u.scrap||0) >= 14 && u.__fabRound !== e.round){
+     u.__fabRound = e.round;
+     var needy = (e.units||[]).filter(function(x){ return x.side===u.side && live(x) && x!==u; })
+       .sort(function(a,b){ return (((a.equipped)||[]).length + ((a.grafts)||[]).length) -
+                                   (((b.equipped)||[]).length + ((b.grafts)||[]).length); })[0];
+     var pat = (u.scrap >= 20) ? "armrig" : "cutter";
+     var r2 = window.__bbFab.make(pat, needy ? needy.name : null, u.name);
+     if (r2 && r2.ok) log("[NEMESIS — YAVIEL] Spare Scrap does not stay spare.");
+    }
+   }
+  });
+ };
+
+ /* ---- stances re-read every round ----------------------------------- */
+ var oNext = window.nextRound;
+ if (typeof oNext === "function"){
+  window.nextRound = function(){ var r = oNext.apply(this, arguments); T(stanceRound); return r; };
+ }
+
+ window.__bbAiNew = {
+  stanceFor: function(name){ var e = eng(); if (!e) return null;
+   var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name)>=0; });
+   return u ? { picked: bestStance(u), reading: theirTypes(u.side) } : null; },
+  stanceRound: function(){ T(stanceRound); var e = eng();
+   return (e.units||[]).filter(function(u){ return live(u) && aiRun(u); })
+     .map(function(u){ return u.name + ":" + (u.stance||"neutral"); }); },
+  reactionsFor: function(name){ return T(function(){ return (window.nemesis.defence(name)||[])
+     .slice(0,4).map(function(x){ return x.label || x.id; }); }, null); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 63 -->
 
 </body>
 </html>
