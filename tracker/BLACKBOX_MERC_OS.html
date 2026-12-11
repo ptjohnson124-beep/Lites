@@ -3951,6 +3951,26 @@ const CHARACTER_SPECS={
   {n:"APPLY THE SEVERED FLOWER",mf:18,hit:0,bypass:false,type:"heal",d:"Only works with a real harvested flower actually banked, and only on a genuinely flower-corrupted ally — burns the harvested material to actually reverse the forced Soul Engine shift. Consumes the flower either way, success or not."},
   {n:"MACRO-ARRAY THUNDER BLASTER",mf:20,hit:11,bypass:false,type:"attack",icon:"\u26a1",
    d:"Built out of the metal she got hold of from Mr. Stranger's bracers, and built INTO the ritualized arm rather than carried \u2014 she is not putting this one down. Heavy anti-ritualization frequency damage, doubled against anything Ritualized. Strips a Trigger Mask off whatever it hits and refuses an in-progress ritualization outright, and the discharge hands real PMF back to her whole side. It is the one part of her that is better than what they took."},
+  /* HER OWN WORKSHOP. The LeivaY HATE-Cabling line already carried sixteen
+     BUILD specs and nothing behind them -- no standing object, no tick, no
+     way to shoot one down -- so nothing in this build has ever actually
+     built anything. These six are Yaviel's, not salvaged off that line, and
+     they are the ones PASS 55 implements precisely: she is the engineer the
+     verse keeps sending for, and what she puts down should outlast the
+     action that put it there. Scrap is banked per round by anyone holding a
+     BUILD spec; the cost is read off the text. */
+  {n:"BUILD — FIELD CRADLE",mf:9,hit:0,bypass:false,type:"buff",icon:"\u2692",
+   d:"5 Scrap. A frame of clamps and feed lines stood up over the worst of her side. Every round it stands it puts real graft HP back into the ally who has lost the most of it \u2014 not a heal, a REPAIR, which is the only kind of help she has ever been any good at. 4 rounds."},
+  {n:"BUILD — ARC PYLON",mf:11,hit:0,bypass:false,type:"attack",icon:"\u26a1",
+   d:"6 Scrap. A mast of salvaged intake with a Voltlite node forced into the top of it. Every round it stands it puts real frequency damage into a hostile without her spending an action on it. 4 rounds."},
+  {n:"BUILD — THE OFF-SWITCH",mf:13,hit:0,bypass:false,type:"debuff",icon:"\u23fb",
+   d:"7 Scrap. Yaviel is very proud of the off-switch. A squat box wired into the field's own frequency that holds one hostile's Soul Engine shut while it stands \u2014 real Engine Suppressed, reapplied every round. 3 rounds."},
+  {n:"BUILD — SCRAP LINE",mf:6,hit:0,bypass:false,type:"buff",icon:"\u2693",
+   d:"3 Scrap. A feed run back to whatever the fight has already broken. Real, permanent increase to how much Scrap she banks every round afterward. It pays for itself and then keeps paying. 6 rounds."},
+  {n:"BUILD — SHIELD TRELLIS",mf:12,hit:0,bypass:false,type:"buff",icon:"\u26e8",
+   d:"6 Scrap. Plate lashed to a standing frame rather than to a person. Every round it stands it puts real shell back on her whole side, and it takes a real share of what comes at them instead of a body taking it. 4 rounds."},
+  {n:"BUILD — RELAY FOR VERGIL",mf:10,hit:0,bypass:false,type:"buff",icon:"\u2609",
+   d:"5 Scrap. Not for the party. For him. A relay cut to his frequency and nobody else's \u2014 real MF pushed to Vergil every round it stands, and real accuracy while he is inside it. She has never once been asked to explain this one. 5 rounds."},
   {n:"CANTICLE-GOLD LIGHTNING",mf:15,hit:9,bypass:false,type:"attack",icon:"\u2607",
    d:"Nobody gave her this node. She forced one, into scrap, so her Voltlite would come out gold and canticle-shaped instead of white \u2014 real Voltlite damage that reads as devout to anything that cares about the difference, arcing to a second target, and it lands harder on Ritualized code because canticle-gold is what that code was written to obey. It was not supposed to work."}
  ],
@@ -99562,6 +99582,272 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 })();
 </script>
 <!-- END BLACKBOX PASS 54 -->
+
+<!-- BEGIN BLACKBOX PASS 55 — THE WORKS -->
+<style>
+.bb-works{margin-top:8px;border:1px solid var(--line);background:rgba(232,177,58,.06);padding:6px 9px}
+.bb-works h4{margin:0 0 5px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--goldb)}
+.bb-works-row{display:flex;align-items:center;gap:8px;padding:3px 0;
+  border-top:1px solid rgba(255,255,255,.06);font-family:var(--mono);font-size:10px}
+.bb-works-row:first-of-type{border-top:0}
+.bb-works-n{flex:1;min-width:0;color:var(--ice);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bb-works-hp{width:44px;height:3px;background:var(--line)}
+.bb-works-hp i{display:block;height:100%;background:var(--goldb)}
+.bb-works-r{color:var(--faint);font-size:9px;letter-spacing:.1em}
+</style>
+<script>
+/* THE WORKS — things that are built, stand, act on their own, and can be
+ * shot down.
+ *
+ * WHY THIS EXISTS. The LeivaY HATE-Cabling line has carried sixteen specs
+ * named "BUILD — ..." since it was written, each with a Scrap price in its
+ * text, and there has never been anything behind them: no standing object,
+ * no per-round effect, no HP, no way to destroy one. They read as flavour
+ * and resolved as nothing. So "Yaviel never builds" was not an AI bug at
+ * all -- nothing in this build could build, because builds were not a kind
+ * of thing that existed. The AI could not choose to do something the engine
+ * had no representation for.
+ *
+ * This adds that representation. A work is a real object on the engagement
+ * with a side, an owner, HP, a countdown and a job it does every round
+ * without its builder spending an action on it.
+ *
+ * SCRAP. Anyone holding a BUILD spec banks Scrap every round, and a build
+ * costs the Scrap written in its own description -- the number was always
+ * there, it just never debited anything. BUILD — SCRAP LINE raises the
+ * income, which is why it is cheap and why it is worth putting down first.
+ *
+ * SIX ARE IMPLEMENTED PRECISELY -- Yaviel's own, added in her spec list.
+ * The sixteen LeivaY builds now also stand, tick and can be destroyed, but
+ * their effects are read from their type rather than hand-written one by
+ * one; they were somebody else's flavour text and turning all sixteen into
+ * bespoke systems is a separate job from giving the engineer a workshop.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var esc = function(x){ return String(x == null ? "" : x).replace(/&/g,"&amp;")
+   .replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); };
+ var live = function(u){ return u && !u.dead && !u.down && !u.benched; };
+
+ /* ---- Yaviel's six, by name --------------------------------------- */
+ var SPEC = {
+  "BUILD — FIELD CRADLE": { hp: 40, rounds: 4, job: "repair" },
+  "BUILD — ARC PYLON":    { hp: 32, rounds: 4, job: "arc" },
+  "BUILD — THE OFF-SWITCH":{hp: 28, rounds: 3, job: "offswitch" },
+  "BUILD — SCRAP LINE":   { hp: 24, rounds: 6, job: "income" },
+  "BUILD — SHIELD TRELLIS":{hp: 55, rounds: 4, job: "trellis", soak: 0.22 },
+  "BUILD — RELAY FOR VERGIL":{hp:30, rounds: 5, job: "relay" }
+ };
+ /* Anything else called BUILD — ... stands and ticks from its spec type. */
+ function defFor(s){
+  if (SPEC[s.n]) return SPEC[s.n];
+  var t = String(s.type || "buff");
+  return { hp: 30, rounds: 3,
+           job: t === "attack" ? "arc" : t === "debuff" ? "offswitch" : "generic",
+           generic: true };
+ }
+ /* The Scrap price was always written in the text. Read it rather than
+    inventing a second number that could disagree with what the card says. */
+ function scrapCost(s){
+  var m = /(\d+)\s*Scrap/i.exec(String(s.d || ""));
+  return m ? Math.max(1, parseInt(m[1], 10)) : 5;
+ }
+ function isBuild(s){ return !!(s && typeof s.n === "string" && s.n.indexOf("BUILD — ") === 0); }
+ function hasBuilds(u){
+  return T(function(){ return (window.specsFor(u) || []).some(isBuild); }, false);
+ }
+
+ /* ---- the objects --------------------------------------------------- */
+ function works(){ var e = eng(); if (!e) return []; if (!e.works) e.works = []; return e.works; }
+ function add(owner, s){
+  var e = eng(); if (!e || !owner) return null;
+  var d = defFor(s);
+  var w = { id: "w" + Date.now().toString(36) + Math.random().toString(36).slice(2,5),
+            name: s.n.replace("BUILD — ", ""), spec: s.n, job: d.job,
+            side: owner.side, ownerId: owner.id, ownerName: owner.name,
+            hp: d.hp, hpMax: d.hp, rounds: d.rounds, soak: d.soak || 0,
+            generic: !!d.generic };
+  works().push(w);
+  return w;
+ }
+ function kill(w, why){
+  var e = eng(); if (!e || !e.works) return;
+  e.works = e.works.filter(function(x){ return x !== w; });
+  log("[WORK DOWN] " + w.name + " " + (why || "comes apart") + ".");
+ }
+
+ /* ---- what a standing work does every round -------------------------- */
+ function run(w){
+  var e = eng(); if (!e) return;
+  var mine = (e.units || []).filter(function(u){ return u.side === w.side && live(u); });
+  var foes = (e.units || []).filter(function(u){ return u.side !== w.side && live(u); });
+  var owner = (e.units || []).find(function(u){ return u.id === w.ownerId; });
+
+  if (w.job === "repair"){
+   var hurt = mine.filter(function(u){ return (u.grafts||[]).some(function(g){ return g && g.hp < g.hpMax; }); })
+     .sort(function(a,b){ return gLost(b) - gLost(a); })[0];
+   if (hurt){
+    var g = (hurt.grafts||[]).filter(function(x){ return x && x.hp < x.hpMax; })
+      .sort(function(a,b){ return (b.hpMax-b.hp)-(a.hpMax-a.hp); })[0];
+    if (g){ var put = Math.min(g.hpMax - g.hp, 12); g.hp += put;
+      log("[" + w.name + "] " + put + " of " + hurt.name + "'s " + (g.name||"graft") +
+          " goes back on. A repair, not a heal."); }
+   }
+  } else if (w.job === "arc"){
+   var t = foes[Math.floor(Math.random()*foes.length)];
+   if (t) T(function(){ window.applyDamageToTarget(e, owner || t, t, 9, -1, "frequency");
+     log("[" + w.name + "] puts frequency into " + t.name + " without anyone spending an action."); });
+  } else if (w.job === "offswitch"){
+   var t2 = foes.filter(function(u){ return u.soulEngineType; })[0] || foes[0];
+   if (t2){ t2.statuses = t2.statuses || [];
+    if (!t2.statuses.some(function(x){ return x.n === "Engine Suppressed"; }))
+     t2.statuses.push({ n: "Engine Suppressed" });
+    log("[" + w.name + "] holds " + t2.name + "'s engine shut for another round."); }
+  } else if (w.job === "income"){
+   if (owner){ owner.scrapIncome = (owner.scrapIncome || 0) + 1;
+    if (w.rounds === defFor({n:w.spec}).rounds)
+     log("[" + w.name + "] " + owner.name + " banks more Scrap every round from here on."); }
+  } else if (w.job === "trellis"){
+   var n = 0;
+   mine.forEach(function(u){ if (u.exoMax > 0 && u.exo < u.exoMax){
+     u.exo = Math.min(u.exoMax, u.exo + 6); n++; } });
+   if (n) log("[" + w.name + "] puts shell back on " + n + " of them. The frame wears it instead.");
+  } else if (w.job === "relay"){
+   var v = mine.find(function(u){ return /Vergil/.test(u.name || ""); });
+   if (v){ v.mf = (v.mf || 0) + 5;
+    log("[" + w.name + "] 5 MF into Vergil. It is cut to his frequency and nobody else's."); }
+   else log("[" + w.name + "] stands with nothing to feed. He is not on the field.");
+  }
+ }
+ function gLost(u){ return ((u.grafts)||[]).reduce(function(a,g){
+   return a + (g ? Math.max(0, g.hpMax - g.hp) : 0); }, 0); }
+
+ /* ---- the round turns ------------------------------------------------ */
+ function tick(){
+  var e = eng(); if (!e) return;
+  /* SCRAP first, so a build put down this round was paid for out of what
+     the fight has already produced rather than out of thin air. */
+  (e.units || []).forEach(function(u){
+   if (!live(u) || !hasBuilds(u)) return;
+   var inc = 2 + (u.scrapIncome || 0);
+   u.scrap = (u.scrap || 0) + inc;
+  });
+  works().slice().forEach(function(w){
+   T(function(){ run(w); });
+   w.rounds -= 1;
+   if (w.rounds <= 0) kill(w, "has done what it was stood up to do and comes down");
+  });
+  T(paint);
+ }
+ var oNext = window.nextRound;
+ if (typeof oNext === "function"){
+  window.nextRound = function(){ var r = oNext.apply(this, arguments); T(tick); return r; };
+ }
+
+ /* ---- a work takes a share of what comes at its side ----------------- */
+ var oDmg = window.applyDamageToTarget;
+ if (typeof oDmg === "function"){
+  window.applyDamageToTarget = function(e, attacker, target, dmg, graftIdx, actKind){
+   var out = dmg;
+   T(function(){
+    if (!target || actKind === "work") return;
+    var soakers = works().filter(function(w){ return w.side === target.side && w.soak > 0 && w.hp > 0; });
+    if (!soakers.length) return;
+    var w = soakers[0];
+    var took = Math.min(w.hp, Math.round(dmg * w.soak));
+    if (took <= 0) return;
+    w.hp -= took; out = Math.max(1, dmg - took);
+    log("[" + w.name + "] takes " + took + " of it instead of " + target.name + ".");
+    if (w.hp <= 0) kill(w, "is shot down doing it");
+   });
+   return oDmg.call(this, e, attacker, target, out, graftIdx, actKind);
+  };
+ }
+
+ /* ---- building one ---------------------------------------------------- */
+ var oSpec = window.applyAttackSpecBonus;
+ if (typeof oSpec === "function"){
+  window.applyAttackSpecBonus = function(s, actor, target, primaryDmg, primaryDefeated){
+   T(function(){
+    if (!isBuild(s) || !actor) return;
+    var cost = scrapCost(s);
+    if ((actor.scrap || 0) < cost){
+     log("[BUILD REFUSED] " + actor.name + " needs " + cost + " Scrap for " +
+         s.n.replace("BUILD — ", "") + " and has " + (actor.scrap || 0) + ".");
+     return;
+    }
+    actor.scrap -= cost;
+    var w = add(actor, s);
+    if (w) log("[BUILT] " + actor.name + " stands up " + w.name + " — " + w.hpMax +
+               " HP, " + w.rounds + " rounds, and it works on its own from here.");
+   });
+   return oSpec.apply(this, arguments);
+  };
+ }
+
+ /* ---- the GM can see and shoot them ---------------------------------- */
+ var box = null;
+ function paint(){
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return;
+  var list = works();
+  if (!box || !box.isConnected){
+   box = document.createElement("div"); box.className = "bb-works"; box.id = "bbWorks";
+   anchor.parentNode.insertBefore(box, anchor);
+  }
+  if (!list.length){ box.style.display = "none"; return; }
+  box.style.display = "";
+  box.innerHTML = "<h4>Standing works</h4>" + list.map(function(w){
+   return '<div class="bb-works-row"><span class="bb-works-n">' + esc(w.name) +
+     ' · ' + esc(w.ownerName) + '</span>' +
+     '<span class="bb-works-hp"><i style="width:' +
+       Math.round(100*Math.max(0,w.hp)/w.hpMax) + '%"></i></span>' +
+     '<span class="bb-works-r">' + w.hp + '/' + w.hpMax + ' · ' + w.rounds + 'r</span>' +
+     '<button class="btn tiny cr" data-bbwk="' + esc(w.id) + '">DOWN</button></div>';
+  }).join("");
+  box.querySelectorAll("[data-bbwk]").forEach(function(b){
+   b.onclick = function(){
+    var w = works().find(function(x){ return x.id === b.getAttribute("data-bbwk"); });
+    if (w) kill(w, "is pulled down by the GM");
+    paint();
+   };
+  });
+ }
+ setInterval(function(){ T(paint); }, 1500);
+
+ window.__bbWorks = {
+  list: function(){ return works().slice(); },
+  scrapOf: function(name){ var e = eng(); if (!e) return null;
+    var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
+    return u ? (u.scrap || 0) : null; },
+  give: function(name, n){ var e = eng(); if (!e) return null;
+    var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
+    if (!u) return null; u.scrap = (u.scrap || 0) + (+n || 0); return u.scrap; },
+  build: function(name, specName){
+    var e = eng(); if (!e) return false;
+    var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
+    if (!u) return false;
+    var s = (T(function(){ return window.specsFor(u); }, []) || []).find(function(x){ return x.n === specName; });
+    if (!s) return false;
+    /* Report whether a work actually went up, not merely whether the spec
+       existed. The first version returned true for a build the Scrap check
+       had refused, which reads as success and is the opposite. */
+    var before = works().length;
+    window.applyAttackSpecBonus(s, u, null, 0, false); T(paint);
+    return works().length > before;
+  },
+  damage: function(id, amt){ var w = works().find(function(x){ return x.id === id; });
+    if (!w) return false; w.hp -= (+amt||0); if (w.hp <= 0) kill(w, "is destroyed"); T(paint); return true; },
+  tick: function(){ T(tick); return works().length; },
+  catalogue: function(){ return Object.keys(SPEC); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 55 -->
 
 </body>
 </html>
