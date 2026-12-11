@@ -99587,42 +99587,50 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 <style>
 .bb-works{margin-top:8px;border:1px solid var(--line);background:rgba(232,177,58,.06);padding:6px 9px}
 .bb-works h4{margin:0 0 5px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
-  text-transform:uppercase;color:var(--goldb)}
-.bb-works-row{display:flex;align-items:center;gap:8px;padding:3px 0;
+  text-transform:uppercase;color:var(--goldb);display:flex;justify-content:space-between}
+.bb-works h4 span{color:var(--faint);letter-spacing:.1em}
+.bb-works-row{display:flex;align-items:center;gap:7px;padding:4px 0;
   border-top:1px solid rgba(255,255,255,.06);font-family:var(--mono);font-size:10px}
 .bb-works-row:first-of-type{border-top:0}
 .bb-works-n{flex:1;min-width:0;color:var(--ice);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bb-works-hp{width:44px;height:3px;background:var(--line)}
+.bb-works-n i{font-style:normal;color:var(--faint);font-size:9px}
+.bb-works-t{font-size:8px;letter-spacing:.14em;padding:1px 4px;border:1px solid currentColor}
+.bb-works-t.COMMON{color:var(--dim)} .bb-works-t.FORGED{color:var(--cyanb)}
+.bb-works-t.SIGNATURE{color:var(--goldb)}
+.bb-works-hp{width:40px;height:3px;background:var(--line)}
 .bb-works-hp i{display:block;height:100%;background:var(--goldb)}
-.bb-works-r{color:var(--faint);font-size:9px;letter-spacing:.1em}
+.bb-works-r{color:var(--faint);font-size:9px;letter-spacing:.08em;white-space:nowrap}
 </style>
 <script>
-/* THE WORKS — things that are built, stand, act on their own, and can be
- * shot down.
+/* THE WORKS — things that are built, stand, act on their own, grow while
+ * they survive, and can be shot down.
  *
  * WHY THIS EXISTS. The LeivaY HATE-Cabling line has carried sixteen specs
- * named "BUILD — ..." since it was written, each with a Scrap price in its
- * text, and there has never been anything behind them: no standing object,
- * no per-round effect, no HP, no way to destroy one. They read as flavour
- * and resolved as nothing. So "Yaviel never builds" was not an AI bug at
- * all -- nothing in this build could build, because builds were not a kind
- * of thing that existed. The AI could not choose to do something the engine
- * had no representation for.
+ * named "BUILD — ..." since it was written, each with a Scrap price printed
+ * in its own text, and there has never been anything behind them: no
+ * standing object, no per-round effect, no HP, no way to destroy one. They
+ * read as flavour and resolved as nothing. So "Yaviel never builds" was
+ * never an AI bug -- nothing in this build could build, because a build was
+ * not a kind of thing that existed, and no brain can choose a move the
+ * engine has no representation for.
  *
- * This adds that representation. A work is a real object on the engagement
- * with a side, an owner, HP, a countdown and a job it does every round
- * without its builder spending an action on it.
+ * WHAT MAKES A WORK WORTH BUILDING. A thing that does a flat 12 a round for
+ * four rounds is a spreadsheet, not a decision. Every work here instead has
+ * at least two of:
  *
- * SCRAP. Anyone holding a BUILD spec banks Scrap every round, and a build
- * costs the Scrap written in its own description -- the number was always
- * there, it just never debited anything. BUILD — SCRAP LINE raises the
- * income, which is why it is cheap and why it is worth putting down first.
+ *   it GROWS while it survives          (cradle calibrates, relay grows)
+ *   it BANKS when it has no job         (cradle, relay)
+ *   it LOCKS ON at build time           (off-switch picks its engine)
+ *   it FEEDS another work               (scrap line maintains the rest)
+ *   it is FED by another work           (pylon runs hotter off the trellis)
+ *   it reads the field                  (pylon aims, off-switch aims)
+ *   it reads FREQUENCY TENSION          (pylon; it is a frequency weapon)
+ *   it DEGRADES as it is damaged        (trellis soaks less as it dies)
+ *   it does something ON DEATH          (all six)
  *
- * SIX ARE IMPLEMENTED PRECISELY -- Yaviel's own, added in her spec list.
- * The sixteen LeivaY builds now also stand, tick and can be destroyed, but
- * their effects are read from their type rather than hand-written one by
- * one; they were somebody else's flavour text and turning all sixteen into
- * bespoke systems is a separate job from giving the engineer a workshop.
+ * So the question is never "do I build" but "which, in what order, and what
+ * do I let die". FOUR stand at once per side: a fifth pulls down the oldest,
+ * which is the whole reason the cap exists.
  */
 (function(){
  "use strict";
@@ -99632,109 +99640,210 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
  var esc = function(x){ return String(x == null ? "" : x).replace(/&/g,"&amp;")
    .replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); };
  var live = function(u){ return u && !u.dead && !u.down && !u.benched; };
+ var ft   = function(){ return T(function(){ return window.__bbFT.value(); }, 0); };
+ var MAX_WORKS = 4;
 
- /* ---- Yaviel's six, by name --------------------------------------- */
+ /* ---- the catalogue -------------------------------------------------- */
  var SPEC = {
-  "BUILD — FIELD CRADLE": { hp: 40, rounds: 4, job: "repair" },
-  "BUILD — ARC PYLON":    { hp: 32, rounds: 4, job: "arc" },
-  "BUILD — THE OFF-SWITCH":{hp: 28, rounds: 3, job: "offswitch" },
-  "BUILD — SCRAP LINE":   { hp: 24, rounds: 6, job: "income" },
-  "BUILD — SHIELD TRELLIS":{hp: 55, rounds: 4, job: "trellis", soak: 0.22 },
-  "BUILD — RELAY FOR VERGIL":{hp:30, rounds: 5, job: "relay" }
+  "BUILD — FIELD CRADLE": { tier:"COMMON", hp:40, rounds:4, job:"cradle",
+    blurb:"repairs the worst graft on her side · calibrates +4 a round · banks up to 3 charges" },
+  "BUILD — ARC PYLON": { tier:"COMMON", hp:32, rounds:4, job:"pylon",
+    blurb:"frequency into the strongest hostile · scales with FT · +50% off a trellis" },
+  "BUILD — THE OFF-SWITCH": { tier:"FORGED", hp:28, rounds:3, job:"offswitch",
+    blurb:"locks one engine shut · halves its engine output · it comes back hot" },
+  "BUILD — SCRAP LINE": { tier:"COMMON", hp:24, rounds:6, job:"line",
+    blurb:"compounding Scrap income · maintains every other work she owns" },
+  "BUILD — SHIELD TRELLIS": { tier:"FORGED", hp:55, rounds:4, job:"trellis",
+    blurb:"shell to her side · soaks, less as it is damaged · reinforceable" },
+  "BUILD — RELAY FOR VERGIL": { tier:"SIGNATURE", hp:30, rounds:5, job:"relay",
+    blurb:"MF to Vergil, growing · banks while he is away · he takes its loss personally" }
  };
- /* Anything else called BUILD — ... stands and ticks from its spec type. */
  function defFor(s){
   if (SPEC[s.n]) return SPEC[s.n];
   var t = String(s.type || "buff");
-  return { hp: 30, rounds: 3,
-           job: t === "attack" ? "arc" : t === "debuff" ? "offswitch" : "generic",
-           generic: true };
+  return { tier:"COMMON", hp:30, rounds:3, generic:true,
+           job: t === "attack" ? "pylon" : t === "debuff" ? "offswitch" : "line",
+           blurb:"salvaged pattern — runs on its spec type" };
  }
- /* The Scrap price was always written in the text. Read it rather than
+ /* The Scrap price was always printed on the card. Read it rather than
     inventing a second number that could disagree with what the card says. */
  function scrapCost(s){
   var m = /(\d+)\s*Scrap/i.exec(String(s.d || ""));
   return m ? Math.max(1, parseInt(m[1], 10)) : 5;
  }
  function isBuild(s){ return !!(s && typeof s.n === "string" && s.n.indexOf("BUILD — ") === 0); }
- function hasBuilds(u){
-  return T(function(){ return (window.specsFor(u) || []).some(isBuild); }, false);
- }
+ function hasBuilds(u){ return T(function(){ return (window.specsFor(u) || []).some(isBuild); }, false); }
 
- /* ---- the objects --------------------------------------------------- */
  function works(){ var e = eng(); if (!e) return []; if (!e.works) e.works = []; return e.works; }
+ function mineOf(w){ var e = eng();
+   return e ? (e.units||[]).filter(function(u){ return u.side === w.side && live(u); }) : []; }
+ function foesOf(w){ var e = eng();
+   return e ? (e.units||[]).filter(function(u){ return u.side !== w.side && live(u); }) : []; }
+ function ownerOf(w){ var e = eng();
+   return e ? (e.units||[]).find(function(u){ return u.id === w.ownerId; }) : null; }
+ function sideHas(w, job){ return works().some(function(x){ return x.side===w.side && x.job===job && x.hp>0; }); }
+ function gLost(u){ return ((u.grafts)||[]).reduce(function(a,g){
+   return a + (g ? Math.max(0, (g.hpMax||0) - (g.hp||0)) : 0); }, 0); }
+
+ /* ---- standing up and coming down ------------------------------------ */
  function add(owner, s){
   var e = eng(); if (!e || !owner) return null;
   var d = defFor(s);
-  var w = { id: "w" + Date.now().toString(36) + Math.random().toString(36).slice(2,5),
-            name: s.n.replace("BUILD — ", ""), spec: s.n, job: d.job,
-            side: owner.side, ownerId: owner.id, ownerName: owner.name,
-            hp: d.hp, hpMax: d.hp, rounds: d.rounds, soak: d.soak || 0,
-            generic: !!d.generic };
+  /* THE CAP IS THE DECISION. A fifth work pulls down the oldest of hers,
+     so a workshop is a thing she has to curate rather than accumulate. */
+  var mine = works().filter(function(x){ return x.ownerId === owner.id; });
+  if (mine.length >= MAX_WORKS){
+   var oldest = mine[0];
+   log("[WORKSHOP FULL] " + owner.name + " strips " + oldest.name +
+       " for the frame — four is what she can keep standing at once.");
+   owner.scrap = (owner.scrap || 0) + 2;
+   kill(oldest, "is stripped for the frame", true);
+  }
+  var w = { id:"w"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),
+            name: s.n.replace("BUILD — ", ""), spec: s.n, job: d.job, tier: d.tier,
+            blurb: d.blurb, side: owner.side, ownerId: owner.id, ownerName: owner.name,
+            hp: d.hp, hpMax: d.hp, rounds: d.rounds, stood: 0,
+            charge: 0, grow: 0, lockId: null, lockName: "", generic: !!d.generic };
+
+  /* LOCK ON AT BUILD TIME. The off-switch picks the engine it is going to
+     hold now, in front of the GM, and stays on it -- a box that re-picked
+     its victim every round would be a debuff with extra steps. */
+  if (w.job === "offswitch"){
+   var pick = foesOf(w).filter(function(u){ return u.soulEngineType; })
+     .sort(function(a,b){ return (b.integMax||b.hpMax||0)-(a.integMax||a.hpMax||0); })[0] || foesOf(w)[0];
+   if (pick){ w.lockId = pick.id; w.lockName = pick.name; }
+  }
   works().push(w);
   return w;
  }
- function kill(w, why){
+ function kill(w, why, quiet){
   var e = eng(); if (!e || !e.works) return;
   e.works = e.works.filter(function(x){ return x !== w; });
+  if (!quiet) T(function(){ onDeath(w); });
   log("[WORK DOWN] " + w.name + " " + (why || "comes apart") + ".");
+  T(paint);
+ }
+
+ /* ---- what each one does when it goes ------------------------------- */
+ function onDeath(w){
+  var e = eng(); if (!e) return;
+  var owner = ownerOf(w);
+  if (w.job === "cradle" && owner){
+   owner.scrap = (owner.scrap||0) + 2;
+   log("[" + w.name + "] the clamps let go and 2 Scrap comes back off the frame.");
+  } else if (w.job === "pylon"){
+   foesOf(w).forEach(function(t){ T(function(){
+     window.applyDamageToTarget(e, owner || t, t, 14, -1, "frequency"); }); });
+   log("[" + w.name + "] goes up with the node still charged — 14 frequency into everything on the other side.");
+  } else if (w.job === "offswitch"){
+   var t2 = (e.units||[]).find(function(u){ return u.id === w.lockId; });
+   if (t2){ t2.statuses = (t2.statuses||[]).filter(function(x){ return x.n !== "Engine Suppressed"; });
+    t2.mf = (t2.mf||0) + 12;
+    log("[" + w.name + "] is off, and " + t2.name + "'s engine comes back HOT — 12 MF of it at once. " +
+        "That is the risk she takes putting the box down at all."); }
+  } else if (w.job === "trellis"){
+   var left = Math.max(0, w.hp), n = 0;
+   mineOf(w).forEach(function(u){ if (u.exoMax > 0){ u.exo = Math.min(u.exoMax, (u.exo||0) + Math.round(left/3)); n++; } });
+   if (n) log("[" + w.name + "] comes apart across them — what plate was left goes onto " + n + " of her side.");
+  } else if (w.job === "relay"){
+   var v = mineOf(w).find(function(u){ return /Vergil/.test(u.name||""); });
+   if (v){ v.statuses = v.statuses||[]; v.statuses.push({ n:"Took It Personally" });
+    log("[" + w.name + "] is cut, and Vergil takes it personally. It was the only thing on this field that was for him."); }
+  } else if (w.job === "line" && owner){
+   log("[" + w.name + "] stops paying. What it already banked stays banked — nothing is clawed back.");
+  }
  }
 
  /* ---- what a standing work does every round -------------------------- */
  function run(w){
   var e = eng(); if (!e) return;
-  var mine = (e.units || []).filter(function(u){ return u.side === w.side && live(u); });
-  var foes = (e.units || []).filter(function(u){ return u.side !== w.side && live(u); });
-  var owner = (e.units || []).find(function(u){ return u.id === w.ownerId; });
+  var owner = ownerOf(w), mine = mineOf(w), foes = foesOf(w);
+  w.stood += 1;
 
-  if (w.job === "repair"){
-   var hurt = mine.filter(function(u){ return (u.grafts||[]).some(function(g){ return g && g.hp < g.hpMax; }); })
+  if (w.job === "cradle"){
+   /* CALIBRATES as it stands, and BANKS when there is nothing to repair --
+      so a cradle put down early is not wasted, it is loaded. */
+   var per = 12 + 4 * (w.stood - 1);
+   var hurt = mine.filter(function(u){ return gLost(u) > 0; })
      .sort(function(a,b){ return gLost(b) - gLost(a); })[0];
-   if (hurt){
-    var g = (hurt.grafts||[]).filter(function(x){ return x && x.hp < x.hpMax; })
-      .sort(function(a,b){ return (b.hpMax-b.hp)-(a.hpMax-a.hp); })[0];
-    if (g){ var put = Math.min(g.hpMax - g.hp, 12); g.hp += put;
-      log("[" + w.name + "] " + put + " of " + hurt.name + "'s " + (g.name||"graft") +
-          " goes back on. A repair, not a heal."); }
+   if (!hurt){
+    w.charge = Math.min(3, w.charge + 1);
+    log("[" + w.name + "] has nothing to put back and banks the charge (" + w.charge + "/3).");
+    return;
    }
-  } else if (w.job === "arc"){
-   var t = foes[Math.floor(Math.random()*foes.length)];
-   if (t) T(function(){ window.applyDamageToTarget(e, owner || t, t, 9, -1, "frequency");
-     log("[" + w.name + "] puts frequency into " + t.name + " without anyone spending an action."); });
+   var pool = per * (1 + w.charge);
+   if (w.charge) log("[" + w.name + "] dumps " + w.charge + " banked charge at once.");
+   w.charge = 0;
+   ((hurt.grafts)||[]).filter(function(g){ return g && g.hp < g.hpMax; })
+    .sort(function(a,b){ return (b.hpMax-b.hp)-(a.hpMax-a.hp); })
+    .forEach(function(g){ if (pool <= 0) return;
+      var put = Math.min(g.hpMax - g.hp, pool); g.hp += put; pool -= put; });
+   log("[" + w.name + "] puts " + (per*(1+0)) + "+ back into " + hurt.name +
+       "'s rig. A repair, not a heal — the only kind of help she has ever been good at.");
+
+  } else if (w.job === "pylon"){
+   /* AIMS at the sturdiest thing standing, runs hotter with FREQUENCY
+      TENSION because that is what it fires, and hotter again off a
+      trellis because the frame is already carrying current. */
+   var t = foes.sort(function(a,b){ return (b.integMax||b.hpMax||0)-(a.integMax||a.hpMax||0); })[0];
+   if (!t) return;
+   var dmg = 9 * (1 + ft()/100);
+   var fed = sideHas(w, "trellis");
+   if (fed) dmg *= 1.5;
+   dmg = Math.max(1, Math.round(dmg));
+   T(function(){ window.applyDamageToTarget(e, owner || t, t, dmg, -1, "frequency"); });
+   log("[" + w.name + "] " + dmg + " frequency into " + t.name +
+       (fed ? " — running off the trellis." : ".") + " Nobody spent an action on that.");
+
   } else if (w.job === "offswitch"){
-   var t2 = foes.filter(function(u){ return u.soulEngineType; })[0] || foes[0];
-   if (t2){ t2.statuses = t2.statuses || [];
-    if (!t2.statuses.some(function(x){ return x.n === "Engine Suppressed"; }))
-     t2.statuses.push({ n: "Engine Suppressed" });
-    log("[" + w.name + "] holds " + t2.name + "'s engine shut for another round."); }
-  } else if (w.job === "income"){
-   if (owner){ owner.scrapIncome = (owner.scrapIncome || 0) + 1;
-    if (w.rounds === defFor({n:w.spec}).rounds)
-     log("[" + w.name + "] " + owner.name + " banks more Scrap every round from here on."); }
+   var t3 = (e.units||[]).find(function(u){ return u.id === w.lockId && live(u); });
+   if (!t3){ log("[" + w.name + "] has nothing left to hold shut."); return; }
+   t3.statuses = t3.statuses || [];
+   if (!t3.statuses.some(function(x){ return x.n === "Engine Suppressed"; }))
+    t3.statuses.push({ n: "Engine Suppressed" });
+   log("[" + w.name + "] holds " + t3.name + "'s engine shut for another round.");
+
+  } else if (w.job === "line"){
+   /* COMPOUNDS, and MAINTAINS the rest of the workshop. This is why it is
+      cheap and why it is the first thing worth standing up. */
+   if (!owner) return;
+   var add2 = Math.min(4, w.stood);
+   owner.scrapIncome = add2;
+   var fixed = 0;
+   works().forEach(function(x){
+    if (x === w || x.ownerId !== w.ownerId || x.hp >= x.hpMax) return;
+    x.hp = Math.min(x.hpMax, x.hp + 3); fixed++;
+   });
+   log("[" + w.name + "] income +" + add2 + " a round" +
+       (fixed ? ", and it walks the line putting 3 HP back into " + fixed + " of her works." : "."));
+
   } else if (w.job === "trellis"){
-   var n = 0;
-   mine.forEach(function(u){ if (u.exoMax > 0 && u.exo < u.exoMax){
-     u.exo = Math.min(u.exoMax, u.exo + 6); n++; } });
-   if (n) log("[" + w.name + "] puts shell back on " + n + " of them. The frame wears it instead.");
+   var n2 = 0;
+   mine.forEach(function(u){ if (u.exoMax > 0 && (u.exo||0) < u.exoMax){
+     u.exo = Math.min(u.exoMax, (u.exo||0) + 6); n2++; } });
+   if (n2) log("[" + w.name + "] puts shell back on " + n2 + " of them. The frame wears it instead of a person.");
+
   } else if (w.job === "relay"){
-   var v = mine.find(function(u){ return /Vergil/.test(u.name || ""); });
-   if (v){ v.mf = (v.mf || 0) + 5;
-    log("[" + w.name + "] 5 MF into Vergil. It is cut to his frequency and nobody else's."); }
-   else log("[" + w.name + "] stands with nothing to feed. He is not on the field.");
+   /* GROWS while it stands, BANKS while he is away, and dumps the bank the
+      moment he is on the field. */
+   var v = mine.find(function(u){ return /Vergil/.test(u.name||""); });
+   var per2 = 5 + 2 * (w.stood - 1);
+   if (!v){ w.charge += per2;
+    log("[" + w.name + "] stands with nothing to feed and banks " + w.charge + " MF against him arriving."); return; }
+   var give = per2 + w.charge;
+   if (w.charge) log("[" + w.name + "] dumps " + w.charge + " banked MF the moment he is on the field.");
+   w.charge = 0;
+   v.mf = (v.mf||0) + give;
+   log("[" + w.name + "] " + give + " MF into Vergil. Cut to his frequency and nobody else's.");
   }
  }
- function gLost(u){ return ((u.grafts)||[]).reduce(function(a,g){
-   return a + (g ? Math.max(0, g.hpMax - g.hp) : 0); }, 0); }
 
  /* ---- the round turns ------------------------------------------------ */
  function tick(){
   var e = eng(); if (!e) return;
-  /* SCRAP first, so a build put down this round was paid for out of what
-     the fight has already produced rather than out of thin air. */
   (e.units || []).forEach(function(u){
    if (!live(u) || !hasBuilds(u)) return;
-   var inc = 2 + (u.scrapIncome || 0);
-   u.scrap = (u.scrap || 0) + inc;
+   u.scrap = (u.scrap || 0) + 2 + (u.scrapIncome || 0);
   });
   works().slice().forEach(function(w){
    T(function(){ run(w); });
@@ -99748,17 +99857,20 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
   window.nextRound = function(){ var r = oNext.apply(this, arguments); T(tick); return r; };
  }
 
- /* ---- a work takes a share of what comes at its side ----------------- */
+ /* ---- a trellis takes a share, and takes it worse as it dies --------- */
  var oDmg = window.applyDamageToTarget;
  if (typeof oDmg === "function"){
   window.applyDamageToTarget = function(e, attacker, target, dmg, graftIdx, actKind){
    var out = dmg;
    T(function(){
     if (!target || actKind === "work") return;
-    var soakers = works().filter(function(w){ return w.side === target.side && w.soak > 0 && w.hp > 0; });
-    if (!soakers.length) return;
-    var w = soakers[0];
-    var took = Math.min(w.hp, Math.round(dmg * w.soak));
+    var w = works().filter(function(x){ return x.side===target.side && x.job==="trellis" && x.hp>0; })[0];
+    if (!w) return;
+    /* DEGRADES. A trellis at a third of its plate soaks about a third of
+       what a fresh one does, so shooting it down is worth doing rather
+       than a flat tax to be ignored. */
+    var share = 0.22 * (w.hp / w.hpMax);
+    var took = Math.min(w.hp, Math.round(dmg * share));
     if (took <= 0) return;
     w.hp -= took; out = Math.max(1, dmg - took);
     log("[" + w.name + "] takes " + took + " of it instead of " + target.name + ".");
@@ -99782,15 +99894,25 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
     }
     actor.scrap -= cost;
     var w = add(actor, s);
-    if (w) log("[BUILT] " + actor.name + " stands up " + w.name + " — " + w.hpMax +
-               " HP, " + w.rounds + " rounds, and it works on its own from here.");
+    if (w) log("[BUILT · " + w.tier + "] " + actor.name + " stands up " + w.name +
+               " — " + w.hpMax + " HP, " + w.rounds + " rounds. " + w.blurb +
+               (w.lockName ? " Locked on " + w.lockName + "." : ""));
    });
    return oSpec.apply(this, arguments);
   };
  }
 
- /* ---- the GM can see and shoot them ---------------------------------- */
+ /* ---- the GM's panel --------------------------------------------------- */
  var box = null;
+ function state(w){
+  if (w.job === "cradle") return (w.charge ? w.charge + " banked · " : "") + "rep " + (12 + 4*w.stood);
+  if (w.job === "relay")  return (w.charge ? w.charge + " banked · " : "") + "+" + (5 + 2*w.stood) + " MF";
+  if (w.job === "line")   return "+" + Math.min(4, w.stood + 1) + " scrap";
+  if (w.job === "offswitch") return w.lockName ? "on " + w.lockName : "unlocked";
+  if (w.job === "trellis") return "soak " + Math.round(22 * w.hp / w.hpMax) + "%";
+  if (w.job === "pylon")  return Math.round(9*(1+ft()/100)*(sideHas(w,"trellis")?1.5:1)) + " dmg";
+  return "";
+ }
  function paint(){
   var anchor = document.getElementById("gigaBanner");
   if (!anchor || !anchor.parentNode) return;
@@ -99801,53 +99923,193 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
   }
   if (!list.length){ box.style.display = "none"; return; }
   box.style.display = "";
-  box.innerHTML = "<h4>Standing works</h4>" + list.map(function(w){
-   return '<div class="bb-works-row"><span class="bb-works-n">' + esc(w.name) +
-     ' · ' + esc(w.ownerName) + '</span>' +
-     '<span class="bb-works-hp"><i style="width:' +
-       Math.round(100*Math.max(0,w.hp)/w.hpMax) + '%"></i></span>' +
+  var e = eng();
+  var scraps = (e && e.units || []).filter(function(u){ return live(u) && hasBuilds(u); })
+    .map(function(u){ return u.name.split(" ")[0] + " " + (u.scrap||0); }).join(" · ");
+  box.innerHTML = "<h4>Standing works <span>SCRAP " + esc(scraps || "—") + "</span></h4>" +
+   list.map(function(w){
+    return '<div class="bb-works-row">' +
+     '<span class="bb-works-t ' + w.tier + '">' + w.tier.slice(0,3) + '</span>' +
+     '<span class="bb-works-n">' + esc(w.name) + ' <i>' + esc(state(w)) + '</i></span>' +
+     '<span class="bb-works-hp"><i style="width:' + Math.round(100*Math.max(0,w.hp)/w.hpMax) + '%"></i></span>' +
      '<span class="bb-works-r">' + w.hp + '/' + w.hpMax + ' · ' + w.rounds + 'r</span>' +
+     '<button class="btn tiny" data-bbwkr="' + esc(w.id) + '">+PLATE</button>' +
      '<button class="btn tiny cr" data-bbwk="' + esc(w.id) + '">DOWN</button></div>';
-  }).join("");
+   }).join("");
   box.querySelectorAll("[data-bbwk]").forEach(function(b){
-   b.onclick = function(){
-    var w = works().find(function(x){ return x.id === b.getAttribute("data-bbwk"); });
-    if (w) kill(w, "is pulled down by the GM");
-    paint();
-   };
+   b.onclick = function(){ var w = works().find(function(x){ return x.id === b.getAttribute("data-bbwk"); });
+    if (w) kill(w, "is pulled down by the GM"); paint(); };
+  });
+  box.querySelectorAll("[data-bbwkr]").forEach(function(b){
+   b.onclick = function(){ window.__bbWorks.reinforce(b.getAttribute("data-bbwkr")); paint(); };
   });
  }
  setInterval(function(){ T(paint); }, 1500);
 
  window.__bbWorks = {
   list: function(){ return works().slice(); },
+  catalogue: function(){ return Object.keys(SPEC).map(function(k){
+    return { spec:k, tier:SPEC[k].tier, hp:SPEC[k].hp, rounds:SPEC[k].rounds, does:SPEC[k].blurb }; }); },
+  isBuild: isBuild,
+  costOf: scrapCost,
+  room: function(ownerId){ return MAX_WORKS - works().filter(function(x){ return x.ownerId===ownerId; }).length; },
   scrapOf: function(name){ var e = eng(); if (!e) return null;
     var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
     return u ? (u.scrap || 0) : null; },
   give: function(name, n){ var e = eng(); if (!e) return null;
     var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
     if (!u) return null; u.scrap = (u.scrap || 0) + (+n || 0); return u.scrap; },
+  /* REINFORCE. 2 Scrap for 15 plate and a round, which is what makes the
+     trellis worth standing behind instead of replacing. */
+  reinforce: function(id){
+   var w = works().find(function(x){ return x.id === id; }); if (!w) return false;
+   var o = ownerOf(w); if (!o || (o.scrap||0) < 2){ log("[REINFORCE] not enough Scrap."); return false; }
+   o.scrap -= 2; w.hp = Math.min(w.hpMax, w.hp + 15); w.rounds += 1;
+   log("[REINFORCE] " + (o.name) + " puts plate back on " + w.name + " — " +
+       w.hp + "/" + w.hpMax + ", " + w.rounds + " rounds.");
+   T(paint); return true;
+  },
   build: function(name, specName){
     var e = eng(); if (!e) return false;
     var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name) >= 0; });
     if (!u) return false;
     var s = (T(function(){ return window.specsFor(u); }, []) || []).find(function(x){ return x.n === specName; });
     if (!s) return false;
-    /* Report whether a work actually went up, not merely whether the spec
-       existed. The first version returned true for a build the Scrap check
-       had refused, which reads as success and is the opposite. */
+    /* Report whether a work actually went up, not whether the spec existed:
+       the first version returned true for a build the Scrap check refused,
+       which reads as success and is the opposite. */
     var before = works().length;
     window.applyAttackSpecBonus(s, u, null, 0, false); T(paint);
     return works().length > before;
   },
   damage: function(id, amt){ var w = works().find(function(x){ return x.id === id; });
     if (!w) return false; w.hp -= (+amt||0); if (w.hp <= 0) kill(w, "is destroyed"); T(paint); return true; },
-  tick: function(){ T(tick); return works().length; },
-  catalogue: function(){ return Object.keys(SPEC); }
+  tick: function(){ T(tick); return works().length; }
  };
 })();
 </script>
 <!-- END BLACKBOX PASS 55 -->
+
+
+<!-- BEGIN BLACKBOX PASS 56 — YAVIEL BUILDS -->
+<script>
+/* YAVIEL'S BRAIN — the engineer builds, and she builds for Vergil.
+ *
+ * The AI is an expected-value machine: it prices a move by the damage it
+ * expects out of it. Every one of her builds is hit:0, so every one of them
+ * priced at nothing and she swung a weapon instead, every turn, in every
+ * engagement. That is the whole of "Yaviel never builds" on the brain's
+ * side -- the works themselves did not exist until PASS 55, and even now
+ * that they do, a scorer that only counts damage would never reach for one.
+ *
+ * This does not replace the scorer. It sits on __bbRescoreHook, the
+ * multiplier the brain already applies to every candidate after it has
+ * priced it, and tells it what an engineer is worth. The brain still
+ * decides; it is now deciding with her job in the price.
+ *
+ * It applies to EVERY Yaviel -- the party one, the LeivaY units, anything
+ * whose name carries either -- because the user asked for all of them and
+ * because the HATE-Cabling line is the same person further down the same
+ * road.
+ *
+ * WHAT IT WEIGHS, in order:
+ *   an empty field            build, heavily -- a workshop with nothing in
+ *                             it is the worst position she can be in
+ *   the SCRAP LINE first      it pays for everything after it
+ *   can she actually pay      a build she cannot afford is scored to zero
+ *                             rather than proposed and refused
+ *   is there room             at four standing, a fifth costs her an older
+ *                             one, so it has to be worth more than that
+ *   Vergil                    anything aimed at him, and the relay most of
+ *                             all. She has never been asked to explain it
+ *   repair over damage        her kit is a toolkit; swinging it is a waste
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ function isYaviel(u){ return !!(u && /yaviel|leivay/i.test(u.name || "")); }
+ function W(){ return window.__bbWorks; }
+
+ var prev = window.__bbRescoreHook;   /* chain, never replace */
+ window.__bbRescoreHook = function(u, c, ctx){
+  var base = T(function(){ return prev ? prev(u, c, ctx) : null; }, null);
+  var m = base && base.m ? base.m : 1;
+  var why = (base && base.why) ? base.why.slice() : [];
+  T(function(){
+   if (!isYaviel(u) || !W()) return;
+   var e = eng(); if (!e) return;
+   var spec = c && c.specObj;
+   var standing = W().list().filter(function(x){ return x.ownerId === u.id; });
+   var room = W().room(u.id);
+   var scrap = u.scrap || 0;
+
+   if (spec && W().isBuild(spec)){
+    var cost = W().costOf(spec);
+    if (scrap < cost){
+     /* Score it to nothing rather than let the brain propose a build the
+        Scrap check would refuse a moment later. A proposal the engine
+        cannot honour is worse than no proposal. */
+     m *= 0.001; why.push("cannot pay the " + cost + " Scrap for it yet");
+     return;
+    }
+    m *= 7; why.push("she is an engineer — building is the work");
+    if (!standing.length){ m *= 2.2; why.push("nothing of hers is standing"); }
+    if (/SCRAP LINE/.test(spec.n) && !standing.some(function(x){ return x.job === "line"; })){
+     m *= 2.0; why.push("the line pays for everything after it");
+    }
+    if (/RELAY FOR VERGIL/.test(spec.n) &&
+        (e.units||[]).some(function(x){ return /Vergil/.test(x.name||"") && !x.dead && !x.benched; })){
+     m *= 2.5; why.push("Vergil is on the field");
+    }
+    if (/SHIELD TRELLIS/.test(spec.n) &&
+        (e.units||[]).filter(function(x){ return x.side===u.side && !x.dead && (x.hp||0) < (x.hpMax||1)*0.5; }).length >= 2){
+     m *= 1.8; why.push("her side is coming apart — put the frame up");
+    }
+    if (room <= 0){ m *= 0.45; why.push("four already stand; this costs her one of them"); }
+   }
+
+   /* HELPING VERGIL. Not only the relay -- anything she can aim at him. */
+   if (c && c.target && /Vergil/.test(c.target.name || "")){
+    var kind = String((spec && spec.type) || "");
+    if (/heal|buff|utility|summon/.test(kind) || /GRAFT SPLICE|LOCKED IN/i.test((spec && spec.n) || "")){
+     m *= 2.4; why.push("it is for Vergil");
+    }
+   }
+
+   /* HER KIT IS A TOOLKIT. A plain swing from the field engineer is a waste
+      of the only person on the field who can put things back together. */
+   if (c && (c.kind === "strike" || c.id === "strike" || c.id === "heavy")){
+    m *= 0.5; why.push("swinging it is not what she is for");
+   }
+   if (spec && /GRAFT SPLICE/i.test(spec.n || "")){
+    var broken = (e.units||[]).filter(function(x){ return x.side===u.side && !x.dead &&
+      ((x.grafts)||[]).some(function(g){ return g && g.hp < g.hpMax; }); }).length;
+    if (broken){ m *= 1 + Math.min(2, broken * 0.6); why.push(broken + " rig(s) need putting back together"); }
+   }
+  });
+  return { m: m, why: why };
+ };
+
+ window.__bbYaviel = {
+  explain: function(name){
+   var e = eng(); if (!e) return null;
+   var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name||"Yaviel") >= 0; });
+   if (!u || !W()) return null;
+   return { unit: u.name, scrap: u.scrap || 0, room: W().room(u.id),
+            standing: W().list().filter(function(x){ return x.ownerId===u.id; })
+                       .map(function(x){ return x.name; }),
+            wouldBuild: (T(function(){ return window.specsFor(u); }, []) || [])
+              .filter(function(s){ return W().isBuild(s); })
+              .map(function(s){ var h = window.__bbRescoreHook(u, { specObj:s, kind:"spec" }, {});
+                return { spec: s.n.replace("BUILD — ",""), cost: W().costOf(s),
+                         weight: +h.m.toFixed(2), why: h.why }; })
+              .sort(function(a,b){ return b.weight - a.weight; }) };
+  }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 56 -->
 
 </body>
 </html>
