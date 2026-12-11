@@ -11,21 +11,30 @@ IMAGE B is the cast style reference - match its line weight, flat cel shading
 and outline colour exactly.
 
 ===========================================================================
-READ THIS FIRST - THE SINGLE MOST IMPORTANT INSTRUCTION
+READ THIS FIRST - THE SINGLE MOST IMPORTANT INSTRUCTIONS
 ===========================================================================
-THE CHARACTER IS A CHILD. IMAGE A shows an adult body. DO NOT USE THAT BODY.
+1. SHE IS BLACK. Her skin is a DEEP, RICH BROWN - dark brown, not tan, not
+   olive, not light-skinned, not ambiguous. Every patch of skin on her is
+   that same deep brown: her forehead, her temples, her eyelids and the skin
+   around both eyes, her brow ridge, the strip of face above the mask, her
+   neck and her right hand. The mask covers most of her face, so the
+   forehead and eye area is nearly all the skin there is - it must be
+   unmistakably dark brown there, never washed out by the mask, the hair
+   shadow or the lighting. Shade her skin with DEEPER, WARMER BROWNS, never
+   with grey and never with black; highlights are a warm lighter brown,
+   never white.
 
-Draw a small child's body wearing that same gear. That means:
-- FOUR HEADS TALL. Her head is about 25% of her total height. Big head, short
-  body, short limbs. A child's build, not a small adult's.
-- FLAT CHEST. Straight torso. No bust, no waist curve, no hips.
-- FULLY COVERED, NECK TO ANKLE. The jacket is ZIPPED SHUT to the collarbone.
-  No cleavage, no open front, no bare midriff, no bare thighs, no exposed
-  skin anywhere below the chin except her hands.
-- Nothing about the drawing is flattering, posed, or adult. She is a small,
-  tired, badly-repaired kid in oversized work gear.
+2. SHE IS A YOUNG TEENAGER. IMAGE A shows an adult body. DO NOT USE IT.
+   Draw a slight teenage girl, the shortest teenager in the cast, only a
+   little taller than the tallest child - young, short and slight, carrying
+   gear a size too big for her. Not a small adult, not a toddler.
 
-If any part of IMAGE A conflicts with the rules in this block, THIS BLOCK WINS.
+3. SHE IS COVERED NECK TO ANKLE. The jacket is unzipped to mid-chest, but a
+   high-necked opaque black collar seal and undershirt fills the whole
+   opening and runs down inside the jacket to the belt. No skin shows below
+   her chin except her right hand.
+
+If any part of IMAGE A conflicts with this block, THIS BLOCK WINS.
 
 ===========================================================================
 PROPORTIONS - these are numbers, not suggestions
@@ -34,32 +43,29 @@ Call her total height, crown of hair to sole of boot, 100 UNITS, and measure
 every landmark against it. Do not eyeball this.
 
   crown of hair ................. 0
-  bottom of the mask (her chin) . 25     <- head is exactly 1/4 of her height
-  shoulder line ................. 31
-  elbow ......................... 47
-  wrist ......................... 56
-  fingertips .................... 60
-  jacket hem .................... 60
-  crotch ........................ 58
-  knee .......................... 79
+  bottom of the mask (her chin) . 20     <- head is exactly 1/5 of her height
+  shoulder line ................. 25
+  elbow ......................... 41
+  wrist ......................... 51
+  fingertips .................... 55
+  crotch ........................ 52
+  jacket hem .................... 58
+  knee .......................... 76
   sole of boot .................. 100
 
 THICKNESS matters as much as height. Call the height of her head ONE HEAD:
 
-  shoulder width, outer edge to outer edge ... 1.6 HEADS WIDE
-  upper arm, thickness ....................... 0.30 of a head
-  thigh, thickness ........................... 0.42 of a head
-  calf, thickness ............................ 0.36 of a head
-  boot, width across the foot ................ 0.55 of a head
-  neck ....................................... almost none; her head sits
-      down onto her shoulders, the way a child's does
+  shoulder width, outer edge to outer edge ... 1.9 HEADS WIDE
+  upper arm, thickness ....................... 0.28 of a head
+  thigh, thickness ........................... 0.40 of a head
+  calf, thickness ............................ 0.34 of a head
+  boot, width across the foot ................ 0.50 of a head
+  neck ....................................... short, mostly hidden by the
+      collar seal
 
-- SHORT AND SOLID, never tall and thin. Wide little shoulders, a deep chest,
-  a short torso, short thick arms, short thick legs, big heavy boots.
-- Her fingertips reach the hem of her jacket and STOP THERE. Her arms do not
-  hang down past it.
-- She should read as a small child weighed down by heavy gear a size too big
-  for her, NOT as a slim figure in a fitted suit.
+- SLIGHT BUT SOLIDLY BUILT, never tall and spindly. Narrow shoulders with
+  real width to them, a short torso, and heavy boots that are too big.
+- Her fingertips stop above the jacket hem. Her arms do not hang past it.
 
 ===========================================================================
 HER HEAD - copy IMAGE A
@@ -67,7 +73,10 @@ HER HEAD - copy IMAGE A
 - Dark near-black hair, chin length, falling in heavy uneven points around
   her face, with a few COLD BLUE-WHITE STREAKS running through it. Messy and
   unbrushed, cut by someone who was not being careful.
-- PALE ICE-BLUE EYES, large and flat and tired, with dark shadows under them.
+- MISMATCHED EYES, large and flat and tired, with dark shadows under them.
+  Her RIGHT eye is her own: pale ice-blue. Her LEFT eye is the second-hand
+  optic - a duller YELLOW-GREEN, ringed by a dull metal socket that does not
+  match her face. The two never quite agree.
 - A STRAPPED RESPIRATOR MASK covering her mouth, nose and jaw: dark grey
   plating with a row of small fasteners down the centre and thin straps that
   buckle around the back of her head and dig into her hair. Only her eyes,
@@ -84,8 +93,15 @@ people. The machines in her own body were put there by someone else, out of
 salvage, and they do not match.
 
 HER OWN WORK - clean, deliberate, cold blue:
-- A fitted dark jacket, zipped to the collarbone, with inset GLOWING COLD-BLUE
-  PANEL STRIPS down the sleeves and along the ribs - neat, straight, even.
+- A fitted dark jacket with inset GLOWING COLD-BLUE PANEL STRIPS down the
+  sleeves and along the ribs - neat, straight, even.
+- THE JACKET IS UNZIPPED TO MID-CHEST and hangs open from there, the two
+  halves falling apart a little, careless, like she never finished doing it
+  up. Filling the whole opening is her HIGH-NECKED BLACK COLLAR SEAL AND
+  UNDERSHIRT - opaque, ribbed, running from just under the mask down inside
+  the jacket to the belt, with the collar lights mounted on it and the
+  diagonal harness strap crossing it. The jacket is open but NO SKIN SHOWS
+  at the opening.
 - Both LEGS ARE FULLY MECHANICAL from the hip down: smooth blue-and-white
   plated thighs, shins and heavy boots, built with precision, the panel gaps
   even all the way round.
@@ -153,11 +169,14 @@ FRAMING
 ===========================================================================
 REFUSALS - do none of these
 ===========================================================================
-- DO NOT draw an adult, a teenager, or a small adult. She is a child, four
-  heads tall.
-- DO NOT give her a bust, a waist, hips, cleavage, an open jacket, a bare
-  midriff, bare thighs, or any exposed skin below the chin. The jacket is
-  zipped shut.
+- DO NOT draw an adult or a small adult, and do not draw a small child. She
+  is a young teenager, five heads tall.
+- DO NOT lighten her skin, and do not leave it ambiguous. She is Black, with
+  deep brown skin everywhere skin is visible.
+- DO NOT open the jacket further than mid-chest, and do not let the opening
+  show skin - the opaque undershirt and collar seal fill it. No cleavage, no
+  bare midriff, no bare thighs, no exposed skin below the chin except her
+  right hand.
 - DO NOT copy IMAGE A's seated pose, its camera angle, its city background,
   its lighting or its signature mark.
 - DO NOT put the blade in her hands or have her reach for it. It stays on her
