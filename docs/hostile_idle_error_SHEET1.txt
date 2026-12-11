@@ -1,0 +1,113 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is an ERROR, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+It is a failed render of a person, and it does not know that. It is trying
+to stand the way a person stands, and the parts of it are not being updated
+together.
+
+===========================================================================
+LOCKED - these do not change in any cell
+===========================================================================
+- ITS FEET stay in the same two spots. It never steps, shifts its weight,
+  leans or turns.
+- Its height, its build and the length of its limbs never change.
+- The flat parallel BAR-RIBS across the chest stay in the same place, the same
+  count and the same spacing in every cell.
+- The WING STUBS at the shoulder blades do not move, open or grow.
+- The face stays a blank mask with its ONE off-centre eye marking. It never
+  gains a mouth, a nose or a second eye.
+- It faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, never zooms and never tilts. Every cell is framed
+  identically, with the figure at the same size in the same place.
+- Pure white background, #FFFFFF, in every cell. No floor, no shadow, no
+  horizon, no background prop, no text, no frame, no border, no cell numbers
+  and no dividing lines between cells.
+
+===========================================================================
+HOW IT MOVES - PARTS UPDATING AT DIFFERENT RATES
+===========================================================================
+The single idea: THIS BODY IS NOT BEING REDRAWN ALL AT ONCE. Different parts
+of it refresh on different schedules, so it is never in one coherent pose.
+
+1. THE HEAD UPDATES FAST. It snaps to a new angle EVERY CELL - tipped left,
+   level, tipped right, dropped forward, level - never repeating twice in a
+   row and never passing through the angles in between. Hard cuts only.
+2. THE ARMS UPDATE SLOWLY. They hold ONE position for FOUR cells, then snap to
+   a different one and hold that for four. Two arm positions per sheet, no
+   more. While the head is snapping every cell, the arms are stone.
+3. THE COLOUR BLOCKS REASSIGN. Between some cells, a block of flat colour on
+   the body simply becomes a different flat colour - a magenta thigh turns
+   cyan, a yellow shoulder turns purple. The SHAPE of the block never changes,
+   only its fill. Two or three blocks change per sheet, never the same block
+   twice in a row, and the palette stays the one in IMAGE A.
+4. THE STUMP TRIES TO FINISH. The unrendered arm ends in its flat plate for
+   most cells. In exactly ONE cell per sheet, a complete hand is suddenly
+   there - flat, one solid colour, slightly wrong in size - and in the next
+   cell it is gone again and the flat plate is back. It never fades.
+5. THE SEAMS SLIDE. The offset at the hip and the neck shifts sideways between
+   cells, so the misalignment is never the same amount twice.
+
+===========================================================================
+THE FREQUENCY AROUND IT
+===========================================================================
+CONCENTRIC RINGS, STEPPING OUTWARD. Thin hard-edged white circles centred on
+the spiked halo, drawn flat with no glow. Across the 16 frames a ring is born
+at the halo, and each cell it JUMPS outward to a larger diameter - never
+sliding - getting thinner as it goes, until it leaves the figure and is gone.
+Three rings are in flight at any time, evenly spaced apart, so the pattern
+reads as a steady pulse. The spiked halo itself ROTATES one spike-width per
+cell, always the same direction, in hard steps.
+
+===========================================================================
+FRAME BY FRAME
+===========================================================================
+1. HOME POSE, exactly as IMAGE A. Head level. Arms in position A. One ring
+   just leaving the halo.
+2. Head snaps hard to the LEFT. Arms unchanged. Ring 1 jumps outward. A new
+   ring appears at the halo.
+3. Head snaps DOWN, chin toward the chest. Arms unchanged. The left thigh
+   block changes colour. Rings jump.
+4. Head snaps level again. Arms unchanged - this is the last cell of arm
+   position A. Hip seam slides further out of line.
+5. Head snaps RIGHT. ARMS SNAP to position B: both raised slightly, elbows
+   out, hands hanging. Rings jump.
+6. Head snaps DOWN-LEFT. Arms hold B. THE STUMP HAS A HAND this cell - flat,
+   one colour, a little too large.
+7. Head snaps level. Arms hold B. THE HAND IS GONE, flat plate back. A
+   shoulder block changes colour.
+8. Head snaps hard RIGHT, further than before. Arms hold B. Neck seam at its
+   worst offset. Rings mid-flight.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not move the head smoothly or let it sweep. It CUTS between angles.
+- Do not animate the arms every cell. They hold for four cells at a time, and
+  that mismatch against the head is the entire effect.
+- Do not change the SHAPE of a colour block when its fill changes.
+- Do not let the hand fade, grow or dissolve. It is there for one cell and
+  absent the next.
+- Do not introduce colours that are not already in IMAGE A.
+- Do not make the rings glow, blur or soften. Flat hard circles.
+- Do not animate SMOOTHLY. Nothing here eases in or out, and nothing travels
+  through the positions between its poses. Every change is a hard cut from
+  one held pose to the next.
+- Do not add digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration, no VHS
+  artefacts. The wrongness is in how the BODY behaves, not in the picture.
+- Do not change the design between cells. The build, palette and proportions
+  stay exactly as IMAGE A.
+- Do not change the figure's overall size or position in the frame.
+- Do not add motion blur, speed lines, trails, afterimages or ghosting.
+- Do not add gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges throughout.
+- Do not let anything cross or touch a cell edge.
+- Do not draw a dark background. Every cell is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

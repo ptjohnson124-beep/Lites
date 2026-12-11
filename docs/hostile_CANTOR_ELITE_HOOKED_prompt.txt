@@ -1,0 +1,125 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH ONLY IMAGE A AND IMAGE B. ===
+=== This is the HOOKED elite. There is a second elite Cantor (the SPIRE,  ===
+=== standing tall) with its own prompt. They must NOT come out alike.     ===
+
+A single full-body character sprite, facing DEAD-ON toward the viewer. One
+figure only, on a pure white background.
+
+IMAGE A is a painted skeletal figure kneeling under a hook and chain. Take
+from it the SILHOUETTE and the SITUATION: the kneel, the hook above, the long
+skeletal hands, the heavy lower limbs. Then REDESIGN IT AS A MACHINE - what
+reads as bone in that painting is MILLED METAL here, and everything organic is
+refused below.
+IMAGE B is the cast style reference - match its line weight, its FLAT CEL
+shading and its outline colour.
+
+===========================================================================
+WHAT THIS ONE IS
+===========================================================================
+The heavy version of the Wire-Bound Cantor, in the other direction from the
+Spire: not built up into a tower but HUNG UP AND LEFT. The plain Wire-Bound
+Cantor is held upright by its cables; this one pays that off at a larger
+scale - it hangs from a hook, and the floor is only where it happens to end.
+
+It is categorised as an ANGEL. It should read as something taken down off a
+line and not yet put away.
+
+===========================================================================
+WHAT MAKES THIS ONE ITSELF - HOLD ALL FIVE
+===========================================================================
+1. IT KNEELS. Down on one knee, the other leg folded under, body low and
+   WIDE. It does not stand. This is the single clearest difference from the
+   Spire.
+2. A HOOK AND CHAIN. A heavy steel hook descends from above the image and
+   engages a ring set in the back of its neck. Three or four chain links are
+   visible above the hook, running straight up and out of frame.
+3. OLIVE-GREEN PLATE AND BLUE LIGHT. Dull olive-green armour plate, pale steel
+   frame beneath, and thin PALE BLUE lines in the conduits. No red anywhere.
+4. A LONG SKULL MASK WITH TEETH. The head is a long tapered machine mask with
+   an exposed hinged jaw and a straight row of even square milled teeth, and
+   ONE flat green eye-slot, the other socket empty.
+5. OVERSIZED HANDS. The arms are long and the hands are enormous - fingers
+   like calipers, each a chain of three straight milled segments, spread wide.
+   One hand is raised and open at shoulder height; the other rests on the
+   floor taking weight.
+
+===========================================================================
+HOW IT IS BUILT
+===========================================================================
+- THE FRAME is openly skeletal: a spine of stacked blocks, bare rib spars with
+  daylight between them, long straight limb bones milled flat with lightening
+  holes bored through. Machine parts, cut and bolted - never organic bone.
+- THE PLATE is bolted over the frame in slabs: a chest plate, shoulder caps, a
+  skirt of overlapping tiles at the hips, shin plates. Battered, scuffed,
+  dented. Flat olive-green with a lighter edge highlight.
+- THE LOWER LEGS are much heavier than the upper - broad, blunt, almost
+  cylindrical, ending in flat two-toed feet.
+- CONDUITS - and this is what ties it to the plain Wire-Bound Cantor - pale
+  blue-lit flexible lines run from the base of the skull down the spine and
+  out along both arms, plugged into hard couplings at the shoulder and elbow.
+
+===========================================================================
+THE ANGELIC PART - REQUIRED
+===========================================================================
+- THE HALO IS THE HOOK. The ring set into the back of its neck that the hook
+  passes through is drawn as a proper HALO RING - a clean flat circle, one and
+  a half head-widths across, standing upright behind the skull, dull steel.
+  The hook comes down and catches it through the top. A halo being used as a
+  lifting point is the whole idea; make the ring unmistakably a halo.
+- FOUR WINGS, FOLDED AND DEAD. Two matched pairs of segmented plate wings
+  folded tight against its back and trailing on the floor behind it - drawn as
+  stacked overlapping slats, like shutters, not feathers. They hang slack.
+- SCRIPTURE ON THE PLATE. Dense tiny rows of stamped marks across the chest
+  plate and the shin plates. Marks only - not readable text.
+
+===========================================================================
+THE RENDERED STATE OF BEING - REQUIRED
+===========================================================================
+The blue conduits do not terminate. Each one, at its far end, stops being a
+drawn tube and continues as a SINGLE FLAT BLUE LINE of even width with no
+outline and no thickness variation, which runs on a short way and ends in open
+air - not plugged into anything, not frayed, not sparking. Three or four such
+line-ends, no more. The tube was specified; the thing it connected to was not.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- Kneeling, it is FOUR AND A HALF HEADS TALL and nearly as wide as it is tall
+  with the wings trailing. Standing it would be about eight.
+- The head is about 14% of the kneeling height. Hands are a full head long.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Kneeling on one knee, body square and DEAD-ON to the viewer. One hand raised
+  open at shoulder height, the other flat on the floor. Head level, facing
+  forward. Not a side view, not a three-quarter view, not mirrored.
+- Whole figure visible INCLUDING the trailing wings and at least three chain
+  links above the hook, with clear margin all round. Nothing touching or
+  crossing the edge except the chain, which runs off the TOP edge only.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not stand it upright, and do not give it a tall crown of spikes, bladed
+  plates, red filament or empty wing-frames. Those belong to the OTHER elite
+  Cantor. This one kneels under a hook.
+- REDESIGN, DO NOT COPY IMAGE A. No real bone, no cartilage, no sinew, no
+  flesh, no claws of horn. What looks like a skeleton is milled metal with
+  bolts and bored holes.
+- Do not paint it. No gradients, soft shading, airbrushing, glow, bloom,
+  ambient light, rim-lighting or painterly texture, however much IMAGE A has
+  them. Flat cel colour with hard edges everywhere.
+- Do not use a dark blue environment, blue atmosphere or blue background
+  swirls. Blue appears ONLY as thin conduit lines on the figure.
+- Do not use red anywhere.
+- Do not give it feathered wings, or wings that are spread, raised or
+  displayed. They are folded, slack and dragging.
+- Do not give it two working eyes. One green slot, one empty socket.
+- Do not give it a weapon, a staff, a censer or anything held.
+- Do not hang it fully clear of the floor. It kneels; the hook merely holds
+  its head up.
+- Do not draw a dark background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

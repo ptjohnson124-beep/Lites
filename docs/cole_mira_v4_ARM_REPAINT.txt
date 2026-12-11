@@ -1,0 +1,58 @@
+Keep this sheet exactly as it is. Every pose, every expression, Mira's glitch,
+Cole's head turn, the flame, the halo, the panels, the backgrounds, the cell
+layout - all of it stays. Change ONE thing only: COLE'S FLOATING RED ARM.
+
+===========================================================================
+THE PROBLEM
+===========================================================================
+The red arm moves around between cells when it should not. Across the eight
+cells it slides sideways, changes size, and in the last cell jumps upward and
+changes shape completely. In several cells its red shoulder cap overlaps
+Cole's hair and head, so it reads as clipping into him rather than floating
+beside him.
+
+===========================================================================
+THE FIX - the arm is a fixed object
+===========================================================================
+Redraw the red arm so that it is IDENTICAL IN ALL EIGHT CELLS:
+
+- THE SAME SIZE in every cell. It does not grow or shrink.
+- THE SAME SHAPE and the same bend in every cell. Same shoulder cap, same
+  upper arm, same forearm, same hand, at the same angle. Do not re-pose it.
+- THE SAME POSITION in every cell, measured from Cole. Pick its place in the
+  first cell and put it in exactly that place in all the others. It does not
+  slide left or right, and it does not move up or down.
+- ON THE VIEWER'S RIGHT, always - the far side of Cole, the side away from
+  Mira. Never on the left, never between them.
+
+===========================================================================
+AND GIVE IT A CLEAR GAP
+===========================================================================
+It is a DETACHED arm FLOATING beside him, so it must read that way:
+- Leave a clean VISIBLE GAP of empty white between the arm and Cole's body,
+  about a third of his head's width. You should be able to see straight
+  through between them.
+- The red shoulder cap must NOT touch or overlap Cole's hair, head, shoulder
+  or coat. Move the whole arm outward until nothing of it intersects him.
+- It hangs vertically beside him, shoulder cap at the top roughly level with
+  his shoulder, hand at the bottom roughly level with his hip.
+
+===========================================================================
+WHERE MIRA PASSES IN FRONT
+===========================================================================
+In the cells where Mira has glitched round to Cole's right and is standing on
+that side, the arm STILL DOES NOT MOVE. It stays in exactly the same place. If
+her hair or her coat crosses in front of it, draw her IN FRONT and let the arm
+be partly hidden behind her. Do not slide the arm out of her way, do not lift
+it up over her head, do not shrink it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not change anything except the red arm.
+- Do not attach the arm to Cole's shoulder. It floats, with a gap.
+- Do not give Mira an arm, and do not add a second red arm. There is exactly
+  one in the picture.
+- Do not re-pose, resize or reposition the arm between cells for any reason.
+- Do not redraw the characters, the poses, the glitch effect, the flame, the
+  halo, the panels or the cell layout.

@@ -1,0 +1,116 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of two characters
+standing TOGETHER, pressed close.
+
+IMAGE A shows Cole and Mira and their designs - copy their faces, hair,
+clothes, colours and props exactly from it. IMAGE B is Cole alone, IMAGE C is
+Mira alone, for detail. IMAGE D is the cast style reference - match its line
+weight, flat cel shading and outline colour.
+
+TWO THINGS ARE DIFFERENT FROM IMAGE A AND BOTH MATTER:
+
+1. THEY STAND MUCH CLOSER. In IMAGE A there is a gap between them. CLOSE IT.
+   Mira stands at Cole's left pressed right up against him - her shoulder
+   OVERLAPPING the silhouette of his arm, her long hair falling across his
+   sleeve, her holo panels drifting in front of and behind him. Their two
+   outlines should merge into ONE SHAPE rather than reading as two separate
+   figures with air between them. They are almost on top of each other.
+
+2. THE MOTION IS VISIBLE, NOT SUBTLE. This is a loop, not a frozen pose. Every
+   movement below should be plainly readable at a glance. Do not make anything
+   tiny or delicate.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- Their FEET stay in the same four spots on the ground. They sway and lean,
+  but nobody steps, turns or walks.
+- They stay PRESSED TOGETHER the whole time. The gap never opens up.
+- Mira is always on the VIEWER'S LEFT, Cole on the VIEWER'S RIGHT.
+- Both face DEAD-ON toward the viewer. No side views, no back views, no
+  mirroring.
+- MIRA HAS NO NECK. Her green hair and raised white collar are ONE unbroken
+  mass from crown to shoulders. Her lower face stays inside the collar except
+  in frames 5 to 8.
+- Cole's RED MECHANICAL ARM IS NOT ATTACHED. It floats beside his right
+  shoulder with a visible gap, in every frame.
+- Cole's REVOLVER stays low at his hip. Mira carries NO weapon and her hands
+  stay tucked in the front of her coat - she never points or gestures.
+- Cole is 3 heads tall, head exactly 1/3 of his height. Mira is 90% of Cole's
+  height; her crown reaches his eyebrows.
+- The ground line is identical in all 8 cells. The camera never moves.
+
+===========================================================================
+WHAT MOVES, AND HOW FAR
+===========================================================================
+This sheet is the first half of a loop, so these are partway through.
+
+1. THE SHARED WEIGHT SHIFT - the main motion. Because they are touching, they
+   move TOGETHER as one body. Over frames 1 to 5 their hips drift to the
+   VIEWER'S RIGHT by about HALF A HEAD WIDTH, shoulders counter-leaning the
+   other way, and by frame 8 they are on their way back. This should be
+   obvious - a real lean, not a wobble.
+2. BREATH. Both rise and fall once across the full 16 frames. Shoulders and
+   chest lift by about HALF A HEAD WIDTH - enough to see clearly. Lowest at
+   frame 1, highest around frames 5 to 7.
+3. MIRA LEANS INTO COLE. Across frames 3 to 7 she presses in against his arm
+   until her head is nearly touching his shoulder, then starts easing back.
+4. MIRA'S BRAID swings out to the viewer's LEFT by frame 3 and is heading back
+   by frame 8. A full visible swing.
+5. MIRA'S HOLO PANELS orbit slowly around the pair - some passing BEHIND Cole,
+   some in front of her. On this sheet they travel the first half of that
+   circuit. Same count and size throughout.
+6. MIRA'S HALO of cyan dashes rotates steadily one way; across these 8 frames
+   it turns by exactly HALF the spacing between two dashes.
+7. COLE'S FLAME is active and licking - low at frame 1, growing to nearly
+   DOUBLE its frame-1 height by frames 5 to 7.
+8. COLE'S FLOATING RED ARM drifts up and back down through a range of about a
+   HEAD HEIGHT, highest around frame 4.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. No hair, panel, flame, halo dash or floating
+  arm may touch or cross a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+- Both characters in every cell, same size, same spot.
+
+===========================================================================
+FRAMES 1 TO 8
+===========================================================================
+1. The base pose: the two of them pressed together, breath at its lowest,
+   weight centred, braid centred, flame low, red arm mid-height, Mira's face
+   down in her collar.
+2. The shared lean begins - hips drifting to the viewer's right, shoulders
+   counter-leaning left. Breath rising. Braid swinging left. Flame growing.
+3. The lean deepens. Mira presses in closer against Cole's arm. Braid out
+   fully to the left. Red arm rising.
+4. Near the end of the lean. Red arm at the top of its drift. Breath high.
+   Mira's head close to Cole's shoulder.
+5. THE LEAN AT ITS FURTHEST, breath near the top, flame tall. MIRA'S HEAD
+   TILTS UP toward Cole, her visible eye opening wider. Collar stays up.
+6. MIRA IS LOOKING UP AT HIM, eye wide, still pressed against his arm.
+   Breath at the top. Flame tall.
+7. COLE NOTICES. His EYES FLARE BRIGHT VIOLET, syncing to the light from her
+   vial, AND HE TIPS HIS HEAD DOWN TOWARD HER - a small, clear turn of the
+   head, the first time he has moved it. Mira still looking up.
+8. The lean starts coming back toward centre. Cole's eyes still violet but
+   dimming, his head beginning to straighten. Mira starting to tuck back down
+   into her collar. Breath beginning to fall.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not leave a gap between them. They overlap.
+- Do not make the motion small, subtle or delicate. It must read at a glance.
+- Do not let anyone step, walk, turn or swap sides.
+- Do not have them point, aim, reach, high five, stumble or fight.
+- Do not give Mira a neck, expose her mouth and chin, or put anything in her
+  hands.
+- Do not attach Cole's red arm to his shoulder.
+- Do not change the panel count, halo size, character sizes, camera or ground
+  line between cells.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

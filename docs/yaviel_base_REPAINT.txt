@@ -1,0 +1,105 @@
+REPAINT THIS IMAGE. Do not generate a new character.
+
+The design is correct and I want to keep it. Keep the hair and its blue
+streaks, the strapped mask, the pointed mechanical ear-pieces, the mismatched
+eyes (one pale blue, one yellow-green), the oversized brown-grey salvage
+shoulder, the black jacket with the blue panel strips, the collar lights, the
+belt and harness straps, the blue mechanical legs and boots, the blade slung
+across her back, the line weight, the flat cel shading, the white background,
+the dead-on pose and the downcast expression. ALL OF THAT STAYS.
+
+FOUR THINGS ARE WRONG. Fix these and change nothing else.
+
+===========================================================================
+FIX 1 - HER SKIN. THIS IS THE MOST IMPORTANT ONE.
+===========================================================================
+SHE IS BLACK. You drew her with pale skin. That is wrong.
+
+- Her skin is a DEEP, RICH BROWN - dark brown, not tan, not olive, not
+  light-skinned, not ambiguous.
+- EVERY piece of skin on her is that same deep brown, with no exceptions:
+  her forehead, her temples, her eyelids and the skin around both eyes, her
+  brow ridge, the strip of her face above the mask, her ears where they meet
+  the mechanical ear-pieces, her neck, and her right hand and fingers.
+- The mask covers most of her face, so the forehead and eye area is nearly
+  all the skin you can see. It must be UNMISTAKABLY dark brown there. Do not
+  let the mask, the hair shadow or the lighting wash it out.
+- Shade her skin with DEEPER, WARMER BROWNS. Do not shade it with grey and do
+  not shade it with black. Highlights are a warm lighter brown, never white.
+- Her features stay exactly as drawn. Only the colour of the skin changes.
+
+===========================================================================
+FIX 2 - HER AGE AND BUILD. She is a YOUNG TEENAGER, not a small child.
+===========================================================================
+You drew a short, child-proportioned figure. Make her a young teenager:
+taller, with longer legs and a longer torso, but still clearly young, still
+short, and still slight. She is the shortest teenager in the cast - only a
+little taller than the tallest child.
+
+Call her total height, crown of hair to sole of boot, 100 UNITS:
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 20     <- head is 1/5 of her height
+  shoulder line ................. 25
+  elbow ......................... 41
+  wrist ......................... 51
+  fingertips .................... 55
+  crotch ........................ 52
+  jacket hem .................... 58
+  knee .......................... 76
+  sole of boot .................. 100
+
+THICKNESS. Call the height of her head (20 units) ONE HEAD:
+
+  shoulder width, outer edge to outer edge ... 1.9 HEADS WIDE
+      You drew her about 1.0 head wide. FAR too narrow and spindly.
+  upper arm, thickness ....................... 0.28 of a head
+  thigh, thickness ........................... 0.40 of a head
+      You drew about 0.23. The legs must be much thicker - right now they
+      look like thin poles.
+  calf, thickness ............................ 0.34 of a head
+  boot, width across the foot ................ 0.50 of a head
+  neck ....................................... short, and mostly hidden by
+      the collar seal
+
+She should read as a slight teenage girl carrying heavy gear that is a size
+too big for her and weighs her down - NOT as a thin figure in a fitted suit,
+and NOT as a toddler.
+
+===========================================================================
+FIX 3 - THE JACKET IS NOT ZIPPED ALL THE WAY UP
+===========================================================================
+- The zip is PULLED DOWN TO MID-CHEST and the front of the jacket hangs open
+  from there, the two halves falling apart a little and showing the lining.
+  It looks careless, like she never finished doing it up.
+- UNDERNEATH, and filling the whole opening, is her HIGH-NECKED BLACK COLLAR
+  SEAL AND UNDERSHIRT - the same dark ribbed piece the collar lights are
+  mounted on, running up to just under the mask and down inside the jacket.
+  It is opaque and it covers her completely, right down to the belt.
+- So the jacket is open but NO SKIN SHOWS at the opening. The undershirt and
+  the collar seal are what fill the gap, along with the diagonal harness
+  strap crossing her chest.
+- Keep the blue panel strips on the jacket. They now run down either side of
+  the open front.
+
+===========================================================================
+FIX 4 - HER LEFT ARM IS ENTIRELY MACHINE
+===========================================================================
+- Her LEFT arm (the right side of the image, the grey plated one) is NOT a
+  plate strapped over a human arm. The WHOLE LIMB IS MACHINE, shoulder to
+  fingertips: dull pitted scavenged grey metal, a mechanical hand with
+  segmented metal fingers, no skin on it anywhere. Keep it the wrong colour
+  and clearly scavenged against the blue.
+- Her RIGHT arm and right hand stay flesh - and that hand is deep brown, per
+  FIX 1.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not change her face, her hair, her mask, her ear-pieces, her eye
+  colours, her blade, her pose or her expression.
+- Do not lighten her skin. Do not make her ambiguous. She is Black.
+- Do not age her into an adult. She is a young teenager.
+- Do not open the jacket any further than mid-chest, and do not let the
+  opening show skin - the undershirt fills it.
+- Do not add a background, a shadow, a ground line, text or a border.

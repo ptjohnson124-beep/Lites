@@ -1,0 +1,139 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>BLACKBOX Sprite Library</title>
+<!--
+  WHY THIS EXISTS. Every character keyed into BLACKBOX_MERC_OS.html costs about
+  2.3 MB of base64, and the tracker is already 34 MB with thirteen of them. A
+  faction pass would add far more. So animations live out here as ordinary
+  atlas files and only move into the tracker once they are wanted.
+
+  Nothing here is loaded by the tracker. Drop this beside the *_atlas.js and
+  *_atlas.webp files and open it; it reads the same manifests bb_atlas.py
+  writes and plays every clip at its real timing.
+-->
+<style>
+ :root{--bg:#0b0d12;--fg:#e8edf5;--dim:#8da0b8;--line:#1e2633;--accent:#7fe3ff}
+ *{box-sizing:border-box}
+ body{margin:0;padding:24px;background:var(--bg);color:var(--fg);
+      font:14px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+ h1{font-size:18px;letter-spacing:.18em;margin:0 0 4px;text-transform:uppercase}
+ .sub{color:var(--dim);margin-bottom:22px}
+ .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
+ input,select{background:#121722;color:var(--fg);border:1px solid var(--line);
+   border-radius:7px;padding:7px 10px;font:inherit}
+ .char{margin:0 0 26px}
+ .charhead{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);
+   padding-bottom:6px;margin-bottom:12px}
+ .charname{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+ .meta{color:var(--dim);font-size:12px}
+ .grid{display:flex;flex-wrap:wrap;gap:14px}
+ .clip{background:#10151e;border:1px solid var(--line);border-radius:10px;padding:10px;
+   width:188px;display:flex;flex-direction:column;gap:7px}
+ .stage{height:176px;display:flex;align-items:flex-end;justify-content:center;
+   background:repeating-conic-gradient(#171d28 0 25%,#131821 0 50%) 0 0/16px 16px;
+   border-radius:7px;overflow:hidden}
+ canvas{image-rendering:pixelated}
+ .role{font-weight:600;color:var(--accent);font-size:13px}
+ .nums{color:var(--dim);font-size:11px;display:flex;justify-content:space-between}
+ .empty{color:var(--dim);padding:40px 0}
+</style>
+<h1>BLACKBOX Sprite Library</h1>
+<div class="sub" id="sub">loading…</div>
+<div class="bar">
+ <input id="q" placeholder="filter by character or clip…" style="min-width:260px">
+ <label class="meta"><input type="checkbox" id="slow"> half speed</label>
+ <span class="meta" id="tally"></span>
+</div>
+<div id="out"></div>
+<script>
+/* Every atlas file registers itself into the same object, so the page just
+   reads whatever happens to be sitting in the folder. Adding a character is
+   adding one <script> line below -- nothing else here changes. */
+</script>
+<script src="dahlia_atlas.js"></script>
+<script src="vergil_atlas.js"></script>
+<script src="cole_atlas.js"></script>
+<script src="kevanna_atlas.js"></script>
+<script src="mira_atlas.js"></script>
+<script src="prime_atlas.js"></script>
+<script src="verdant_atlas.js"></script>
+<script src="evie_atlas.js"></script>
+<script src="ralkis_atlas.js"></script>
+<script src="neven_atlas.js"></script>
+<script src="mrnamesin_atlas.js"></script>
+<script src="namesin_atlas.js"></script>
+<script src="mcp_atlas.js"></script>
+<script src="wingshusk_atlas.js"></script>
+<script>
+const REG = window.__BB_ATLAS || {};
+const LABEL = { mcp:"M.C.P.", mrnamesin:"Mr. Namesin", namesin:"Mrs. Namesin",
+                prime:"Mira — Prime Distortion", verdant:"Choir Husk — Verdant Echo" };
+const out = document.getElementById("out");
+const players = [];
+
+function build(){
+  out.innerHTML = "";
+  players.length = 0;
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  let shown = 0, clips = 0;
+  for (const key of Object.keys(REG).sort()){
+    const m = REG[key];
+    const name = LABEL[key] || key;
+    const roles = Object.keys(m.clips).sort()
+      .filter(r => !q || name.toLowerCase().includes(q) || r.includes(q));
+    if (!roles.length) continue;
+    shown++; clips += roles.length;
+    const img = new Image(); img.src = m.image;
+    const wrap = document.createElement("div"); wrap.className = "char";
+    wrap.innerHTML = '<div class="charhead"><span class="charname">' + name +
+      '</span><span class="meta">cell ' + m.cell[0] + '×' + m.cell[1] +
+      ' · unit ' + m.unit + ' · on-screen ×' + (m.cell[1]/m.unit).toFixed(2) +
+      ' · ' + m.cells + ' cells · ' + Object.keys(m.clips).length + ' clips</span></div>';
+    const grid = document.createElement("div"); grid.className = "grid";
+    for (const role of roles){
+      const c = m.clips[role];
+      const card = document.createElement("div"); card.className = "clip";
+      const stage = document.createElement("div"); stage.className = "stage";
+      const cv = document.createElement("canvas");
+      const z = Math.min(1, 160/m.cell[0], 168/m.cell[1]);
+      cv.width = Math.round(m.cell[0]*z); cv.height = Math.round(m.cell[1]*z);
+      stage.appendChild(cv); card.appendChild(stage);
+      card.insertAdjacentHTML("beforeend",
+        '<div class="role">' + role + '</div>' +
+        '<div class="nums"><span>' + c.frames.length + ' slots</span><span>' +
+        c.seconds.toFixed(2) + 's @ ' + c.fps + 'fps</span></div>');
+      grid.appendChild(card);
+      players.push({ img, m, c, cv, z, i: 0, t: 0 });
+    }
+    wrap.appendChild(grid); out.appendChild(wrap);
+  }
+  if (!shown) out.innerHTML = '<div class="empty">Nothing matches that filter.</div>';
+  document.getElementById("tally").textContent = shown + " characters · " + clips + " clips";
+}
+
+function tick(now){
+  const slow = document.getElementById("slow").checked ? 2 : 1;
+  for (const p of players){
+    const step = 1000 / p.c.fps * slow;
+    if (!p.t) p.t = now;
+    while (now - p.t >= step){ p.t += step; p.i = (p.i + 1) % p.c.frames.length; }
+    if (!p.img.complete || !p.img.naturalWidth) continue;
+    const cell = p.c.frames[p.i];
+    const col = cell % p.m.cols, row = Math.floor(cell / p.m.cols);
+    const ctx = p.cv.getContext("2d");
+    ctx.imageSmoothingEnabled = false;
+    ctx.clearRect(0, 0, p.cv.width, p.cv.height);
+    ctx.drawImage(p.img, col*p.m.cell[0], row*p.m.cell[1], p.m.cell[0], p.m.cell[1],
+                  0, 0, p.cv.width, p.cv.height);
+  }
+  requestAnimationFrame(tick);
+}
+
+document.getElementById("q").addEventListener("input", build);
+const n = Object.keys(REG).length;
+document.getElementById("sub").textContent = n
+  ? n + " atlases loaded from this folder — nothing here is inside the tracker."
+  : "No atlases found. Keep this file beside the *_atlas.js and *_atlas.webp files.";
+build();
+requestAnimationFrame(tick);
+</script>

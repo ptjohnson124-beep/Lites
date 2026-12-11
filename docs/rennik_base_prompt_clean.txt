@@ -1,0 +1,216 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is Rennik's face and upper body - copy it exactly.
+IMAGE B is his weapon - he carries THREE of them.
+IMAGE C is a tight crop of that weapon's mechanism - this is the part that must
+be right.
+IMAGE D is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+
+Draw him CLEAN and undamaged - no stains, no dirt, no marks of any kind.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+He is a TEENAGER. Not a small child, not a toddler, not a chibi mascot, and
+not a grown adult either.
+
+- FOUR AND A HALF HEADS TALL. His head is about 22% of his total height.
+  NOT three heads. Three heads is a small child and is wrong.
+- Head : torso : legs reads roughly 1 : 1.5 : 2. He has a long enough body and
+  long enough legs to look his age.
+- He is SLIM and a little lanky, the way a teenager is. Narrow shoulders, no
+  adult muscle, but no baby fat and no stubby limbs either.
+- The rabbit ears are NOT counted in his height. His height is measured to the
+  top of his hair.
+
+===========================================================================
+HIS FACE AND HEAD - copy IMAGE A exactly
+===========================================================================
+- Dark brown skin.
+- PALE PLATINUM-WHITE hair, chin length, messy, with ONE dark brown strand
+  swept across the top of his head. Keep that single dark strand.
+- BRIGHT GREEN eyes.
+- ROUND glasses with thin dark rims. ONE LENS CATCHES THE LIGHT: the lens on
+  the VIEWER'S LEFT is filled with a hard bright white GLINT - an opaque
+  diagonal flash of reflection that completely HIDES the eye behind it, so
+  that eye cannot be seen at all. The other lens is clear and that eye shows
+  through it sharply. This is the flat anime glasses-flash, a solid white
+  shape with clean edges, not a soft blur and not a gradient.
+- LONG DARK BROWN LOP RABBIT EARS, hanging DOWN on either side of his head and
+  reaching past his shoulders. Dark brown outside, same shape as IMAGE A.
+  These ears are PROSTHETIC: where each ear meets his head there is a small
+  neat mechanical collar, a metal ring with a visible hinge. The ears
+  themselves stay soft and dark exactly as drawn in IMAGE A - only the joint at
+  the base is machinery.
+- A DARK NAVY-BLACK ZIP JACKET. Its COLLAR IS TALL AND ZIPPED ALL THE WAY UP
+  AND IT COVERS HIS MOUTH. The collar rises past his chin to about the middle
+  of his nose, so his mouth and jaw are completely hidden behind it and only
+  his nose, eyes and hair show above. The heavy zipper runs right up the
+  centre to the top of that collar. Do not leave the jacket open at the
+  throat, do not fold the collar down, do not show his neck, his chin or his
+  mouth.
+- His expression reads entirely from the EYES, since the collar hides his
+  mouth: flat, tired, unimpressed, a little amused. Lids slightly lowered.
+  Not cheerful, not bubbly, not wide-eyed, not sad, not angry.
+
+===========================================================================
+HIS LEGS - armoured cyberware, with one animal part
+===========================================================================
+His legs are NORMAL HUMAN LEGS in their structure, rebuilt as heavy cyberware.
+Hip, thigh, a knee that bends FORWARD like anyone's, a straight shin, an ankle.
+Do NOT reverse-joint them. Do NOT give him animal hind legs or a backward hock.
+
+The only animal thing about them is the FOOT.
+
+STRUCTURE
+- Thigh, then a FORWARD-bending knee in the normal place, then a straight shin
+  down to the ankle. The joints sit exactly where a person's do.
+- Hip to ground is about TWO HEAD HEIGHTS - a teenager's legs, not a child's.
+- Slim, with a noticeably thicker thigh than shin.
+
+THE FOOT - this is the one part that is not human
+- A RABBIT'S FOOT: LONG, roughly half again the length of a human foot, lying
+  flat along the ground and pointing forward.
+- FOUR short close-set toes at the front, with soft dark pads underneath.
+- No human heel shape, no five spread toes, no boots, no shoes.
+- Plated on top like the rest of the leg, the pads kept soft and dark beneath.
+
+THE MACHINERY - these legs should look HEAVILY ENGINEERED
+- ARMOUR PLATING in overlapping panels down the thigh and the shin, with a
+  solid domed KNEE CAP over the joint.
+- PISTONS, and make them obvious: polished bright rods running alongside the
+  shin and behind the thigh, sliding into cylinder housings the way a real
+  actuator does. At least one per segment.
+- HYDRAULIC LINES and cable runs threading between the plates.
+- EXPOSED JOINT HARDWARE at the knee and the ankle - pivot bolts, rotary
+  collars, a visible axle.
+- VENTS or heat slots somewhere on the shin.
+- Matte dark armour, with the piston rods left bright polished metal so they
+  read as moving parts, plus a few bright accent panels.
+This is a serious piece of military prosthetics: busy with visible mechanism,
+NOT a smooth featureless shell.
+
+WHERE THE LEGS MEET HIS CLOTHES - trousers BUILT FOR THESE PROSTHETICS, and
+detailed enough to show it. Not plain black fabric.
+- Fitted dark TACTICAL TROUSERS with a visible waistband and a proper belt.
+- ARTICULATED PANELLING: shaped seams and darted panels over the hip and the
+  front of the thigh, cut so the fabric can move with a machine joint.
+- A CARGO POCKET with a buttoned flap on the outer thigh, and a smaller
+  utility pocket on the other leg.
+- ADJUSTMENT STRAPS with small buckles wrapping the thigh, pulled snug.
+- The leg tapers down to a REINFORCED CUFF partway down the thigh, and that
+  cuff is PURPOSE-MADE TO MEET THE PROSTHETIC: a thick hemmed band with press
+  studs or a clamp ring that seals onto the top of the armour plating, so the
+  fabric and the machine join deliberately rather than just stopping.
+- Visible topstitching along the seams, and a little fabric fold and wear
+  where the cuff grips the plating.
+He must NOT look like he is in shorts, briefs, a swimsuit or bare-legged, and
+there must be no bare skin anywhere between the jacket and the plating.
+
+===========================================================================
+HIS WEAPONS - three of them, behind his waist
+===========================================================================
+THEY ARE SHORT BLADES, and keeping them small matters. Each one, handle end to
+tip, is about ONE AND A HALF HEAD HEIGHTS long overall - short swords, closer
+to a machete than a katana. Sheathed, they reach only a little past his hips on
+each side. They must NOT span as wide as he is tall or dominate the drawing.
+
+He carries THREE of them on a HARNESS ACROSS THE SMALL OF HIS BACK,
+stacked one above another. They sit LOW, at WAIST HEIGHT, level with the bottom
+hem of his jacket - NOT up at his chest. Visible straps or clamps hold them to
+the harness; they must not look like they are floating in the air beside him.
+Drawn dead-on they run horizontally behind him, the handles jutting out past
+one hip and the sheathed tips past the other.
+
+Each one is the weapon in IMAGE B and IMAGE C. It is a POWER TOOL MATED TO A
+SWORD. Build it from these parts:
+- A BRIGHT ORANGE MOTOR HOUSING at the junction between grip and blade, where
+  a sword's guard would be. It is a rounded rectangular block, like the body of
+  a cordless power saw, with a large circular boss on its side and small bolt
+  heads around it. THE ORANGE BLOCK IS THE MOST IMPORTANT PART. If only one
+  thing about the weapon is legible, it is this.
+- A SMALL CHROME LATCH standing upright on top of the orange housing.
+- A long ANGULAR SLAB SHEATH running back from the housing, flat-sided with
+  straight panel lines and small round bolt dots along it.
+- A RED SAFETY SEAL STRIP running the length of the blade's cutting edge, with
+  a small red pull tab hanging off it - a seal meant to be torn away before use.
+- Give him TWO with BLACK sheaths and ONE with a PALE GREY-WHITE sheath. All
+  three orange housings are identical.
+Do not write any words, letters, numbers or logos on the weapons.
+
+===========================================================================
+POSE - a low, coiled, jump-ready crouch
+===========================================================================
+He is NOT standing up straight. He is crouched low and loaded, the instant
+before a jump.
+
+- KNEES DEEPLY BENT and hips dropped, so the top of his head sits at roughly
+  three quarters of his full standing height. Low to the ground.
+- Feet planted apart, a little wider than his shoulders.
+- WEIGHT FORWARD onto the toes and the front of both long rabbit feet, with the
+  back of each foot lifted clear of the ground.
+- Torso pitched slightly FORWARD over his knees, back straight, not hunched.
+- Arms hanging loose and low, elbows slightly bent, hands open and relaxed near
+  the height of his knees - ready, not reaching for anything.
+- Head UP and level, looking straight at the viewer over the top of his collar.
+- THE PISTONS ARE COMPRESSED. The polished rods are pushed down into their
+  cylinder housings because the legs are loaded and about to fire. Show them
+  shorter than they would be standing.
+
+He still faces DEAD-ON toward the viewer. Crouched, but square to camera - not
+a side view, not a three-quarter view, not turned, not mirrored.
+Both feet stay flat to the ground plane and level with each other.
+
+===========================================================================
+FRAMING
+===========================================================================
+- The whole figure visible from the top of his hair to the bottom of his feet,
+  with clear margin all round. Nothing touching or crossing the edge of the
+  image, including the ears and the weapon handles.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not make him cute, sweet, bubbly or wide-eyed.
+- Do not make the rabbit ears stand up. They hang DOWN, as in IMAGE A.
+- Do not turn the ears into metal. Only the joint at their base is mechanical.
+- DO NOT REVERSE-JOINT THE LEGS. No backward hock, no animal hind legs. The
+  knee bends FORWARD, in the normal human place.
+- DO NOT MAKE THE LEGS SMOOTH OR FEATURELESS. They must be visibly mechanical:
+  plating, pistons, hydraulic lines, exposed joint hardware.
+- DO NOT GIVE HIM A HUMAN FOOT, boots or shoes. The foot is a LONG rabbit's
+  foot with four close-set toes and soft pads.
+- DO NOT MAKE HIM A SMALL CHILD. Four and a half heads, teenage build.
+- Do not make the legs short or stumpy. Hip to ground is two head heights.
+- Do not make the legs skeletal or scrap-built - this is clean, expensive,
+  well-made hardware.
+- Do not turn the feet into blades, hooves, stilts, points or paws with claws.
+- Do not leave him in shorts, briefs, a swimsuit, tights or bare-legged. He
+  wears proper fitted trousers with a waistband and a hemmed cuff.
+- Do not leave any bare skin between the jacket and the leg plating.
+- Do not stand him up straight. He is crouched low, knees deeply bent.
+- Do not turn him sideways or into three-quarter view. The crouch is square to
+  the camera.
+- Do not put him mid-air, mid-leap, kneeling, sitting, or down on one knee. He
+  is crouched on both feet, about to jump, still on the ground.
+- Do not extend the piston rods. They are compressed under the load.
+- Do not give him fewer or more than three blades, and do not put them at his
+  hip or over his shoulder. They go behind his waist.
+- DO NOT DRAW THE BLADES LARGE. One and a half head heights each, reaching
+  only a little past his hips. They are short swords, not greatswords.
+- Do not show his mouth or chin. The collar covers them.
+- Do not leave both lenses clear. One lens is a solid white glint hiding the
+  eye behind it.
+- Do not draw the trousers as plain featureless fabric. They need panelling,
+  pockets, straps and a reinforced cuff that meets the plating.
+- Do not draw the weapon as a plain katana. Without the orange motor housing it
+  is wrong.
+- Do not write text, warning labels, kanji or logos anywhere.
+- Do not add any stains, marks, dirt or damage beyond light scuffing. He is
+  being drawn clean.
+- Do not show any wound, cut, scar or injury on him.
+- Do not add a weapon in his hands, a background, a shadow or a ground line.

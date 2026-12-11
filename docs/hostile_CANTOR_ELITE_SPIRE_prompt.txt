@@ -1,0 +1,120 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH ONLY IMAGE A AND IMAGE B. ===
+=== This is the SPIRE elite. There is a second elite Cantor (the HOOKED ===
+=== one, kneeling) with its own prompt. They must NOT come out alike.   ===
+
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is a loose ink sketch of a horned demon with a scythe on a red field.
+IT IS NOT THE DESIGN. Take from it ONLY the silhouette and the attitude: the
+tall crown of spikes, the narrow bladed body, the long reaching limbs. Then
+REDESIGN IT AS A MACHINE. Everything organic in that sketch is refused below.
+IMAGE B is the cast style reference - match its line weight, its FLAT CEL
+shading and its outline colour.
+
+===========================================================================
+WHAT THIS ONE IS
+===========================================================================
+The heavy version of the Wire-Bound Cantor: the same family, built up rather
+than grown through. Where the plain one is a body the cables finished, this is
+a body that has been REPLACED by the thing that was finishing it. It is a
+Cantor-shaped machine that still broadcasts.
+
+It is categorised as an ANGEL. It should look like a cathedral spire that
+learned to walk.
+
+===========================================================================
+WHAT MAKES THIS ONE ITSELF - HOLD ALL FIVE
+===========================================================================
+1. IT STANDS TALL. Upright, high-shouldered, reaching UPWARD. The silhouette
+   is a narrow vertical spike. It is the tallest thing on the field.
+2. BLADED PLATE. The body is built from long thin angular PLATES with
+   straight edges and sharp points, overlapping like armour scales.
+3. A CROWN OF SPIKES. A tall irregular array of straight spikes rising
+   directly from the skull, taller than the head itself.
+4. DARK GRAPHITE AND RED FILAMENT. Near-black plate, mid-grey plate edges, and
+   thin bright red lines running in the gaps between plates.
+5. NO WEAPON IN ITS HANDS. It carries nothing. The blades are its body.
+
+===========================================================================
+HOW IT IS BUILT
+===========================================================================
+- THE HEAD is a narrow bladed mask with no face: no eyes, no mouth, no jaw.
+  A single horizontal red slot across where the eyes would be.
+- THE TORSO is a tapered column of overlapping plates, narrow at the waist,
+  with a deep notch down the centre of the chest where red filament shows.
+- THE ARMS are long, thin and segmented, reaching below the knee, ending in
+  four straight tapered digits with no joints drawn as knuckles.
+- THE LEGS are digitigrade machine legs: a long thigh plate, a reversed lower
+  joint, and a narrow two-point foot. It stands on the points.
+- CONDUITS - and this is what ties it to the plain Wire-Bound Cantor - a
+  small bundle of arm-thick ribbed cables leaves the back of the neck, loops
+  once behind the shoulders and plugs back into the upper spine. Few and
+  tight, not a sprawl.
+
+===========================================================================
+THE ANGELIC PART - REQUIRED
+===========================================================================
+- THE CROWN IS A BROKEN HALO. The spikes above the skull are not horns and not
+  a mane: they are the segments of a ring that has been snapped apart and
+  splayed upward, and they must be drawn so a viewer can see the ring they
+  came from - even spacing, even lengths, all radiating from one centre point
+  behind the skull.
+- SIX WING-FRAMES, NO MEMBRANE. Three matched pairs of long straight spars
+  rising from the shoulder blades and upper spine, swept up and back, each
+  pair shorter than the one above. They are bare frames: struts and
+  cross-braces only, with nothing stretched across them.
+- ONE RED RING, INTACT. A single thin flat red circle, one head-width across,
+  floating clear of the body behind the shoulders, dead centre, hard-edged and
+  unbroken - the one piece of it that still works.
+
+===========================================================================
+THE RENDERED STATE OF BEING - REQUIRED
+===========================================================================
+The wing-frames do not finish. Each pair of spars continues past its last
+cross-brace as a THIN DASHED LINE - a line of short even strokes with gaps -
+for roughly the length again, then stops. Flat, hard, uniform strokes. This is
+the only place dashes appear, and it reads as structure that was specified but
+never built.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- NINE HEADS TALL counting the crown; the head is about 8% of the total.
+- Shoulders roughly two and a half head-widths. Waist one head-width. Very
+  narrow for its height.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing upright, square and DEAD-ON to the viewer, arms hanging at its
+  sides, weight on both foot-points. Not a side view, not a three-quarter
+  view, not mirrored, not an action pose, not kneeling, not hanging.
+- Whole figure visible INCLUDING the crown and all six wing-frames, with clear
+  margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not kneel, crouch, or hang it from a hook or chain. That is the OTHER
+  elite Cantor. This one stands.
+- Do not give it olive-green plating, blue light, a skull face, exposed teeth
+  or long skeletal fingers. Those belong to the other one.
+- REDESIGN, DO NOT COPY IMAGE A. No bone, no chitin, no horns, no spines
+  growing from flesh, no veins, no sinew, no fur, no tail, no wings of skin.
+- Do not give it a scythe, sword, staff or any weapon at all.
+- Do not draw it on a red field, or use red as a background or a large area.
+  Red appears ONLY as thin filament lines, the eye slot and the one ring.
+- Do not stretch membrane, cloth, feathers or panels across the wing-frames.
+  They stay empty.
+- Do not give it a face, eyes or a mouth beyond the single red slot.
+- Do not make the crown look like a pair of horns or an animal's antlers. It
+  is a ring blown apart.
+- Do not use gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges everywhere.
+- Do not let the cable bundle sprawl. It is one tight loop.
+- Do not add clothing, cloth, robes or banners.
+- Do not draw a dark background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.
