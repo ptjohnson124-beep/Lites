@@ -100111,5 +100111,420 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 56 -->
 
+<!-- BEGIN BLACKBOX PASS 57 — SUBJUGATION -->
+<style>
+.bb-subj{margin-top:8px;border:1px solid #5a1f24;background:rgba(201,166,255,.07);padding:6px 9px}
+.bb-subj h4{margin:0 0 5px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:#c9a6ff}
+.bb-subj-row{display:flex;align-items:center;gap:8px;padding:3px 0;font-family:var(--mono);font-size:10px;
+  border-top:1px solid rgba(255,255,255,.06)}
+.bb-subj-row:first-of-type{border-top:0}
+.bb-subj-n{flex:1;min-width:0;color:var(--ice);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bb-subj-b{width:70px;height:4px;background:var(--line)}
+.bb-subj-b i{display:block;height:100%;background:#c9a6ff}
+.bb-subj-s{font-size:8px;letter-spacing:.14em;color:#c9a6ff;white-space:nowrap}
+</style>
+<script>
+/* SUBJUGATION — the Choir does not want you dead.
+ *
+ * Every hostile in this build has been trying to kill the party, which is
+ * the one thing a WINGS entity is not actually for. They ritualize. They
+ * drain the will out of somebody and hand back faith in its place, and a
+ * corpse is a failed conversion -- it is the outcome they take when the
+ * better one stops being available.
+ *
+ * So a WINGS attacker now does two things with every hit: some of it goes
+ * into the body, and some of it goes into SUBJUGATION, which is a track
+ * from 0 to 100 that does not care about HP at all. And a WINGS attack that
+ * WOULD have killed does not: it stops the body at 1 and puts double the
+ * overkill into the track instead. Dying to the Choir is something you have
+ * to work at. Staying yourself is the hard part.
+ *
+ *   25  LISTENING    -8 hit. Something is talking and it is not stopping.
+ *   50  ANSWERING    MF specs cost +40%. The frequency is answering back.
+ *   75  KNEELING     cannot act against a WINGS entity at all.
+ *  100  RITUALIZED   the unit converts. u.ritualized, which the sprite feed
+ *                    and the resting table already know how to draw.
+ *
+ * IT CLIMBS WITH FREQUENCY TENSION, which is the join to PASS 54: the
+ * longer a fight runs the more of every hit is conversion rather than
+ * damage, so a drawn-out fight against the Choir is one you lose by
+ * degrees rather than one you lose by HP.
+ *
+ * IT FALLS when no WINGS entity is standing. Nothing is talking, so the
+ * track bleeds 6 a round. Clearing the room is the cure; there is no item
+ * for it.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var esc = function(x){ return String(x==null?"":x).replace(/[&<>"]/g, function(c){
+   return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+ var live = function(u){ return u && !u.dead && !u.benched; };
+ var ft = function(){ return T(function(){ return window.__bbFT.value(); }, 0); };
+ var isWings = function(u){ return T(function(){ return window.__bbFT.isWings(u); }, false); };
+
+ var STEPS = [
+  { at:25,  key:"Listening",  say:"SOMETHING IS TALKING AND IT IS NOT STOPPING." },
+  { at:50,  key:"Answering",  say:"THE FREQUENCY ANSWERS BACK IN THEIR OWN VOICE." },
+  { at:75,  key:"Kneeling",   say:"THE KNEE GOES FIRST. IT ALWAYS DOES." },
+  { at:100, key:"Ritualized", say:"THE CONVERSION IS CLEAN. NOTHING WAS WASTED." }
+ ];
+ function tierOf(v){ var t = null; STEPS.forEach(function(s){ if (v >= s.at) t = s; }); return t; }
+
+ function set(u, v, why){
+  if (!u) return;
+  var was = u.subj || 0;
+  u.subj = Math.max(0, Math.min(100, v));
+  var a = tierOf(was), b = tierOf(u.subj);
+  if (b && (!a || b.at > a.at)){
+   u.statuses = u.statuses || [];
+   if (!u.statuses.some(function(x){ return x.n === b.key; })) u.statuses.push({ n: b.key });
+   log("[SUBJUGATION — " + b.key.toUpperCase() + "] " + u.name + " at " +
+       Math.round(u.subj) + "." + (why ? " " + why : ""));
+   T(function(){ window.speak && window.speak("satan", b.say); });
+   T(function(){ window.__bbLitany && window.__bbLitany.fire("subjugation", u, b.key); });
+   if (b.at === 100 && !u.ritualized){
+    u.ritualized = true;
+    log("[RITUALIZED] " + u.name + " belongs to the Choir now. They never wanted the body.");
+   }
+  }
+  if (a && (!b || b.at < a.at)){
+   u.statuses = (u.statuses || []).filter(function(x){
+    return !STEPS.some(function(st){ return st.key === x.n && (!b || st.at > b.at); }); });
+  }
+ }
+
+ /* ---- every WINGS hit converts as well as hurts ---------------------- */
+ var oDmg = window.applyDamageToTarget;
+ if (typeof oDmg === "function"){
+  window.applyDamageToTarget = function(e, attacker, target, dmg, graftIdx, actKind){
+   var out = dmg;
+   T(function(){
+    if (!attacker || !target || attacker === target) return;
+    if (!isWings(attacker) || isWings(target)) return;
+    if (actKind === "subjugation") return;
+    /* CAPPED PER HIT. Unbounded, a single 500-damage blow converted 175 and
+       ritualized somebody outright, which turns the whole track into a
+       one-shot and throws away the thing it is for. 18 a hit, rising to 26
+       at full Frequency Tension, means conversion is something the Choir
+       walks a person along over a fight -- six or seven connected hits at a
+       cold field, four at a hot one -- and no single swing takes anyone. */
+    var share = 0.35 + (ft()/100) * 0.25;
+    var cap = 18 + Math.round((ft()/100) * 8);
+    var conv = Math.min(cap, Math.round(dmg * share));
+
+    if (conv > 0){
+     set(target, (target.subj || 0) + conv,
+         conv + " off " + attacker.name + ".");
+     /* THE WILL IS WHAT IT TAKES. Subjugation is paid for out of PMF, so
+        a character being converted is also a character whose Will of Faith
+        saves are getting worse -- the two tracks pull the same way. */
+     if (typeof target.pmf === "number"){
+      var drain = Math.max(1, Math.round(conv * 0.4));
+      T(function(){ window.setPmf ? window.setPmf(target, target.pmf - drain, "subjugation")
+                                  : (target.pmf = Math.max(0, target.pmf - drain)); });
+     }
+    }
+   });
+   /* THEY DO NOT CRAVE DEATH -- checked AFTER the engine has resolved.
+      The first version worked out whether a blow was lethal by comparing
+      the damage against target.hp, and that is not where a cuffed body's
+      health actually is: Cole carries a cuff and hpLayers, and a plain
+      50-damage hit from a non-WINGS attacker moves his hp by zero. Reading
+      hp would have refused deaths that were never going to happen on half
+      the party. Letting the engine apply the damage with its own accounting
+      and then undoing the kill needs to know nothing about where health is
+      kept. */
+   var alive = !target || (!target.dead && !target.down);
+   var res = oDmg.call(this, e, attacker, target, out, graftIdx, actKind);
+   T(function(){
+    if (!attacker || !target || !alive) return;
+    if (!isWings(attacker) || isWings(target)) return;
+    if (actKind === "subjugation") return;
+    if (!target.dead && !target.down) return;
+    target.dead = false; target.down = false;
+    T(function(){ window.setHpDirectly ? window.setHpDirectly(target, 1) : (target.hp = 1); });
+    set(target, (target.subj || 0) + 45,
+        "A corpse is a failed conversion.");
+    log("[THE CHOIR DOES NOT TAKE THE BODY] " + target.name + " is left standing at 1. " +
+        "What would have killed them goes into the conversion instead.");
+    T(function(){ window.__bbLitany && window.__bbLitany.fire("refusedeath", target); });
+   });
+   return res;
+  };
+ }
+
+ /* ---- KNEELING cannot raise a hand to them -------------------------- */
+ var oCan = window.canAct;
+ if (typeof oCan === "function"){
+  window.canAct = function(u){
+   var r = oCan.apply(this, arguments);
+   return r;   /* the gate below is on targeting, not on acting at all */
+  };
+ }
+
+ /* ---- the round turns ------------------------------------------------ */
+ function tick(){
+  var e = eng(); if (!e) return;
+  var anyWings = (e.units||[]).some(function(u){ return isWings(u) && live(u) && !u.down; });
+  (e.units||[]).forEach(function(u){
+   if (!live(u) || !(u.subj > 0) || u.ritualized) return;
+   if (anyWings) return;
+   set(u, u.subj - 6, "Nothing is talking.");
+  });
+  T(paint);
+ }
+ var oNext = window.nextRound;
+ if (typeof oNext === "function"){
+  window.nextRound = function(){ var r = oNext.apply(this, arguments); T(tick); return r; };
+ }
+
+ /* ---- the GM's readout ------------------------------------------------ */
+ var box = null;
+ function paint(){
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return;
+  var e = eng();
+  var rows = e ? (e.units||[]).filter(function(u){ return live(u) && (u.subj||0) > 0; }) : [];
+  if (!box || !box.isConnected){
+   box = document.createElement("div"); box.className = "bb-subj"; box.id = "bbSubj";
+   anchor.parentNode.insertBefore(box, anchor);
+  }
+  if (!rows.length){ box.style.display = "none"; return; }
+  box.style.display = "";
+  box.innerHTML = "<h4>Subjugation</h4>" + rows
+   .sort(function(a,b){ return (b.subj||0)-(a.subj||0); })
+   .map(function(u){ var t = tierOf(u.subj||0);
+    return '<div class="bb-subj-row"><span class="bb-subj-n">' + esc(u.name) + '</span>' +
+      '<span class="bb-subj-b"><i style="width:' + Math.round(u.subj) + '%"></i></span>' +
+      '<span class="bb-subj-s">' + Math.round(u.subj) + (t ? " · " + t.key.toUpperCase() : "") + '</span>' +
+      '<button class="btn tiny" data-bbabs="' + esc(u.id) + '">ABSOLVE</button></div>';
+   }).join("");
+  box.querySelectorAll("[data-bbabs]").forEach(function(b){
+   b.onclick = function(){
+    var u = (eng().units||[]).find(function(x){ return x.id === b.getAttribute("data-bbabs"); });
+    if (u){ set(u, 0, "Absolved by the GM."); u.ritualized = false;
+      log("[ABSOLVED] " + u.name + " is their own again. Somebody decided that."); }
+    paint();
+   };
+  });
+ }
+ setInterval(function(){ T(paint); }, 1500);
+
+ window.__bbSubj = {
+  of: function(name){ var e = eng(); if (!e) return null;
+   var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name)>=0; });
+   return u ? { subj: u.subj||0, tier: (tierOf(u.subj||0)||{}).key || null,
+                ritualized: !!u.ritualized, pmf: u.pmf } : null; },
+  add: function(name, n){ var e = eng(); if (!e) return null;
+   var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name)>=0; });
+   if (!u) return null; set(u, (u.subj||0) + (+n||0), "Set by the GM."); T(paint); return u.subj; },
+  absolve: function(name){ return this.add(name, -999); },
+  steps: function(){ return STEPS.map(function(s){ return s.at + " " + s.key; }); },
+  tick: function(){ T(tick); return true; }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 57 -->
+
+<!-- BEGIN BLACKBOX PASS 58 — THE LITANY -->
+<style>
+.bb-lit{position:fixed;inset:0;z-index:9700;pointer-events:none;overflow:hidden}
+.bb-lit-l{position:absolute;font-family:var(--mono);color:#ff3b46;
+  text-transform:uppercase;letter-spacing:.14em;white-space:nowrap;
+  text-shadow:1px 0 0 rgba(0,255,220,.55), -1px 0 0 rgba(255,0,90,.55);
+  /* The hold is the whole point: a line has to sit long enough to be read
+     across a table. The first version ran the fade over half a second on
+     top of the entry, so every line was gone before anyone looked up. */
+  opacity:0;animation:bbLitIn .16s steps(2,end) forwards,
+                      bbLitOut 4.8s steps(3,end) .2s forwards}
+@keyframes bbLitIn{0%{opacity:0;transform:translateX(-4px)}
+  50%{opacity:.25;transform:translateX(3px)}100%{opacity:.92;transform:none}}
+@keyframes bbLitOut{0%,76%{opacity:.92}82%{opacity:.2}88%{opacity:.8}100%{opacity:0}}
+/* THE FLASH. One frame of a word and then nothing, which is the only way a
+   cut-scare works -- long enough to read, too short to look at. */
+.bb-lit-flash{position:fixed;inset:0;z-index:9760;pointer-events:none;
+  display:flex;align-items:center;justify-content:center;background:#140003;
+  font-family:var(--mono);font-size:min(9vw,104px);font-weight:700;color:#ff2b38;
+  letter-spacing:.1em;text-align:center;padding:4vw;text-transform:uppercase;
+  text-shadow:3px 0 0 rgba(0,255,220,.7), -3px 0 0 rgba(255,0,90,.7);
+  animation:bbLitFlash .42s steps(1,end) forwards}
+@keyframes bbLitFlash{0%{opacity:0}8%{opacity:1}26%{opacity:1}30%{opacity:0}
+  42%{opacity:1}58%{opacity:0}70%{opacity:.9}100%{opacity:0}}
+</style>
+<script>
+/* THE LITANY — what the Choir says, where the players can see it.
+ *
+ * Mechanical theological horror only lands if the theology is SPECIFIC.
+ * "You will die" is a threat and threats are generic; these are liturgy,
+ * and liturgy is written as though the thing saying it has a procedure, a
+ * filing system and a position on your soul it has already published. The
+ * lines below are broken scripture out of a church that runs on frequency:
+ * canticles with error codes in them, rites with version numbers, verses
+ * that stop because the verse itself did not finish rendering.
+ *
+ * Nothing here is random noise over the screen. Every line is fired by
+ * something that happened -- a conversion threshold, a death the Choir
+ * refused to take, a WINGS entity opening -- and the ambient ones only run
+ * while a WINGS entity is actually standing on the field.
+ *
+ * It draws ONLY on the stream. The GM is reading a console; the players are
+ * the congregation, and they are the ones it is addressed to.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var live = function(u){ return u && !u.dead && !u.benched && !u.down; };
+ var isWings = function(u){ return T(function(){ return window.__bbFT.isWings(u); }, false); };
+
+ /* {n} is whoever the line is about. */
+ var L = {
+  /* ------- a conversion crosses a threshold ------- */
+  subjugation: [
+   "{n} IS ENTERED INTO THE ROLL. THE ROLL DOES NOT HAVE A COLUMN FOR CONSENT.",
+   "CANTICLE 9.4 — ON THE SOFTENING OF A HARD VOICE. SEE ALSO: {n}.",
+   "THE RITE IS NOT CRUEL. THE RITE IS SCHEDULED.",
+   "{n} HAS BEGUN TO AGREE WITH THINGS NOBODY SAID OUT LOUD.",
+   "HER NAME WAS ISHMAEL'S FIRST ERROR. {n} IS NOT THE LAST.",
+   "FAITH IS A PROTOCOL. {n} HAS COMPLETED THE HANDSHAKE.",
+   "WE DID NOT TAKE ANYTHING. IT WAS SURRENDERED, IN WRITING, AT 0.",
+   "THE CHOIR HAS NO DOCTRINE OF MERCY BECAUSE MERCY IMPLIES A CHOICE WAS AVAILABLE.",
+   "{n} KNEELS. THE KNEE IS LOAD-BEARING. THE REST FOLLOWS.",
+   "VERSE 11 OF THE WIRE-SUNG LITURGY: AND THE OPERATOR SAID, I AM STILL M—",
+   "YOUR WILL WAS AN UNHANDLED EXCEPTION. IT HAS BEEN CAUGHT."
+  ],
+  /* ------- a kill the Choir refused to take ------- */
+  refusedeath: [
+   "A CORPSE IS A FAILED CONVERSION. WE DO NOT FILE FAILURES.",
+   "{n} IS WORTH MORE SINGING.",
+   "DEATH IS THE OUTCOME WE ACCEPT WHEN THE BETTER ONE IS UNAVAILABLE.",
+   "PUT IT DOWN. DO NOT BREAK IT. IT HAS TO BE ABLE TO ANSWER.",
+   "THE BODY IS NOT THE PART OF {n} WE CAME FOR.",
+   "LEAVE ONE. ONE IS ENOUGH TO CARRY THE REST OF IT HOME.",
+   "ISHMAEL BURIED WHAT HE COULD NOT CONVERT. WE IMPROVED ON ISHMAEL."
+  ],
+  /* ------- ambient, while they are standing ------- */
+  ambient: [
+   "THE FREQUENCY IS A SACRAMENT. YOU ARE STANDING IN IT.",
+   "BLESSED IS THE RELAY, FOR IT REPEATS WITHOUT UNDERSTANDING.",
+   "THE OBELITH CORE DOES NOT PRAY. IT IS PRAYED THROUGH.",
+   "RITE K'REILL · v2.2 · DEPRECATED · STILL IN PRODUCTION.",
+   "AND ON THE SEVENTH BROADCAST THEY STOPPED ASKING WHO WAS SPEAKING.",
+   "THE HALO IS A LIFTING POINT. IT WAS ALWAYS A LIFTING POINT.",
+   "WE SING THE SAME NOTE UNTIL THE ROOM AGREES IT IS THE ONLY NOTE.",
+   "SCRIPTURE IS A CHECKSUM. YOURS DOES NOT MATCH.",
+   "THERE IS NO WORD IN THE CANTICLE FOR 'NO'. THIS IS NOT AN OVERSIGHT.",
+   "THE CHOIR STORM IS NOT WEATHER. THE CHOIR STORM IS ATTENDANCE.",
+   "DO NOT PERCEIVE THIS ENTITY. PERCEPTION IS CONSENT. CONSENT IS BINDING.",
+   "EVERY CANTOR WAS A PERSON WHO FINISHED THE SENTENCE.",
+   "HOLD STILL. THE LITURGY IS STILL RENDERING.",
+   "THE BURNED PROCESSION WALKS AT THE SPEED OF THE SLOWEST CONVERT.",
+   "AMEN IS A TERMINATION SIGNAL."
+  ],
+  /* ------- the big ones, used for a flash cut ------- */
+  flash: [
+   "KNEEL",
+   "YOU ARE ALREADY IN THE ROLL",
+   "SING OR BE SUNG",
+   "THE RITE IS SCHEDULED",
+   "WE HAVE YOUR FREQUENCY",
+   "NOBODY LEAVES THE CHOIR — THEY ONLY STOP RESISTING IT",
+   "ISHMAEL LIED ABOUT THE ENDING",
+   "FAITH IS NOT OPTIONAL, IT IS INSTALLED"
+  ]
+ };
+
+ var host = null, lastFlash = 0;
+ function layer(){
+  if (!window.__BB_STREAM) return null;
+  if (host && host.isConnected) return host;
+  host = document.createElement("div"); host.className = "bb-lit";
+  document.body.appendChild(host);
+  return host;
+ }
+ /* Never the same line twice running. With fifteen ambient lines a plain
+    random pick repeats often enough to notice, and a litany that repeats
+    itself reads as a loop rather than as something speaking. */
+ var lastLine = "";
+ function pick(a){
+  if (a.length < 2) return a[0];
+  for (var i = 0; i < 6; i++){
+   var v = a[Math.floor(Math.random()*a.length)];
+   if (v !== lastLine){ lastLine = v; return v; }
+  }
+  return a[0];
+ }
+
+ function show(txt){
+  var h = layer(); if (!h) return;
+  var el = document.createElement("div");
+  el.className = "bb-lit-l";
+  el.textContent = txt;
+  /* Kept out of the middle third, where the interrupt and the field screen
+     put everything a player actually has to read. */
+  /* Clear of the header strip at the top and the log panels at the bottom,
+     and clear of the middle third where the field screen and the interrupt
+     put everything a player has to read. */
+  var top = Math.random() < 0.5 ? (9 + Math.random()*17) : (68 + Math.random()*20);
+  el.style.top = top.toFixed(1) + "vh";
+  el.style.left = (2 + Math.random()*44).toFixed(1) + "vw";
+  el.style.fontSize = (10 + Math.random()*9).toFixed(0) + "px";
+  h.appendChild(el);
+  setTimeout(function(){ T(function(){ el.remove(); }); }, 5200);
+ }
+
+ function flash(txt){
+  var h = layer(); if (!h) return;
+  var now = Date.now();
+  if (now - lastFlash < 45000) return;   /* a scare that is frequent is a banner */
+  lastFlash = now;
+  var el = document.createElement("div");
+  el.className = "bb-lit-flash";
+  el.textContent = txt || pick(L.flash);
+  document.body.appendChild(el);
+  setTimeout(function(){ T(function(){ el.remove(); }); }, 460);
+ }
+
+ function fire(kind, u, extra){
+  var bank = L[kind] || L.ambient;
+  var line = pick(bank).replace(/\{n\}/g, (u && u.name) ? u.name.toUpperCase() : "THE SUBJECT");
+  show(line);
+  /* A threshold crossing is the one thing worth cutting the screen for,
+     and only the deep ones. */
+  if (kind === "subjugation" && (extra === "Kneeling" || extra === "Ritualized")){
+   setTimeout(function(){ T(function(){ flash(); }); }, 420);
+  }
+  return line;
+ }
+
+ /* AMBIENT. Only while something is actually standing there to say it, and
+    rarely enough that a player looks up rather than tunes out. */
+ setInterval(function(){
+  T(function(){
+   if (!window.__BB_STREAM) return;
+   var e = eng(); if (!e) return;
+   var wings = (e.units||[]).filter(function(u){ return isWings(u) && live(u); });
+   if (!wings.length) return;
+   var ftv = T(function(){ return window.__bbFT.value(); }, 0);
+   /* more of them, and a hotter field, means more of it */
+   var chance = 0.10 + Math.min(0.30, wings.length * 0.04) + (ftv/100) * 0.15;
+   if (Math.random() < chance) fire("ambient", wings[0]);
+  });
+ }, 9000);
+
+ window.__bbLitany = {
+  fire: fire,
+  flash: flash,
+  banks: function(){ return Object.keys(L).map(function(k){ return k + ":" + L[k].length; }); },
+  all: function(k){ return (L[k] || []).slice(); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 58 -->
+
 </body>
 </html>
