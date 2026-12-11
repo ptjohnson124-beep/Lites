@@ -1,0 +1,97 @@
+ONE sheet of SIX frames of a LOOPING full-screen alert texture, laid out as a
+grid THREE WIDE and TWO TALL, read left to right, top row then bottom row.
+Every cell is the same size and WIDESCREEN, about 3 wide to 2 tall. No gaps,
+no gutters, no borders and no frame numbers.
+
+It is called SYSTEM BREAK. It plays at round 20, when the structured economy
+is suspended -- the grid everything else runs on stops holding.
+
+===========================================================================
+THIS IS A BACKGROUND. READ THIS BEFORE ANYTHING ELSE.
+===========================================================================
+This texture is never seen on its own. It plays full-screen BEHIND large
+headline text that is drawn over it live -- a title, a character's name and a
+line of explanation -- and that text is what the viewer is meant to read.
+
+Two things follow, and they are the whole brief:
+
+1. NO HEADLINE TEXT OF YOUR OWN. Do not write a warning, a word, a title or a
+   message anywhere in this image. Small incidental readout noise is welcome
+   -- rows of tiny illegible digits, meter ticks, serial fragments, bar
+   scales -- at a size nobody would try to read. If a piece of text could be
+   read from across a room, it is too big and it will collide with the real
+   headline.
+2. THE MIDDLE MUST STAY DARK AND QUIET. Picture an oval across the centre of
+   each cell, about 60% of the width and 45% of the height. Inside it: near
+   black, almost nothing happening, no bright shapes, no high contrast, no
+   busy detail. ALL of the activity lives in the outer margins -- the top
+   and bottom bands and the left and right thirds. The centre is where the
+   words go.
+
+===========================================================================
+PALETTE
+===========================================================================
+Cold cyan and steel only: #7fe3ff, #2aa8cf, #16506a, plus a very pale ice
+#cfefff for the thinnest lines.
+Everything else is near-black: #05070c to #101520. There is no white light
+and no broad bright area anywhere. This plays at full screen in a dark room.
+
+===========================================================================
+WHAT IS IN IT
+===========================================================================
+- A WIREFRAME GRID, COMING APART. Across the outer margins, a regular cyan
+  wireframe lattice in clean perspective-free squares -- and it is FRACTURING:
+  some squares are displaced sideways out of line, some have a corner missing,
+  some have slipped half a square from their neighbours. The breakage is worst
+  at the outer edges and the grid is most intact closest to the centre.
+- FLOATING LOOSE SEGMENTS. A dozen short cyan line pieces that have come away
+  from the grid entirely, drifting free in the margins at angles the grid
+  never uses.
+- STRUCTURAL CALLOUTS. A few small ice-coloured square brackets marking
+  individual broken cells, each with tiny illegible digits beside it.
+
+===========================================================================
+HOW THE SIX FRAMES DIFFER
+===========================================================================
+1. HOME. The grid fractured as described. Loose segments in place.
+2. Two more squares slip out of line, further out than any before. The loose
+   segments each drift one step.
+3. Three squares that were displaced snap BACK into alignment, while two new
+   ones break. The net damage is the same; the damage has moved.
+4. The worst frame: the outermost column of squares on both sides is almost
+   entirely displaced, and the loose segments are at their furthest from the
+   grid. The centre is still untouched.
+5. The grid partially recovers -- about half the frame 4 damage repaired, in
+   hard jumps, nothing sliding back.
+6. Damage back to near the frame 1 pattern but not identical, and the loose
+   segments one step short of their frame 1 positions. This frame leads back
+   into frame 1.
+
+Frame 6 must lead straight back into frame 1, so the loop closes without a
+jump. Whatever is travelling should be one step short of its frame 1 position
+in frame 6, not back at it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not draw the grid in perspective, as a floor, a tunnel or a horizon. It
+  is flat-on and parallel to the screen.
+- Do not add glow, bloom, neon spill or a scanline overlay to the grid lines.
+  They are thin, flat and hard-edged.
+- Do not break the grid in the CENTRE of the cells. The centre stays intact,
+  dark and quiet.
+- Do not use crimson, violet, gold or green anywhere.
+- Do not write any readable word, warning, title or message. No "WARNING", no
+  "ALERT", no "DANGER", no "ERROR", in any language or alphabet.
+- Do not brighten, fill or decorate the centre of the cells. It stays dark,
+  low-contrast and nearly empty in all six.
+- Do not use white or near-white over large areas. The brightest marks are
+  thin and small.
+- Do not draw a character, a creature, a face, a hand or a body.
+- Do not use photographic imagery, lens flare, bokeh, depth of field or
+  motion blur.
+- Do not put a border, vignette frame, gutter, caption bar or grid line
+  between the six cells.
+- Do not vary the framing, zoom or perspective between cells. The camera is
+  fixed and flat-on; only the content changes.
+- Do not number the frames or label the sheet.

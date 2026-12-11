@@ -98973,5 +98973,294 @@ T(() => {
 </script>
 <!-- END BLACKBOX PASS 52 -->
 
+<!-- BEGIN BLACKBOX PASS 53 — THE INTERRUPT -->
+<style>
+/* Scoped under .bb-int so nothing here can reach the GM console's own
+   banners, which keep their look. */
+/* FIXED AND FULL-VIEWPORT, not absolute inside the stage. The stage is not
+   the top of the stack: the GM's sprite panel is position:fixed at z-index
+   9800 and floated clean over it, so an overlay parented to the stage was
+   drawn UNDER the panel and lost its left half. 9850 clears that layer and
+   stays below the procession sequence (99990) and the panic veil
+   (2147483000), both of which outrank any alert. */
+.bb-int{position:fixed;inset:0;z-index:9850;display:none;overflow:hidden;
+  background:#05070c}
+.bb-int.on{display:block}
+.bb-int-clip{position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;image-rendering:auto}
+/* The scrim is what makes a generated clip safe to drop in sight-unseen: the
+   text stays readable over anything, however bright the art turns out. */
+.bb-int-scrim{position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(5,7,12,.82) 0%,rgba(5,7,12,.42) 38%,
+                             rgba(5,7,12,.86) 100%)}
+.bb-int-body{position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:10px;padding:18px;
+  text-align:center}
+.bb-int-kind{font-family:var(--mono);font-size:10px;letter-spacing:.34em;
+  text-transform:uppercase;padding:3px 10px;border:1px solid currentColor}
+.bb-int-title{font-family:var(--mono);font-size:30px;letter-spacing:.2em;
+  text-transform:uppercase;line-height:1.1;font-weight:700;
+  text-shadow:0 2px 0 rgba(0,0,0,.65)}
+.bb-int-who{font-family:var(--mono);font-size:15px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ice);text-shadow:0 2px 0 rgba(0,0,0,.65)}
+.bb-int-line{font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+  color:var(--dim);max-width:62ch;line-height:1.5}
+/* Tones. A viewer should know which of these it is before reading a word. */
+.bb-int[data-tone="crim"]  .bb-int-kind,.bb-int[data-tone="crim"]  .bb-int-title{color:var(--crimb)}
+.bb-int[data-tone="gold"]  .bb-int-kind,.bb-int[data-tone="gold"]  .bb-int-title{color:var(--goldb)}
+.bb-int[data-tone="cyan"]  .bb-int-kind,.bb-int[data-tone="cyan"]  .bb-int-title{color:var(--cyanb)}
+.bb-int[data-tone="violet"].bb-int-kind,.bb-int[data-tone="violet"].bb-int-title{color:#c9a6ff}
+.bb-int[data-tone="violet"] .bb-int-kind,.bb-int[data-tone="violet"] .bb-int-title{color:#c9a6ff}
+/* The hazard bar reads as a warning from across a room, which is the whole
+   job of this screen -- it is the half of the warning that survives being
+   glanced at. Drawn rather than generated so an alert with no clip yet is
+   still unmistakably an alert. */
+.bb-int-bar{position:absolute;left:0;right:0;height:12px;
+  background:repeating-linear-gradient(135deg,currentColor 0 14px,transparent 14px 28px);
+  opacity:.55}
+.bb-int-bar.t{top:0} .bb-int-bar.b{bottom:0}
+.bb-int[data-tone="crim"] .bb-int-bar{color:var(--crimb)}
+.bb-int[data-tone="gold"] .bb-int-bar{color:var(--goldb)}
+.bb-int[data-tone="cyan"] .bb-int-bar{color:var(--cyanb)}
+.bb-int[data-tone="violet"] .bb-int-bar{color:#c9a6ff}
+/* Three hard steps, not a fade. Everything else in this build cuts. */
+@keyframes bbIntFlash{0%,100%{opacity:1}22%{opacity:.25}24%{opacity:1}
+  46%{opacity:.3}48%{opacity:1}}
+.bb-int.on .bb-int-body{animation:bbIntFlash 1.1s steps(1,end) 1}
+
+/* ---- the GM's queue. Lives in the console, never on the stream. ---- */
+.bb-intq{margin-top:8px;border:1px solid var(--crimd,#5a1f24);
+  background:rgba(255,107,112,.08);padding:7px 9px}
+.bb-intq h4{margin:0 0 6px;font-family:var(--mono);font-size:9px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--crimb)}
+.bb-intq-row{display:flex;align-items:center;gap:8px;padding:4px 0;
+  border-top:1px solid rgba(255,255,255,.07)}
+.bb-intq-row:first-of-type{border-top:0}
+.bb-intq-t{flex:1;min-width:0;font-family:var(--mono);font-size:10px;
+  color:var(--ice);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bb-intq-s{font-family:var(--mono);font-size:9px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--faint)}
+</style>
+<script>
+/* THE INTERRUPT — an alert that takes the broadcast screen.
+ *
+ * The thing this replaces is #gigaBanner: one static gold <div> in the GM
+ * console that toggles a class. It never reaches the stream, so the players
+ * -- the people the warning is actually about -- never see it.
+ *
+ * NOTHING HERE REACHES THE STREAM WITHOUT THE GM. A condition being true only
+ * ever puts a row in a queue in the console. It sits there until the GM arms
+ * it. That is deliberate and it is not a safety railing that can be switched
+ * off: a screen that takes itself over the moment a stat crosses a line would
+ * fire mid-sentence, spoil a reveal, and announce a character's collapse
+ * before the GM had decided it happened. The table below decides what is
+ * WORTH offering; the GM decides what is true.
+ *
+ * It also works with no art at all. Each alert draws its own hazard bars,
+ * tone and type, and a clip -- when one exists -- goes in behind that as a
+ * full-bleed layer. So the mechanic can be built, tested and played before a
+ * single frame is generated, and the art is purely additive afterwards.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var esc = function(s){ return String(s == null ? "" : s)
+   .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+   .replace(/"/g,"&quot;"); };
+
+ /* Clips are registered here by key, as a data: URI of an ANIMATED image.
+    An animated WebP or GIF in an <img> animates by itself -- no canvas, no
+    tick loop, no second copy of an animation engine for something that
+    appears for six seconds. Empty is a supported state. */
+ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
+
+ /* WHAT IS WORTH INTERRUPTING FOR.
+    `when` returns a subject unit or true for a standing condition. Keep this
+    short: an interrupt that happens often is just a banner with extra steps. */
+ var ALERTS = [
+  { key: "cyberpsychosis", tone: "violet", kind: "Dual-control root conflict",
+    title: "CONTROL LOST", hold: 7000,
+    line: function(u){ return u.name + " is at 100 cyber. The chrome is " +
+      "issuing orders and the body is taking them."; },
+    when: function(e){ return (e.units||[]).filter(function(u){
+      return u.sub === "Cyberpsychosis" && (u.cyber||0) >= 100 && !u.dead; }); } },
+
+  { key: "virus_pmf", tone: "crim", kind: "WINGS carrier — integrity",
+    title: "CARRIER FAILING", hold: 7000,
+    line: function(u){ return u.name + " is carrying the WINGS virus and their " +
+      "PMF has fallen to " + Math.round(u.pmf) + ". It stops being dormant " +
+      "somewhere below this."; },
+    when: function(e){ return (e.units||[]).filter(function(u){
+      return !u.dead && T(function(){ return window.hasWingsVirus(u); }, false)
+             && typeof u.pmf === "number" && u.pmf < 30; }); } },
+
+  { key: "giga", tone: "gold", kind: "System warning", hold: 6000,
+    title: "TELEMETRY COMPROMISED",
+    line: function(){ return "A signature matching Dr. GIGA is on the field. " +
+      "Cuff telemetry cannot be trusted while it is."; },
+    when: function(e){ return (e.units||[]).some(function(u){ return u.giga; })
+             && !e.sparMode ? [null] : []; } },
+
+  { key: "break", tone: "cyan", kind: "Structured economy", hold: 6000,
+    title: "SYSTEM BREAK",
+    line: function(){ return "Round 20. The grid no longer holds."; },
+    when: function(e){ return (e.round||0) >= 20 ? [null] : []; } }
+ ];
+ var BY = {};
+ ALERTS.forEach(function(a){ BY[a.key] = a; });
+
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var pending = [];        /* offered to the GM, not yet armed */
+ var live = [];           /* armed, waiting to play or playing */
+ var seen = {};           /* condition id -> "offered" | "armed" | "dismissed" */
+ var showing = null, until = 0, host = null, qbox = null;
+
+ function idOf(a, u){ return a.key + ":" + (u && u.id ? u.id : "-"); }
+
+ /* Offer each newly-true condition ONCE. A condition that goes false clears
+    its memory, so the same character failing twice in a session is offered
+    twice -- but holding at a bad number is not re-offered every second. */
+ function scan(){
+  var e = eng(); if (!e) return;
+  var nowTrue = {};
+  ALERTS.forEach(function(a){
+   var subs = T(function(){ return a.when(e) || []; }, []);
+   subs.forEach(function(u){
+    var id = idOf(a, u);
+    nowTrue[id] = true;
+    if (seen[id]) return;
+    seen[id] = "offered";
+    pending.push({ id: id, key: a.key, unitId: u && u.id ? u.id : null,
+                   who: u ? u.name : "", at: Date.now() });
+   });
+  });
+  Object.keys(seen).forEach(function(id){
+   if (!nowTrue[id] && seen[id] !== "armed") delete seen[id];
+  });
+  pending = pending.filter(function(p){ return nowTrue[p.id]; });
+  paintQueue();
+ }
+
+ /* ---- the GM's console panel ------------------------------------------- */
+ function ensureQueue(){
+  if (qbox && qbox.isConnected) return qbox;
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return null;
+  qbox = document.createElement("div");
+  qbox.className = "bb-intq";
+  qbox.id = "bbIntQueue";
+  anchor.parentNode.insertBefore(qbox, anchor.nextSibling);
+  return qbox;
+ }
+ function paintQueue(){
+  var box = ensureQueue(); if (!box) return;
+  if (!pending.length && !live.length && !showing){ box.style.display = "none"; return; }
+  box.style.display = "";
+  var h = '<h4>Interrupt — waiting on you</h4>';
+  if (showing){
+   h += '<div class="bb-intq-row"><span class="bb-intq-t">' +
+        esc(BY[showing.key].title) + (showing.who ? " — " + esc(showing.who) : "") +
+        '</span><span class="bb-intq-s">on air</span>' +
+        '<button class="btn tiny cr" data-bbint="cut">CUT</button></div>';
+  }
+  pending.forEach(function(p){
+   var a = BY[p.key];
+   h += '<div class="bb-intq-row"><span class="bb-intq-t">' + esc(a.title) +
+        (p.who ? " — " + esc(p.who) : "") + '</span>' +
+        '<button class="btn tiny" data-bbint="arm" data-id="' + esc(p.id) + '">PUT ON AIR</button>' +
+        '<button class="btn tiny" data-bbint="skip" data-id="' + esc(p.id) + '">SKIP</button></div>';
+  });
+  box.innerHTML = h;
+  box.querySelectorAll("[data-bbint]").forEach(function(b){
+   b.onclick = function(){
+    var what = b.getAttribute("data-bbint"), id = b.getAttribute("data-id");
+    if (what === "cut"){ showing = null; until = 0; paint(); paintQueue(); return; }
+    var i = -1;
+    pending.forEach(function(p, k){ if (p.id === id) i = k; });
+    if (i < 0) return;
+    var p = pending.splice(i, 1)[0];
+    if (what === "arm"){ seen[p.id] = "armed"; live.push(p); }
+    else { seen[p.id] = "dismissed"; }
+    paintQueue();
+   };
+  });
+ }
+
+ /* ---- the stream side --------------------------------------------------- */
+ /* ONLY ON THE STREAM. __BB_STREAM is what separates the players' view from
+    the GM's console, and the overlay is never built on the console at all --
+    not hidden there, not built. An interrupt that blacked out the GM's own
+    screen every time they approved one would make the feature unusable by the
+    person operating it, and the GM already sees what is on air, with a CUT
+    button, in the queue panel. */
+ function ensureHost(){
+  if (!window.__BB_STREAM) return null;
+  if (host && host.isConnected) return host;
+  host = document.createElement("div");
+  host.className = "bb-int";
+  document.body.appendChild(host);
+  return host;
+ }
+ function paint(){
+  var h = ensureHost(); if (!h) return;
+  if (!showing){ h.className = "bb-int"; h.innerHTML = ""; return; }
+  var a = BY[showing.key];
+  var clip = window.__BB_ALERT_CLIPS[showing.key];
+  h.setAttribute("data-tone", a.tone);
+  h.className = "bb-int on";
+  h.innerHTML =
+   (clip ? '<img class="bb-int-clip" alt="" src="' + esc(clip) + '">' : "") +
+   '<div class="bb-int-scrim"></div>' +
+   '<div class="bb-int-bar t"></div><div class="bb-int-bar b"></div>' +
+   '<div class="bb-int-body">' +
+     '<div class="bb-int-kind">' + esc(a.kind) + '</div>' +
+     '<div class="bb-int-title">' + esc(a.title) + '</div>' +
+     (showing.who ? '<div class="bb-int-who">' + esc(showing.who) + '</div>' : "") +
+     '<div class="bb-int-line">' + esc(showing.line) + '</div>' +
+   '</div>';
+ }
+ function pump(){
+  var now = Date.now();
+  if (showing && now >= until){ showing = null; paint(); paintQueue(); }
+  if (!showing && live.length){
+   var p = live.shift(), a = BY[p.key];
+   var e = eng();
+   var u = p.unitId && e ? (e.units||[]).find(function(x){ return x.id === p.unitId; }) : null;
+   /* A manually fired alert -- an audition, or the GM calling one that no
+      stat triggered -- has no unit behind it, and `line` is written to read
+      a unit. Handing it a bare {} put the word "undefined" on the players'
+      screen. The stand-in carries whatever name was passed instead. */
+   p.line = T(function(){ return a.line(u || { name: p.who || "The subject",
+                                               pmf: 0, cyber: 100 }); }, a.title);
+   showing = p; until = now + (a.hold || 6000);
+   T(function(){ window.addLog && window.addLog("system",
+     "[INTERRUPT] " + a.title + (p.who ? " — " + p.who : "")); });
+   paint(); paintQueue();
+  }
+ }
+
+ setInterval(function(){ T(scan); T(pump); }, 800);
+
+ /* Exposed so the console can drive it, and so a clip can be auditioned
+    without waiting for a character to fall apart. */
+ window.__bbInterrupt = {
+  kinds: function(){ return ALERTS.map(function(a){
+    return { key: a.key, title: a.title, tone: a.tone, hold: a.hold,
+             hasClip: !!window.__BB_ALERT_CLIPS[a.key] }; }); },
+  pending: function(){ return pending.slice(); },
+  fire: function(key, who){
+   var a = BY[key]; if (!a) return false;
+   live.push({ id: key + ":manual", key: key, unitId: null, who: who || "" });
+   T(pump); return true;
+  },
+  cut: function(){ showing = null; until = 0; paint(); paintQueue(); return true; },
+  info: function(){ return { showing: showing ? showing.key : null,
+    pending: pending.length, live: live.length,
+    clips: Object.keys(window.__BB_ALERT_CLIPS) }; }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 53 -->
+
 </body>
 </html>

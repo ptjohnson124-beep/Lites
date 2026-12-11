@@ -1,0 +1,94 @@
+ONE sheet of SIX frames of a LOOPING full-screen alert texture, laid out as a
+grid THREE WIDE and TWO TALL, read left to right, top row then bottom row.
+Every cell is the same size and WIDESCREEN, about 3 wide to 2 tall. No gaps,
+no gutters, no borders and no frame numbers.
+
+It is called CONTROL LOST. It plays when a character's chrome has taken over
+from them -- two systems holding root on one body, both issuing orders.
+
+===========================================================================
+THIS IS A BACKGROUND. READ THIS BEFORE ANYTHING ELSE.
+===========================================================================
+This texture is never seen on its own. It plays full-screen BEHIND large
+headline text that is drawn over it live -- a title, a character's name and a
+line of explanation -- and that text is what the viewer is meant to read.
+
+Two things follow, and they are the whole brief:
+
+1. NO HEADLINE TEXT OF YOUR OWN. Do not write a warning, a word, a title or a
+   message anywhere in this image. Small incidental readout noise is welcome
+   -- rows of tiny illegible digits, meter ticks, serial fragments, bar
+   scales -- at a size nobody would try to read. If a piece of text could be
+   read from across a room, it is too big and it will collide with the real
+   headline.
+2. THE MIDDLE MUST STAY DARK AND QUIET. Picture an oval across the centre of
+   each cell, about 60% of the width and 45% of the height. Inside it: near
+   black, almost nothing happening, no bright shapes, no high contrast, no
+   busy detail. ALL of the activity lives in the outer margins -- the top
+   and bottom bands and the left and right thirds. The centre is where the
+   words go.
+
+===========================================================================
+PALETTE
+===========================================================================
+Violet and pale lilac only: #c9a6ff, #8a5cf0, #6a3fd0, plus a cold magenta
+#ff5ce1 used sparingly for the sharpest marks.
+Everything else is near-black: #05070c to #101520. There is no white light
+and no broad bright area anywhere. This plays at full screen in a dark room.
+
+===========================================================================
+WHAT IS IN IT
+===========================================================================
+- TWO LATTICES THAT DISAGREE. Across the outer margins, two fine rectilinear
+  grids are drawn over each other, one violet and one magenta, OFFSET by a
+  clear margin and very slightly rotated against each other so they never
+  line up. Thin lines, low brightness. This is the single clearest idea in
+  the image: two systems laid over one body, neither giving way.
+- STACKED DATA BANDS. Along the left and right thirds, horizontal bars of
+  flat violet at varying lengths and thicknesses, stacked like a readout.
+  Some solid, some broken into dashes.
+- ROOT CONFLICT MARKERS. In the top and bottom bands, a scattering of small
+  hard-edged violet brackets and chevrons, paired and facing each other, as
+  if two claims are bracketing the same address.
+- TINY ILLEGIBLE DIGITS in rows beside the bands, at a size nobody could read.
+
+===========================================================================
+HOW THE SIX FRAMES DIFFER
+===========================================================================
+1. HOME. Both lattices present, offset. Bands at their base lengths.
+2. The MAGENTA lattice jumps one step sideways; the violet one does not move.
+   Two or three bands change length.
+3. The VIOLET lattice jumps one step the OTHER way. Different bands change.
+4. BOTH lattices jump at once, further apart than they have been. The bracket
+   pairs in the margins all flip to face outward in this frame only.
+5. The lattices begin converging -- closer than frame 4 but still not aligned.
+   Brackets back to facing inward.
+6. Closer still, one step short of the frame 1 offset. Bands nearly at their
+   base lengths. This frame leads back into frame 1.
+
+Frame 6 must lead straight back into frame 1, so the loop closes without a
+jump. Whatever is travelling should be one step short of its frame 1 position
+in frame 6, not back at it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let the two lattices ever align or become one grid. They are never
+  reconciled; that is the point.
+- Do not draw circuitry, chips, motherboards or anything that reads as a
+  literal computer part.
+- Do not use green, cyan, amber or red anywhere.
+- Do not write any readable word, warning, title or message. No "WARNING", no
+  "ALERT", no "DANGER", no "ERROR", in any language or alphabet.
+- Do not brighten, fill or decorate the centre of the cells. It stays dark,
+  low-contrast and nearly empty in all six.
+- Do not use white or near-white over large areas. The brightest marks are
+  thin and small.
+- Do not draw a character, a creature, a face, a hand or a body.
+- Do not use photographic imagery, lens flare, bokeh, depth of field or
+  motion blur.
+- Do not put a border, vignette frame, gutter, caption bar or grid line
+  between the six cells.
+- Do not vary the framing, zoom or perspective between cells. The camera is
+  fixed and flat-on; only the content changes.
+- Do not number the frames or label the sheet.

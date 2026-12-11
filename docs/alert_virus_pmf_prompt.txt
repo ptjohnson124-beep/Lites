@@ -1,0 +1,97 @@
+ONE sheet of SIX frames of a LOOPING full-screen alert texture, laid out as a
+grid THREE WIDE and TWO TALL, read left to right, top row then bottom row.
+Every cell is the same size and WIDESCREEN, about 3 wide to 2 tall. No gaps,
+no gutters, no borders and no frame numbers.
+
+It is called CARRIER FAILING. It plays when a character carrying the WINGS
+virus has had their psycho-mental fortitude fall far enough that the thing
+they carry stops being dormant.
+
+===========================================================================
+THIS IS A BACKGROUND. READ THIS BEFORE ANYTHING ELSE.
+===========================================================================
+This texture is never seen on its own. It plays full-screen BEHIND large
+headline text that is drawn over it live -- a title, a character's name and a
+line of explanation -- and that text is what the viewer is meant to read.
+
+Two things follow, and they are the whole brief:
+
+1. NO HEADLINE TEXT OF YOUR OWN. Do not write a warning, a word, a title or a
+   message anywhere in this image. Small incidental readout noise is welcome
+   -- rows of tiny illegible digits, meter ticks, serial fragments, bar
+   scales -- at a size nobody would try to read. If a piece of text could be
+   read from across a room, it is too big and it will collide with the real
+   headline.
+2. THE MIDDLE MUST STAY DARK AND QUIET. Picture an oval across the centre of
+   each cell, about 60% of the width and 45% of the height. Inside it: near
+   black, almost nothing happening, no bright shapes, no high contrast, no
+   busy detail. ALL of the activity lives in the outer margins -- the top
+   and bottom bands and the left and right thirds. The centre is where the
+   words go.
+
+===========================================================================
+PALETTE
+===========================================================================
+Crimson and dark red only: #ff6b70, #d8343c, #7a1620, plus a dull orange
+#ff9a4d used only for the smallest marks.
+Everything else is near-black: #05070c to #101520. There is no white light
+and no broad bright area anywhere. This plays at full screen in a dark room.
+
+===========================================================================
+WHAT IS IN IT
+===========================================================================
+- HAZARD CHEVRONS. Heavy crimson chevrons, angled about 45 degrees, running
+  as a band across the TOP and the BOTTOM of each cell. Thick, flat, hard-
+  edged, evenly spaced. These are the strongest shapes in the image.
+- FALLING BAR METERS. Down the left and right thirds, vertical columns of
+  stacked rectangular segments, like a level meter -- most segments dark and
+  empty, a few lit crimson near the bottom of each column. They read as
+  something that has drained.
+- CONTAINMENT TICKS. Small crimson corner brackets and short rule marks
+  scattered in the outer margins, with rows of tiny illegible digits beside
+  them.
+- A SOFT DARK RED BLOOM leaking inward from the left and right EDGES only,
+  dark enough to stay well below the text, never reaching the centre.
+
+===========================================================================
+HOW THE SIX FRAMES DIFFER
+===========================================================================
+1. HOME. Chevron bands in place. Meters at their base levels.
+2. Both chevron bands step sideways by one chevron width, in OPPOSITE
+   directions, top band one way and bottom band the other. One meter drops a
+   segment.
+3. Chevrons step again. A second meter drops a segment. The edge bloom pushes
+   slightly further in.
+4. Chevrons step again. EVERY lit meter segment goes dark for this one frame
+   except the single lowest one. The bloom is at its furthest.
+5. The meters come back a little -- a few segments relit, fewer than frame 1.
+   Chevrons step. Bloom receding.
+6. Meters nearly back to their frame 1 levels; chevrons one step short of
+   their frame 1 position. This frame leads back into frame 1.
+
+Frame 6 must lead straight back into frame 1, so the loop closes without a
+jump. Whatever is travelling should be one step short of its frame 1 position
+in frame 6, not back at it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not make the chevrons yellow, or black-and-yellow. They are crimson on
+  near-black.
+- Do not draw a biohazard symbol, a radiation trefoil, a skull or any
+  recognised warning emblem.
+- Do not use violet, cyan, green or gold anywhere.
+- Do not write any readable word, warning, title or message. No "WARNING", no
+  "ALERT", no "DANGER", no "ERROR", in any language or alphabet.
+- Do not brighten, fill or decorate the centre of the cells. It stays dark,
+  low-contrast and nearly empty in all six.
+- Do not use white or near-white over large areas. The brightest marks are
+  thin and small.
+- Do not draw a character, a creature, a face, a hand or a body.
+- Do not use photographic imagery, lens flare, bokeh, depth of field or
+  motion blur.
+- Do not put a border, vignette frame, gutter, caption bar or grid line
+  between the six cells.
+- Do not vary the framing, zoom or perspective between cells. The camera is
+  fixed and flat-on; only the content changes.
+- Do not number the frames or label the sheet.
