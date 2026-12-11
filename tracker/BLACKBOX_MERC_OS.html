@@ -18230,6 +18230,7 @@ function resolvePmfBracketCheck(u,bracket){
  const pass=Math.random()*100<chance;
  addLog("system",u.name+" crosses the "+bracket+"% PMF threshold ("+label+") — Will of Faith check: "+chance+"% chance"+(pass?" — PASSES.":" — FAILS."));
  if(pass)return;
+ try{if(window.__bbWillFail)window.__bbWillFail(u,label);}catch(err){}
  if(bracket===80){u.statuses=u.statuses||[];u.statuses.push({n:"Reality Glitch"});addLog("system",u.name+" feels a tremor — minor, but noted.");}
  else if(bracket===60){
   u.statuses=u.statuses||[];u.statuses.push({n:"Reality Glitch"});u.realityGlitchPenalty=10;
@@ -18240,6 +18241,7 @@ function resolvePmfBracketCheck(u,bracket){
   const pass2=Math.random()*100<chance2;
   addLog("system",u.name+"'s second check: "+chance2+"% chance — "+(pass2?"PASSES.":"FAILS."));
   if(!pass2){
+   try{if(window.__bbWillFail)window.__bbWillFail(u,"imminent disassociation");}catch(err){}
    u.stunned=true;
    if(u.equipped&&u.equipped.length){const dropped=u.equipped.splice(Math.floor(Math.random()*u.equipped.length),1)[0];addLog("system","[WARN] "+u.name+" is Stunned for 1 round and drops "+dropped.name+".");}
    else addLog("system","[WARN] "+u.name+" is Stunned for 1 round.");
@@ -99023,6 +99025,11 @@ T(() => {
 .bb-int[data-tone="gold"] .bb-int-bar{color:var(--goldb)}
 .bb-int[data-tone="cyan"] .bb-int-bar{color:var(--cyanb)}
 .bb-int[data-tone="violet"] .bb-int-bar{color:#c9a6ff}
+/* Bone is deliberately not a system colour. The other four alerts are the
+   machine reporting on itself; this one is about a person not being there,
+   and a pale dead white reads as that in a way neon never does. */
+.bb-int[data-tone="bone"] .bb-int-kind,.bb-int[data-tone="bone"] .bb-int-title{color:#d8cbab}
+.bb-int[data-tone="bone"] .bb-int-bar{color:#8a7f66}
 /* Three hard steps, not a fade. Everything else in this build cuts. */
 @keyframes bbIntFlash{0%,100%{opacity:1}22%{opacity:.25}24%{opacity:1}
   46%{opacity:.3}48%{opacity:1}}
@@ -99077,6 +99084,22 @@ T(() => {
  /* WHAT IS WORTH INTERRUPTING FOR.
     `when` returns a subject unit or true for a standing condition. Keep this
     short: an interrupt that happens often is just a banner with extra steps. */
+ /* One of these is picked at random each time. The same words every time
+    would turn the most ominous alert in the set into furniture by the third
+    showing, and this is the one that fires most often. */
+ var WILL_LINES = [
+  "{n} lost it for a moment. The soul in there is running like a machine and " +
+  "the body is a flesh puppet taking instructions.",
+  "For a moment there was nobody home in {n}. Something kept the body upright " +
+  "and working while the owner was away.",
+  "{n}'s will gave. Whatever answers when a soul runs as machinery answered " +
+  "instead, and the flesh did as it was told.",
+  "{n} went somewhere the room isn't. The body stayed, stood to attention, " +
+  "and waited to be driven.",
+  "The save failed and {n} went quiet behind the eyes. What held the shape " +
+  "upright was not {n}."
+ ];
+
  var ALERTS = [
   { key: "cyberpsychosis", tone: "violet", kind: "Dual-control root conflict",
     title: "CONTROL LOST", hold: 7000,
@@ -99100,6 +99123,18 @@ T(() => {
       "Cuff telemetry cannot be trusted while it is."; },
     when: function(e){ return (e.units||[]).some(function(u){ return u.giga; })
              && !e.sparMode ? [null] : []; } },
+
+  /* EVENT-DRIVEN, not state-driven. A failed save is a thing that HAPPENS
+     and is then over; by the next poll there is nothing left to read off the
+     unit. So its `when` never returns anything and it is offered from the
+     failure site instead, through __bbWillFail below. */
+  { key: "will_fail", tone: "bone", kind: "Will of Faith \u2014 failed", hold: 7000,
+    title: "LOST, FOR A MOMENT",
+    /* Random here too, so an audition through fire() shows the variety the
+       real thing has rather than always the first line. */
+    line: function(u){ return WILL_LINES[Math.floor(Math.random()*WILL_LINES.length)]
+                              .replace(/\{n\}/g, u.name || "They"); },
+    when: function(){ return []; } },
 
   { key: "break", tone: "cyan", kind: "Structured economy", hold: 6000,
     title: "SYSTEM BREAK",
@@ -99137,7 +99172,9 @@ T(() => {
   Object.keys(seen).forEach(function(id){
    if (!nowTrue[id] && seen[id] !== "armed") delete seen[id];
   });
-  pending = pending.filter(function(p){ return nowTrue[p.id]; });
+  /* An event row describes something that already happened, so it must not
+     be dropped for no longer being true -- it never will be again. */
+  pending = pending.filter(function(p){ return p.event || nowTrue[p.id]; });
   paintQueue();
  }
 
@@ -99230,8 +99267,8 @@ T(() => {
       stat triggered -- has no unit behind it, and `line` is written to read
       a unit. Handing it a bare {} put the word "undefined" on the players'
       screen. The stand-in carries whatever name was passed instead. */
-   p.line = T(function(){ return a.line(u || { name: p.who || "The subject",
-                                               pmf: 0, cyber: 100 }); }, a.title);
+   p.line = p.lineOverride || T(function(){ return a.line(u || {
+     name: p.who || "The subject", pmf: 0, cyber: 100 }); }, a.title);
    showing = p; until = now + (a.hold || 6000);
    T(function(){ window.addLog && window.addLog("system",
      "[INTERRUPT] " + a.title + (p.who ? " — " + p.who : "")); });
@@ -99240,6 +99277,27 @@ T(() => {
  }
 
  setInterval(function(){ T(scan); T(pump); }, 800);
+
+ /* A FAILED WILL OF FAITH SAVE, under 70 PMF, SOMETIMES.
+    Called from both save sites. Three gates, in order, and all three matter:
+      - the save actually failed (the caller only calls on failure)
+      - PMF is under 70, so a strong character shrugging one off is not an event
+      - a roll, because this is the save that fails most often in the game and
+        an alert that fired every single time would stop meaning anything by
+        the second fight. The rate lives in a global so it can be tuned
+        without touching this file. */
+ window.__BB_WILL_ALERT_CHANCE = (typeof window.__BB_WILL_ALERT_CHANCE === "number")
+   ? window.__BB_WILL_ALERT_CHANCE : 0.35;
+ window.__bbWillFail = function(u, label){
+  if (!u || u.dead) return false;
+  var pmf = (typeof u.pmf === "number") ? u.pmf : 100;
+  if (pmf >= 70) return false;
+  if (Math.random() >= window.__BB_WILL_ALERT_CHANCE) return false;
+  var line = WILL_LINES[Math.floor(Math.random() * WILL_LINES.length)]
+             .replace(/\{n\}/g, u.name || "They");
+  if (label) line += "  (" + label + ", at " + Math.round(pmf) + " PMF)";
+  return window.__bbInterrupt.offer("will_fail", u, line);
+ };
 
  /* Exposed so the console can drive it, and so a clip can be auditioned
     without waiting for a character to fall apart. */
@@ -99252,6 +99310,17 @@ T(() => {
    var a = BY[key]; if (!a) return false;
    live.push({ id: key + ":manual", key: key, unitId: null, who: who || "" });
    T(pump); return true;
+  },
+  /* Put something in the GM's queue from outside -- for an alert that
+     describes an EVENT rather than a state. It still waits for approval;
+     nothing here is a way around that. */
+  offer: function(key, u, line){
+   if (!BY[key]) return false;
+   pending.push({ id: key + ":" + Date.now() + ":" + Math.random().toString(36).slice(2,6),
+                  key: key, unitId: u && u.id ? u.id : null,
+                  who: (u && u.name) || String(u || ""), event: true,
+                  lineOverride: line || null, at: Date.now() });
+   paintQueue(); return true;
   },
   cut: function(){ showing = null; until = 0; paint(); paintQueue(); return true; },
   info: function(){ return { showing: showing ? showing.key : null,

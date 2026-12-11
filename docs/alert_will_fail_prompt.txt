@@ -1,0 +1,105 @@
+ONE sheet of SIX frames of a LOOPING full-screen alert texture, laid out as a
+grid THREE WIDE and TWO TALL, read left to right, top row then bottom row.
+Every cell is the same size and WIDESCREEN, about 3 wide to 2 tall. No gaps,
+no gutters, no borders and no frame numbers.
+
+It is called LOST, FOR A MOMENT. It plays when a character has failed a Will
+of Faith save with their mind already low -- the moment their soul is running
+as machinery and the body is a puppet taking instructions.
+
+===========================================================================
+THIS IS A BACKGROUND. READ THIS BEFORE ANYTHING ELSE.
+===========================================================================
+This texture is never seen on its own. It plays full-screen BEHIND large
+headline text that is drawn over it live -- a title, a character's name and a
+line of explanation -- and that text is what the viewer is meant to read.
+
+Two things follow, and they are the whole brief:
+
+1. NO HEADLINE TEXT OF YOUR OWN. Do not write a warning, a word, a title or a
+   message anywhere in this image. Small incidental readout noise is welcome
+   -- rows of tiny illegible digits, meter ticks, serial fragments, bar
+   scales -- at a size nobody would try to read. If a piece of text could be
+   read from across a room, it is too big and it will collide with the real
+   headline.
+2. THE MIDDLE MUST STAY DARK AND QUIET. Picture an oval across the centre of
+   each cell, about 60% of the width and 45% of the height. Inside it: near
+   black, almost nothing happening, no bright shapes, no high contrast, no
+   busy detail. ALL of the activity lives in the outer margins -- the top
+   and bottom bands and the left and right thirds. The centre is where the
+   words go.
+
+===========================================================================
+PALETTE
+===========================================================================
+Bone and ash only: #d8cbab, #8a7f66, #4a4335, plus a dull dried-blood
+#6b2a28 used only for the smallest marks. Nothing here glows and nothing here
+is a system colour -- the other alerts are a machine reporting on itself, this
+one is about a person not being there.
+Everything else is near-black: #05070c to #101520. There is no white light
+and no broad bright area anywhere. This plays at full screen in a dark room.
+
+===========================================================================
+WHAT IS IN IT
+===========================================================================
+- PUPPET RIGGING WITH NOTHING ON IT. Thin bone-coloured lines hanging
+  straight down from the TOP EDGE of each cell, like marionette strings, of
+  differing lengths, ending in small open rings, hooks and cross-pieces --
+  and every one of them is empty. Nothing is attached. They stop in mid-air
+  in the upper margins and never reach the centre.
+- ARTICULATION POINTS. Scattered through the left and right thirds, small
+  bone diagrams of a JOINT on its own: a ball in a socket, a hinge, a pivot
+  with a pin through it. Drawn flat and clinical, like a parts catalogue,
+  each isolated with nothing connecting it to any other.
+- A CONTROL BAR. Across the very top, a single long horizontal bone bar with
+  the string anchor points marked along it -- the crossbar a puppeteer holds.
+  It is the only full-width element in the image.
+- DRIED MARKS. A very few small dull dark-red smudges and fingerprint-shaped
+  marks in the outer margins, old rather than wet.
+- Rows of tiny illegible bone-coloured digits beside the joint diagrams.
+
+===========================================================================
+HOW THE SIX FRAMES DIFFER
+===========================================================================
+1. HOME. Strings hanging slack and still. Joints as drawn. Control bar level.
+2. The CONTROL BAR tilts by a small amount. Every string shifts sideways
+   together, as one rig, exactly as far as the tilt would move them.
+3. The bar holds its tilt. Three or four strings go TAUT -- drawn dead
+   straight and slightly shorter -- while the rest stay slack.
+4. The bar tilts the OTHER way, past level. All the taut strings go slack at
+   once and two different ones pull taut. Two joint diagrams rotate a step.
+5. The bar returns toward level. Strings swing with it, lagging -- drawn at a
+   slight angle rather than straight down, as if still catching up.
+6. The bar one small step short of level, strings nearly vertical again and
+   nearly all slack, joints back to their frame 1 angles. This frame leads
+   back into frame 1.
+
+Frame 6 must lead straight back into frame 1, so the loop closes without a
+jump. Whatever is travelling should be one step short of its frame 1 position
+in frame 6, not back at it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not attach anything to the strings. No puppet, no figure, no doll, no
+  body, no hands. They hang empty and that is the entire point.
+- Do not draw a complete skeleton, a ribcage or a skull. The joints are
+  isolated parts in a catalogue, never assembled into anyone.
+- Do not make the dried-red marks wet, bright, dripping or splattered. They
+  are old, dull and small.
+- Do not use violet, cyan, gold, crimson or green anywhere.
+- Do not let the strings reach, cross or hang into the centre of the cells.
+- Do not write any readable word, warning, title or message. No "WARNING", no
+  "ALERT", no "DANGER", no "ERROR", in any language or alphabet.
+- Do not brighten, fill or decorate the centre of the cells. It stays dark,
+  low-contrast and nearly empty in all six.
+- Do not use white or near-white over large areas. The brightest marks are
+  thin and small.
+- Do not draw a character, a creature, a face, a hand or a body.
+- Do not use photographic imagery, lens flare, bokeh, depth of field or
+  motion blur.
+- Do not put a border, vignette frame, gutter, caption bar or grid line
+  between the six cells.
+- Do not vary the framing, zoom or perspective between cells. The camera is
+  fixed and flat-on; only the content changes.
+- Do not number the frames or label the sheet.

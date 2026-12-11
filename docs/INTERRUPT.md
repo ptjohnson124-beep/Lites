@@ -26,8 +26,37 @@ The table decides what is *worth offering*. The GM decides what is true.
 | `virus_pmf` — CARRIER FAILING | crimson | `hasWingsVirus(u)` and `pmf < 30`, alive | 7 s |
 | `giga` — TELEMETRY COMPROMISED | gold | any unit with `giga`, outside spar mode | 6 s |
 | `break` — SYSTEM BREAK | cyan | round 20 or later | 6 s |
+| `will_fail` — LOST, FOR A MOMENT | bone | a failed Will of Faith save, under 70 PMF, on a roll | 7 s |
 
-Each condition is offered **once**. A condition that goes false clears its
+## The will-save alert is an EVENT, not a state
+
+The other four read the engine every 800 ms and offer anything newly true. A
+failed save cannot work that way: it happens and is then over, and by the next
+poll there is nothing left on the unit to read. So `will_fail` is offered from
+the failure site itself — both of them, the bracket-crossing check and the
+DC15 second check — through `window.__bbWillFail(u, label)`.
+
+Three gates, in order, all of which matter:
+
+1. the save actually failed (the hook is only called on failure)
+2. **PMF is under 70** — a strong character shrugging one off is not an event
+3. **a roll**, default 35%. This is the save that fails most often in the
+   game, and an alert that fired every single time would stop meaning
+   anything by the second fight. Tune it live with
+   `window.__BB_WILL_ALERT_CHANCE = 0.5` — no rebuild.
+
+Measured over 400 failures at 45 PMF: 130 offered, 33%. Over 200 failures at
+85 PMF: none, as intended.
+
+Its line is picked at random from five, because this is the one that fires
+most often and the same words every time would turn the most ominous alert in
+the set into furniture by the third showing. The failed save's own label and
+the character's PMF are appended — *"(slight disorientation, at 45 PMF)"*.
+
+Event rows are exempt from the scan's "still true?" filter, since they
+describe something that already happened and never will be true again.
+
+Each state condition is offered **once**. A condition that goes false clears its
 memory, so the same character failing twice in a session is offered twice —
 but a character *holding* at a bad number is not re-offered every second.
 **SKIP** dismisses one without airing it.
