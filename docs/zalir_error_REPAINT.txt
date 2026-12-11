@@ -1,0 +1,94 @@
+=== REPAINT. SEND IN THE SAME CHAT, WITH THE LAST IMAGE ATTACHED. ===
+
+This drawing is right and I am keeping it. Do not redraw it, do not
+restage it, do not change the character. Repaint the THREE things listed
+below and leave everything else pixel-identical.
+
+===========================================================================
+DO NOT CHANGE — these are correct
+===========================================================================
+- The pose, the framing, the size and the position of the figure.
+- His face on the intact side, his hair, his skin tone, his pale eyes.
+- The halo: one thin flat gunmetal circle behind his head.
+- His arms and legs: slim prosthetics, limb-shaped, desert-pale casing over
+  gunmetal with the green hairline in the seams. These are exactly right.
+- The blood on his right forearm and hand: dark, matte, tacky, not his.
+- The white tee, the boots, the white background.
+
+===========================================================================
+CHANGE 1 — PANTS, NOT SHORTS
+===========================================================================
+Replace the shorts with FULL-LENGTH TROUSERS, cut for a kid and cut for the
+desert: loose through the thigh, gathered and tucked into the boot tops,
+dark with the same sand-dust wear as the jacket.
+
+They are worn OVER his prosthetic legs, so the machine is hidden from the
+knee up and only the lower shin and ankle show above the boot. Leave the
+visible section of leg exactly as it is drawn now.
+
+===========================================================================
+CHANGE 2 — THE JACKET IS DUSTWALKER
+===========================================================================
+He is Masadi — a Dustwalker, desert nomads who guide people dune to dune,
+and whose line about them is "every Dustwalker who showed us the safe
+dune." His jacket should say that without a single word written on it.
+
+Keep the shape and the black. Add, in sun-bleached sand and ochre thread:
+- A SAND-SCARF, loose at the collar and over one shoulder, long enough that
+  one end hangs to his chest. Soft, worn, fraying at the edge. It is the
+  largest new element.
+- THE ROUTE STITCHING: along the outside of one sleeve, from shoulder to
+  cuff, a single line of small hand-stitched marks — short bars and dots at
+  irregular spacing, like a tally. It is a map of safe dunes, stitched into
+  the coat by somebody who walked them. Hand-done, uneven, not printed.
+- A SUN-BLEACHED PATCH on the chest where a sect badge used to be: the
+  fabric around it faded, the square underneath still dark. The badge
+  itself is gone.
+- Dust worn into the seams and the hem, paler than the cloth.
+
+Nothing here is neat, military, armoured or branded. It is travelling
+clothes that somebody has lived in.
+
+===========================================================================
+CHANGE 3 — THE SPLIT IS COLOUR AND STATIC, NOT GREY
+===========================================================================
+This is the most important change. At the moment the open half of his face
+is flat grey bars and it reads as calm. It should read as something getting
+out.
+
+- Remove the grey. The open half is now RAW COLOUR: hard-edged vertical
+  bands of hot magenta, cyan, white and a sick yellow-green, the same
+  placeholder colours the other Errors are built from. Flat, saturated,
+  no blending, bands of differing widths.
+- STATIC IS BREACHING OUT OF IT. Along the peeled edge — the seam where his
+  face has lifted — fine broken static is ERUPTING OUTWARD into the air
+  past the outline of his head: tiny hard specks and short broken dashes in
+  those same colours, dense at the seam and thinning as they get further
+  out, reaching two or three centimetres clear of his face. It is coming
+  OUT of him, not laid over him.
+- The static appears NOWHERE ELSE in the drawing. Not over his body, not
+  over the background, not over the intact half of his face. Only at that
+  seam and only erupting from it.
+- The eye on the open side still sits in the colour, still works, still
+  aimed at the viewer. Keep it.
+- The lifted piece of face still curls forward with his skin tone and
+  eyebrow printed on it. Keep it.
+- The intact half stays completely clean and completely calm. The contrast
+  between the two halves is the whole effect: one of them is a quiet kid
+  and the other is a broadcast.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not restage, re-pose, re-frame or resize the figure.
+- Do not change the intact half of his face in any way.
+- Do not put static, scanlines, RGB split or noise anywhere except erupting
+  from the peeled seam.
+- Do not make the colour bands glow, bloom or blur. Flat and hard-edged.
+- Do not write any text, symbol, letter or number on the jacket. The route
+  stitching is marks, not writing.
+- Do not armour the jacket or add plates, pauldrons or hardware to it.
+- Do not shorten the trousers or show the thigh prosthetics through them.
+- Do not add a wound, cut, tear or any anatomy under the lifted skin.
+- Do not change the blood, the halo, the limbs or the boots.
+- Do not draw a dark background. It stays pure white.
