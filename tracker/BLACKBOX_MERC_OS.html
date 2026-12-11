@@ -100808,5 +100808,491 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 59 -->
 
+<!-- BEGIN BLACKBOX PASS 60 — MIRA: THE PROBABILITY PROTOCOL -->
+<style>
+.bb-mira{margin-top:8px;border:1px solid #6a3fd0;background:rgba(201,166,255,.08);padding:6px 9px;
+  font-family:var(--mono);font-size:10px}
+.bb-mira h4{margin:0 0 5px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#c9a6ff;
+  display:flex;justify-content:space-between}
+.bb-mira-row{display:flex;gap:6px;align-items:center;padding:3px 0;flex-wrap:wrap;
+  border-top:1px solid rgba(255,255,255,.06)}
+.bb-mira-row:first-of-type{border-top:0}
+.bb-mira-l{flex:1;min-width:120px;color:var(--ice)}
+.bb-mira-t{font-size:8px;letter-spacing:.12em;color:var(--faint)}
+</style>
+<script>
+/* MIRA — THE PROBABILITY PROTOCOL.
+ *
+ * Everything else in this build resolves forward: a roll happens, a result
+ * is written, the log records it and the fight moves on. Mira does not play
+ * that game. The Protocol reaches back into a result that has already been
+ * written and takes a different one, and the field re-renders around the
+ * version it should have been.
+ *
+ * It is openly, deliberately overpowered. That is the brief and it is also
+ * the only honest way to build it -- a history-alteration power that costs
+ * what a strong attack costs is not history alteration, it is a reroll with
+ * set dressing. So it is expensive in a currency nothing else in the build
+ * spends, and the cost is the design:
+ *
+ *   IT IS PAID IN HER OWN PAST. Every use burns a PRECEDENT. She starts a
+ *   fight with three. They do not come back during it. When they are gone
+ *   she cannot do it again, however much MF is on the table.
+ *
+ *   IT COSTS CERTAINTY. Each use permanently widens her DIVERGENCE, and
+ *   every point of it is a point of chance that the NEXT edit lands on a
+ *   version nobody wanted -- including her. At 0 she is exact. At 60 she is
+ *   a coin.
+ *
+ *   IT IS NOT FREE TO THE ROOM. Frequency Tension jumps 12 every time. The
+ *   Choir hears a timeline being rewritten; that is the sound it is made
+ *   of.
+ *
+ * FOUR EDITS, smallest to largest, and the last one is the boss-stage move.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var esc = function(x){ return String(x==null?"":x).replace(/[&<>"]/g,function(c){
+   return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+ var live = function(u){ return u && !u.dead && !u.benched; };
+ var clamp = function(v,a,b){ return Math.max(a,Math.min(b,v)); };
+
+ var START_PRECEDENTS = 3, DIVERGENCE_CAP = 60;
+
+ function mira(){ var e = eng(); if (!e) return null;
+  return (e.units||[]).find(function(u){ return /^Mira\b|Mira /.test(u.name||"") && live(u); }) || null; }
+ function init(u){
+  if (u.precedents == null) u.precedents = START_PRECEDENTS;
+  if (u.divergence == null) u.divergence = 0;
+  return u;
+ }
+
+ var EDITS = {
+  "unsay": { label:"UNSAY IT", mf:14, prec:1, div:8,
+   d:"The smallest edit she makes. One thing that landed, did not. The damage is returned, the status it applied never applied, and the log line stays because she does not get to hide it.",
+   run:function(M, t){
+    if (!t) return "nobody named";
+    var back = Math.round((t.hpMax||100) * 0.18);
+    T(function(){ window.setHpDirectly ? window.setHpDirectly(t, Math.min(t.hpMax||999,(t.hp||0)+back)) : (t.hp = (t.hp||0)+back); });
+    t.statuses = (t.statuses||[]).slice(0, Math.max(0,(t.statuses||[]).length-2));
+    t.dead = false; t.down = false;
+    return t.name + " was not hit. " + back + " of it is given back and the last two things done to them never happened.";
+   }},
+  "reread": { label:"READ IT AGAIN", mf:18, prec:1, div:10,
+   d:"She takes the roll back and reads the other number. Whoever she names acts again, immediately, with advantage that was always there.",
+   run:function(M, t){
+    if (!t) return "nobody named";
+    t.statuses = t.statuses||[];
+    t.statuses.push({ n:"Read Again" });
+    t.mf = (t.mf||0) + 10;
+    return t.name + " goes again. The first attempt is not spoken of because in this version there was not one.";
+   }},
+  "neverwas": { label:"IT NEVER WAS", mf:26, prec:2, div:16,
+   d:"A thing on the field stops having been built, summoned or installed. A standing work, a graft, a status, a summon — it is removed from the version of events everyone is standing in.",
+   run:function(M, t){
+    var done = [];
+    T(function(){
+     var w = (window.__bbWorks ? window.__bbWorks.list() : []).filter(function(x){ return x.side !== M.side; })[0];
+     if (w){ window.__bbWorks.damage(w.id, 99999); done.push("the " + w.name + " was never stood up"); }
+    });
+    if (t){
+     var n = (t.statuses||[]).length;
+     t.statuses = [];
+     if (n) done.push(n + " thing(s) on " + t.name + " never happened");
+     T(function(){ if (window.__bbSubj) window.__bbSubj.absolve(t.name); });
+    }
+    return done.length ? done.join(", ") + "." : "nothing on the field admits to having been built.";
+   }},
+  "sisterline": { label:"THE SISTER-LINE", mf:40, prec:3, div:26, boss:true,
+   d:"THE BOSS-STAGE EDIT. She stops editing events and edits the branch. Every hostile is moved into the version where they lost this fight an hour ago: real damage out of a battle nobody present remembers, every conversion undone, every work on their side unbuilt. It costs her every precedent she has left and most of what she is.",
+   run:function(M){
+    var e = eng(); var hit = 0, tot = 0;
+    (e.units||[]).filter(function(u){ return u.side !== M.side && live(u); }).forEach(function(u){
+     var dmg = Math.round(((u.hpMax||u.integMax||120)) * 0.42);
+     tot += dmg; hit++;
+     T(function(){ window.applyDamageToTarget(e, M, u, dmg, -1, "special"); });
+     u.statuses = (u.statuses||[]).filter(function(x){ return x.n !== "Engine Suppressed"; });
+    });
+    T(function(){
+     (e.units||[]).filter(function(u){ return u.side === M.side; }).forEach(function(u){
+      if (window.__bbSubj) window.__bbSubj.absolve(u.name);
+     });
+     (window.__bbWorks ? window.__bbWorks.list() : []).filter(function(w){ return w.side !== M.side; })
+      .forEach(function(w){ window.__bbWorks.damage(w.id, 99999); });
+    });
+    return "the other side lost this fight an hour ago — " + tot + " across " + hit +
+           " of them, out of a battle nobody standing here remembers. Every conversion on her side is undone.";
+   }}
+ };
+
+ function use(key, targetName){
+  var M = mira(); if (!M) return { ok:false, why:"Mira is not on the field" };
+  init(M);
+  var ed = EDITS[key]; if (!ed) return { ok:false, why:"no such edit" };
+  if ((M.precedents||0) < ed.prec)
+   return { ok:false, why:"she has " + (M.precedents||0) + " precedent(s) left and this costs " + ed.prec };
+  if ((M.mf||0) < ed.mf)
+   return { ok:false, why:"needs " + ed.mf + " MF, she has " + Math.round(M.mf||0) };
+  var e = eng();
+  var t = targetName ? (e.units||[]).find(function(u){ return (u.name||"").indexOf(targetName) >= 0; }) : null;
+
+  /* DIVERGENCE IS CHECKED BEFORE THE EDIT, NOT AFTER. The cost she has
+     already paid is what threatens this one -- that is what makes spending
+     the third precedent frightening rather than merely expensive. */
+  var slip = Math.random()*100 < (M.divergence||0);
+  M.mf -= ed.mf; M.precedents -= ed.prec;
+  M.divergence = clamp((M.divergence||0) + ed.div, 0, DIVERGENCE_CAP);
+  T(function(){ if (window.__bbFT) window.__bbFT.set(window.__bbFT.value() + 12); });
+
+  if (slip){
+   /* THE VERSION NOBODY WANTED. It still happens -- she does not get her
+      precedent back -- it just happens to the wrong side of the room. */
+   var ally = (e.units||[]).filter(function(u){ return u.side === M.side && live(u) && u !== M; });
+   var victim = ally[Math.floor(Math.random()*ally.length)] || M;
+   var harm = Math.round((victim.hpMax||120) * 0.2);
+   T(function(){ window.applyDamageToTarget(e, M, victim, harm, -1, "special"); });
+   log("[PROBABILITY PROTOCOL — DIVERGENT] " + M.name + " reaches for " + ed.label +
+       " and lands in a version where it went to " + victim.name + " instead — " + harm +
+       ". Divergence " + M.divergence + ". The precedent is spent either way.");
+   T(function(){ window.speak && window.speak("satan", "SHE IS NOT READING THE SAME PAGE AS THE REST OF YOU."); });
+   T(function(){ window.__bbLitany && window.__bbLitany.fire("ambient", M); });
+   T(paint);
+   return { ok:true, diverged:true, victim:victim.name, precedentsLeft:M.precedents, divergence:M.divergence };
+  }
+
+  var told = T(function(){ return ed.run(M, t); }, "the edit takes.");
+  log("[PROBABILITY PROTOCOL — " + ed.label + "] " + told +
+      " (" + ed.mf + " MF, " + ed.prec + " precedent" + (ed.prec>1?"s":"") +
+      ", divergence now " + M.divergence + ", " + M.precedents + " left.)");
+  if (ed.boss){
+   T(function(){ window.__bbLitany && window.__bbLitany.flash("SHE EDITED THE BRANCH"); });
+   T(function(){ window.speak && window.speak("satan", "THE SISTER-SIGNAL REWROTE THE HOUR. WE FELT IT FROM HERE."); });
+  }
+  T(paint);
+  return { ok:true, diverged:false, told:told, precedentsLeft:M.precedents, divergence:M.divergence };
+ }
+
+ /* ---- the GM's panel --------------------------------------------------- */
+ var box = null;
+ function paint(){
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return;
+  var M = mira();
+  if (!box || !box.isConnected){
+   box = document.createElement("div"); box.className = "bb-mira"; box.id = "bbMira";
+   anchor.parentNode.insertBefore(box, anchor);
+  }
+  if (!M){ box.style.display = "none"; return; }
+  init(M);
+  box.style.display = "";
+  box.innerHTML = "<h4>Probability Protocol <span>" + M.precedents + " PRECEDENT · DIVERGENCE " +
+    M.divergence + "%</span></h4>" +
+   Object.keys(EDITS).map(function(k){ var ed = EDITS[k];
+    var can = (M.precedents||0) >= ed.prec && (M.mf||0) >= ed.mf;
+    return '<div class="bb-mira-row"><span class="bb-mira-l">' + esc(ed.label) +
+      ' <span class="bb-mira-t">' + ed.mf + 'MF · ' + ed.prec + 'P · +' + ed.div + ' div</span></span>' +
+      '<button class="btn tiny' + (ed.boss ? " cr" : "") + '" ' + (can?"":"disabled ") +
+      'data-bbmira="' + k + '">RUN</button></div>';
+   }).join("");
+  box.querySelectorAll("[data-bbmira]").forEach(function(b){
+   b.onclick = function(){
+    var r = use(b.getAttribute("data-bbmira"), null);
+    if (!r.ok) T(function(){ window.toast && window.toast(r.why); });
+    paint();
+   };
+  });
+ }
+ setInterval(function(){ T(paint); }, 1800);
+
+ window.__bbMira = {
+  edits: function(){ return Object.keys(EDITS).map(function(k){
+    return { id:k, label:EDITS[k].label, mf:EDITS[k].mf, precedents:EDITS[k].prec,
+             divergence:EDITS[k].div, boss:!!EDITS[k].boss, does:EDITS[k].d }; }); },
+  state: function(){ var M = mira(); if (!M) return null; init(M);
+    return { name:M.name, mf:Math.round(M.mf||0), precedents:M.precedents, divergence:M.divergence }; },
+  use: use,
+  restore: function(){ var M = mira(); if (!M) return null;
+    M.precedents = START_PRECEDENTS; M.divergence = 0; T(paint);
+    log("[PROBABILITY PROTOCOL] Mira's precedents are restored. A new fight is a new history.");
+    return this.state(); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 60 -->
+
+<!-- BEGIN BLACKBOX PASS 61 — WHAT A BLOW ACTUALLY TAKES -->
+<script>
+/* MAIMING — blows that cost a part rather than a number.
+ *
+ * The build already had Blinded, Grabbed and Knocked Down as statuses that
+ * something could apply. What it did not have was a reason for a hit to
+ * produce one: damage went in, a number came out, and where the blow landed
+ * never decided anything beyond its multiplier.
+ *
+ * This reads the blow -- where it went, what it was made of, whether it
+ * crit -- and sometimes takes a piece. Each injury is a real, lasting
+ * penalty with a named cause, and every one of them is survivable, because
+ * a maiming system that mostly kills is a death system with extra words.
+ *
+ *   HAND TAKEN      slash or pierce, hand or arm. Drops what is held,
+ *                   -18 ATK. A graft hand is taken first -- she can
+ *                   rebuild those.
+ *   BLINDED         any hit to the head on a crit. -15 EVA, -20 hit.
+ *   WINDED          blunt to the stomach, or any crit to it. Loses the
+ *                   next retaliation entirely; cannot clash while it holds.
+ *   SWEPT           blunt to the legs. Knocked Down, and the attacker is
+ *                   owed an immediate follow-up.
+ *   HAMSTRUNG       slash to the legs. -25 EVA until something repairs it.
+ *
+ * FREQUENCY TENSION RAISES THE ODDS of all of it. A fight that has been
+ * running an hour is a fight where people are getting taken apart, which is
+ * the same curve everything else in PASS 54 rides.
+ */
+(function(){
+ "use strict";
+ var T = function(fn,d){ try { return fn(); } catch(e){ return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var ft = function(){ return T(function(){ return window.__bbFT.value(); }, 0); };
+
+ var INJ = {
+  hand:   { n:"Hand Taken",  say:"takes the hand off at the wrist",  eva:0,  atk:-18, hit:0 },
+  blind:  { n:"Blinded",     say:"opens them across the eyes",        eva:-15,atk:0,   hit:-20 },
+  winded: { n:"Winded",      say:"folds them around it",              eva:-6, atk:0,   hit:0 },
+  swept:  { n:"Swept",       say:"takes the legs out from under them",eva:-10,atk:0,   hit:0 },
+  hamstrung:{n:"Hamstrung",  say:"opens the back of the leg",         eva:-25,atk:0,   hit:0 }
+ };
+
+ function part(u, graftIdx){
+  /* The engine passes a graft index on a called shot. Anything else is read
+     off the blow itself, so an uncalled hit can still take something. */
+  var g = (graftIdx != null && graftIdx >= 0) ? ((u.grafts||[])[graftIdx]) : null;
+  var nm = g ? String(g.name||"") : "";
+  if (/head|helm|skull|eye|mask|optic/i.test(nm)) return "head";
+  if (/arm|hand|grasp|claw|fist/i.test(nm))       return "arm";
+  if (/leg|knee|foot|hock|shin/i.test(nm))        return "leg";
+  if (/core|chest|torso|spine|gut|stomach/i.test(nm)) return "body";
+  return null;
+ }
+
+ function apply(u, key, by){
+  var d = INJ[key]; if (!d || !u) return false;
+  u.statuses = u.statuses || [];
+  if (u.statuses.some(function(x){ return x.n === d.n; })) return false;
+  u.statuses.push({ n: d.n });
+  /* INJURIES DEGRADE, THEY DO NOT DELETE. Flat subtraction took Cole from
+     34 EVA to 1 on two maims -- a character who can never dodge again is
+     not maimed, he is finished, and the point of this system is that every
+     one of these is survivable. Each stat keeps a floor of 30% of what it
+     was before anything was taken, recorded once so the floor cannot drift
+     down as more injuries land. */
+  if (u.evaBase == null) u.evaBase = (u.eva||30);
+  if (u.atkBase == null) u.atkBase = (u.atk||10);
+  if (d.eva) u.eva = Math.max(Math.round(u.evaBase*0.3), (u.eva||30) + d.eva);
+  if (d.atk) u.atk = Math.max(Math.round(u.atkBase*0.3), (u.atk||10) + d.atk);
+  if (d.hit) u.hitPenalty = (u.hitPenalty||0) + d.hit;
+
+  if (key === "hand"){
+   /* A graft hand goes before a real one. Yaviel can rebuild a graft. */
+   var gi = (u.grafts||[]).findIndex(function(g){ return g && (g.hp||0) > 0 && /arm|hand|grasp|claw|fist/i.test(g.name||""); });
+   if (gi >= 0){ u.grafts[gi].hp = 0;
+    log("[MAIMED] " + (by?by.name+" ":"") + d.say + " — " + u.name + "'s " + u.grafts[gi].name +
+        " comes off instead of the hand. It can be rebuilt. The hand could not have been."); }
+   else { var dropped = (u.equipped||[]).shift();
+    log("[MAIMED] " + (by?by.name+" ":"") + d.say + " — " + u.name +
+        (dropped ? " drops " + dropped.name + "." : ".") + " -18 ATK, and it does not grow back."); }
+  } else if (key === "swept"){
+   if (!u.statuses.some(function(x){ return x.n==="Knocked Down"; })) u.statuses.push({ n:"Knocked Down" });
+   if (by) by.owedFollowUp = true;
+   log("[SWEPT] " + (by?by.name+" ":"") + d.say + ". " + u.name + " is down and " +
+       (by ? by.name + " is owed the follow-up." : "the follow-up is there for the taking."));
+  } else if (key === "winded") {
+   u.noRetalUntil = ((eng()||{}).round || 0) + 1;
+   log("[WINDED] " + (by?by.name+" ":"") + d.say + ". " + u.name +
+       " loses the next retaliation outright and cannot meet anything until they have their breath.");
+  } else {
+   log("[MAIMED] " + (by?by.name+" ":"") + d.say + " — " + u.name + " is " + d.n + ".");
+  }
+  T(function(){ window.__bbLitany && window.__bbLitany.fire("refusedeath", u); });
+  return true;
+ }
+
+ /* ---- read every blow -------------------------------------------------- */
+ var oDmg = window.applyDamageToTarget;
+ if (typeof oDmg === "function"){
+  window.applyDamageToTarget = function(e, attacker, target, dmg, graftIdx, actKind){
+   var res = oDmg.call(this, e, attacker, target, dmg, graftIdx, actKind);
+   T(function(){
+    if (!target || !attacker || attacker === target) return;
+    if (target.dead || target.down) return;
+    if (actKind === "clash" || actKind === "work" || actKind === "frequency") return;
+    var kind = String(actKind || "").toLowerCase();
+    var where = part(target, graftIdx);
+    var crit = !!(window.__bbResolveCtx && window.__bbResolveCtx.crit);
+    /* Big hits and crits are what take a piece; a graze never does. */
+    var big = dmg >= Math.max(18, (target.hpMax || 120) * 0.14);
+    if (!big && !crit) return;
+    var base = (crit ? 0.22 : 0.09) + (ft()/100) * 0.14;
+    if (Math.random() >= base) return;
+
+    var pick = null;
+    if (where === "arm" && /slash|pierce|strike/.test(kind)) pick = "hand";
+    else if (where === "head" && crit) pick = "blind";
+    else if (where === "body" && (/blunt/.test(kind) || crit)) pick = "winded";
+    else if (where === "leg" && /blunt|slam/.test(kind)) pick = "swept";
+    else if (where === "leg" && /slash/.test(kind)) pick = "hamstrung";
+    else if (crit){
+     var any = ["hand","blind","winded","swept","hamstrung"];
+     pick = any[Math.floor(Math.random()*any.length)];
+    }
+    if (pick) apply(target, pick, attacker);
+   });
+   return res;
+  };
+ }
+
+ window.__bbMaim = {
+  kinds: function(){ return Object.keys(INJ).map(function(k){
+    return { id:k, status:INJ[k].n, eva:INJ[k].eva, atk:INJ[k].atk, hit:INJ[k].hit }; }); },
+  apply: function(name, key){ var e = eng(); if (!e) return false;
+    var u = (e.units||[]).find(function(x){ return (x.name||"").indexOf(name)>=0; });
+    return u ? apply(u, key, null) : false; },
+  chanceAt: function(ftv, crit){ return +(((crit?0.22:0.09) + (ftv/100)*0.14).toFixed(3)); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 61 -->
+
+<!-- BEGIN BLACKBOX PASS 62 — YAVIEL FABRICATES -->
+<script>
+/* FABRICATION — the other half of an engineer.
+ *
+ * PASS 55 gave her a workshop and everything in it STANDS somewhere. An
+ * engineer who cannot make a thing a person CARRIES is half an engineer,
+ * so this is the other axis: weapons and grafts, made out of Scrap, handed
+ * to whoever needs them, and kept.
+ *
+ * AND A SIGNATURE, ON A CLOCK. Every third round she has done nothing else
+ * with, she finishes something that is not on any list -- a one-off out of
+ * whatever the fight has broken so far. It is deliberately not a menu: the
+ * point of the greatest engineer in the verse is that she turns up with
+ * something nobody specced.
+ */
+(function(){
+ "use strict";
+ var T = function(fn,d){ try { return fn(); } catch(e){ return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var live = function(u){ return u && !u.dead && !u.benched; };
+ var ft = function(){ return T(function(){ return window.__bbFT.value(); }, 0); };
+
+ function yaviels(){ var e = eng(); if (!e) return [];
+  return (e.units||[]).filter(function(u){ return live(u) && /yaviel|leivay/i.test(u.name||""); }); }
+
+ var MAKE = {
+  "cutter":  { scrap:6, kind:"weapon", name:"SALVAGE CUTTER",
+    make:function(){ return { name:"SALVAGE CUTTER", cat:"weapon", weaponType:"melee",
+      damageType:"slash", hp:60, hpMax:60, dmgMult:1.3, bonus:5,
+      st:"Cut down out of somebody else's wreck, in the time it took to argue about it." }; } },
+  "driver":  { scrap:7, kind:"weapon", name:"PILE DRIVER",
+    make:function(){ return { name:"PILE DRIVER", cat:"weapon", weaponType:"melee",
+      damageType:"blunt", hp:80, hpMax:80, dmgMult:1.5, bonus:3,
+      st:"No edge at all. It does not need one." }; } },
+  "armrig":  { scrap:8, kind:"graft", name:"SCRAP ARM RIG",
+    make:function(){ return { name:"SCRAP ARM RIG", cat:"graft", weaponType:"melee",
+      damageType:"blunt", hp:90, hpMax:90, dmgMult:1.2, bonus:4, scrap:true,
+      st:"Built to be hit with. Built, more to the point, to be rebuilt after." }; } },
+  "lungs":   { scrap:9, kind:"graft", name:"BELLOWS SET",
+    make:function(){ return { name:"BELLOWS SET", cat:"graft", hp:70, hpMax:70, scrap:true,
+      st:"Machine lungs. They breathe at exactly the wrong speed and they never stop." }; } }
+ };
+
+ /* The signature list is never offered -- it is what she hands over. */
+ var SIGNATURE = [
+  { name:"THE OFF-SWITCH, SMALLER", kind:"graft", hp:50,
+    st:"A hand-held version of the thing she is proudest of. It shuts one engine for one round and she will not say how." },
+  { name:"SOMEBODY ELSE'S HALO", kind:"graft", hp:65,
+    st:"Cut off a Cantor and re-seated as a brace. It still hums the note. She has stopped finding that funny." },
+  { name:"THE ARGUMENT", kind:"weapon", hp:75, dmgMult:1.45, damageType:"frequency",
+    st:"She built it during a disagreement and named it after the disagreement." },
+  { name:"VERGIL'S SPARE", kind:"graft", hp:60,
+    st:"It is not for Vergil. She has not explained why it is called that and nobody has pushed it." },
+  { name:"NINE POUNDS OF RECKONING", kind:"weapon", hp:95, dmgMult:1.6, damageType:"blunt",
+    st:"She weighed it. That is the weight. That is the whole name." },
+  { name:"THE PART THAT WAS LEFT OVER", kind:"graft", hp:55,
+    st:"Every build she has ever done has had one. This is all of them." }
+ ];
+
+ function give(u, item, to){
+  var t = to || u;
+  if (item.cat === "graft" || item.kind === "graft"){
+   t.grafts = t.grafts || []; t.grafts.push(item);
+  } else {
+   t.equipped = t.equipped || []; t.equipped.push(item);
+  }
+  return t;
+ }
+
+ function fabricate(u, key, toName){
+  var m = MAKE[key]; if (!m) return { ok:false, why:"no such pattern" };
+  if ((u.scrap||0) < m.scrap) return { ok:false, why:"needs " + m.scrap + " Scrap, has " + (u.scrap||0) };
+  var e = eng();
+  var to = toName ? (e.units||[]).find(function(x){ return (x.name||"").indexOf(toName)>=0; }) : u;
+  u.scrap -= m.scrap;
+  var item = m.make();
+  give(u, item, to || u);
+  log("[FABRICATED] " + u.name + " makes " + item.name + " out of " + m.scrap +
+      " Scrap and puts it in " + ((to&&to!==u) ? to.name + "'s hands" : "her own kit") + ". " + item.st);
+  return { ok:true, item:item.name, to:(to||u).name, scrapLeft:u.scrap };
+ }
+
+ /* ---- the signature, every third round -------------------------------- */
+ function tick(){
+  var e = eng(); if (!e) return;
+  yaviels().forEach(function(u){
+   u.sigClock = (u.sigClock||0) + 1;
+   if (u.sigClock < 3) return;
+   u.sigClock = 0;
+   var pool = SIGNATURE.filter(function(s){
+    return !((u.grafts||[]).concat(u.equipped||[]).some(function(x){ return x && x.name === s.name; })); });
+   if (!pool.length) return;
+   var s = pool[Math.floor(Math.random()*pool.length)];
+   /* It runs hotter the louder the field is, because she is working off
+      what the fight has broken and a hot fight breaks more. */
+   var boost = 1 + (ft()/100) * 0.35;
+   var item = { name:s.name, cat:(s.kind==="graft"?"graft":"weapon"),
+                hp:Math.round(s.hp*boost), hpMax:Math.round(s.hp*boost), scrap:true, st:s.st };
+   if (s.dmgMult){ item.weaponType = "melee"; item.damageType = s.damageType || "blunt";
+     item.dmgMult = +(s.dmgMult*boost).toFixed(2); item.bonus = 4; }
+   give(u, item, u);
+   log("[SHE FINISHED SOMETHING] " + u.name + " puts down " + s.name + " — " +
+       item.hpMax + " HP" + (item.dmgMult ? ", x" + item.dmgMult : "") +
+       ". Nobody specced this. " + s.st);
+   T(function(){ window.speak && window.speak("blackbox", u.name.toUpperCase() + " HAS FINISHED SOMETHING."); });
+  });
+ }
+ var oNext = window.nextRound;
+ if (typeof oNext === "function"){
+  window.nextRound = function(){ var r = oNext.apply(this, arguments); T(tick); return r; };
+ }
+
+ window.__bbFab = {
+  patterns: function(){ return Object.keys(MAKE).map(function(k){
+    return { id:k, name:MAKE[k].name, scrap:MAKE[k].scrap, kind:MAKE[k].kind }; }); },
+  signatures: function(){ return SIGNATURE.map(function(s){ return s.name; }); },
+  make: function(key, toName, who){
+   var list = yaviels(); var u = who ? list.find(function(x){ return (x.name||"").indexOf(who)>=0; }) : list[0];
+   return u ? fabricate(u, key, toName) : { ok:false, why:"no Yaviel on the field" };
+  },
+  clock: function(){ return yaviels().map(function(u){ return u.name + " " + (u.sigClock||0) + "/3"; }); },
+  tick: function(){ T(tick); return this.clock(); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 62 -->
+
 </body>
 </html>
