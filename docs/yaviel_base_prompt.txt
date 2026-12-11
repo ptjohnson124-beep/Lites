@@ -1,0 +1,150 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is a DESIGN REFERENCE ONLY. Copy from it ONLY these things: the hair
+shape and colour, the strapped mask, the pointed mechanical ear-pieces, the
+jacket's colour and panel treatment, the mechanical legs and boots, the blade,
+and the cold blue accent colour. Copy NOTHING ELSE from it - not the body, not
+the proportions, not the pose, not the camera angle, not the background.
+
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+
+===========================================================================
+READ THIS FIRST - THE SINGLE MOST IMPORTANT INSTRUCTION
+===========================================================================
+THE CHARACTER IS A CHILD. IMAGE A shows an adult body. DO NOT USE THAT BODY.
+
+Draw a small child's body wearing that same gear. That means:
+- FOUR HEADS TALL. Her head is about 25% of her total height. Big head, short
+  body, short limbs. A child's build, not a small adult's.
+- FLAT CHEST. Straight torso. No bust, no waist curve, no hips.
+- FULLY COVERED, NECK TO ANKLE. The jacket is ZIPPED SHUT to the collarbone.
+  No cleavage, no open front, no bare midriff, no bare thighs, no exposed
+  skin anywhere below the chin except her hands.
+- Nothing about the drawing is flattering, posed, or adult. She is a small,
+  tired, badly-repaired kid in oversized work gear.
+
+If any part of IMAGE A conflicts with the rules in this block, THIS BLOCK WINS.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+- FOUR HEADS TALL, head exactly 1/4 of her total height.
+- She is SLIGHTLY SHORTER than the tallest child in the cast - draw her a
+  touch small and compact, never lanky, never leggy.
+- Narrow shoulders. Short arms. Short legs. Small hands.
+
+===========================================================================
+HER HEAD - copy IMAGE A
+===========================================================================
+- Dark near-black hair, chin length, falling in heavy uneven points around
+  her face, with a few COLD BLUE-WHITE STREAKS running through it. Messy and
+  unbrushed, cut by someone who was not being careful.
+- PALE ICE-BLUE EYES, large and flat and tired, with dark shadows under them.
+- A STRAPPED RESPIRATOR MASK covering her mouth, nose and jaw: dark grey
+  plating with a row of small fasteners down the centre and thin straps that
+  buckle around the back of her head and dig into her hair. Only her eyes,
+  brows and forehead are visible above it.
+- POINTED MECHANICAL EAR-PIECES, one on each side, angled back and up: hard
+  blue-and-white plated cones replacing the outer ear, with a visible seam
+  where they meet the side of her skull.
+
+===========================================================================
+HER BODY - THE HALF THEY BUILT IS NOT THE HALF SHE BUILT
+===========================================================================
+This is the whole point of the design. She makes beautiful machines for other
+people. The machines in her own body were put there by someone else, out of
+salvage, and they do not match.
+
+HER OWN WORK - clean, deliberate, cold blue:
+- A fitted dark jacket, zipped to the collarbone, with inset GLOWING COLD-BLUE
+  PANEL STRIPS down the sleeves and along the ribs - neat, straight, even.
+- Both LEGS ARE FULLY MECHANICAL from the hip down: smooth blue-and-white
+  plated thighs, shins and heavy boots, built with precision, the panel gaps
+  even all the way round.
+- A small set of BLUE INDICATOR LIGHTS at her collar, steady, all reading the
+  same.
+
+WHAT WAS BOLTED INTO HER - and it must look WRONG next to the above:
+- HER RIGHT SHOULDER IS SOMEBODY ELSE'S. It is visibly the WRONG SIZE - too
+  big for her frame by half - and the WRONG COLOUR: scuffed dull brown-grey
+  salvage, not blue. It sits PROUD of the shoulder line, not flush, with a
+  raw gap at the seam where it does not seat properly and a crooked row of
+  driven bolts holding it in.
+- A SPINE-BRACE up her back, visible over the collar and at the small of her
+  back: mismatched grey segments with threads that clearly do not match their
+  housings, one segment turned slightly out of line with the rest.
+- HER LEFT EYE IS SECOND-HAND: the socket around it is a dull metal ring that
+  does not match her face, and that eye's light is a slightly DIFFERENT, more
+  yellow-green shade than the right one, as if never finished calibrating.
+- HER LEFT ARM is a MACRO-ARRAY MOUNT built into the limb itself: a dull
+  pitted silver-grey metal unlike anything else on her, with small emitter
+  ports set into the forearm. It is clearly scavenged metal, not hers.
+- Fine HAIRLINE CRACKS, scorch marks and mismatched patch-plates scattered
+  across the salvage parts. Nothing on the salvage side is clean.
+
+Keep the contrast obvious at a glance: her left side and her legs are precise
+and blue; her right shoulder, her spine and her left arm are oversized, dull,
+mismatched and badly seated.
+
+===========================================================================
+THE BLADE - ON HER BACK, NOT IN HER HANDS
+===========================================================================
+- A LARGE STRAIGHT BLADE IS SLUNG ACROSS HER BACK, mounted on a hard harness
+  over the jacket. Blue-and-white plated, with a squared tip and a row of
+  rectangular slots along the flat of the blade that glow faint cold blue.
+- It is MUCH TOO BIG FOR HER - as long as she is tall. Only the upper length
+  and the squared tip show above her shoulder, and the grip ends below her
+  hip on the other side.
+- BOTH HER HANDS ARE EMPTY AND DOWN. She is not drawing it, not holding it,
+  not reaching for it.
+
+===========================================================================
+POSE AND EXPRESSION - she is not a threat, she is miserable
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer. Not a side view, not a
+  three-quarter view, not mirrored, not an action pose, not a combat stance.
+- SHOULDERS SLIGHTLY ROUNDED FORWARD, head tipped a little down, chin dropped.
+  Weight flat on both feet. Slightly pigeon-toed. Arms hanging straight down
+  with the fingers half-curled, a little stiff, not relaxed.
+- HER EXPRESSION, in the eyes and brows only, since the mask covers the rest:
+  FLAT, DOWNCAST AND AWKWARD. Brows drawn slightly together and tipped down
+  at the inner ends. Eyes not quite meeting the viewer - angled a few degrees
+  off to the side, as though she would rather not be looked at.
+  She is unhappy and uncomfortable and somewhere else in her head.
+  NOT angry. NOT smug. NOT cold. NOT confident. NOT menacing. Just down.
+
+===========================================================================
+FRAMING
+===========================================================================
+- The whole figure visible from the top of her hair to the soles of her boots,
+  with the full length of the blade inside the image, and clear margin all
+  round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no city, no
+  background prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- DO NOT draw an adult, a teenager, or a small adult. She is a child, four
+  heads tall.
+- DO NOT give her a bust, a waist, hips, cleavage, an open jacket, a bare
+  midriff, bare thighs, or any exposed skin below the chin. The jacket is
+  zipped shut.
+- DO NOT copy IMAGE A's seated pose, its camera angle, its city background,
+  its lighting or its signature mark.
+- DO NOT put the blade in her hands or have her reach for it. It stays on her
+  back and her hands stay down.
+- DO NOT remove the mask. Her mouth and jaw are never visible.
+- DO NOT make the salvage parts match the blue tech. The shoulder, the
+  spine-brace, the left eye socket and the left arm must read as the WRONG
+  colour, the WRONG size and badly fitted.
+- DO NOT make the oversized shoulder look heroic, armoured or deliberate. It
+  looks like it was driven into a mount that was not built for it.
+- DO NOT give her a confident, smirking, angry or determined expression.
+- DO NOT add wings, a halo, a cape, a weapon in hand, a second figure, a pet,
+  a floating drone, or any effect, aura, spark or glow outside the panel
+  strips and the blade slots.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
