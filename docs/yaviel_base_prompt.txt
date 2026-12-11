@@ -10,14 +10,20 @@ the proportions, not the pose, not the camera angle, not the background.
 IMAGE B is the cast style reference - match its line weight, flat cel shading
 and outline colour exactly.
 
+IMAGE C is her INJECTION GUN and IMAGE D is her POLYMER BLASTER. Take the
+weapons from them and nothing else - no backgrounds, no lighting, no 3D
+rendering, no watermarks, no text. Redraw both flat and cel-shaded to match
+IMAGE B.
+
 ===========================================================================
 READ THIS FIRST - THE SINGLE MOST IMPORTANT INSTRUCTIONS
 ===========================================================================
-1. SHE IS BLACK. Her skin is a DEEP, RICH BROWN - dark brown, not tan, not
-   olive, not light-skinned, not ambiguous. Every patch of skin on her is
+1. SHE IS BLACK. Her skin is a MEDIUM-DEEP WARM BROWN with a visible warm
+   undertone - brown, not tan, not olive, not light-skinned, not ambiguous. Every patch of skin on her is
    that same deep brown: her forehead, her temples, her eyelids and the skin
    around both eyes, her brow ridge, the strip of face above the mask, her
-   neck and her right hand. The mask covers most of her face, so the
+   throat, her right hand and the bare band of her right thigh. The mask
+   covers most of her face, so the
    forehead and eye area is nearly all the skin there is - it must be
    unmistakably dark brown there, never washed out by the mask, the hair
    shadow or the lighting. Shade her skin with DEEPER, WARMER BROWNS, never
@@ -29,10 +35,14 @@ READ THIS FIRST - THE SINGLE MOST IMPORTANT INSTRUCTIONS
    little taller than the tallest child - young, short and slight, carrying
    gear a size too big for her. Not a small adult, not a toddler.
 
-3. SHE IS COVERED NECK TO ANKLE. The jacket is unzipped to mid-chest, but a
-   high-necked opaque black collar seal and undershirt fills the whole
-   opening and runs down inside the jacket to the belt. No skin shows below
-   her chin except her right hand.
+3. HER JACKET IS THE MOST ADVANCED OBJECT IN THE PICTURE. It is moulded
+   polymer, not cloth, and she built it herself. Her body, by contrast, is
+   full of crude scrap somebody else bolted in. That gap is the design.
+
+4. The only skin visible below her chin is her THROAT, her RIGHT HAND, and
+   a band of her RIGHT THIGH at the prosthetic socket. The jacket is
+   unzipped to mid-chest but an opaque black collar seal and undershirt
+   fills the whole opening and runs down inside it to the belt.
 
 If any part of IMAGE A conflicts with this block, THIS BLOCK WINS.
 
@@ -43,28 +53,28 @@ Call her total height, crown of hair to sole of boot, 100 UNITS, and measure
 every landmark against it. Do not eyeball this.
 
   crown of hair ................. 0
-  bottom of the mask (her chin) . 20     <- head is exactly 1/5 of her height
-  shoulder line ................. 25
-  elbow ......................... 41
-  wrist ......................... 51
-  fingertips .................... 55
-  crotch ........................ 52
-  jacket hem .................... 58
-  knee .......................... 76
+  bottom of the mask (her chin) . 21     <- head is a bit over 1/5 of height
+  shoulder line ................. 27
+  elbow ......................... 43
+  wrist ......................... 53
+  fingertips .................... 57
+  crotch ........................ 54
+  jacket hem .................... 60
+  knee .......................... 78
   sole of boot .................. 100
 
 THICKNESS matters as much as height. Call the height of her head ONE HEAD:
 
-  shoulder width, outer edge to outer edge ... 1.9 HEADS WIDE
+  shoulder width, outer edge to outer edge ... 1.75 HEADS WIDE
   upper arm, thickness ....................... 0.28 of a head
-  thigh, thickness ........................... 0.40 of a head
-  calf, thickness ............................ 0.34 of a head
-  boot, width across the foot ................ 0.50 of a head
-  neck ....................................... short, mostly hidden by the
-      collar seal
+  thigh, thickness ........................... 0.42 of a head
+  calf, thickness ............................ 0.36 of a head
+  boot, width across the foot ................ 0.52 of a head
+  neck ....................................... short, and mostly hidden by
+      the collar seal
 
-- SLIGHT BUT SOLIDLY BUILT, never tall and spindly. Narrow shoulders with
-  real width to them, a short torso, and heavy boots that are too big.
+- A YOUNG TEENAGER, short and slight, never tall and never spindly. Narrow
+  shoulders with real width to them, a short torso, heavy oversized boots.
 - Her fingertips stop above the jacket hem. Her arms do not hang past it.
 
 ===========================================================================
@@ -93,18 +103,45 @@ people. The machines in her own body were put there by someone else, out of
 salvage, and they do not match.
 
 HER OWN WORK - clean, deliberate, cold blue:
-- A fitted dark jacket with inset GLOWING COLD-BLUE PANEL STRIPS down the
-  sleeves and along the ribs - neat, straight, even.
-- THE JACKET IS UNZIPPED TO MID-CHEST and hangs open from there, the two
-  halves falling apart a little, careless, like she never finished doing it
-  up. Filling the whole opening is her HIGH-NECKED BLACK COLLAR SEAL AND
-  UNDERSHIRT - opaque, ribbed, running from just under the mask down inside
-  the jacket to the belt, with the collar lights mounted on it and the
-  diagonal harness strap crossing it. The jacket is open but NO SKIN SHOWS
-  at the opening.
-- Both LEGS ARE FULLY MECHANICAL from the hip down: smooth blue-and-white
-  plated thighs, shins and heavy boots, built with precision, the panel gaps
+- THE JACKET IS MOULDED HIGH-GRADE POLYMER, NOT CLOTH. It is the single
+  most advanced-looking object in the picture - she built it herself, and it
+  must look far beyond anything else she wears.
+  - Built from SEPARATE HARD POLYMER PANELS, each a clean geometric shape
+    with CHAMFERED BEVELLED EDGES, fitted together like moulded armour
+    rather than cut and sewn. NO STITCHING, NO THREAD, NO HEMS, NO FOLDS,
+    NO WRINKLES. It does not crease and it does not drape.
+  - The panels are SMOKED SEMI-TRANSLUCENT: a fine HEXAGONAL MICRO-LATTICE
+    and thin internal ribs show faintly through the material.
+  - THE COLD BLUE LIGHT IS INSIDE THE MATERIAL, not painted on top. It runs
+    along the chamfered edge of every panel as a thin bright line, so the
+    jacket looks lit from within along all its joins. Never flat stripes.
+  - HARD SHELL PLATES at the collar, shoulders and forearms FLOAT a few
+    millimetres off the layer beneath on tiny machined standoffs, with a
+    dark shadow gap under them.
+  - Thin TRANSLUCENT COOLANT LINES under the panel joins, faint pale blue
+    fluid visible inside.
+  - Rows of precise, tiny, evenly spaced MICRO-VENTS in the chest and
+    forearm plates.
+  - Two or three FLUSH-SET MODULES let perfectly level into the panels, each
+    showing a blank glowing sliver of display. NO READABLE TEXT.
+- THE JACKET IS UNZIPPED TO MID-CHEST and the panels part from there,
+  careless, like she never finished closing it. Filling the whole opening is
+  her HIGH-NECKED BLACK COLLAR SEAL AND UNDERSHIRT - opaque, ribbed, running
+  from just below her throat down inside the jacket to the belt, with the
+  collar lights mounted on it and the diagonal harness strap crossing it.
+  The jacket is open but NO SKIN SHOWS at the opening.
+- A strip of her THROAT is visible between the bottom of the mask and the
+  top of the collar seal.
+- HER LEFT LEG IS FULLY MECHANICAL from the hip down: smooth blue-and-white
+  plated thigh, shin and heavy boot, built with precision, the panel gaps
   even all the way round.
+- HER RIGHT LEG IS FLESH DOWN TO MID-THIGH. The mechanical leg begins lower
+  on that side, at a POLYMER SOCKET RING clamped around the middle of the
+  thigh. A BAND OF BARE BROWN THIGH shows between the jacket hem and the top
+  of that ring. Draw the join honestly: a hard polymer collar gripping the
+  limb, small fasteners around it, faint scarring in the skin just above the
+  clamp. It reads as a limb that was taken and replaced, not as a stylish
+  gap.
 - A small set of BLUE INDICATOR LIGHTS at her collar, steady, all reading the
   same.
 
@@ -131,6 +168,29 @@ and blue; her right shoulder, her spine and her left arm are oversized, dull,
 mismatched and badly seated.
 
 ===========================================================================
+HER TWO SIDEARMS - she always has both
+===========================================================================
+THE POLYMER BLASTER, IN HER RIGHT HAND (her flesh hand):
+- An angular pistol with a FACETED CARBON-BLACK body, hard flat planes and
+  sharp corners, a squared boxy module on top, and a slim CYLINDRICAL BARREL
+  running back out over the rear. A blocky magazine seated in the grip.
+- Through a CUTAWAY along the upper body, TRANSLUCENT TEAL AND CYAN INTERNALS
+  glow softly inside it. That glow is the only bright colour on the weapon.
+- She holds it LOOSELY AT HER SIDE, MUZZLE DOWN AT THE FLOOR, arm relaxed and
+  straight. She is not aiming it, not raising it, and it never points at her,
+  at the viewer, or upward.
+
+THE INJECTION GUN, CLIPPED TO THE HARNESS STRAP ACROSS HER CHEST:
+- This one is for herself. A chunky WHITE-SILVER pistol-shaped injector with
+  a TRIANGULAR GRIP that has a large open cut-out through the middle, and a
+  fine hexagonal texture moulded into the flank.
+- Along the top lies a HORIZONTAL GLASS CYLINDER of BRIGHT ACID-GREEN FLUID
+  with a metal plunger assembly at the rear. That green is the only green
+  anywhere in the picture.
+- A small knurled metal knob underneath. Angled grip-down, small enough to
+  sit naturally on the strap. NO READABLE TEXT ON IT.
+
+===========================================================================
 THE BLADE - ON HER BACK, NOT IN HER HANDS
 ===========================================================================
 - A LARGE STRAIGHT BLADE IS SLUNG ACROSS HER BACK, mounted on a hard harness
@@ -139,8 +199,9 @@ THE BLADE - ON HER BACK, NOT IN HER HANDS
 - It is MUCH TOO BIG FOR HER - as long as she is tall. Only the upper length
   and the squared tip show above her shoulder, and the grip ends below her
   hip on the other side.
-- BOTH HER HANDS ARE EMPTY AND DOWN. She is not drawing it, not holding it,
-  not reaching for it.
+- SHE IS NOT DRAWING IT, not holding it, not reaching for it. Her right hand
+  holds the blaster; her mechanical left hand hangs empty. Draw the blaster
+  IN FRONT OF the blade's hanging grip so the two do not merge into one shape.
 
 ===========================================================================
 POSE AND EXPRESSION - she is not a threat, she is miserable
@@ -148,8 +209,9 @@ POSE AND EXPRESSION - she is not a threat, she is miserable
 - Standing, body square and DEAD-ON to the viewer. Not a side view, not a
   three-quarter view, not mirrored, not an action pose, not a combat stance.
 - SHOULDERS SLIGHTLY ROUNDED FORWARD, head tipped a little down, chin dropped.
-  Weight flat on both feet. Slightly pigeon-toed. Arms hanging straight down
-  with the fingers half-curled, a little stiff, not relaxed.
+  Weight flat on both feet. Slightly pigeon-toed. Arms hanging straight down,
+  a little stiff - the right loosely holding the blaster muzzle-down, the
+  mechanical left hand half-curled and empty.
 - HER EXPRESSION, in the eyes and brows only, since the mask covers the rest:
   FLAT, DOWNCAST AND AWKWARD. Brows drawn slightly together and tipped down
   at the inner ends. Eyes not quite meeting the viewer - angled a few degrees
@@ -171,12 +233,14 @@ REFUSALS - do none of these
 ===========================================================================
 - DO NOT draw an adult or a small adult, and do not draw a small child. She
   is a young teenager, five heads tall.
-- DO NOT lighten her skin, and do not leave it ambiguous. She is Black, with
-  deep brown skin everywhere skin is visible.
+- DO NOT make her skin pale or ambiguous. She is Black, with medium-deep warm
+  brown skin everywhere skin is visible.
+- DO NOT draw the jacket as cloth. No folds, no wrinkles, no stitching, no
+  flat painted-on stripes. It is moulded polymer lit from inside its edges.
 - DO NOT open the jacket further than mid-chest, and do not let the opening
   show skin - the opaque undershirt and collar seal fill it. No cleavage, no
-  bare midriff, no bare thighs, no exposed skin below the chin except her
-  right hand.
+  bare midriff, and no exposed skin below the chin except her throat, her
+  right hand and the band of right thigh at the prosthetic socket ring.
 - DO NOT copy IMAGE A's seated pose, its camera angle, its city background,
   its lighting or its signature mark.
 - DO NOT put the blade in her hands or have her reach for it. It stays on her
@@ -188,8 +252,8 @@ REFUSALS - do none of these
 - DO NOT make the oversized shoulder look heroic, armoured or deliberate. It
   looks like it was driven into a mount that was not built for it.
 - DO NOT give her a confident, smirking, angry or determined expression.
-- DO NOT add wings, a halo, a cape, a weapon in hand, a second figure, a pet,
-  a floating drone, or any effect, aura, spark or glow outside the panel
-  strips and the blade slots.
+- DO NOT add wings, a halo, a cape, a third weapon, a second figure, a pet,
+  a floating drone, or any effect, aura, spark or glow outside the jacket's
+  lit bevels, the blade slots and the blaster's internals.
 - DO NOT write readable text, letters, numbers or symbols anywhere.
 - DO NOT add a background, a shadow, a ground line or a border.
