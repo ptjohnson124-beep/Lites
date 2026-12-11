@@ -1,143 +1,133 @@
-=== SEND THIS IN A CHAT OF ITS OWN. ATTACH IMAGE A AND IMAGE B. ===
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH IMAGE A AND IMAGE B ONLY. ===
+=== Do NOT attach the earlier full-body attempt.                     ===
 
 A single full-body character sprite, standing still, facing DEAD-ON toward
 the viewer. One figure only, on a pure white background.
 
-IMAGE A is Zalir's face and build — copy the face, the hair, the skin tone
-and the proportions from it exactly. He is a KID. Keep him a kid: the same
-young face, the same slight frame, the same height relative to his head.
+IMAGE A is Zalir — copy the face, the hair, the skin tone and the eyes from
+it exactly. He is a KID and he stays a kid.
 IMAGE B is the cast style reference — match its line weight, its FLAT CEL
 shading and its outline colour.
 
 ===========================================================================
-WHAT THIS IS, AND WHY IT IS NOT LIKE THE OTHER ERROR
+READ THIS FIRST — HE IS NOT WEARING ARMOUR
 ===========================================================================
-There is already an ERROR sprite in this project and it is a FAILED render
-of a person: flat placeholder colour blocks, a limb that stops on an
-unfinished edge, a ribcage drawn as plain bars. Visibly, obviously broken,
-and never anybody in particular.
+An earlier attempt at this drawing failed by armouring him: strapped
+shoulder pauldrons, plated thigh guards, a shield the size of a door. That
+is wrong and it is the single most important thing to avoid.
 
-THIS ONE IS THE OPPOSITE AND MUST NOT RESEMBLE IT.
+HE IS A CYBORG. The machine is not ON him, it IS him. He was rebuilt out of
+WINGS components by a Pillar, and what he has instead of arms and legs are
+arms and legs — his own, as far as he is concerned, and he has had them
+long enough to stop thinking about it.
 
-The Choir Storm copied a real boy off his own WINGS components, which
-broadcast on the storm's band, so it never had to guess what he was made
-of — it only had to listen. It has been standing beside his squad,
-answering to his name, and nobody checked.
+At a glance he should read as AN ORDINARY KID IN ORDINARY CLOTHES. Hoodie,
+tee, shorts, chunky boots. A boy you would walk past.
 
-So the body is CORRECT. Complete, calm, in the right place. The horror is
-that the surface of it is coming off, and that what is underneath was never
-a person.
-
-===========================================================================
-THE FACE — THE RENDER IS PEELING
-===========================================================================
-This is the most important part of the drawing and it is NOT an injury.
-Nothing here is cut, torn, burned or wounded. There is no muscle, no bone,
-no exposed anatomy of any kind.
-
-His face is a SURFACE — a rendered skin laid over the thing wearing him —
-and it has STARTED TO LIFT:
-
-- Down the left side of his face, from the hairline past the jaw, the skin
-  has separated along a clean curved seam and PEELED FORWARD, the way a
-  decal lifts: still attached at the jaw, curling away from the head,
-  holding its own shape like thin plastic. The edge is crisp and the lifted
-  piece still has his skin tone and part of his eyebrow printed on it.
-- UNDERNEATH IS NOT A BODY. It is UNRENDERED: a flat, matte, featureless
-  pale-grey surface with no texture, no detail and no anatomy at all, and
-  across it a bank of evenly spaced flat vertical BARS — the same
-  placeholder structure the other Errors show, standing in for a face that
-  was never drawn.
-- THE EYE ON THAT SIDE IS STILL THERE AND STILL WORKING, floating in the
-  blank grey with no socket around it, looking at the viewer.
-- The right side of his face is PERFECT and untouched. Kid's face, exactly
-  as in IMAGE A, calm, faintly apologetic. The two halves together are the
-  whole effect: it is still sorry, and it is still coming off.
+TWO THINGS GIVE HIM AWAY, and nothing else does:
+  1. his limbs are machine
+  2. his eyes are wrong
+And then, on this version, the third thing: half his face is coming off.
 
 ===========================================================================
-THE REST OF HIM
+HIS BODY
 ===========================================================================
-- Dark hooded jacket open over a white tee, as IMAGE A, but worn over
-  SAND-PLATE: slabs of thick desert-pale armour at the shoulders, forearms
-  and shins, sectioned like a beetle's back. The plate is under and around
-  the clothes, not instead of them.
-- HIS LEFT ARM IS A SHIELD — the forearm itself is a broad rectangular
-  plate core, wider than he is, held low and forward.
-- HIS RIGHT ARM IS WHAT HE USED. From the elbow down the plate and the
-  sleeve are soaked: deep, dark, already-tacky red, run down to the fingers
-  and dried in the seams of the plate. It is not dripping and it is not
-  bright — it is the state blood is in some minutes afterward, and the
-  colour reads COLD against the sand plate. No wound on him; none of it is
-  his.
-- CYBERNETIC LEGS, armoured, the right one a visibly different build from
-  the left, with a row of ports down the outside of the calf.
-- COLOURS: desert pale and sand for the plate, dull gunmetal for the frame,
-  deep earth-green (#6fce88) used sparingly in the engine seams, and the one
-  dark red on the right arm.
+- CLOTHES, normal and his own: the open dark hooded jacket and white tee
+  from IMAGE A, plain dark shorts, heavy black boots. They fit him. They
+  are not over anything.
+- HIS ARMS ARE PROSTHETIC, from the shoulder down, and they are SLIM —
+  limb-shaped, not armour-shaped. Matte desert-pale casing over a dull
+  gunmetal frame, with the joint structure visible at the elbow and wrist
+  the way a real joint would be. No pauldrons. No shoulder pads. His
+  silhouette at the shoulder is a boy's silhouette.
+- HIS LEGS ARE PROSTHETIC the same way, visible below the shorts: slim
+  machine thighs and shins, the knee a real mechanism rather than a plate,
+  the right leg a slightly different build from the left with a row of
+  small ports down the outside of the calf.
+- HIS LEFT FOREARM carries a narrow plate that folds flat along it — a
+  shield, stowed, no wider than his arm. It is barely visible and it is
+  NOT held out.
+- HIS RIGHT ARM, elbow to fingertips, is soaked: deep dark already-tacky
+  red, run down into the seams of the casing and gone matte. Not dripping,
+  not bright, not his.
+- COLOURS: desert pale and dull gunmetal for the limbs, black and white for
+  the clothes, one deep earth-green hairline in the limb seams, one dark
+  red on the right arm.
 
 ===========================================================================
-THE FOUR THINGS THAT ARE WRONG — ALL FOUR REQUIRED
+HIS EYES
 ===========================================================================
-Every one is an ABSENCE. None is damage.
-
-1. NOTHING SPROUTS. The real boy runs an earth engine; green pushes up
-   through the seams of his plate — moss in the joints, shoots at the
-   shoulder. On THIS one every seam is BARE, CLEAN, EMPTY METAL. Not
-   scorched, not cut back — never grown. Draw the seams clearly enough that
-   a viewer can see nothing has ever been there.
-2. THE LEG DOES NOT BROADCAST. Every port down the right calf is DARK, the
-   covers still seated factory-flush, never opened.
-3. THE SEAMS ARE TOO CLEAN. A body rebuilt out of salvage is covered in the
-   evidence — mismatched plate, weld lines, scuffs. This has NONE. Factory
-   work where repair work should be.
-4. THE PLATE IS BORROWED. Shoulder and forearm plate sits a half-step
-   cooler and greyer than the leg plate — close enough to read as lighting.
+Copy them from IMAGE A and push them one step further. Unnaturally pale —
+near-white irises, far too little contrast against the whites, no warmth in
+them at all. They look at the viewer directly and they do not read as
+friendly or unfriendly. They are the one thing about him that was already
+wrong before any of this started.
 
 ===========================================================================
-THE ANGELIC PART — REQUIRED, AND SUBTLE
+HALF HIS FACE IS COMING OFF
 ===========================================================================
-ONE THIN RING standing upright behind his head, drawn as a FLAT HAIRLINE
-OUTLINE in the same gunmetal as his frame. No glow, no light, no thickness.
-It should read as a piece of equipment first and as what it is second.
-Nothing else: no wings, no second ring, no markings, no script.
+Not a strip. Not a crack. A clean VERTICAL HALF.
+
+- Split his face down the centre line, forehead to chin. The whole of ONE
+  SIDE — hairline to jaw, nose to ear — has separated and PEELED FORWARD
+  like a decal lifting, still attached along the jaw, curling away from the
+  head and holding its own shape. His skin tone, his eyebrow and the corner
+  of his mouth are still printed on the lifted piece.
+- UNDERNEATH IS NOT A BODY. It is a flat, matte, featureless PALE GREY
+  surface — no texture, no anatomy, nothing — and across it a bank of
+  evenly spaced flat vertical BARS, the placeholder structure standing in
+  for a face nobody ever drew.
+- THE EYE ON THAT SIDE IS STILL THERE AND STILL WORKING, sitting in the
+  blank grey with no socket around it, aimed at the viewer.
+- THE OTHER HALF IS PERFECT. Untouched kid's face, exactly as IMAGE A,
+  calm, faintly apologetic. Both halves at once is the whole effect.
+- Nothing is cut, torn, bleeding or wounded. A surface is lifting off a
+  blank. There is nothing underneath to injure.
+
+===========================================================================
+THE ANGELIC PART
+===========================================================================
+ONE THIN RING standing upright behind his head, a FLAT HAIRLINE OUTLINE in
+dull gunmetal. No glow, no thickness, no light. Nothing else — no wings, no
+second ring, no markings.
 
 ===========================================================================
 PROPORTIONS AND POSE
 ===========================================================================
-- A KID: about FIVE HEADS TALL, slight through the shoulders, the head
-  large for the body. He should be clearly, obviously a child standing in
-  armour built for one.
-- Standing square and at ease, shield arm low and forward, bloodied right
-  hand open at his side. Calm. Settled. Waiting, not about to do anything.
+- A CHILD: about FIVE heads tall, slight, narrow-shouldered. Nothing about
+  his build is heavy.
+- Standing square, at ease, both arms hanging at his sides, bloodied right
+  hand open. Calm. Settled. Waiting.
 - Facing DEAD-ON. Not a side view, not three-quarter, not mirrored.
-- Whole figure visible with clear margin all round.
+- Whole figure visible, clear margin all round.
 - Pure white background, #FFFFFF. No floor, no shadow, no prop, no text.
 
 ===========================================================================
 REFUSALS
 ===========================================================================
-- Do not draw a wound, a cut, a tear, a burn, exposed muscle, exposed bone,
-  viscera or any anatomy under the skin. The face is a SURFACE LIFTING off
-  a blank placeholder, which is the opposite of an injury, and nothing in
-  this drawing is hurt.
-- Do not make him look broken, unfinished or glitched ANYWHERE except the
-  one peeled seam. No flat placeholder colour blocks over the body, no
-  stump, no offset parts. That is the OTHER Error sprite.
-- Do not add digital-glitch decoration: no scanlines, no RGB split, no
-  pixel-sorting, no static, no datamosh, no chromatic aberration.
-- Do not age him up, broaden him, or make him an adult. He is a child and
-  the armour is the wrong size for him.
-- Do not make his expression sinister, smirking, blank, feral or menacing.
-  The intact half is calm and faintly sorry.
-- Do not make the blood bright, wet, glossy, dripping, splattered or
-  arterial. It is dark, matte, already going tacky, and confined to the
-  right forearm and hand.
-- Do not put ANY green growth, moss, shoots, grass or leaves on him.
-- Do not light the leg ports and do not damage them.
-- Do not add scuffs, dents, rust, weld lines or battle damage to the plate.
-- Do not make the halo glow or thicken. One flat hairline circle.
-- Do not give him wings.
-- Do not use gradients, airbrushing, glow, bloom or painterly texture. Flat
-  cel colour with hard edges.
+- NO ARMOUR WORN OVER HIM. No shoulder pauldrons, no chest plate, no thigh
+  or hip guards, no gorget, no bolted-on slabs, no large shield. His
+  shoulders are a boy's shoulders under a jacket. This is the main failure
+  to avoid.
+- Do not make the limbs bulky, armoured or oversized. They are SLIM and
+  limb-shaped, the size real arms and legs would be.
+- Do not peel less than half the face. It is a full vertical half, hairline
+  to jaw.
+- Do not draw a wound, cut, tear, burn, exposed muscle, bone or viscera.
+  The face is a surface lifting off a blank placeholder.
+- Do not make him look broken or glitched anywhere EXCEPT that one half of
+  the face. The rest of him is clean and complete.
+- Do not add scanlines, RGB split, pixel-sorting, static or chromatic
+  aberration.
+- Do not age him up or broaden him. He is a child.
+- Do not make his expression sinister, smirking, blank or menacing. The
+  intact half is calm and faintly sorry.
+- Do not make the blood bright, wet, glossy, dripping or splattered. Dark,
+  matte, tacky, right forearm and hand only.
+- Do not put green growth, moss, shoots or leaves anywhere on him.
+- Do not light the leg ports.
+- Do not add scuffs, dents, rust or battle damage.
+- Do not make the halo glow or thicken.
+- Do not use gradients, airbrushing, glow, bloom or painterly texture.
 - Do not draw a dark background. The background is pure white.
 - Do not add text, numbers, borders, gridlines, shadows or sparkles.
