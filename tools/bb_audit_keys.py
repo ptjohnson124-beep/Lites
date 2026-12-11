@@ -65,7 +65,15 @@ def main():
     sdir = sys.argv[2] if len(sys.argv) > 2 else "sprites"
     cast = load_cast(html)
     disk = {}
-    for f in sorted(glob.glob(os.path.join(sdir, "*", "*.webp"))):
+    # The hostiles are grouped a level deeper -- sprites/hostiles/<key>/ --
+    # because six generic creatures plus their references and base sprites are
+    # worth keeping together. A one-level glob silently left them out of the
+    # candidate set, so every one of them was reported as unkeyed while being
+    # keyed correctly; the nearest thing it could find for the Choir Husk was
+    # Mira's Prime Distortion at 0.1761.
+    found = sorted(set(glob.glob(os.path.join(sdir, "*", "*.webp")))
+                   | set(glob.glob(os.path.join(sdir, "*", "*", "*.webp"))))
+    for f in found:
         im = Image.open(f); fr = []
         for k in range(im.n_frames):
             im.seek(k); g = feat(im.copy())
