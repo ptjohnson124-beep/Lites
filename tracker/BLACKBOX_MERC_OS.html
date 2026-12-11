@@ -99348,5 +99348,220 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 53 -->
 
+<!-- BEGIN BLACKBOX PASS 54 — FREQUENCY TENSION -->
+<style>
+.bb-ft{margin-top:8px;border:1px solid var(--line);background:rgba(127,227,255,.05);
+  padding:6px 9px;font-family:var(--mono);font-size:9px;letter-spacing:.16em;
+  text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.bb-ft b{font-weight:700;letter-spacing:.2em}
+.bb-ft .bar{flex:1;height:4px;background:var(--line);position:relative;min-width:60px}
+.bb-ft .bar i{display:block;height:100%;transition:width .3s linear}
+.bb-ft[data-b="0"]{color:var(--dim)}      .bb-ft[data-b="0"] .bar i{background:var(--dim)}
+.bb-ft[data-b="1"]{color:var(--cyanb)}    .bb-ft[data-b="1"] .bar i{background:var(--cyanb)}
+.bb-ft[data-b="2"]{color:var(--goldb)}    .bb-ft[data-b="2"] .bar i{background:var(--goldb)}
+.bb-ft[data-b="3"]{color:var(--crimb)}    .bb-ft[data-b="3"] .bar i{background:var(--crimb)}
+</style>
+<script>
+/* FREQUENCY TENSION — the fight itself is the resource.
+ *
+ * A fight that runs long does not get safer. FT climbs every round and never
+ * falls, and everything it touches it touches in BOTH directions, because a
+ * meter that only hands out power is just a timer telling you to stall:
+ *
+ *   engine attacks hit harder          +60% at full
+ *   MF specs hit harder                +45% at full
+ *   MF specs COST more                 +25% at full
+ *   soul may rise, per unit, per round  up to 50%/round at full, capped +6
+ *   exo shells still up at HOT+        bleed into raw MF
+ *   WINGS entities REFUSE frequency    25% -> 60% of it, and send half back
+ *
+ * That last one is the point of the whole mechanic. Everything the party
+ * gains from a long fight is frequency, and frequency is the one thing the
+ * Choir is built out of. Burning hotter against WINGS is burning hotter at
+ * something that eats it and returns the favour, so the pressure to end a
+ * fight early is real rather than a line in a rulebook.
+ *
+ * It reaches 100 at round 20, which is where SYSTEM BREAK already fires.
+ * That was not arranged after the fact -- 5 a round was chosen because the
+ * engine already had a round-20 cliff and a second, unrelated escalation
+ * curve would have made both illegible.
+ *
+ * HOW IT ATTACHES. Three global functions are wrapped rather than editing
+ * damage, cost and round logic at the hundreds of sites that touch them:
+ * applyDamageToTarget (every point of damage in the build goes through it),
+ * specsFor (every reader of a spec's MF cost goes through it), and
+ * nextRound. Wrapping works here because all three are top-level function
+ * declarations, so the global binding IS the function every caller resolves.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+
+ var MAX = 100, PER_ROUND = 5, SOUL_CAP = 6;
+ var BANDS = ["COLD", "WARMING", "HOT", "CRITICAL"];
+
+ function ft(){ var e = eng(); return e ? Math.max(0, Math.min(MAX, e.ft || 0)) : 0; }
+ function k(){ return ft() / MAX; }
+ function bandIdx(){ var v = ft(); return v < 25 ? 0 : v < 50 ? 1 : v < 75 ? 2 : 3; }
+
+ var engineMult = function(){ return 1 + k() * 0.60; };
+ var specMult   = function(){ return 1 + k() * 0.45; };
+ var costMult   = function(){ return 1 + k() * 0.25; };
+ var refuseFrac = function(){ return 0.25 + k() * 0.35; };
+
+ /* A WINGS-BASED ENTITY. The three WINGS factions by name, plus the two
+    categories the Choir's own ranks are filed under -- an Angel is a WINGS
+    entity whether or not its faction string says so, and 211 units carry
+    those categories. */
+ function isWings(u){
+  if (!u) return false;
+  var g = String(u.g || ""), c = String(u.cat || "");
+  return g.indexOf("WINGS") === 0 || c === "Angel" || c === "Heavenly Attuned";
+ }
+ function live(u){ return u && !u.dead && !u.down && !u.benched; }
+
+ /* ---- 1. damage ---------------------------------------------------- */
+ var oDmg = window.applyDamageToTarget;
+ if (typeof oDmg === "function"){
+  window.applyDamageToTarget = function(e, attacker, target, dmg, graftIdx, actKind){
+   var out = dmg;
+   T(function(){
+    var kind = String(actKind || "");
+    var isEngine = kind.indexOf("engine") >= 0;
+    var isSpec = (kind === "special");
+    if (!isEngine && !isSpec) return;
+    out = Math.max(1, Math.round(dmg * (isEngine ? engineMult() : specMult())));
+
+    /* WINGS REFUSE IT. Not resistance -- refusal. What it will not take, it
+       sends half of straight back down the same line it arrived on. The
+       reflection calls the ORIGINAL function, never this wrapper, so it
+       cannot be refused again and cannot recurse. */
+    if (isWings(target) && attacker && attacker !== target){
+     var refused = Math.round(out * refuseFrac());
+     if (refused > 0){
+      out = Math.max(1, out - refused);
+      var back = Math.round(refused * 0.5);
+      if (back > 0 && live(attacker)){
+       T(function(){ oDmg(e, target, attacker, back, -1, "frequency"); });
+       log("[FREQUENCY REFUSED] " + target.name + " does not take " + refused +
+           " of it — " + back + " comes back down the same line into " +
+           attacker.name + ". At FT " + Math.round(ft()) + " the Choir is the " +
+           "better conductor.");
+      }
+     }
+    }
+   });
+   return oDmg.call(this, e, attacker, target, out, graftIdx, actKind);
+  };
+ }
+
+ /* ---- 2. what a spec costs ------------------------------------------ */
+ /* specsFor already builds a fresh array on every call (it concats kit,
+    chip and custom lists), so handing back shallow copies changes nothing
+    about identity that callers could already rely on. */
+ var oSpecs = window.specsFor;
+ if (typeof oSpecs === "function"){
+  window.specsFor = function(u){
+   var list = oSpecs.apply(this, arguments);
+   var m = costMult();
+   if (!Array.isArray(list) || m <= 1.0001) return list;
+   return list.map(function(s){
+    if (!s || typeof s.mf !== "number" || s.mf <= 0) return s;
+    var c = {}; for (var key in s) if (Object.prototype.hasOwnProperty.call(s, key)) c[key] = s[key];
+    c.mf = Math.max(1, Math.round(s.mf * m));
+    return c;
+   });
+  };
+ }
+
+ /* ---- 3. the round turns -------------------------------------------- */
+ function tick(){
+  var e = eng(); if (!e) return;
+  var before = ft();
+  e.ft = Math.max(0, Math.min(MAX, (e.ft || 0) + PER_ROUND));
+  var b = bandIdx();
+  if (bandIdx.last !== b){
+   bandIdx.last = b;
+   log("[FREQUENCY TENSION — " + BANDS[b] + "] FT " + Math.round(e.ft) +
+       ". Engine output ×" + engineMult().toFixed(2) + ", specs ×" +
+       specMult().toFixed(2) + " at ×" + costMult().toFixed(2) + " cost.");
+  }
+
+  /* SOUL RISES, SOMETIMES. A chance rather than a tick, so a long fight
+     changes who someone is without it being a schedule anyone can plan
+     around. Capped per fight so it cannot run away. */
+  var chance = k() * 0.5;
+  (e.units || []).forEach(function(u){
+   if (!live(u) || typeof u.soul !== "number") return;
+   if ((u.ftSoul || 0) >= SOUL_CAP) return;
+   if (Math.random() >= chance) return;
+   u.soul += 1; u.ftSoul = (u.ftSoul || 0) + 1;
+   log("[FREQUENCY — SOUL] " + u.name + "'s soul reads " + u.soul +
+       ". It did not before this round and nobody did anything to cause it.");
+  });
+
+  /* SHELLS BLEED. At HOT and above, armour that is still up stops being
+     armour: the plate is holding frequency it can no longer shed, and it
+     comes off as raw MF. Armour the fight has already stripped gives
+     nothing, which is the trade -- it protected you earlier instead. */
+  if (bandIdx() >= 2){
+   (e.units || []).forEach(function(u){
+    if (!live(u) || !(u.exo > 0)) return;
+    var moved = Math.min(u.exo, 4 + bandIdx() * 2);
+    u.exo = Math.max(0, u.exo - moved);
+    u.mf = (u.mf || 0) + moved;
+    log("[SHELL BLEED] " + moved + " of " + u.name + "'s " +
+        (u.exoName || "shell") + " stops being plate and reads as MF. It " +
+        "cannot hold the frequency any longer.");
+   });
+  }
+  T(paint);
+ }
+ var oNext = window.nextRound;
+ if (typeof oNext === "function"){
+  window.nextRound = function(){
+   var r = oNext.apply(this, arguments);
+   T(tick);
+   return r;
+  };
+ }
+
+ /* ---- 4. the GM can see it ------------------------------------------ */
+ var box = null;
+ function paint(){
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return;
+  if (!box || !box.isConnected){
+   box = document.createElement("div");
+   box.className = "bb-ft"; box.id = "bbFtBar";
+   anchor.parentNode.insertBefore(box, anchor);
+  }
+  var v = ft(), b = bandIdx();
+  box.setAttribute("data-b", b);
+  box.innerHTML = '<b>FREQ TENSION</b><span>' + BANDS[b] + '</span>' +
+    '<span class="bar"><i style="width:' + v + '%"></i></span>' +
+    '<span>' + Math.round(v) + '</span>' +
+    '<span>ENG ×' + engineMult().toFixed(2) + '</span>' +
+    '<span>SPEC ×' + specMult().toFixed(2) + '</span>' +
+    '<span>COST ×' + costMult().toFixed(2) + '</span>';
+ }
+ setInterval(function(){ T(paint); }, 1500);
+
+ window.__bbFT = {
+  value: ft, band: function(){ return BANDS[bandIdx()]; },
+  mults: function(){ return { engine: +engineMult().toFixed(3),
+    spec: +specMult().toFixed(3), cost: +costMult().toFixed(3),
+    wingsRefuse: +refuseFrac().toFixed(3) }; },
+  set: function(v){ var e = eng(); if (!e) return false;
+    e.ft = Math.max(0, Math.min(MAX, +v || 0)); T(paint); return ft(); },
+  isWings: isWings,
+  tick: function(){ T(tick); return ft(); }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 54 -->
+
 </body>
 </html>
