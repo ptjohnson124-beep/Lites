@@ -100526,5 +100526,287 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 58 -->
 
+<!-- BEGIN BLACKBOX PASS 59 — STANCES, THE CLASH, AND MF DEFLECTION -->
+<style>
+.bb-cl{margin-top:8px;border:1px solid var(--line);background:rgba(127,227,255,.05);padding:6px 9px}
+.bb-cl h4{margin:0 0 5px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--cyanb);display:flex;justify-content:space-between}
+.bb-cl-row{display:flex;align-items:center;gap:6px;padding:3px 0;font-family:var(--mono);font-size:10px;
+  border-top:1px solid rgba(255,255,255,.06);flex-wrap:wrap}
+.bb-cl-row:first-of-type{border-top:0}
+.bb-cl-n{flex:1;min-width:90px;color:var(--ice);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bb-cl-s{font-size:8px;letter-spacing:.12em;padding:1px 5px;border:1px solid currentColor;cursor:pointer;color:var(--dim)}
+.bb-cl-s.on{color:var(--cyanb)}
+</style>
+<script>
+/* STANCES, THE CLASH, AND MF DEFLECTION.
+ *
+ * The engine already had a `clash` retaliation -- POW+ATK, three outcomes --
+ * and the problem with it was that it priced a swing of steel the same way
+ * whatever was coming. A pierce thrust and a blunt overhead met the same
+ * number, a graft arm could not be used to meet anything at all, and the
+ * losing outcome was bad enough that a player who could dodge always
+ * dodged. That is the wrong incentive: a failed dodge is a clean hit taken
+ * for nothing, and meeting a blow should be the braver, better bet.
+ *
+ * THE BET. Three outcomes, and the floor is the point:
+ *
+ *   OVERPOWER  the hit is negated AND the defender gets a free strike
+ *   LOCK       nothing lands, both are driven apart, BOTH gain MF
+ *   OVERBORNE  the hit lands at 85% -- not 100
+ *
+ * Even the losing branch is softer than failing a dodge, and the middle
+ * branch pays both sides. So clashing is worth trying against anything you
+ * are not confident of evading, which is what was asked for.
+ *
+ * WHAT DECIDES IT, in weight order:
+ *   the DAMAGE TYPE against what you are meeting it with -- a matrix, below
+ *   the IMPLEMENT: a weapon's own stats, or a GRAFT, which can now meet a
+ *     blow; a heavy graft arm is better at it than a light blade
+ *   STANCE, declared in advance and readable by both sides
+ *   POW and ATK for the attacker, POW and PREC for the defender
+ *   level, advantage, and Frequency Tension, which makes everything louder
+ *
+ * MF DEFLECTION is the same idea for frequency: a reaction that answers an
+ * MF spec or an ENGINE attack with a reflect-class spec, at a far better
+ * chance than the generic one, because answering a signal with a signal is
+ * what reflect specs are for.
+ */
+(function(){
+ "use strict";
+ var T = function(fn, d){ try { return fn(); } catch (e) { return d; } };
+ var eng = function(){ return T(function(){ return window.S && window.S.eng; }, null); };
+ var log = function(m){ T(function(){ window.addLog && window.addLog("system", m); }); };
+ var esc = function(x){ return String(x==null?"":x).replace(/[&<>"]/g,function(c){
+   return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+ var live = function(u){ return u && !u.dead && !u.benched; };
+ var ft = function(){ return T(function(){ return window.__bbFT.value(); }, 0); };
+ var clamp = function(v,a,b){ return Math.max(a, Math.min(b, v)); };
+
+ /* ---- STANCES ---------------------------------------------------------
+    Declared in advance, visible to both sides, and each one is good against
+    something and bad against something else -- a stance with no downside is
+    just a buff with a costume. */
+ var STANCES = {
+  neutral: { label:"NEUTRAL", d:"No commitment either way.",
+             win:0, lock:0, dmgOut:1.00, note:"" },
+  braced:  { label:"BRACED", d:"Weight back, both hands, meeting it rather than beating it.",
+             win:10, lock:14, dmgOut:0.85, strong:["blunt","slash"], weak:["pierce"],
+             note:"holds against weight, opens to a point" },
+  halfsword:{label:"HALF-SWORD", d:"Hand on the blade, short and mean, inside their reach.",
+             win:16, lock:-6, dmgOut:1.00, strong:["pierce","slash"], weak:["blunt"],
+             note:"wins the exchange or loses it, no middle" },
+  low:     { label:"LOW", d:"Dropped, reading the legs, ready to take the ground instead.",
+             win:4, lock:8, dmgOut:0.95, strong:["frequency","mental"], weak:["slash"],
+             note:"hard to read, poor against reach" },
+  serpent: { label:"SERPENT", d:"Point moving, never where it was, refusing to settle.",
+             win:12, lock:-2, dmgOut:1.05, strong:["slash","special"], weak:["frequency"],
+             note:"beats steel, poor against signal" }
+ };
+
+ /* ---- DAMAGE TYPE AGAINST WHAT YOU MEET IT WITH ------------------------
+    A graft arm is a different proposition from a blade and the matrix says
+    so: steel beats a thrust and loses to weight, a graft eats weight and is
+    too slow for a point, and nothing made of metal is much use against a
+    frequency attack at all. */
+ var MATRIX = {
+  steel: { slash:+6, pierce:+10, blunt:-10, frequency:-16, mental:-20, devout:-10, special:-6 },
+  graft: { slash:-2, pierce:-8,  blunt:+16, frequency:-6,  mental:-14, devout:-4,  special:+2 },
+  bare:  { slash:-18,pierce:-20, blunt:-8,  frequency:-10, mental:-6,  devout:-6,  special:-10 }
+ };
+
+ function implementOf(u){
+  /* What they would actually meet it with: the heaviest intact graft if one
+     is worth swinging, otherwise an equipped weapon, otherwise nothing. */
+  var g = ((u.grafts)||[]).filter(function(x){ return x && (x.hp||0) > 0 &&
+    (x.weaponType || /arm|rig|claw|plate|fist|blade/i.test(x.name||"")); })
+    .sort(function(a,b){ return (b.hpMax||0)-(a.hpMax||0); })[0];
+  var w = ((u.equipped)||[]).filter(function(x){ return x && x.cat === "weapon" && (x.hp||1) > 0; })
+    .sort(function(a,b){ return (b.dmgMult||1)-(a.dmgMult||1); })[0];
+  if (g && (!w || (g.hpMax||0) >= 60)) return { kind:"graft", name:g.name||"graft", obj:g,
+    weight:clamp((g.hpMax||40)/10, 2, 14) };
+  if (w) return { kind:"steel", name:w.name||"weapon", obj:w,
+    weight:clamp(((w.dmgMult||1)*8), 2, 14) };
+  return { kind:"bare", name:"bare hands", obj:null, weight:1 };
+ }
+ function stanceOf(u){ return STANCES[(u && u.stance) || "neutral"] || STANCES.neutral; }
+
+ /* ---- the odds -------------------------------------------------------- */
+ function odds(A, D, dmgType){
+  dmgType = String(dmgType || "slash").toLowerCase();
+  var imp = implementOf(D), st = stanceOf(D);
+  var why = [];
+  var p = 50;
+  var m = (MATRIX[imp.kind] || {})[dmgType];
+  if (m == null) m = -4;
+  p += m; why.push(imp.kind + " against " + dmgType + " " + (m>=0?"+":"") + m);
+  p += imp.weight; why.push("implement weight +" + imp.weight.toFixed(0) + " (" + imp.name + ")");
+  p += st.win; if (st.win) why.push(st.label + " " + (st.win>=0?"+":"") + st.win);
+  if (st.strong && st.strong.indexOf(dmgType) >= 0){ p += 12; why.push(st.label + " is strong against " + dmgType); }
+  if (st.weak && st.weak.indexOf(dmgType) >= 0){ p -= 14; why.push(st.label + " is weak to " + dmgType); }
+  var dStat = ((D.pow||5)*1.4 + (D.prec||5)*0.8);
+  var aStat = ((A.pow||5)*1.4 + (A.atk||5)*0.9);
+  p += (dStat - aStat) * 0.9; why.push("POW/PREC against POW/ATK " + ((dStat-aStat)>=0?"+":"") + ((dStat-aStat)*0.9).toFixed(0));
+  p += T(function(){ return (window.levelPowerScore(D) - window.levelPowerScore(A)) * 0.2; }, 0);
+  p += T(function(){ return (window.advantageBonus(D) - window.advantageBonus(A)) * 0.5; }, 0);
+  if ((D.statuses||[]).some(function(x){ return x.n==="Grabbed" || x.n==="Knocked Down"; })){ p -= 22; why.push("they are already off their feet"); }
+  /* NOTHING IS EVER SAFE. The first version let BRACED against blunt come
+     out 68/32/0 -- a stance with no losing branch at all, which stops being
+     a bet and becomes an answer. The losing branch keeps a floor of 8, and
+     win and lock are scaled back into what is left of the hundred. */
+  var LOSE_FLOOR = 8;
+  var win = clamp(Math.round(p), 5, 92);
+  /* LOCK sits between: the harder both are committed the likelier neither
+     wins outright, which is why BRACED raises it and HALF-SWORD lowers it. */
+  var lock = clamp(Math.round(18 + st.lock + (ft()/100)*10), 5, 45);
+  if (win + lock > 100 - LOSE_FLOOR){
+   var room = 100 - LOSE_FLOOR, tot = win + lock;
+   win = Math.round(win * room / tot);
+   lock = room - win;
+  }
+  return { win: win, lock: lock, lose: Math.max(LOSE_FLOOR, 100 - win - lock),
+           implement: imp, stance: st.label, dmgType: dmgType, why: why };
+ }
+
+ /* ---- resolving one --------------------------------------------------- */
+ function resolve(A, D, dmgType, dmg){
+  var e = eng(); if (!e || !A || !D) return null;
+  var o = odds(A, D, dmgType);
+  var r = Math.random()*100;
+  var out;
+  if (r < o.win) out = "OVERPOWER";
+  else if (r < o.win + o.lock) out = "LOCK";
+  else out = "OVERBORNE";
+  var base = Math.max(1, Math.round(dmg || 0));
+  var res = { outcome: out, odds: o, dealt: 0, taken: 0, mf: 0 };
+
+  if (out === "OVERPOWER"){
+   /* The blow is turned AND they get to answer it. This is the branch that
+      makes clashing worth declaring. */
+   var back = Math.max(1, Math.round(base * 0.6 * o.implement.weight/8 * (stanceOf(D).dmgOut)));
+   res.dealt = back;
+   T(function(){ window.applyDamageToTarget(e, D, A, back, -1, "clash"); });
+   D.mf = (D.mf||0) + 6; res.mf = 6;
+   log("[CLASH — OVERPOWER] " + D.name + " meets it with " + o.implement.name +
+       " and turns it. " + A.name + " takes " + back + " on the answer. +6 MF.");
+  } else if (out === "LOCK"){
+   /* Nobody lands. Both are driven off and the room keeps the frequency
+      that went into it -- which is why both sides bank MF. */
+   A.mf = (A.mf||0) + 5; D.mf = (D.mf||0) + 5; res.mf = 5;
+   A.statuses = A.statuses||[]; D.statuses = D.statuses||[];
+   [A,D].forEach(function(x){ if (!x.statuses.some(function(y){ return y.n==="Driven Back"; }))
+     x.statuses.push({ n:"Driven Back" }); });
+   log("[CLASH — LOCK] " + D.name + " and " + A.name + " meet and neither gives. " +
+       "Both driven apart, both bank 5 MF off what went into it.");
+  } else {
+   /* Even losing is softer than eating a clean hit for nothing. */
+   var through = Math.max(1, Math.round(base * 0.85));
+   res.taken = through;
+   T(function(){ window.applyDamageToTarget(e, A, D, through, -1, "clash"); });
+   log("[CLASH — OVERBORNE] " + A.name + " goes through " + D.name + "'s guard — " +
+       through + ", which is 85% of it. Meeting it badly still beat standing still.");
+  }
+  T(paint);
+  return res;
+ }
+
+ /* ---- MF DEFLECTION ---------------------------------------------------- */
+ function reflectSpecs(u){
+  var list = (T(function(){ return window.specsFor(u); }, []) || []).filter(function(s){
+   return s && /reflect|reverse|deflect|return|mirror/i.test(s.n || ""); });
+  /* Some reflects are not specs at all. Vergil's Soul Engine reflection is
+     a RETALIATION TYPE (vergilreflect), so looking only at spec names found
+     nothing on the one character in the build most famous for doing this. */
+  if (!list.length && /Vergil/.test(u.name || "")) list = [{ n: "Reverse Projectile — Soul Engine Reflection" }];
+  return list;
+ }
+ function deflect(A, D, kind, dmg){
+  var e = eng(); if (!e) return null;
+  var specs = reflectSpecs(D);
+  var isEngine = /engine/.test(String(kind||""));
+  var isSpec = (kind === "special");
+  if (!isEngine && !isSpec) return { ok:false, why:"only an MF spec or an engine attack can be deflected" };
+  /* The MF term was scaled for small numbers and MF runs in the hundreds,
+     so a hostile sitting on a big pool drove every deflection to the 5%
+     floor regardless of who was defending. Normalised against the larger
+     of the two pools and capped at +/-12, so banked MF tilts it without
+     deciding it. */
+  var pool = Math.max(1, Math.max(D.mf||0, A.mf||0));
+  var mfTilt = clamp((((D.mf||0) - (A.mf||0)) / pool) * 12, -12, 12);
+  var p = 34 + (specs.length ? 26 : 0) + (D.soul||5)*1.6 + mfTilt;
+  if (isEngine) p -= 12;                     /* an engine is heavier than a spec */
+  p += T(function(){ return window.advantageBonus(D)*0.6; }, 0);
+  p = clamp(Math.round(p), 5, 90);
+  var won = Math.random()*100 < p;
+  var res = { ok:true, chance:p, specs:specs.map(function(s){return s.n;}), won:won, sent:0 };
+  if (won){
+   var back = Math.max(1, Math.round((dmg||0) * (specs.length ? 0.6 : 0.35)));
+   res.sent = back;
+   T(function(){ window.applyDamageToTarget(e, D, A, back, -1, "frequency"); });
+   D.mf = (D.mf||0) + 4;
+   log("[MF DEFLECTION] " + D.name + " answers the signal with one of their own (" + p + "%) — " +
+       back + " goes back into " + A.name + (specs.length ? " off " + specs[0].n + "." : "."));
+  } else {
+   log("[MF DEFLECTION — FAILED] " + D.name + " reaches for the frequency and it is not there (" + p + "%).");
+  }
+  T(paint);
+  return res;
+ }
+
+ /* ---- the GM's panel ---------------------------------------------------- */
+ var box = null;
+ function paint(){
+  var anchor = document.getElementById("gigaBanner");
+  if (!anchor || !anchor.parentNode) return;
+  var e = eng();
+  var rows = e ? (e.units||[]).filter(function(u){ return live(u) && u.side === "team"; }).slice(0,8) : [];
+  if (!box || !box.isConnected){
+   box = document.createElement("div"); box.className = "bb-cl"; box.id = "bbClash";
+   anchor.parentNode.insertBefore(box, anchor);
+  }
+  if (!rows.length){ box.style.display = "none"; return; }
+  box.style.display = "";
+  box.innerHTML = "<h4>Stances <span>clash &amp; deflect</span></h4>" + rows.map(function(u){
+   var imp = implementOf(u);
+   return '<div class="bb-cl-row"><span class="bb-cl-n">' + esc(u.name) +
+     ' <i style="color:var(--faint);font-style:normal">' + esc(imp.name) + '</i></span>' +
+     Object.keys(STANCES).map(function(k){
+      return '<span class="bb-cl-s' + (((u.stance||"neutral")===k)?" on":"") +
+        '" data-bbst="' + esc(u.id) + '|' + k + '" title="' + esc(STANCES[k].d) + '">' +
+        esc(STANCES[k].label) + '</span>'; }).join("") + '</div>';
+  }).join("");
+  box.querySelectorAll("[data-bbst]").forEach(function(b){
+   b.onclick = function(){
+    var parts = b.getAttribute("data-bbst").split("|");
+    var u = (eng().units||[]).find(function(x){ return x.id === parts[0]; });
+    if (u){ u.stance = parts[1];
+      log("[STANCE] " + u.name + " takes " + STANCES[parts[1]].label + " — " + STANCES[parts[1]].d); }
+    paint();
+   };
+  });
+ }
+ setInterval(function(){ T(paint); }, 1800);
+
+ function find(n){ var e = eng(); if (!e) return null;
+  return (e.units||[]).find(function(x){ return (x.name||"").indexOf(n) >= 0; }) || null; }
+
+ window.__bbClash = {
+  stances: function(){ return Object.keys(STANCES).map(function(k){
+    return { id:k, label:STANCES[k].label, does:STANCES[k].d, note:STANCES[k].note }; }); },
+  setStance: function(name, st){ var u = find(name); if (!u || !STANCES[st]) return false;
+    u.stance = st; T(paint); return STANCES[st].label; },
+  implementOf: function(name){ var u = find(name); return u ? implementOf(u) : null; },
+  odds: function(an, dn, dmgType){ var a = find(an), d = find(dn);
+    return (a && d) ? odds(a, d, dmgType) : null; },
+  resolve: function(an, dn, dmgType, dmg){ var a = find(an), d = find(dn);
+    return (a && d) ? resolve(a, d, dmgType, dmg) : null; },
+  deflect: function(an, dn, kind, dmg){ var a = find(an), d = find(dn);
+    return (a && d) ? deflect(a, d, kind, dmg) : null; },
+  matrix: function(){ return MATRIX; }
+ };
+})();
+</script>
+<!-- END BLACKBOX PASS 59 -->
+
 </body>
 </html>
