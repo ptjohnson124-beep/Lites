@@ -30,10 +30,36 @@ If any part of IMAGE A conflicts with the rules in this block, THIS BLOCK WINS.
 ===========================================================================
 PROPORTIONS - these are numbers, not suggestions
 ===========================================================================
-- FOUR HEADS TALL, head exactly 1/4 of her total height.
-- She is SLIGHTLY SHORTER than the tallest child in the cast - draw her a
-  touch small and compact, never lanky, never leggy.
-- Narrow shoulders. Short arms. Short legs. Small hands.
+Call her total height, crown of hair to sole of boot, 100 UNITS, and measure
+every landmark against it. Do not eyeball this.
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 25     <- head is exactly 1/4 of her height
+  shoulder line ................. 31
+  elbow ......................... 47
+  wrist ......................... 56
+  fingertips .................... 60
+  jacket hem .................... 60
+  crotch ........................ 58
+  knee .......................... 79
+  sole of boot .................. 100
+
+THICKNESS matters as much as height. Call the height of her head ONE HEAD:
+
+  shoulder width, outer edge to outer edge ... 1.6 HEADS WIDE
+  upper arm, thickness ....................... 0.30 of a head
+  thigh, thickness ........................... 0.42 of a head
+  calf, thickness ............................ 0.36 of a head
+  boot, width across the foot ................ 0.55 of a head
+  neck ....................................... almost none; her head sits
+      down onto her shoulders, the way a child's does
+
+- SHORT AND SOLID, never tall and thin. Wide little shoulders, a deep chest,
+  a short torso, short thick arms, short thick legs, big heavy boots.
+- Her fingertips reach the hem of her jacket and STOP THERE. Her arms do not
+  hang down past it.
+- She should read as a small child weighed down by heavy gear a size too big
+  for her, NOT as a slim figure in a fitted suit.
 
 ===========================================================================
 HER HEAD - copy IMAGE A
