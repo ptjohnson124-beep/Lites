@@ -98732,20 +98732,56 @@ T(() => {
 .bb-field-head.enemy{color:var(--crimb)}
 .bb-field-row{display:flex;gap:8px;align-items:flex-end;justify-content:center;
   flex:0 1 auto;min-height:0}
+/* fit() overrides the row to a grid with a solved column count, so a nine-wide
+   party wraps onto two or three lines instead of each unit being handed a
+   ninth of the width. These stay as the pre-solve fallback. */
 .bb-field-u{display:flex;flex-direction:column;align-items:center;gap:3px;
-  min-width:0;flex:0 1 auto;justify-content:flex-end}
+  min-width:0;flex:0 1 auto;justify-content:flex-end;width:100%;cursor:pointer}
 .bb-field-u canvas{display:block;image-rendering:pixelated;flex:0 1 auto;min-height:0}
-.bb-field-n{font-family:var(--mono);font-size:8.5px;letter-spacing:.06em;
-  color:var(--ice);max-width:96px;overflow:hidden;text-overflow:ellipsis;
+.bb-field-n{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;
+  color:var(--ice);max-width:100%;overflow:hidden;text-overflow:ellipsis;
   white-space:nowrap;flex:0 0 auto}
 .bb-field-u.down .bb-field-n{color:var(--faint)}
 .bb-field-u.down canvas{filter:grayscale(1) brightness(.55)}
 .bb-field-u.act .bb-field-n{color:var(--goldb)}
-.bb-field-hp{width:46px;height:2px;background:var(--line);flex:0 0 auto}
+.bb-field-hp{width:66%;min-width:34px;max-width:120px;height:2px;
+  background:var(--line);flex:0 0 auto}
 .bb-field-hp i{display:block;height:100%;background:var(--cyan)}
 .bb-field-u.enemy .bb-field-hp i{background:var(--crim)}
 .bb-field-empty{font-family:var(--mono);font-size:9px;color:var(--faint);
   text-align:center;padding:4px}
+
+/* THE SPOTLIGHT. One fielded unit at a time, alone and as large as the screen
+   will carry it. The grid behind is dimmed rather than torn down, so leaving
+   the spotlight costs nothing and the roster never reflows under it. */
+.bb-field{position:relative}
+.bb-field.solo .bb-field-side{opacity:.10;filter:blur(2px) grayscale(.7)}
+.bb-field-ctl{position:absolute;top:6px;right:8px;z-index:4;
+  font-family:var(--mono);font-size:8px;letter-spacing:.16em;
+  background:rgba(8,12,20,.82);color:var(--dim);border:1px solid var(--line);
+  padding:3px 8px;cursor:pointer}
+.bb-field-ctl:hover{color:var(--cyanb);border-color:var(--cyan)}
+.bb-field.solo .bb-field-ctl{color:var(--cyanb);border-color:var(--cyan)}
+.bb-field-solo{position:absolute;inset:0;z-index:3;display:none;
+  flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  cursor:pointer}
+.bb-field.solo .bb-field-solo{display:flex}
+.bb-field-solo-stage{display:flex;align-items:center;justify-content:center;
+  transition:opacity .34s ease;min-height:0}
+.bb-field-solo-stage canvas{display:block;image-rendering:pixelated}
+.bb-field-solo-meta{text-align:center;font-family:var(--mono);flex:0 0 auto}
+.bb-field-solo-meta .n{font-size:17px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ice)}
+.bb-field-solo-meta .r{font-size:9px;letter-spacing:.09em;color:var(--dim);
+  margin-top:4px;max-width:62vw;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap}
+.bb-field-solo-meta .hp{width:190px;height:3px;background:var(--line);
+  margin:9px auto 0}
+.bb-field-solo-meta .hp i{display:block;height:100%;background:var(--cyan)}
+.bb-field-solo.enemy .bb-field-solo-meta .n{color:var(--crimb)}
+.bb-field-solo.enemy .bb-field-solo-meta .hp i{background:var(--crim)}
+.bb-field-solo-hint{font-family:var(--mono);font-size:7.5px;letter-spacing:.18em;
+  color:var(--faint);flex:0 0 auto}
 </style>
 <script>
 /* THE FIELD SCREEN — every fielded unit on one screen, animated.
@@ -98771,6 +98807,12 @@ T(() => {
  if (window.__bbFieldScreen) return;
 
  var raf = null, sprites = [], sig = "", host = null;
+
+ /* SPOTLIGHT STATE. Deliberately outside build(), so a roster change that
+    rebuilds the grid does not knock the screen out of the spotlight. */
+ var cast = [], soloWrap = null, soloCv = null, soloS = null, soloMeta = null;
+ var solo = { on:false, pin:null, idx:0, t:0 };
+ var DWELL = 7000;   /* ms a unit holds the spotlight before the next one */
 
  function fielded(e){
   return (e && e.units || []).filter(function(u){ return u && !u.benched; });
@@ -98803,6 +98845,7 @@ T(() => {
   host.className = "bb-field";
   box.appendChild(host);
   sprites = [];
+  cast = [];
 
   [["enemy", "Hostiles", theirs], ["team", "Your side", mine]].forEach(function(pair){
    var side = pair[0], head = pair[1], units = pair[2];
@@ -98826,6 +98869,12 @@ T(() => {
 
     var cell = document.createElement("div");
     cell.className = "bb-field-u " + side + ((u.dead || u.down) ? " down" : "");
+    /* Any unit with art can be sent to the spotlight by clicking it. Units
+       with no sprite are left inert rather than opening an empty stage. */
+    if (clip){
+     cast.push({ id:u.id, u:u, clip:clip, side:side });
+     cell.onclick = function(ev){ ev.stopPropagation(); setSolo(u.id); };
+    }
     if (clip){
      var cv = document.createElement("canvas");
      cv.width = clip.cw; cv.height = clip.ch;
@@ -98855,8 +98904,116 @@ T(() => {
    });
   });
 
+  buildSolo();
   fit();
   sprites.forEach(function(s){ paint(s); });
+  /* Re-enter the spotlight after a rebuild if it was already up. */
+  if (solo.on) applySolo();
+ }
+
+ /* ---------------------------------------------------------------- SPOTLIGHT
+
+    WHY IT REUSES THE GRID'S LOOP. Same reasoning as the screen itself: this
+    is one more canvas stepped by the one rAF already running, pulling its
+    clip through spriteFeed.clipFor() off an atlas that is already decoded.
+    It loads nothing and owns no timer of its own.
+
+    WHILE IT IS UP THE GRID STOPS STEPPING. The grid behind is blurred to
+    near-nothing, so paying to animate nine canvases nobody can read is
+    waste -- and on a stream that budget is better spent on the one figure
+    actually being looked at. */
+ function buildSolo(){
+  soloWrap = document.createElement("div");
+  soloWrap.className = "bb-field-solo";
+  soloWrap.innerHTML =
+   '<div class="bb-field-solo-stage"><canvas></canvas></div>' +
+   '<div class="bb-field-solo-meta"><div class="n"></div><div class="r"></div>' +
+   '<div class="hp"><i></i></div></div>' +
+   '<div class="bb-field-solo-hint">click anywhere to return to the field</div>';
+  soloWrap.onclick = function(){ closeSolo(); };
+  host.appendChild(soloWrap);
+  soloCv = soloWrap.querySelector("canvas");
+  soloMeta = soloWrap.querySelector(".bb-field-solo-meta");
+
+  var ctl = document.createElement("button");
+  ctl.className = "bb-field-ctl";
+  ctl.textContent = "SOLO";
+  ctl.onclick = function(ev){
+   ev.stopPropagation();
+   if (solo.on) closeSolo(); else { solo.pin = null; solo.idx = 0; setSolo(null); }
+  };
+  host.appendChild(ctl);
+ }
+
+ /* id === null starts the auto-cycle at the top of the roster; an id pins
+    that one unit and stops the cycle until the spotlight is dismissed. */
+ function setSolo(id){
+  if (!cast.length) return;
+  solo.on = true; solo.t = 0;
+  if (id === null || id === undefined) { solo.pin = null; }
+  else {
+   solo.pin = id;
+   for (var k = 0; k < cast.length; k++) if (cast[k].id === id) { solo.idx = k; break; }
+  }
+  applySolo();
+ }
+
+ function closeSolo(){
+  solo.on = false; solo.pin = null; soloS = null;
+  if (host) host.classList.remove("solo");
+  /* The grid was not stepped while the spotlight was up, so force a repaint
+     rather than leaving whatever frame it was parked on. */
+  sprites.forEach(function(s){ s.drawn = -1; paint(s); });
+ }
+
+ function current(){
+  if (!cast.length) return null;
+  if (solo.pin !== null){
+   for (var k = 0; k < cast.length; k++) if (cast[k].id === solo.pin) return cast[k];
+   solo.pin = null;            /* pinned unit left the field -- resume cycling */
+  }
+  solo.idx = solo.idx % cast.length;
+  return cast[solo.idx];
+ }
+
+ function applySolo(){
+  var ent = current();
+  if (!ent || !soloCv){ closeSolo(); return; }
+  host.classList.add("solo");
+  soloWrap.className = "bb-field-solo " + (ent.side === "enemy" ? "enemy" : "team");
+  var c = ent.clip;
+  soloCv.width = c.cw; soloCv.height = c.ch;
+  soloS = { cv:soloCv, cx:soloCv.getContext("2d"), clip:c, i:0, acc:0, drawn:-1 };
+  soloMeta.querySelector(".n").textContent = ent.u.name || "?";
+  soloMeta.querySelector(".r").textContent = ent.u.role || ent.u.sub || ent.u.cat || "";
+  var frac = hpOf(ent.u);
+  var hp = soloMeta.querySelector(".hp");
+  hp.style.display = (frac === null) ? "none" : "";
+  if (frac !== null) hp.querySelector("i").style.width = Math.round(frac * 100) + "%";
+  var hint = soloWrap.querySelector(".bb-field-solo-hint");
+  hint.textContent = solo.pin !== null
+   ? "click anywhere to return to the field"
+   : (solo.idx + 1) + " / " + cast.length + "  \u00b7  click anywhere to return to the field";
+  fitSolo();
+  /* A short dip on every swap, so one figure visibly gives way to the next
+     instead of snapping. */
+  var stage = soloWrap.querySelector(".bb-field-solo-stage");
+  stage.style.opacity = "0";
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ stage.style.opacity = "1"; }); });
+  paint(soloS);
+ }
+
+ var MAXZ_SOLO = 8;   /* a small atlas should still fill the stage */
+
+ function fitSolo(){
+  if (!soloCv || !host || !soloCv.width) return;
+  var metaH = (soloMeta ? soloMeta.getBoundingClientRect().height : 56) + 46;
+  var aw = Math.max(40, host.clientWidth - 48);
+  var ah = Math.max(40, host.clientHeight - metaH - 24);
+  var z = Math.min(MAXZ_SOLO, aw / soloCv.width, ah / soloCv.height);
+  if (!isFinite(z) || z <= 0) z = 1;
+  soloCv.style.width = Math.round(soloCv.width * z) + "px";
+  soloCv.style.height = Math.round(soloCv.height * z) + "px";
  }
 
  /* The canvases are sized in CSS pixels to whatever room the screen actually
@@ -98884,74 +99041,161 @@ T(() => {
     hostiles get a shorter band because there are usually fewer of them -- but
     a hostile and a party member of the same real height must still read as the
     same height, which is the entire point of putting them on one screen. */
- var MAXZ = 2;   /* enlarging past a sprite's own resolution cannot be undone */
+ /* MAXZ was 2 and the reason given was that enlarging past a sprite's own
+    resolution cannot be undone. That is true of a smoothed upscale; this one
+    is nearest-neighbour at both ends (imageSmoothingEnabled off, and
+    image-rendering:pixelated on the element), so going past 1x is blocky but
+    never soft. The cap is here to stop one small atlas ballooning to fill the
+    screen, not to protect sharpness, so it can afford to be looser. */
+ var MAXZ = 3;
+ var GAP = 8, RGAP = 7;
 
+ /* HOW MANY COLUMNS. The first version handed every unit in a band an equal
+    share of one single line, so a nine-strong party was drawn at a ninth of
+    the width each and the figures came out postage-stamp sized -- the whole
+    reason this rewrite exists. Width is the binding constraint at that count,
+    not height: there was vertical room going spare while every sprite was
+    being squeezed sideways.
+
+    So the column count is now solved rather than assumed. Fewer columns means
+    a wider slot per unit, but more wrapped lines, and each extra line costs
+    both its own figure height and another copy of the per-cell chrome (name
+    and hp bar). Those pull against each other, so the solver simply tries
+    every column count for every band, scores each combination by the shared
+    figure height it yields, and keeps the best. Two bands of at most a dozen
+    units is a hundred-odd evaluations of a few arithmetic ops, on rebuild and
+    resize only -- never per frame.
+
+    ONE FIGURE HEIGHT FOR THE WHOLE FIELD still holds, and is still the point.
+    See CAST_PROPORTIONS.md: a cell is as wide as the widest clip packed into
+    it and as tall as the tallest, so cell size is an input to the renderer and
+    NOT a measure of how big a character is. Fitting cells independently drew
+    Nisal at roughly 60% of Rennik although Nisal is the taller of the two.
+    Whoever is most constrained sets the size for everyone, across both bands,
+    so a hostile and a party member of the same real height read the same. */
  function fit(){
-  if (!host || !sprites.length) return;
+  if (!host) return;
+  if (solo.on) fitSolo();
+  if (!sprites.length) return;
 
   /* HOW MUCH ROOM THERE ACTUALLY IS, measured rather than predicted. Collapse
-     every canvas first and what the bands still occupy is exactly the chrome --
-     headers, name labels, hp bars and the gaps between them. Deriving that
-     from the stylesheet instead would be a second copy of the layout that
-     silently rots the first time a rule above changes. One forced reflow is
-     affordable here: fit runs on rebuild and on resize, never per frame.
-
-     The bands are measured one by one on purpose. Reading host.scrollHeight
-     looks like the shorter way to the same number and is not: scrollHeight
-     never reports less than clientHeight, so with the canvases collapsed it
-     returns the full height of the screen, making the chrome look as tall as
-     the screen and leaving nothing to divide up. Every sprite then solved to
-     zero and the field rendered as a row of bare labels. */
+     every canvas first and what is left standing is exactly the chrome. The
+     bands are measured one by one on purpose: host.scrollHeight looks like
+     the shorter way to the same number and is not, because it never reports
+     less than clientHeight, so with the canvases collapsed it returns the full
+     height of the screen. Every sprite then solved to zero and the field
+     rendered as a row of bare labels. One forced reflow is affordable here. */
   sprites.forEach(function(s){ s.cv.style.width = "0px"; s.cv.style.height = "0px"; });
-  var bands = host.querySelectorAll(".bb-field-side");
-  var chrome = 12;                                  /* .bb-field padding, top + bottom */
-  bands.forEach(function(el){ chrome += el.getBoundingClientRect().height; });
-  chrome += Math.max(0, bands.length - 1) * 10;     /* .bb-field gap between bands */
-  var availH = Math.max(1, host.clientHeight - chrome);
 
-  /* Per-row slot width. Counts every unit in the row, including ones with no
-     art, because those hold a column too. Widths are unaffected by the
-     collapse above, so they can be read in the same pass. */
-  var box = new Map();
-  sprites.forEach(function(s){
-   if (box.has(s.row)) return;
-   var n = s.row.querySelectorAll(".bb-field-u").length || 1;
-   box.set(s.row, { per: Math.max(1, s.row.clientWidth - (n + 1) * 8) / n });
+  var bands = [];
+  host.querySelectorAll(".bb-field-side").forEach(function(el){
+   var row = el.querySelector(".bb-field-row");
+   if (!row) return;
+   var cells = row.querySelectorAll(".bb-field-u");
+   if (!cells.length) return;
+   var head = el.querySelector(".bb-field-head");
+   /* Per-cell chrome is read off a real collapsed cell rather than derived
+      from the stylesheet, which would be a second copy of the layout that
+      rots the first time a rule above changes. It is charged once per WRAPPED
+      LINE, which is what the old single-line measurement missed. */
+   var chrome = 0;
+   cells.forEach(function(c){ chrome = Math.max(chrome, c.getBoundingClientRect().height); });
+   var mine = sprites.filter(function(s){ return s.row === row && s.clip.unit; });
+   var ratio = 0, wcap = Infinity;
+   mine.forEach(function(s){ ratio = Math.max(ratio, s.cv.height / s.clip.unit); });
+   bands.push({ row:row, n:cells.length, cellChrome:chrome, ratio:ratio,
+                w:Math.max(1, row.clientWidth), mine:mine,
+                head:(head ? head.getBoundingClientRect().height : 0) + 4 });
   });
+  if (!bands.length) return;
 
-  /* Solve for ONE figure height T, in packed pixels, against every constraint
-     at once. Each sprite draws at z = T / unit, so:
-       width   cw * T/unit <= slot      =>  T <= unit * slot / cw
-       scale   z <= MAXZ                =>  T <= unit * MAXZ
-       height  the rows are stacked, so the tallest drawing in each row adds
-               up, giving  T * sum_rows( max(ch/unit) ) <= availH
-     The height constraint is the one that couples the two bands, and writing
-     it as a sum is what lets a short hostile band stop dictating the party's
-     size: it now costs only the height it actually uses. */
-  var target = Infinity, tallest = new Map(), any = false;
-  sprites.forEach(function(s){
-   var u = s.clip.unit; if (!u) return;
-   any = true;
-   target = Math.min(target, u * MAXZ, u * box.get(s.row).per / s.cv.width);
-   tallest.set(s.row, Math.max(tallest.get(s.row) || 0, s.cv.height / u));
-  });
-  var stack = 0;
-  tallest.forEach(function(v){ stack += v; });
-  if (stack > 0) target = Math.min(target, availH / stack);
+  var fixed = 12 + Math.max(0, bands.length - 1) * 10;
+  bands.forEach(function(b){ fixed += b.head; });
+  var availH = Math.max(1, host.clientHeight - fixed);
+
+  /* The per-band width cap for a given column count, in shared-figure-height
+     terms: each sprite must fit its slot, so T <= unit * slot / cw. */
+  function widthCap(b, cols){
+   var slot = (b.w - (cols + 1) * GAP) / cols;
+   if (slot <= 2) return 0;
+   var cap = Infinity;
+   b.mine.forEach(function(s){ cap = Math.min(cap, s.clip.unit * slot / s.cv.width); });
+   return cap;
+  }
+
+  var ceilCap = Infinity;
+  sprites.forEach(function(s){ if (s.clip.unit) ceilCap = Math.min(ceilCap, s.clip.unit * MAXZ); });
+
+  /* Score one combination of column counts: the smallest figure height that
+     satisfies every width cap and the stacked height budget at once. */
+  function score(cols){
+   var lines = 0, stack = 0, chrome = 0, cap = ceilCap;
+   for (var i = 0; i < bands.length; i++){
+    var b = bands[i], c = cols[i];
+    lines = Math.ceil(b.n / c);
+    chrome += lines * b.cellChrome + (lines - 1) * RGAP;
+    stack  += lines * b.ratio;
+    cap = Math.min(cap, widthCap(b, c));
+   }
+   var room = availH - chrome;
+   if (room <= 0) return 0;
+   if (stack > 0) cap = Math.min(cap, room / stack);
+   return (isFinite(cap) && cap > 0) ? cap : 0;
+  }
+
+  var best = null, bestT = -1, cols = new Array(bands.length);
+  (function walk(i){
+   if (i === bands.length){
+    var t = score(cols);
+    if (t > bestT){ bestT = t; best = cols.slice(); }
+    return;
+   }
+   var max = Math.min(bands[i].n, 12);
+   for (var c = 1; c <= max; c++){ cols[i] = c; walk(i + 1); }
+  })(0);
+
+  var target = bestT;
 
   /* A sprite with no packed unit cannot join the shared solve -- its figure
      height is not expressed in the same terms -- so it keeps a plain cell fit
      and is left out of the minimum rather than corrupting it. */
   sprites.forEach(function(s){
    var z;
-   if (s.clip.unit && any && isFinite(target) && target > 0) {
+   if (s.clip.unit && isFinite(target) && target > 0) {
     z = target / s.clip.unit;
    } else {
-    z = Math.min(MAXZ, availH / s.cv.height, box.get(s.row).per / s.cv.width);
+    z = Math.min(MAXZ, availH / s.cv.height, 0.3 * host.clientWidth / s.cv.width);
     if (!isFinite(z) || z <= 0) z = 0.5;
    }
    s.cv.style.width = Math.round(s.cv.width * z) + "px";
    s.cv.style.height = Math.round(s.cv.height * z) + "px";
+  });
+
+  /* A grid with an explicit column count, rather than letting flex-wrap pick
+     the break points: the solve above is only honest if the DOM actually
+     wraps where the solve assumed it would.
+
+     The columns are sized to CONTENT and the track centred, not stretched to
+     1fr. With 1fr a two-hostile band handed each unit half the screen and
+     flung the pair to opposite edges, which is not a band of two hostiles --
+     it is two lonely sprites. Content-width columns keep a short line
+     clustered in the middle while a full one still spans the width, and the
+     padding below leaves the name labels room before they ellipsise. */
+  bands.forEach(function(b, i){
+   var c = (best ? best[i] : b.n), wMax = 0;
+   b.row.querySelectorAll(".bb-field-u").forEach(function(cell){
+    var cv = cell.querySelector("canvas");
+    wMax = Math.max(wMax, cv ? (parseFloat(cv.style.width) || 0) : 60);
+   });
+   var slot = (b.w - (c + 1) * GAP) / c;
+   var col = Math.max(96, Math.min(wMax + 24, slot));
+   b.row.style.display = "grid";
+   b.row.style.gridTemplateColumns = "repeat(" + c + ", " + Math.round(col) + "px)";
+   b.row.style.columnGap = GAP + "px";
+   b.row.style.rowGap = RGAP + "px";
+   b.row.style.justifyContent = "center";
+   b.row.style.justifyItems = "center";
+   b.row.style.alignItems = "end";
   });
  }
 
@@ -98968,10 +99212,35 @@ T(() => {
 
  var last = 0;
  function tick(now){
-  if (!host || !host.isConnected){ raf = null; sprites = []; host = null; sig = ""; return; }
+  if (!host || !host.isConnected){
+   raf = null; sprites = []; cast = []; host = null; sig = "";
+   soloWrap = soloCv = soloS = soloMeta = null; solo.on = false; solo.pin = null;
+   return;
+  }
   raf = requestAnimationFrame(tick);
   var dt = last ? Math.min(now - last, 250) : 0;
   last = now;
+
+  if (solo.on && soloS){
+   var sc = soloS.clip, sstep = 1000 / (sc.fps || 24);
+   soloS.acc += dt;
+   while (soloS.acc >= sstep){
+    soloS.acc -= sstep; soloS.i += 1;
+    if (soloS.i >= sc.frames.length){
+     if (sc.hold){ soloS.i = sc.frames.length - 1; soloS.acc = 0; break; }
+     soloS.i = 0;
+    }
+   }
+   paint(soloS);
+   /* Auto-cycle only while nothing is pinned, and only if there is somebody
+      else to cycle to. A pinned unit holds the stage until dismissed. */
+   if (solo.pin === null && cast.length > 1){
+    solo.t += dt;
+    if (solo.t >= DWELL){ solo.t = 0; solo.idx = (solo.idx + 1) % cast.length; applySolo(); }
+   }
+   return;                       /* the grid is blurred to nothing behind it */
+  }
+
   for (var k = 0; k < sprites.length; k++){
    var s = sprites[k], c = s.clip, step = 1000 / (c.fps || 24);
    s.acc += dt;
@@ -99004,8 +99273,40 @@ T(() => {
  /* Exposed so the console can confirm it is live and see what it is driving. */
  window.__bbFieldInfo = function(){
   return { live: !!raf, canvases: sprites.length,
-           units: sig ? sig.split("|").length : 0, sig: sig };
+           units: sig ? sig.split("|").length : 0,
+           cast: cast.length, solo: solo.on,
+           pinned: solo.pin, dwell: DWELL, sig: sig };
  };
+
+ /* Drive the spotlight from the console or a hotkey.
+      __bbFieldSolo()          cycle every fielded unit with art
+      __bbFieldSolo("Vergil")  pin one, by name or by id
+      __bbFieldSolo(false)     back to the field
+      __bbFieldSolo.dwell(ms)  how long each unit holds the stage */
+ window.__bbFieldSolo = function(who){
+  if (who === false || who === null){ closeSolo(); return "field"; }
+  if (who === undefined){ solo.pin = null; solo.idx = 0; setSolo(null); return "cycling " + cast.length; }
+  var key = String(who).toLowerCase(), hit = null;
+  for (var k = 0; k < cast.length; k++){
+   var c = cast[k];
+   if (String(c.id) === String(who) || String(c.u.name || "").toLowerCase() === key){ hit = c; break; }
+  }
+  if (!hit) for (var j = 0; j < cast.length; j++){
+   if (String(cast[j].u.name || "").toLowerCase().indexOf(key) >= 0){ hit = cast[j]; break; }
+  }
+  if (!hit) return "no fielded unit with art matching " + who;
+  setSolo(hit.id);
+  return "solo: " + hit.u.name;
+ };
+ window.__bbFieldSolo.dwell = function(ms){
+  if (typeof ms === "number" && ms >= 500) DWELL = ms;
+  return DWELL;
+ };
+
+ /* Escape leaves the spotlight. Bound once, and inert whenever it is down. */
+ document.addEventListener("keydown", function(ev){
+  if (ev.key === "Escape" && solo.on){ closeSolo(); }
+ });
 })();
 </script>
 <!-- END BLACKBOX PASS 52 -->
