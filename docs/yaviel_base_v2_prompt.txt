@@ -2,10 +2,10 @@ A single full-body character sprite, standing still, facing DEAD-ON toward the
 viewer. One figure only, on a pure white background.
 
 IMAGE A is the same character in an earlier, more stylised version. Keep her
-GEAR and her STORY from it - the jacket, the harness, the belt, the respirator
-mask, the salvage shoulder, the mechanical left arm, the mechanical legs, the
-blade. Do NOT keep her hair, her ears, or her overall look. Those are what
-this version changes.
+GEAR, her COLOURS, her HAIR and her STORY from it - the dark blue-streaked
+hair, the jacket, the harness, the belt, the respirator mask, the salvage
+shoulder, the mechanical left arm, the mechanical legs, the blade. What this
+version changes is how STYLISED it all is, not who she is.
 
 IMAGE B is the cast style reference - match its line weight, flat cel shading
 and outline colour exactly.
@@ -23,15 +23,14 @@ REAL PERSON who happens to be full of machinery. Everything is plainer,
 heavier, more worn and more practical. If a detail exists only to look cool,
 cut it.
 
-GINGER. Her hair is RED. That is the first thing anyone should notice.
+SAME CHARACTER, SAME COLOURS. Her hair, her palette and her gear do not
+change. Only the level of stylisation does.
 
 ===========================================================================
 WHO SHE IS - get these three right and the rest follows
 ===========================================================================
-1. SHE IS BLACK AND SHE IS A REDHEAD. Her skin is a MEDIUM-DEEP WARM BROWN
-   with a visible warm undertone - brown, not tan, not olive, not light, not
-   ambiguous. Her hair is NATURAL GINGER: a deep warm copper-red with a
-   little auburn in the shadows. These go together and both are correct.
+1. SHE IS BLACK. Her skin is a MEDIUM-DEEP WARM BROWN with a visible warm
+   undertone - brown, not tan, not olive, not light, not ambiguous.
    Every patch of skin is that same brown: forehead, temples, eyelids, the
    skin around both eyes, the strip of face above the mask, her throat, her
    right hand, and the bare band of her right thigh. The mask covers most of
@@ -80,10 +79,12 @@ THICKNESS. Call the height of her head ONE HEAD:
 ===========================================================================
 HER HEAD - this is where the remake happens
 ===========================================================================
-- GINGER HAIR, deep warm copper-red, auburn in the shadows. Chin length,
-  cut blunt and a little uneven, pushed out of shape where the mask straps
-  cross it. Slightly dry and unbrushed. ONE SOLID NATURAL COLOUR - no blue
-  streaks, no dyed strands, no highlights of another colour, no gradient.
+- HER HAIR IS UNCHANGED from IMAGE A: dark near-black, with a few COLD
+  BLUE-WHITE STREAKS running through it. Chin length, cut blunt and a little
+  uneven, pushed out of shape where the mask straps cross it. Slightly dry
+  and unbrushed. Keep the colour exactly - the grounding is in the CUT and
+  the TEXTURE, not the palette: fewer sharp spikes and flicks, more weight,
+  strands that hang the way real hair hangs.
 - NO POINTED EARS. NO SPIKES. NO EAR-FINS. Delete them entirely. She has
   ORDINARY HUMAN EARS, and one of them carries a SMALL FLAT MATTE-GREY
   EARPIECE clipped to the lobe and tucked behind the ear - about the size of
@@ -93,8 +94,9 @@ HER HEAD - this is where the remake happens
   scuffed, a plain filter plate with a row of small fasteners, and worn
   fabric straps buckled behind her head. Practical, slightly grubby, clearly
   used every day. Only her eyes, brows and forehead show above it.
-- MISMATCHED EYES, and keep them SUBTLE. Her RIGHT eye is her own: a plain
-  warm brown. Her LEFT eye is the second-hand optic - the same shape, but a
+- MISMATCHED EYES, and keep them SUBTLE. Her RIGHT eye is her own: the same
+  pale blue it has always been, just flatter and without the glow. Her LEFT
+  eye is the second-hand optic - the same shape, but a
   flat dull GREY-GREEN that does not match, set in a thin dull metal ring
   that sits slightly proud of her cheekbone. It does NOT glow. It is just
   visibly not hers.
@@ -206,8 +208,8 @@ REFUSALS - do none of these
 ===========================================================================
 - DO NOT give her pointed, spiked, finned or mechanical ears. Ordinary human
   ears with one small clipped earpiece.
-- DO NOT give her black, blue, streaked, dyed or two-tone hair. One solid
-  natural ginger.
+- DO NOT change her hair colour. It stays dark with the cold blue-white
+  streaks. Ground the CUT, not the colour.
 - DO NOT make her skin pale or ambiguous. She is Black, medium-deep warm
   brown, everywhere skin shows.
 - DO NOT light up the jacket. No glowing seams, no lit bevels, no lines
