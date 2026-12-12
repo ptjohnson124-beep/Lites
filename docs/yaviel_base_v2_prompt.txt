@@ -1,0 +1,228 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is the same character in an earlier, more stylised version. Keep her
+GEAR and her STORY from it - the jacket, the harness, the belt, the respirator
+mask, the salvage shoulder, the mechanical left arm, the mechanical legs, the
+blade. Do NOT keep her hair, her ears, or her overall look. Those are what
+this version changes.
+
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+
+IMAGE C is her INJECTION GUN and IMAGE D is her POLYMER BLASTER. Take the
+weapons from them and nothing else - no backgrounds, no lighting, no 3D
+rendering, no watermarks, no text. Redraw both flat and cel-shaded.
+
+===========================================================================
+THE BRIEF - WHAT IS DIFFERENT THIS TIME
+===========================================================================
+GROUNDED. The last version was a stylised anime design with spiked mechanical
+ears, glowing edges everywhere and a sword longer than she is. This one is a
+REAL PERSON who happens to be full of machinery. Everything is plainer,
+heavier, more worn and more practical. If a detail exists only to look cool,
+cut it.
+
+GINGER. Her hair is RED. That is the first thing anyone should notice.
+
+===========================================================================
+WHO SHE IS - get these three right and the rest follows
+===========================================================================
+1. SHE IS BLACK AND SHE IS A REDHEAD. Her skin is a MEDIUM-DEEP WARM BROWN
+   with a visible warm undertone - brown, not tan, not olive, not light, not
+   ambiguous. Her hair is NATURAL GINGER: a deep warm copper-red with a
+   little auburn in the shadows. These go together and both are correct.
+   Every patch of skin is that same brown: forehead, temples, eyelids, the
+   skin around both eyes, the strip of face above the mask, her throat, her
+   right hand, and the bare band of her right thigh. The mask covers most of
+   her face, so the forehead and eye area is nearly all the skin there is -
+   it must be unmistakably brown there, never washed out by the mask, the
+   hair shadow or the lighting. Shade her skin in DEEPER WARMER BROWNS, never
+   grey and never black; highlights are a warm lighter brown, never white.
+
+2. SHE IS A YOUNG TEENAGER. Short, slight, and carrying gear a size too big
+   for her. Not a small adult, not a small child.
+
+3. SHE IS AN ENGINEER WHO WAS TAKEN APART BY SOMEONE ELSE. The gear she made
+   is well made. The machinery in her body is salvage that someone else
+   bolted in. That gap is the whole design, and it survives the grounding.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+Call her total height, crown of hair to sole of boot, 100 UNITS, and measure
+every landmark against it. Do not eyeball this.
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 21     <- head is a bit over 1/5 of height
+  shoulder line ................. 27
+  elbow ......................... 43
+  wrist ......................... 53
+  fingertips .................... 57
+  crotch ........................ 54
+  jacket hem .................... 60
+  knee .......................... 78
+  sole of boot .................. 100
+
+THICKNESS. Call the height of her head ONE HEAD:
+
+  shoulder width, outer edge to outer edge ... 1.75 HEADS WIDE
+  upper arm, thickness ....................... 0.28 of a head
+  thigh, thickness ........................... 0.42 of a head
+  calf, thickness ............................ 0.36 of a head
+  boot, width across the foot ................ 0.52 of a head
+  neck ....................................... short, mostly hidden by the
+      collar seal
+
+- Short and solidly built, never tall and never spindly. Her fingertips stop
+  above the jacket hem and do not hang past it.
+
+===========================================================================
+HER HEAD - this is where the remake happens
+===========================================================================
+- GINGER HAIR, deep warm copper-red, auburn in the shadows. Chin length,
+  cut blunt and a little uneven, pushed out of shape where the mask straps
+  cross it. Slightly dry and unbrushed. ONE SOLID NATURAL COLOUR - no blue
+  streaks, no dyed strands, no highlights of another colour, no gradient.
+- NO POINTED EARS. NO SPIKES. NO EAR-FINS. Delete them entirely. She has
+  ORDINARY HUMAN EARS, and one of them carries a SMALL FLAT MATTE-GREY
+  EARPIECE clipped to the lobe and tucked behind the ear - about the size of
+  a thumbnail, with one tiny unlit indicator. That is all.
+- NO ANTENNA, no stray hair spike standing up from the crown.
+- A STRAPPED RESPIRATOR MASK over her mouth, nose and jaw: matte dark grey,
+  scuffed, a plain filter plate with a row of small fasteners, and worn
+  fabric straps buckled behind her head. Practical, slightly grubby, clearly
+  used every day. Only her eyes, brows and forehead show above it.
+- MISMATCHED EYES, and keep them SUBTLE. Her RIGHT eye is her own: a plain
+  warm brown. Her LEFT eye is the second-hand optic - the same shape, but a
+  flat dull GREY-GREEN that does not match, set in a thin dull metal ring
+  that sits slightly proud of her cheekbone. It does NOT glow. It is just
+  visibly not hers.
+- Tired, flat eyes with dark shadows beneath them.
+
+===========================================================================
+HER CLOTHES - still her own work, but worn, not showy
+===========================================================================
+- A dark fitted JACKET she built herself. It is moulded hard-wearing polymer
+  rather than cloth: clean flat panels with simple bevelled edges, fitted
+  together precisely, no stitching and no drape. Well made and obviously
+  deliberate - but MATTE, muted, and SCUFFED along every edge and corner
+  from real use. Grey-black, not glossy.
+- LIGHT ONLY WHERE A REAL DEVICE WOULD HAVE A LIGHT. Not glowing seams, not
+  lit edges, not lines running everywhere. Allowed, and no more than this:
+  three small cold-blue indicator pips at her collar, one small blue strip
+  on the left forearm panel, and the slot lights on the blade. Everything
+  else is unlit.
+- Thin blue-grey piping along two or three panel joins - a painted line, not
+  a light.
+- THE JACKET IS UNZIPPED TO MID-CHEST and hangs open from there, careless,
+  like she never finished closing it. Filling the whole opening is her
+  HIGH-NECKED BLACK COLLAR SEAL AND UNDERSHIRT - opaque, ribbed, running
+  from just below her throat down inside the jacket to the belt, with the
+  collar pips on it. No skin shows at the opening.
+- A strip of her THROAT shows between the bottom of the mask and the collar.
+- A plain webbing HARNESS STRAP across the chest and a utility BELT with one
+  flat pouch. Canvas and metal. Scuffed.
+
+===========================================================================
+HER BODY - the salvage is the ugly part, and it stays ugly
+===========================================================================
+- HER RIGHT SHOULDER IS SOMEBODY ELSE'S: visibly the WRONG SIZE, too big for
+  her frame by half, and the WRONG COLOUR - dull scuffed brown-grey salvage
+  against her own dark panels. It sits PROUD of the shoulder line with a raw
+  gap at the seam and a crooked row of driven bolts. Pitted, scratched, a
+  little rusty at the fasteners.
+- HER LEFT ARM IS ENTIRELY MACHINE, shoulder to fingertips: dull pitted
+  scavenged grey metal, a mechanical hand with segmented fingers, no skin on
+  it anywhere. Cruder than anything she would have built. Scratched, mended,
+  one plate clearly replaced with a plate that does not match.
+- HER LEFT LEG is mechanical from the hip down, hidden under the jacket at
+  the top: plain grey-blue plating, functional, scuffed at the shins.
+- HER RIGHT LEG IS FLESH DOWN TO MID-THIGH. The mechanical leg begins lower
+  on that side, at a POLYMER SOCKET RING clamped around the middle of the
+  thigh. A BAND OF BARE BROWN THIGH shows between the jacket hem and the top
+  of that ring. Draw the join honestly: a hard collar gripping the limb,
+  small fasteners around it, faint scarring in the skin just above the
+  clamp. It reads as a limb that was taken and replaced, not as a stylish
+  gap.
+- HEAVY WORK BOOTS, oversized, thick-soled, scuffed grey.
+
+===========================================================================
+HER WEAPONS
+===========================================================================
+THE BLADE, ON HER BACK:
+- A straight working blade slung across her back on a plain harness. Matte
+  grey steel with a dark grip and a short row of rectangular slots along the
+  flat that carry a faint cold blue light.
+- IT IS NOT A GREATSWORD. Make it SHORTER THAN SHE IS - about two thirds of
+  her height. A tool she can actually carry, not a slab.
+- She is not drawing it and not reaching for it.
+
+THE POLYMER BLASTER, IN HER RIGHT HAND (her flesh hand):
+- An angular pistol with a faceted carbon-black body, hard flat planes and
+  sharp corners, a squared boxy module on top, a slim cylindrical barrel
+  running back over the rear, and a blocky magazine in the grip.
+- Through a cutaway along the upper body, translucent teal internals glow
+  faintly inside. That is the only bright colour on the weapon.
+- She holds it LOOSELY AT HER SIDE, MUZZLE DOWN AT THE FLOOR, arm relaxed
+  and straight. Not aiming, not raising it. It never points at her, at the
+  viewer, or upward. Draw it IN FRONT OF the blade's hanging grip so the two
+  do not merge into one shape.
+
+THE INJECTION GUN, CLIPPED TO THE HARNESS STRAP:
+- This one is for herself. A chunky white-silver pistol-shaped injector with
+  a triangular grip with a large open cut-out through the middle.
+- Along the top lies a horizontal glass cylinder of ACID-GREEN FLUID with a
+  metal plunger at the rear. That green is the only green in the picture.
+- Small knurled knob underneath. Angled grip-down, small enough to sit
+  naturally on the strap. NO READABLE TEXT ON IT.
+
+===========================================================================
+POSE AND EXPRESSION - she is not a threat, she is miserable
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer. Not a side view, not a
+  three-quarter view, not mirrored, not an action pose, not a combat stance.
+- Shoulders slightly rounded forward, head tipped a little down, chin
+  dropped. Weight flat on both feet. Slightly pigeon-toed. Arms hanging
+  straight down and a little stiff - the right loosely holding the blaster
+  muzzle-down, the mechanical left hand half-curled and empty.
+- HER EXPRESSION, in the eyes and brows only, since the mask covers the rest:
+  FLAT, DOWNCAST AND AWKWARD. Brows drawn slightly together and tipped down
+  at the inner ends. Eyes angled a few degrees off to the side, as though
+  she would rather not be looked at. Unhappy, uncomfortable, somewhere else.
+  NOT angry. NOT smug. NOT cold. NOT confident. NOT menacing. Just down.
+
+===========================================================================
+FRAMING
+===========================================================================
+- The whole figure visible from the top of her hair to the soles of her
+  boots, with the full length of the blade inside the image, and clear
+  margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- DO NOT give her pointed, spiked, finned or mechanical ears. Ordinary human
+  ears with one small clipped earpiece.
+- DO NOT give her black, blue, streaked, dyed or two-tone hair. One solid
+  natural ginger.
+- DO NOT make her skin pale or ambiguous. She is Black, medium-deep warm
+  brown, everywhere skin shows.
+- DO NOT light up the jacket. No glowing seams, no lit bevels, no lines
+  running down the sleeves. Three collar pips, one forearm strip, the blade
+  slots, the blaster internals. Nothing else glows.
+- DO NOT make the gear clean, glossy or new. Everything is matte and scuffed.
+- DO NOT draw the blade longer than she is tall.
+- DO NOT draw an adult or a small adult, and do not draw a small child.
+- DO NOT show skin anywhere except her face above the mask, her throat, her
+  right hand, and the band of right thigh at the socket ring. The jacket's
+  open front is filled by the opaque collar seal and undershirt.
+- DO NOT make the salvage parts match her own panels. The shoulder and the
+  left arm must read as the wrong colour, the wrong size and badly fitted.
+- DO NOT give her a confident, smirking, angry or determined expression.
+- DO NOT add wings, a halo, a cape, a third weapon, a second figure, a pet,
+  a drone, or any aura, spark, effect or glow beyond the few lights listed.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
