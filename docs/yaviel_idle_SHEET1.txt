@@ -15,6 +15,37 @@ the way you'd swat a fly mid-sentence. SHE NEVER FLINCHES AND SHE NEVER LOOKS
 AT IT. The junk glitches. Her face does not. That contrast is the animation.
 
 ===========================================================================
+THREE THINGS THAT MOVE IN EVERY SINGLE CELL - new, and easy to forget
+===========================================================================
+These three are ALIVE across the whole sheet. They must be drawn DIFFERENTLY
+in every cell. If any of them is identical in two neighbouring cells, that
+cell is wrong.
+
+A. THE GOLD SHARDS ORBIT HER. The small gold glyph-shards are no longer a
+   fixed cluster beside the blade. They DRIFT SLOWLY AROUND HER UPPER BODY on
+   a wide lazy path - out past her shoulder, in front of her chest, behind her
+   hair, back out again. Six to nine of them, at different distances and
+   different sizes, each one a little further along its path in each cell.
+   Some pass IN FRONT of her and overlap her jacket; some pass BEHIND her and
+   are hidden by her hair and shoulders. They never touch her and never
+   bunch up into a clump. Each keeps its violet core.
+
+B. THE RED NODES ON HER RIGHT ARM ARE EYES AND THEY BEHAVE LIKE EYES. The
+   round red lens-nodes in her right shoulder, forearm and the back of her
+   hand PULSE - brighter and dimmer on a slow cycle, and NOT all at the same
+   time: when the shoulder node is at its brightest the hand node is at its
+   dimmest. Twice per sheet, one node BLINKS: it contracts to a narrow
+   horizontal red slit for a single cell and is round again in the next.
+   The arm itself still does not twitch or stutter - only the light in it.
+
+C. ONE NODE EMITS. On the cell named below, THIN CONCENTRIC RED RINGS expand
+   outward from the forearm node, two or three rings, each fainter further
+   out, like a frequency going off. They pass over her sleeve and fade. This
+   happens on that one cell only.
+
+   SHEET 1: the emission happens on CELL 8, the impact.
+
+===========================================================================
 WHAT NEVER CHANGES - true in all eight cells
 ===========================================================================
 - HER FACE AND HER STARE ARE FROZEN. Head tipped slightly down, eyes up and
@@ -61,19 +92,26 @@ THE EIGHT FRAMES - THE JAM
    a hand does not choose. Sharp and sudden, not a flex. Nothing else on her
    moves. Her face does not react.
 
-4. IT TRAVELS UP THE ARM. The whole left forearm gives ONE HARD JOLT, and the
-   big rusted scrap shoulder above it JERKS UPWARD and STICKS - riding two or
-   three pixels higher than in cell 1, tipped visibly more crooked, the raw
-   seam gap at its edge pulled wider open. The exposed wiring loom on it snaps
-   taut. Her left hand is still locked in the wrong shape.
+4. IT TRAVELS UP THE ARM, AND THE JAM MUST BE OBVIOUS AT A GLANCE. The whole
+   left forearm gives ONE HARD JOLT, and the big rusted scrap shoulder above
+   it JERKS UP AND STICKS. Make this LARGE - not a few pixels. The shoulder
+   rides up by about a THIRD OF ITS OWN HEIGHT, well clear of where it sits
+   in cell 1, and tips hard outward so it is visibly crooked against the line
+   of her other shoulder. The raw seam gap at its edge gapes OPEN, dark and
+   obvious. The exposed wiring loom snaps taut and one taped cable pulls
+   straight. Her whole left side now sits wrong and uneven. Somebody looking
+   at this cell for half a second must see that something has gone wrong with
+   her. Her left hand is still locked in the broken shape.
 
-5. HELD, AND NOTHING HAPPENS. Trace cell 4 exactly. The shoulder is still
-   stuck up and crooked, the fingers still wrong. She has not responded in any
-   way. The stillness is the point - draw this cell identical to the last one.
+5. HELD, AND NOTHING HAPPENS. Trace cell 4 exactly - the shoulder still
+   riding high and crooked, the seam still gaping, the fingers still wrong.
+   She has not responded in any way. The stillness is the point: draw the
+   FIGURE identical to the last cell. Only the orbiting shards and the
+   pulsing arm nodes change.
 
-6. HELD AGAIN, with ONE change elsewhere: her GLOWING YELLOW-GREEN LEFT OPTIC
-   DIMS - the lens goes noticeably darker for this one frame and the light it
-   throws on her cheekbone fades. The eye itself does not move or close. The
+6. HELD AGAIN, with ONE change on her: her GLOWING YELLOW-GREEN LEFT OPTIC
+   DIMS - the lens goes noticeably darker for this one cell and the light it
+   throws on her cheekbone fades. The eye does not move or close. The
    shoulder and hand stay exactly as in cells 4 and 5.
 
 7. SHE REACHES. Her left arm comes up - the fingers release and close into a
@@ -82,8 +120,18 @@ THE EIGHT FRAMES - THE JAM
    no urgency, no wince. She has done this ten thousand times. The optic is
    back to full brightness. HER HEAD AND EYES DO NOT FOLLOW THE HAND.
 
-8. IMPACT. The heel of her fist strikes the top of the scrap shoulder plate.
-   The plate is driven down and in. Draw the moment of contact: the metal
-   compressed against the mount, a few short hard impact lines at the point of
-   contact only, the wiring loom gone slack, and a small shudder running
-   through the taped cables. Her face is completely unchanged.
+8. IMPACT, AND IT THROWS SPARKS. The heel of her fist strikes the top of the
+   scrap shoulder plate and drives it down and in, most of the way back to
+   where it sits in cell 1.
+   - A BURST OF SPARKS fires out of the seam at the point of contact: ten to
+     fifteen small hot ORANGE-WHITE specks thrown upward and outward in a
+     fan, the nearest ones bright and the furthest ones fading, with two or
+     three short spark TRAILS among them. They come out of the GAP IN THE
+     METAL, not off her fist.
+   - A few short hard IMPACT LINES at the contact point only.
+   - The wiring loom goes slack and the taped cables shudder.
+   - THE EMISSION FROM FIX C HAPPENS ON THIS CELL: concentric red rings
+     expanding from the forearm node of her RIGHT arm at the same moment.
+   - Orange sparks and red rings are the only new colours. No flash, no
+     shockwave, no glow around her body.
+   - HER FACE IS COMPLETELY UNCHANGED. She does not react to any of it.

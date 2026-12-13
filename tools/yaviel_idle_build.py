@@ -26,8 +26,15 @@ import numpy as np
 REF = "/home/user/Lites/sprites/yaviel/ref/"
 OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/yaviel"
 
-#            1   2   3   4    5    6   7   8    9  10   11   12   13   14   15   16
-DUR     = [240,240, 70, 90, 320, 320, 80, 70, 110, 90, 240, 260, 180, 110, 120, 260]
+# RETIMED. The first pass ran 2800 ms and read as hurried: the seized beat
+# went by before you could see that anything was wrong, and the strike landed
+# and was gone inside 70 ms. The jam is the story of this loop, so it gets the
+# time. The two frames where the shoulder has stuck now hold 520 ms each -
+# over a second of her standing there broken and not reacting - and the impact
+# frame is held at 300 ms rather than flashed, so the bang registers as a beat
+# instead of a flicker. 4930 ms total, 1.76x the first cut.
+#            1   2   3    4    5    6    7    8    9   10   11   12   13   14   15   16
+DUR     = [420,420, 90, 130, 520, 520, 140, 300, 220, 150, 420, 460, 300, 180, 200, 460]
 BEATS   = ["home","settle","finger twitch","jolt + shoulder sticks","held","held + optic dim",
            "reach","IMPACT","seats","hand down","home","settle","blade rewrites",
            "claw re-seats","optic flicker","home (loop)"]
