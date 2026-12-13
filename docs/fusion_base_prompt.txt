@@ -1,10 +1,36 @@
 A single full-body character sprite, standing still, facing the viewer. One
 figure only, on a pure white background.
 
-IMAGE A is YAVIEL. IMAGE B is VERGIL. This drawing is BOTH OF THEM IN ONE
-BODY, and it must be obvious at a glance which parts came from which.
+IMAGE A is YAVIEL'S ORIGINAL CHARACTER REFERENCE.
+IMAGE B is VERGIL'S ORIGINAL PORTRAIT.
+This drawing is BOTH OF THEM IN ONE BODY, and it must be obvious at a glance
+which parts came from which.
 IMAGE C is the cast style sheet - match its line weight, flat cel shading
-and outline colour exactly.
+and outline colour exactly. The two reference images are painted in a
+different style from the cast; take the CHARACTERS from them and the
+RENDERING from IMAGE C.
+
+===========================================================================
+WHAT THE TWO REFERENCES DO NOT SHOW - override them with this
+===========================================================================
+Both references are incomplete and one of them is actively misleading.
+
+IMAGE A GETS YAVIEL WRONG IN TWO WAYS, AND THE WRITTEN BRIEF WINS BOTH:
+  - SHE IS BLACK. The reference renders her with pale skin. Her skin is a
+    MEDIUM-DEEP WARM BROWN with a warm undertone, everywhere skin shows.
+  - HER HAIR REACHES THE MIDDLE OF HER BACK. The reference draws it chin
+    length. It is long, heavy and messy.
+  Take from IMAGE A only: her face, her spiked mechanical ear-pieces, her
+  strapped respirator mask, the cold blue-white streaks in her hair, and her
+  blue-and-white colour. Nothing else - not her body, not her proportions,
+  not her pose, not her skin, not her hair length.
+
+IMAGE B IS ONLY A HEAD AND SHOULDERS. Vergil has no body in it. Take from it
+his face, his charcoal hair with the white streak and silver tips, his
+fringe covering one eye, his violet eye, his cyan teardrop earring and his
+pale skin. Everything below his collar comes from the written brief: the tan
+coat, the maroon high-necked top, the dark power gauntlets, the dark
+trousers and the heavy boots.
 
 ===========================================================================
 WHAT THIS IS - read this first, everything follows from it
