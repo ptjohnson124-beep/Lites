@@ -48,9 +48,9 @@ OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scrat
 # and all -- before cell 9 lets the shoulder seat. Eighteen frames from
 # sixteen unique cells, so the atlas does not grow at all; bb_atlas stores a
 # repeated cell once and points at it twice.
-#        home set twitch JAM held dim  rai HIT  WAIT HIT  seat down home set blade claw flick home
-ORDER   = [  0,  1,   2,   3,  4,  5,   6,  7,    6,  7,   8,   9,  10, 11,  12,  13,  14,  15]
-DUR     = [260,260, 140, 380,260,260, 110,200,  340,200, 170, 120, 240,260, 200, 130, 150, 260]
+#        home set twitch JAM held dim  rai HIT   WAIT HIT  seat down home set blade claw flick home
+ORDER   = [  0,  1,   2,   3,  4,  5,   6,  7,     6,  7,   8,   9,  10, 11,  12,  13,  14,  15]
+DUR     = [260,260, 140, 380,260,260, 110,200,  2000,200, 170, 120, 240,260, 200, 130, 150, 260]
 CELL    = ["home","settle","finger twitch","JAM: shoulder seizes","held","held + optic dim",
            "raise","IMPACT","seats","hand down","home","settle","blade rewrites",
            "claw re-seats","optic flicker","home (loop)"]
@@ -138,6 +138,35 @@ for f in figs:
     xs0, xs1 = max(0, dx), min(W, W + dx)
     out[ys0:ys1, xs0:xs1] = f["rgba"][ys0 - dy:ys1 - dy, xs0 - dx:xs1 - dx]
     canvas.append(out)
+
+# THE FREQUENCY RINGS, MADE FAINTER. The red rings came back too solid. They
+# appear on only two of the sixteen cells, so they do not need a colour rule
+# guessed at in advance: the other fourteen cells give a per-pixel MEDIAN of
+# what is normally there, and anything that turned pink against that median is
+# ring. Colour alone would not do -- her skin is a warm brown that sits in the
+# same corner of the space -- so a pixel qualifies only if it is light, pink,
+# AND pinker than its own median by a margin.
+#
+# Fading is then a pull back toward that median rather than an alpha change:
+# where a ring crosses white it fades to white, and where it crosses her
+# sleeve it fades to the sleeve, which is what a weaker overlay would do. An
+# alpha reduction would have punched translucent holes in her arm instead.
+RING_CELLS = [7, 12]          # impact, and the blade's rewrite
+RING_KEEP  = 0.42             # how much of the ring survives
+
+stack = np.stack([canvas[i] for i in range(16) if i not in RING_CELLS])
+med = np.median(stack, axis=0)
+for i in RING_CELLS:
+    c = canvas[i]
+    r, g, b = c[..., 0], c[..., 1], c[..., 2]
+    mr, mg = med[..., 0], med[..., 1]
+    pink = (r - g > 25) & (np.abs(g - c[..., 2]) < 32) & (r > 195) & (g > 110)
+    gained = ((r - g) - (mr - mg)) > 15
+    m = pink & gained
+    print(f"  cell {i+1}: {int(m.sum())} ring px faded to {RING_KEEP:.0%}")
+    for ch in range(4):
+        c[..., ch] = np.where(m, med[..., ch] + (c[..., ch] - med[..., ch]) * RING_KEEP,
+                              c[..., ch])
 
 # common crop over every frame, so the clip has one cell size
 acc = np.zeros((H, W), bool)
