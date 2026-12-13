@@ -1,0 +1,67 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is Vergil. He is correct - his face, hair, coat, gauntlets, boots,
+proportions and stance all stay exactly as they are.
+IMAGE B is his SHEATHED SWORD. Copy the sheath from it.
+
+THREE FIXES. Nothing else changes.
+
+===========================================================================
+1 - THE AXE GOES BEHIND HIS HEAD
+===========================================================================
+- The axe HEAD sits DIRECTLY BEHIND HIS HEAD, rising up behind it so his
+  head overlaps the blade and you see the axe to either side of his hair.
+- The BLACK GAUNTLET gripping the haft sits ALMOST TOUCHING HIS SHOULDER -
+  right beside it, a sliver of white at most between them. Not out at arm's
+  length. Not across the picture.
+- From there the haft runs outward and OFF THE EDGE OF THE IMAGE. Its far
+  end is not visible.
+- The gauntlet is still detached, spiked at the knuckles, no arm joining it
+  to him, fingers closing over the haft from above, with the thruster on the
+  back of the hand. Not firing.
+- Keep the axe build as drawn: squared head, circular cut-outs, optic disc,
+  brass booster, gold rings.
+
+===========================================================================
+2 - THE RAIL GUN GOES FLAT ACROSS HIS BACK
+===========================================================================
+Stop floating it. It is a weapon slung on his back and it is drawn behind
+his body, the way a sword or a rifle is carried.
+- LAY IT DIAGONALLY ACROSS HIS BACK, BEHIND HIM. His torso covers the middle
+  of it. The bladed prongs stick out past one shoulder and the swept tail
+  sticks out past the opposite hip - those are the only parts you see.
+- It is FLAT against his back. Not hovering, not out to the side, not held
+  up in the air, with NO gap of white between it and his body.
+- DELETE THE THICK PURPLE CABLE LOOPS. They are gone. In their place, ONE
+  THIN dark cable runs from his wrist, close along the arm and over the
+  shoulder, into the weapon - tucked tight to him, not looping out in the
+  air. A faint violet line inside it. That is all.
+- Keep the gun's build: three slim blade prongs of different lengths,
+  magenta energy between them, small faceted body, two ring-ports, swept
+  tail. Keep it LONG.
+
+===========================================================================
+3 - THE SWORD - COPY IMAGE B
+===========================================================================
+The sword currently drawn is wrong. Replace it with the one in IMAGE B.
+- A SHEATHED KATANA: a long straight scabbard with a squared cross-section,
+  banded with wrapped strapping at intervals, a pale wrapped grip above the
+  guard, and a small GOLD MECHANISM BLOCK clamped to one side of the sheath
+  near the mouth. A small round emblem on the scabbard.
+- Grey and silver, hard-edged, mechanical - a sealed weapon, not leather.
+- HE HOLDS IT IN ONE HAND, down at his side, gripped around the SHEATH, tip
+  angled toward the floor and slightly back.
+- THE BLADE IS NEVER DRAWN. The sheath stays closed. No blade, no cyan
+  energy, no light leaking out.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not leave white space between him and the axe gauntlet.
+- Do not float the rail gun. It lies flat against his back, behind him.
+- Do not draw thick looping purple cables anywhere. One thin tucked cable.
+- Do not unsheath the sword or draw a blade.
+- Do not put the sword on his belt.
+- Do not crop the figure - only the axe haft runs off the edge.
+- Do not change his face, hair, coat, boots, stance or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.
