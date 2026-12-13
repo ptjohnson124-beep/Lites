@@ -1,0 +1,277 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A - Yaviel. Take her FACE, SPIKED MECHANICAL EAR-PIECES, STRAPPED MASK
+          and COLOURS from it. Take nothing else: not the body, not the hair
+          length, not the pose, not the city, not the signature.
+IMAGE B - the cast style sheet. Match its line weight, flat cel shading and
+          outline colour exactly.
+IMAGE C - THE JACKET. Copy its CUT and the way the fabric behaves.
+IMAGE D - HER RIGHT ARM. Copy its construction and colours.
+IMAGE E - her POLYMER BLASTER. The weapon only.
+
+===========================================================================
+SIX THINGS THE LAST ATTEMPT GOT WRONG. FIX THESE FIRST.
+===========================================================================
+1. HEIGHT. You drew her SEVEN AND A HALF HEADS TALL. She is FOUR AND THREE
+   QUARTER HEADS TALL. Her head must be MORE THAN A FIFTH of her total
+   height. Count the heads before you finish.
+2. HAIR. You drew it chin length. IT REACHES THE MIDDLE OF HER BACK.
+3. THE SWORD WAS MISSING ENTIRELY. It must be in the picture. See below for
+   how to place it so it is actually visible from the front.
+4. THE JACKET was hard armour panels. It is SOFT FABRIC. See IMAGE C.
+5. THE SCRAP GRAFTS LOOKED BETTER THAN HER GOOD PARTS. They are garbage.
+   They must look like garbage.
+6. HER RIGHT ARM is the one in IMAGE D, not a gold liturgical arm.
+
+===========================================================================
+PROPORTIONS - count these, do not eyeball them
+===========================================================================
+Total height, crown of hair to sole of boot = 100 UNITS.
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 21     <- head is MORE than 1/5 of height
+  shoulder line ................. 27
+  elbow ......................... 43
+  wrist ......................... 53
+  fingertips .................... 57
+  crotch ........................ 54
+  jacket hem .................... 62
+  knee .......................... 78
+  sole of boot .................. 100
+
+Call her head height ONE HEAD:
+  shoulder width ........ 1.75 heads     thigh thickness ..... 0.42 of a head
+  upper arm ............. 0.28 of a head calf thickness ...... 0.36 of a head
+  boot width ............ 0.52 of a head neck ................ almost none
+
+A YOUNG TEENAGER. Short, slight, big head, short limbs, heavy oversized
+boots. She is SHORTER than the tallest child in the cast. If she looks like
+a tall slim adult you have failed the brief.
+
+===========================================================================
+SKIN AND HAIR
+===========================================================================
+- SHE IS BLACK. Skin is a MEDIUM-DEEP WARM BROWN with a warm undertone -
+  not tan, not olive, not light, not ambiguous. Every patch of skin is that
+  same brown: forehead, temples, eyelids, the skin around both eyes, the
+  strip of face above the mask, her throat, her LEFT hand, and the bare band
+  of her RIGHT thigh. The mask hides most of her face, so the forehead and
+  eye area is nearly all the skin there is - it must read unmistakably brown
+  there. Shade in DEEPER WARMER BROWNS, never grey, never black. Highlights
+  are warm lighter brown, never white.
+- HAIR REACHES THE MIDDLE OF HER BACK. Long, heavy, messy and unbrushed,
+  hanging in thick uneven strands with flyaways, falling past her shoulders
+  down her back and over the jacket, with long strands in front of her
+  shoulders too. Dark near-black with COLD BLUE-WHITE STREAKS running the
+  length of the strands. Pushed out of shape where the mask straps cross it.
+
+===========================================================================
+HER HEAD
+===========================================================================
+- KEEP THE SPIKED MECHANICAL EAR-PIECES from IMAGE A: hard blue-and-white
+  plated spikes angled back and up, replacing the outer ear, with a seam
+  where they meet her skull. Sharp and prominent.
+- STRAPPED RESPIRATOR MASK over mouth, nose and jaw: dark grey plating, a
+  row of small fasteners down the centre, straps buckled behind her head.
+  Only her eyes, brows and forehead show above it.
+- MISMATCHED EYES AND THE LEFT ONE GLOWS. Right eye: her own, pale ice-blue.
+  Left eye: the second-hand scrap optic - a GLOWING YELLOW-GREEN lens that
+  throws light onto her cheekbone, set in a dull mismatched metal ring that
+  sits proud of her face, housing cracked, one fastener the wrong one.
+- She has not slept. Deep shadows under both eyes.
+- RESTING BITCH FACE, and it is a resting face, not a mood. Eyes HALF-LIDDED
+  and FLAT, gaze level and slightly past the viewer. Brows LEVEL, drawn a
+  little together, OUTER ENDS LOW. Unimpressed and done with this - the face
+  of someone who looks annoyed at rest and is not actually angry. Underneath
+  she is exhausted, and that shows only in the shadows. NOT smirking, NOT
+  smug, NOT snarling, NOT sad-eyed, NOT cute, NOT determined.
+
+===========================================================================
+THE JACKET - COPY IMAGE C, IT IS CLOTH
+===========================================================================
+Forget hard panels, bevelled edges and glowing seams. Wrong direction.
+
+- Copy the CUT from IMAGE C: a loose, soft, slightly oversized zip jacket
+  worn OPEN down the front, with long sleeves that bunch at the elbow and a
+  hood lying flat across the back.
+- MAKE IT BIGGER THAN IMAGE C'S and give it a MUCH HIGHER COLLAR - a tall
+  standing collar that comes up to just under the mask, so the back of her
+  neck is swallowed by it.
+- IT IS SOFT FABRIC AND IT BEHAVES LIKE SOFT FABRIC: real folds, real
+  creases, the hem hanging unevenly, the open front falling in soft curves.
+  No panel seams, no bevels, no floating plates, no lit edges, no lattice.
+- Longer than IMAGE C's: the hem reaches her upper thigh.
+- Dark charcoal-black body with a THIN COLD-BLUE TRIM PIPING running along
+  the collar edge, the zip line, the cuffs and the hem - flat piping, not
+  light.
+- UNDERNEATH, filling the open front completely: an opaque HIGH-NECKED BLACK
+  RIBBED UNDERSHIRT running from just below her throat down to the belt,
+  with three small cold-blue pips at the collarbone. Dark fitted shorts over
+  the hips. No skin shows at the opening.
+- A strip of her THROAT shows between the mask and the undershirt collar.
+- A plain webbing harness strap across the chest and a scuffed utility belt.
+
+===========================================================================
+THE PROMETHEUS HEART - DO NOT DRAW IT. INDICATE IT.
+===========================================================================
+A brass-and-glass chamber hand-soldered into her sternum, under the clothes.
+It must NOT be visible. Show it only by:
+- a soft WARM AMBER GLOW bleeding through the ribbed undershirt at the
+  centre of her chest, small, round, soft-edged - the only warm colour on
+  her, and it is behind cloth;
+- TWO HAND-SOLDERED BARE COPPER STUBS emerging from under the undershirt
+  collar at the base of her throat, with visible solder beads.
+Do not open her clothes. Do not draw glass, mechanism or anatomy.
+
+===========================================================================
+HER RIGHT ARM - COPY IMAGE D. This is her best part.
+===========================================================================
+- THE WHOLE LIMB IS MACHINE, shoulder to fingertips, built exactly like
+  IMAGE D: NEAR-BLACK ARMOURED PLATES with DEEP RED MUSCLE FIBRE visible in
+  the gaps between them, so it reads as flesh and machine grown together
+  rather than bolted together.
+- ROUND GLOWING RED LENS-NODES set into the shoulder, the forearm and the
+  back of the hand, each ringed by a raised bezel.
+- Thin RED SEAMS running along the plate joins, lit from inside.
+- A segmented mechanical hand with RED-TIPPED CLAWED FINGERTIPS.
+- It is precise, dense, and clearly ALIVE. It is better made than anything
+  else on her and better than the arm they took out. It must not look
+  scrappy, rusted or improvised.
+- Keep it RED AND BLACK. No gold on the arm.
+
+===========================================================================
+THE SCRAP - THIS IS GARBAGE AND IT MUST LOOK LIKE GARBAGE
+===========================================================================
+Other people bolted these into her out of a scrap bin, fast, badly, and
+without caring. They are the reason she is weak. Nothing here is armour,
+nothing here is a gadget, and nothing here should look cool.
+
+- NOT ARMOUR. NOT A PAULDRON. NOT A TECH MODULE. Lumpy, awkward, wrong.
+- BARE UNPAINTED METAL: dull grey-brown, dented, rusted at the edges and
+  around every fastener. No paint, no finish, no panel lines.
+- HAND-CUT EDGES NEVER FILED DOWN - rough and burred. Visible weld spatter
+  and grinder marks.
+- MISMATCHED FASTENERS: bolts of different sizes and colours, one wing-nut
+  among them, and one hole where the bolt is missing and a ZIP-TIE has been
+  threaded through instead.
+- A LOOM OF EXPOSED WIRING wrapped in black electrical tape that is peeling
+  and has been re-wrapped more than once.
+- One plate is obviously a CUT-DOWN PIECE OF SOMETHING ELSE: a curved edge
+  that does not belong, the ghost of a stencil mark on it (shapes only, NO
+  READABLE LETTERS).
+
+WHERE IT IS:
+- HER LEFT SHOULDER is somebody else's, VISIBLY TOO BIG for her frame by
+  half, sitting PROUD of the shoulder line with a raw open gap at the seam.
+  It looks hammered into a mount that was not built for it, because it was.
+- Her LEFT ARM below it is FLESH - brown, thin, ordinary - and looks small
+  and childlike hanging out of that ugly lump.
+- A SPINE-BRACE shows over the back of the collar: mismatched grey segments,
+  threads that do not match their housings, one segment out of line.
+
+THE TEST: at a glance her right arm should look expensive and her left
+shoulder should look like an injury. If the scrap looks better than the
+right arm, start over.
+
+===========================================================================
+HER LEGS
+===========================================================================
+- LEFT LEG mechanical from the hip down: blue-and-white plating, precise,
+  her own work, scuffed at the shin.
+- RIGHT LEG IS FLESH TO MID-THIGH. The mechanical leg begins lower on that
+  side at a POLYMER SOCKET RING clamped round the middle of the thigh, so a
+  BAND OF BARE BROWN THIGH shows between the shorts and the top of the ring.
+  Draw the join honestly: a hard collar gripping the limb, small fasteners,
+  faint scarring in the skin just above the clamp. A limb that was taken and
+  replaced, not a stylish gap.
+- Heavy oversized blue-and-grey boots, thick-soled, scuffed.
+
+===========================================================================
+THE LIGHTWEAVER - THE SWORD. IT WENT MISSING LAST TIME. PUT IT IN.
+===========================================================================
+PLACEMENT FIRST, because this is why it vanished: a sword flat against the
+back is invisible from the front. SLING IT DIAGONALLY SO IT CROSSES HER
+SILHOUETTE. The blade's TIP must rise clearly ABOVE HER RIGHT SHOULDER and
+the GRIP AND POMMEL must stick out clearly PAST HER LEFT HIP. Both ends
+visible against the white background, outside the outline of her body. It
+is carried on a hard harness over the jacket.
+
+- AS LONG AS SHE IS TALL. A long straight blade, blue-and-white plated, with
+  a squared tip and a row of deep RECTANGULAR SLOTS cut along the flat.
+- THE VOLTLITE IS GOLD AND SHAPED LIKE WRITING. Thin CANTICLE-GOLD arcs
+  crawl along the fuller and across the slots in the shape of SCRIPT AND
+  LETTERFORMS - lines of liturgical lettering made out of electricity,
+  branching and re-forming. Not white. Not blue. Not plain lightning. Gold,
+  and written. Shapes only - NO READABLE LETTERS.
+- A few small GOLD GLYPH-SHARDS hang in the air within a hand's width of the
+  blade, like sparks that froze into letters.
+- Build it out: layered panel seams, exposed bolt rows, a vented spine along
+  the back edge, a wrapped grip worn through in one place, a heavy
+  counterweight pommel.
+- AND ONE UGLY PART: a CRUDE HAND-SOLDERED COLLAR clamped round the base of
+  the blade - mismatched grey metal, visible solder, a jubilee clip, two
+  wires taped down. She forced that node in herself so the Voltlite would
+  come out gold instead of white. It does not belong on a weapon this fine.
+- She is NOT drawing it and NOT reaching for it.
+
+===========================================================================
+HER TWO SIDEARMS
+===========================================================================
+THE POLYMER BLASTER, IN HER RIGHT HAND (the red-and-black machine hand).
+From IMAGE E: faceted carbon-black body, hard flat planes, a squared boxy
+module on top, a slim cylindrical barrel over the rear, a cutaway showing
+TRANSLUCENT TEAL INTERNALS with coil windings inside, a flip-up sight folded
+down, heat-discoloured vents, a frayed lanyard cord. Held LOOSELY AT HER
+SIDE, MUZZLE DOWN AT THE FLOOR, arm straight and relaxed. Never aimed, never
+raised, never pointing at her, at the viewer, or upward.
+
+THE INJECTION GUN, IN A THIGH HOLSTER ON HER LEFT LEG. This one is for
+herself. Chunky white-silver pistol-shaped injector, triangular grip with a
+large open cut-out through it, and a HORIZONTAL GLASS CYLINDER of ACID-GREEN
+FLUID along the top with a metal plunger at the rear - that green is the
+only green in the picture. Hand-modified: a copper coil wound round the
+cylinder, a crack in the glass patched with foil tape, scratched tally marks
+in the flank. Three spare green ampoules clipped beside it. NO TEXT ON IT.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer. Not a side view, not a
+  three-quarter view, not mirrored, not an action pose, not a combat stance.
+- Shoulders slightly rounded forward, head tipped a little down. Weight flat
+  on both feet, slightly pigeon-toed. Arms hanging straight and a bit stiff:
+  the right holding the blaster muzzle-down, the flesh left hand half-curled
+  and empty.
+- Whole figure from the crown of her hair to the soles of her boots, with
+  BOTH ENDS OF THE SWORD inside the image and clear margin all round.
+  Nothing touching or crossing the edge.
+- Pure white background #FFFFFF. No floor, no shadow, no horizon, no city,
+  no prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw her taller than four and three quarter heads.
+- DO NOT draw short hair. It reaches the middle of her back.
+- DO NOT leave the sword out, and do not hide it behind her body.
+- DO NOT make the jacket out of armour panels, bevels or glowing seams. It
+  is soft fabric with folds.
+- DO NOT make the scrap look like armour, a pauldron, a shoulder module or
+  anything deliberate. It is rusted, burred, zip-tied garbage.
+- DO NOT make the right arm gold, liturgical, scrappy or rusted. Black
+  plates, red muscle in the gaps, glowing red nodes, red claw tips.
+- DO NOT remove the spiked ear-pieces, and do not stop the left optic
+  glowing.
+- DO NOT draw the Prometheus Heart, open her clothes, or show mechanism at
+  her chest.
+- DO NOT make her skin pale or ambiguous.
+- DO NOT show skin anywhere except her face above the mask, her throat, her
+  left hand, and the band of right thigh at the socket ring.
+- DO NOT draw the Voltlite white or blue. Gold, shaped like script.
+- DO NOT give her a smirking, smug, snarling, cute or determined expression.
+- DO NOT add wings, a halo, a cape, a third weapon, a second figure, a pet,
+  a drone, or any effect beyond the blade's gold arcs and shards and the
+  red glow of her right arm.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
