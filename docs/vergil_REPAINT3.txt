@@ -23,26 +23,33 @@ FIX 1 - THE RAIL GUN IS THE WRONG WEAPON ENTIRELY
 What is drawn is a chunky sci-fi ASSAULT RIFLE with a straight spike on the
 front. That is not it. Look at IMAGE B.
 
-WHAT IT ACTUALLY IS: a long, slim, BLADED weapon - closer to a spear or a
-glaive than to a rifle. Its silhouette is one continuous tapering point, not
-a boxy receiver with a barrel stuck on.
-- THE BLADE IS THE WHOLE FRONT HALF: long, narrow and tapering to a fine
-  point, built from LAYERED OVERLAPPING PLATES stacked along its length,
-  with sharp stepped notches cut into the edges. Not a tube. Not a spike.
-- BETWEEN THOSE PLATES, MAGENTA-VIOLET ENERGY GLOWS - a bright jagged vein
-  of it running the length of the blade, visible in the gaps.
-- THE BODY IS SMALL AND ANGULAR, sitting about a third of the way along: a
-  compact faceted black housing with a SMALL GRIP and a trigger under it.
-  It is a fraction of the size of the blade, not a rifle receiver.
+WHAT IT ACTUALLY IS: a slim ONE-HANDED weapon whose whole front end is a
+set of BLADE PRONGS. Its silhouette is a long tapering fan of points, not a
+boxy receiver with a barrel stuck on.
+- THE FRONT SPLITS INTO THREE SEPARATE SLIM BLADE PRONGS of DIFFERENT
+  LENGTHS, stacked and layered over one another - the longest running
+  furthest forward down the centre, the shorter two flanking it and ending
+  early. This is the single most recognisable thing about the weapon and the
+  previous attempts all missed it by drawing one solid spike.
+- Each prong is built from LAYERED OVERLAPPING PLATES with sharp stepped
+  notches cut along its edges, tapering to a fine point.
+- MAGENTA-VIOLET ENERGY RUNS BETWEEN AND ALONG THE PRONGS - a bright
+  twisting vein of it visible in the gaps and spiralling down the longest
+  blade. There is a small open vent of raw violet energy at the junction
+  where the prongs leave the body, like a feed.
+- THE BODY IS SMALL AND ANGULAR, about a third of the way back: a compact
+  faceted black housing with a SMALL GRIP sized for ONE HAND and a trigger
+  under it. It is a fraction of the size of the blade assembly.
 - TWO CIRCULAR MAGENTA RING-PORTS set into the body, glowing.
-- THE REAR END is a short angular hooked tail piece, swept back, NOT a
-  stock and NOT a shoulder butt.
-- Carbon-black throughout with a faint cool sheen. The only colour on it is
-  the magenta-violet energy.
+- THE REAR is a short angular swept-back tail with its own small notched
+  blade edge. NOT a stock, NOT a shoulder butt.
+- Carbon-black throughout with a cool sheen. The only colour on it is the
+  magenta-violet energy.
 
-MAKE IT SMALLER. The current version is enormous. The whole weapon should be
-roughly as long as he is tall from his shoulder to his boots - slim enough
-that it reads as elegant, not as artillery.
+MAKE IT MUCH SMALLER. The current version is enormous. IMAGE B shows a hand
+drawn beside it for scale - this is a ONE-HANDED weapon. The whole thing
+should be no longer than from his shoulder to his knee, and slim enough to
+read as elegant rather than as artillery.
 
 HOW IT SITS: racked across his back on the viewer's right, the bladed point
 rising past that shoulder and the hooked tail showing past his opposite hip.
@@ -64,6 +71,8 @@ DO NOT
 ===========================================================================
 - Do not draw the rail gun as a rifle, a carbine or a cannon. No stock, no
   magazine, no boxy receiver, no straight tube barrel.
+- Do not draw its front as a single solid blade or spike. THREE prongs of
+  different lengths.
 - Do not make the rail gun bigger than shoulder-to-boot length.
 - Do not move, resize or redraw the axe or its gauntlet.
 - Do not put either weapon in his hands. Both hands hang empty.
