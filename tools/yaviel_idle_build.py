@@ -1,0 +1,124 @@
+"""Yaviel idle - 16 frames, two sheets of 8 in one row each.
+
+REGISTRATION IS ALMOST A NO-OP HERE, AND THAT IS THE POINT. The brief pinned
+her centre line and her boot soles, and the generator held them: measured off
+the raw sheets, figure height is 572 px in all eight cells of sheet 1 and 571
+in sheet 2, and the sole row is 617 in all sixteen. So this anchors on the
+BOOT BAND rather than correcting drift that is not there, and the offsets it
+prints should all be within a pixel or two. If they are not, the sheets
+changed and the rest of this file is wrong.
+
+WHY THE BOOT BAND AND NOT THE INK BBOX. She carries a rifle and a sword
+crossed on her back with all four ends clear of her body, so the ink bbox is
+mostly weapon. CAST_PROPORTIONS.md is explicit that cell size is an input to
+the renderer and not a measure of a character, so her BODY is measured the way
+Vergil's axe forced: rows carrying at least 22% of the widest row's mass.
+
+TIMING. The clip is a jam and a correction, so it is not evenly paced. The two
+frames where the scrap shoulder has seized and she has not yet reacted are the
+longest in the loop at 320 ms - the stillness is the beat - while the twitch,
+the strike and the impact run at 70-90 ms. Everything is a multiple of 10 ms so
+the GIF and the WebP report identical totals.
+"""
+from PIL import Image
+import numpy as np
+
+REF = "/home/user/Lites/sprites/yaviel/ref/"
+OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/yaviel"
+
+#            1   2   3   4    5    6   7   8    9  10   11   12   13   14   15   16
+DUR     = [240,240, 70, 90, 320, 320, 80, 70, 110, 90, 240, 260, 180, 110, 120, 260]
+BEATS   = ["home","settle","finger twitch","jolt + shoulder sticks","held","held + optic dim",
+           "reach","IMPACT","seats","hand down","home","settle","blade rewrites",
+           "claw re-seats","optic flicker","home (loop)"]
+
+
+def key(rgb):
+    """Flood-free white key: alpha from how far a pixel is off pure white."""
+    mn = rgb.min(axis=2); mx = rgb.max(axis=2)
+    a = np.maximum(np.clip((251.0 - mn) / 8.0, 0, 1), np.clip((mx - mn - 4.0) / 6.0, 0, 1))
+    out = np.zeros(rgb.shape[:2] + (4,), np.float32)
+    safe = np.maximum(a, 1e-3)[..., None]
+    out[..., :3] = np.clip((rgb - 255.0 * (1.0 - a[..., None])) / safe, 0, 255)
+    out[..., 3] = a * 255.0
+    return out
+
+
+cells = []
+for name in ["idle_sheet_1", "idle_sheet_2"]:
+    A = np.asarray(Image.open(REF + name + ".webp").convert("RGB")).astype(np.float32)
+    H, W, _ = A.shape
+    for c in range(8):
+        x0, x1 = int(round(c * W / 8)), int(round((c + 1) * W / 8))
+        cells.append(key(A[:, x0:x1]))
+assert len(cells) == 16
+
+figs = []
+for rgba in cells:
+    ink = rgba[..., 3] > 40
+    ys, xs = np.nonzero(ink)
+    top, feet = ys.min(), ys.max()
+    band = feet - int(0.05 * (feet - top))          # boot band only
+    by, bx = np.nonzero(ink[band:feet + 1])
+    # BODY height, not ink height: rows carrying >=22% of the widest row's mass
+    per = ink.sum(axis=1)
+    thick = np.nonzero(per >= 0.22 * per.max())[0]
+    figs.append(dict(rgba=rgba, feet=feet, cx=bx.mean(), ink_h=feet - top + 1,
+                     body_top=thick.min(), body_bot=thick.max(),
+                     body_h=thick.max() - thick.min() + 1))
+
+print("per-frame, as drawn:")
+print("  ink height  " + " ".join(f"{f['ink_h']:4d}" for f in figs))
+print("  body height " + " ".join(f"{f['body_h']:4d}" for f in figs))
+print("  sole row    " + " ".join(f"{f['feet']:4d}" for f in figs))
+print("  boot cx     " + " ".join(f"{f['cx']:6.1f}" for f in figs))
+
+tgt_x = float(np.median([f["cx"] for f in figs]))
+tgt_y = int(np.median([f["feet"] for f in figs]))
+print(f"\nanchor: boot centroid x={tgt_x:.1f}, sole row y={tgt_y}")
+print("  shift " + " ".join(f"{tgt_x - f['cx']:+.1f}/{tgt_y - f['feet']:+d}" for f in figs[:4]) + " ...")
+
+H, W = cells[0].shape[:2]
+PAD = 8
+canvas = []
+for f in figs:
+    dx, dy = int(round(tgt_x - f["cx"])), int(round(tgt_y - f["feet"]))
+    out = np.zeros((H, W, 4), np.float32)
+    ys0, ys1 = max(0, dy), min(H, H + dy)
+    xs0, xs1 = max(0, dx), min(W, W + dx)
+    out[ys0:ys1, xs0:xs1] = f["rgba"][ys0 - dy:ys1 - dy, xs0 - dx:xs1 - dx]
+    canvas.append(out)
+
+# common crop over every frame, so the clip has one cell size
+acc = np.zeros((H, W), bool)
+for c in canvas:
+    acc |= (c[..., 3] > 12)
+ys, xs = np.nonzero(acc)
+y0, y1 = max(0, ys.min() - PAD), min(H, ys.max() + 1 + PAD)
+x0, x1 = max(0, xs.min() - PAD), min(W, xs.max() + 1 + PAD)
+frames = [c[y0:y1, x0:x1] for c in canvas]
+print(f"\ncrop -> {x1-x0} x {y1-y0}")
+
+body = float(np.median([f["body_h"] for f in figs]))
+print(f"median BODY height {body:.1f} px (ink median {np.median([f['ink_h'] for f in figs]):.0f})")
+
+# joins, including the loop
+def seam(a, b):
+    ai, bi = a[..., 3] > 40, b[..., 3] > 40
+    u = (ai | bi).sum()
+    return 100.0 * (ai ^ bi).sum() / max(1, u)
+
+j = [seam(frames[i], frames[(i + 1) % 16]) for i in range(16)]
+print("\njoins (silhouette %):")
+for i in range(16):
+    tag = "  <-- LOOP" if i == 15 else ("  <-- sheet seam" if i == 7 else "")
+    print(f"  {i+1:2d}->{(i+1)%16+1:2d}  {j[i]:5.2f}%  {BEATS[i]}{tag}")
+print(f"  median {np.median(j):.2f}%   max {max(j):.2f}%   loop {j[15]:.2f}% "
+      f"({j[15]/np.median(j):.2f}x median)")
+
+import os
+os.makedirs(OUT, exist_ok=True)
+imgs = [Image.fromarray(np.uint8(np.clip(f, 0, 255)), "RGBA") for f in frames]
+imgs[0].save(OUT + "/idle.webp", save_all=True, append_images=imgs[1:],
+             duration=DUR, loop=0, lossless=True, quality=100)
+print(f"\nwrote {OUT}/idle.webp  {sum(DUR)} ms over 16 frames")
