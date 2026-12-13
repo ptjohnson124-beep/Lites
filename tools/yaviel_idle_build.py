@@ -26,18 +26,28 @@ import numpy as np
 REF = "/home/user/Lites/sprites/yaviel/ref/"
 OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scratchpad/yaviel"
 
-# RETIMED. The first pass ran 2800 ms and read as hurried: the seized beat
-# went by before you could see that anything was wrong, and the strike landed
-# and was gone inside 70 ms. The jam is the story of this loop, so it gets the
-# time. The two frames where the shoulder has stuck now hold 520 ms each -
-# over a second of her standing there broken and not reacting - and the impact
-# frame is held at 300 ms rather than flashed, so the bang registers as a beat
-# instead of a flicker. 4930 ms total, 1.76x the first cut.
-#            1   2   3    4    5    6    7    8    9   10   11   12   13   14   15   16
-DUR     = [420,420, 90, 130, 520, 520, 140, 300, 220, 150, 420, 460, 300, 180, 200, 460]
-BEATS   = ["home","settle","finger twitch","jolt + shoulder sticks","held","held + optic dim",
-           "reach","IMPACT","seats","hand down","home","settle","blade rewrites",
+# RETIMED TWICE, AND THE SECOND PASS FOUND THE REAL FAULT. The first cut ran
+# 2800 ms and read as hurried. Slowing the whole thing to 4930 ms made it
+# drag AND the jam still could not be seen, which ruled timing-in-general out
+# and pointed at the distribution: the JAM ITSELF -- cell 4, where the
+# shoulder seizes -- was the FASTEST beat in the clip at 130 ms, while the two
+# cells of aftermath held 1040 ms between them. The event flashed past and
+# then the clip sat still looking at the result. So this holds the seize at
+# 380 ms and cuts the dead hold to 520, which makes the jam more visible and
+# the clip shorter at the same time.
+#
+# THE SLAM HAPPENS TWICE. One strike read as a magic fix; two reads as a
+# thing that did not take the first time. ORDER replays cells 7 and 8 -- the
+# raise and the impact, sparks and all -- before cell 9 lets the shoulder
+# seat. Eighteen frames from sixteen unique cells, so the atlas is unchanged
+# in size: bb_atlas stores a repeated cell once.
+#        home set twitch JAM held dim  rai HIT  rai HIT  seat down home set blade claw flick home
+ORDER   = [  0,  1,   2,   3,  4,  5,   6,  7,   6,  7,   8,   9,  10, 11,  12,  13,  14,  15]
+DUR     = [260,260, 140, 380,260,260, 110,200, 110,200, 170, 120, 260,280, 200, 130, 150, 280]
+CELL    = ["home","settle","finger twitch","JAM: shoulder seizes","held","held + optic dim",
+           "raise","IMPACT","seats","hand down","home","settle","blade rewrites",
            "claw re-seats","optic flicker","home (loop)"]
+BEATS   = [CELL[i] for i in ORDER]
 
 
 def key(rgb):
@@ -140,17 +150,20 @@ def seam(a, b):
     u = (ai | bi).sum()
     return 100.0 * (ai ^ bi).sum() / max(1, u)
 
-j = [seam(frames[i], frames[(i + 1) % 16]) for i in range(16)]
-print("\njoins (silhouette %):")
-for i in range(16):
-    tag = "  <-- LOOP" if i == 15 else ("  <-- sheet seam" if i == 7 else "")
-    print(f"  {i+1:2d}->{(i+1)%16+1:2d}  {j[i]:5.2f}%  {BEATS[i]}{tag}")
-print(f"  median {np.median(j):.2f}%   max {max(j):.2f}%   loop {j[15]:.2f}% "
-      f"({j[15]/np.median(j):.2f}x median)")
+play = [frames[i] for i in ORDER]
+N = len(play)
+j = [seam(play[i], play[(i + 1) % N]) for i in range(N)]
+print("\njoins along the PLAYED order (silhouette %):")
+for i in range(N):
+    tag = "  <-- LOOP" if i == N - 1 else ""
+    print(f"  {i+1:2d}->{(i+1)%N+1:2d}  {j[i]:5.2f}%  {BEATS[i]}{tag}")
+print(f"  median {np.median(j):.2f}%   max {max(j):.2f}%   loop {j[-1]:.2f}% "
+      f"({j[-1]/np.median(j):.2f}x median)")
 
 import os
 os.makedirs(OUT, exist_ok=True)
-imgs = [Image.fromarray(np.uint8(np.clip(f, 0, 255)), "RGBA") for f in frames]
+imgs = [Image.fromarray(np.uint8(np.clip(f, 0, 255)), "RGBA") for f in play]
 imgs[0].save(OUT + "/idle.webp", save_all=True, append_images=imgs[1:],
              duration=DUR, loop=0, lossless=True, quality=100)
-print(f"\nwrote {OUT}/idle.webp  {sum(DUR)} ms over 16 frames")
+print(f"\nwrote {OUT}/idle.webp  {sum(DUR)} ms over {len(play)} frames "
+      f"({len(set(ORDER))} unique cells)")
