@@ -168,6 +168,32 @@ for i in RING_CELLS:
         c[..., ch] = np.where(m, med[..., ch] + (c[..., ch] - med[..., ch]) * RING_KEEP,
                               c[..., ch])
 
+# THE OPTIC, BROUGHT BACK UP. Comparing this take against the earlier one
+# frame by frame, the effects pass won on everything it was for -- the jam is
+# 2.5x more visible, the impact throws 24 orange pixels against 2, and the
+# shards carry 5x the movement -- but it LOST the eye. The earlier take lit
+# the lens at 15-26 px a frame; this one manages 3-16 and is inconsistent
+# about it. Her glowing optic is a signature, so it is restored here rather
+# than by splicing frames: swapping any earlier-take frame in would make the
+# orbiting shards vanish for that cell, which is a hard pop, and the two
+# takes are 2% apart in figure height besides.
+#
+# Only a tight box around the eye is touched, not "anything yellow-green in
+# the head": a gold shard drifts past her temple on one cell and a wider mask
+# caught it. And the boost is skipped wherever the lens is already dark, so
+# the two dim beats stay dark.
+EYE = (108, 164, 148, 206)          # y0, y1, x0, x1 in cell coordinates
+for idx, c in enumerate(canvas):
+    y0, y1, x0, x1 = EYE
+    box = c[y0:y1, x0:x1]
+    r, g, b = box[..., 0], box[..., 1], box[..., 2]
+    lens = (g - b > 45) & (g > 110) & (r < 215) & (box[..., 3] > 120)
+    if lens.sum() < 6:              # dim beat: leave it dark
+        continue
+    box[..., 1] = np.where(lens, np.clip(g * 1.22 + 26, 0, 255), g)
+    box[..., 0] = np.where(lens, np.clip(r * 1.10 + 12, 0, 255), r)
+    box[..., 2] = np.where(lens, np.clip(b * 0.80, 0, 255), b)
+
 # common crop over every frame, so the clip has one cell size
 acc = np.zeros((H, W), bool)
 for c in canvas:
