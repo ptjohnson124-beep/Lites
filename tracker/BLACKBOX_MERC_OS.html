@@ -102884,5 +102884,288 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 66D -->
 
+<!-- BEGIN BLACKBOX PASS 67 — THE CONJUNCTION FULL, AND COLE vs ARCHITECT CHARITY — injected block, delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 67 ====
+ * module ConjunctionFull_v1 {           // the escalation of PASS 66's fuse(): it stops being theirs
+ *   GO FULL    stats x2.6 ATK / x2.0 DEF / +25 EVA / x2.4 HP, PMF and MF cap 300, side flips hostile
+ *   IT CANNOT BE KILLED  HP floors at 1. Damage does not end it; only SAY THEIR NAMES or Neven does.
+ *   PHASES     >=75% BOTH HANDS (every swing takes a second target at 60%)
+ *              >=45% THE WINGS OPEN (round end: EVERY unit on the field, both sides, -7% max)
+ *              >=20% STILL GROWING (+6% a round while THE SHORT WING is intact)
+ *              < 20% NEITHER OF THEM (bypasses resist; anyone who damages it loses 6 PMF)
+ *   THE WAY OUT  break THE VELVET LINE and THE VERDANT LINE, then SAY THEIR NAMES (any body, 0 MF)
+ *   THE CLOCK  10 rounds. If it is still standing, the Conjunction sets and they do not come back.
+ * }
+ * module ArchitectCharity_v1 {          // Cole's fight, 3-7. The body still protects.
+ *   THE BODY STILL PROTECTS  every point Cole deals himself costs him PMF. It looks exactly like her.
+ *   DIRECT, DON'T SHOOT  Cole's spec: directed allies hit it for +60% this round and cost him nothing.
+ *   PHASES     >=70% STAY BEHIND ME (ally damage -35%, the body steps in front of it)
+ *              >=40% THE PLASMA CHEST (every other round: whole team -9% max)
+ *              < 40% "DAHLIA." (once: team -10 PMF, Cole -18, and the mask opens up)
+ *   TWO ENDINGS  break THE MASK first -> the Architect is out and Charity lives, mute.
+ *                break the body first -> she is gone, and Cole's PMF ceiling drops for good.
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.__bb67Build || window.__BB_STREAM) return; window.__bb67Build = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const K = window.__bb67 = Object.assign({
+  on: true, atk: 2.6, def: 2.0, eva: 25, hp: 2.4, pmfMax: 300, mfMax: 300,
+  secondTarget: 0.6, wingsPct: 7, growPct: 6, lookCost: 6, clock: 10,
+  lineHp: 320, wingHp: 240, heartHp: 400,
+  colePmfPer: 14, directBonus: 0.6, protectCut: 0.35, chestPct: 9,
+  dahliaTeam: 10, dahliaCole: 18, maskOpen: 0.7, coleFloor: 20
+ }, window.__bb67 || {});
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+ const push = (u, n, r) => T(() => G("pushStatus")(u, n, r));
+ const sid = (e) => (e && e.proc && !e.proc.done) ? e.proc.id : null;
+ const setHp = (u, v) => { u.hp = Math.max(0, Math.min(hpMaxOf(u), Math.round(v))); };
+ const frac = (u) => (+u.hp || 0) / Math.max(1, hpMaxOf(u));
+ const graft = (u, re) => (u.grafts || []).find(g => g && re.test(g.n || ""));
+ const dead = (g) => !g || (g.hp != null && g.hp <= 0);
+ const dmg = (e, a, t, base, kind) => T(() => G("facSpecDmg")(e, a, t, Math.max(1, Math.round(base)), 1, kind || "special"));
+ const flash = (a, b) => T(() => G("satanFlash")(a, b));
+ const wrap = (name, make) => T(() => {
+  const o = window[name]; if (typeof o !== "function" || o.__b67) return;
+  const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b67 = true; window[name] = n;
+ });
+ const theConj = (e) => (e.units || []).find(u => u && u.__conj);
+ const theArch = (e) => byName(e, /PATIENT ARCHITECT.*Charity/);
+
+ /* =========================================================== A. THE CONJUNCTION, FULL */
+ function goFull(e, why) {
+  if (!e) return "no engagement";
+  const C = theConj(e);
+  if (!C) return "nothing is conjoined — run the fusion first (__bb66Api.fuse())";
+  if (C.__cfull) return "it is already full";
+  C.__cfull = { at: e.round || 0, phase: 0, named: false, over: false, side0: C.side };
+  ["atk", "pow", "prec"].forEach(k => { C[k] = Math.round((+C[k] || 20) * K.atk); });
+  C.def = Math.round((+C.def || 10) * K.def);
+  C.eva = Math.round((+C.eva || 20) + K.eva);
+  C.hpMax = Math.round(hpMaxOf(C) * K.hp); C.hp = C.hpMax;
+  C.pmfMax = K.pmfMax; C.mfMax = K.mfMax; C.pmf = K.pmfMax; C.mf = K.mfMax;
+  C.side = "enemy"; C.aiControlled = true;
+  C.grafts = (C.grafts || []).concat([
+   { n: "THE VELVET LINE — Yaviel's virus", hp: K.lineHp, hpMax: K.lineHp, damageType: "frequency", st: "hers, feeding it. Broken, half the Conjunction lets go." },
+   { n: "THE VERDANT LINE — Vergil's virus", hp: K.lineHp, hpMax: K.lineHp, damageType: "frequency", st: "his, feeding it. Broken, the other half lets go." },
+   { n: "THE SHORT WING — still building", hp: K.wingHp, hpMax: K.wingHp, damageType: "special", st: "the wing that has not finished. Broken, it stops regrowing." },
+   { n: "THE PROMETHEUS HEART — overfed", hp: K.heartHp, hpMax: K.heartHp, damageType: "special", st: "burning harder than she ever ran it." }
+  ]);
+  push(C, "THE CONJUNCTION", 99); push(C, "Cannot Be Killed", 99);
+  say("hit", "[THE CONJUNCTION] It stops being theirs. " + (why || "") + " ATK x" + K.atk + ", DEF x" + K.def + ", EVA +" + K.eva + ", HP x" + K.hp + ", PMF and MF to " + K.pmfMax + ".");
+  say("system", "[THE CONJUNCTION] It does not die. Damage will not end this. Break THE VELVET LINE and THE VERDANT LINE, then say their names. You have " + K.clock + " rounds before it sets.");
+  flash("THE CONJUNCTION", "IT DOES NOT ANSWER TO EITHER OF THEM NOW.");
+  T(() => G("render")());
+  return "the Conjunction is full";
+ }
+ const PHASES = [
+  { at: 0.75, n: "BOTH HANDS", d: "Two of them are swinging. Every blow takes a second body." },
+  { at: 0.45, n: "THE WINGS OPEN", d: "The span comes all the way out. Nobody in the room is outside it." },
+  { at: 0.20, n: "STILL GROWING", d: "The short wing is putting out new prongs while you hit it." },
+  { at: 0.00, n: "NEITHER OF THEM", d: "Both viruses at once. It is hard to keep looking at." }
+ ];
+ function phaseOf(f) { for (let i = 0; i < PHASES.length; i++) if (f >= PHASES[i].at) return i; return PHASES.length - 1; }
+ function conjRound(e) {
+  const C = theConj(e); const s = C && C.__cfull; if (!C || !s || s.over) return;
+  if (C.hp < 1) { setHp(C, 1); C.down = false; C.dead = false; }
+  const i = phaseOf(frac(C));
+  if (i !== s.phase) { s.phase = i; const p = PHASES[i]; say("hit", "[THE CONJUNCTION] " + p.n + ". " + p.d); flash(p.n, p.d); }
+  if (i >= 1) {
+   (e.units || []).filter(u => live(u) && u !== C).forEach(u => {
+    setHp(u, (+u.hp || 0) - hpMaxOf(u) * K.wingsPct / 100);
+    if (u.hp <= 0) { u.hp = 1; }
+   });
+   say("hit", "[THE WINGS] The span sweeps the room. Everyone standing, both sides, -" + K.wingsPct + "%.");
+  }
+  if (i >= 2 && !dead(graft(C, /SHORT WING/))) {
+   setHp(C, (+C.hp || 0) + hpMaxOf(C) * K.growPct / 100);
+   say("system", "[STILL GROWING] New prongs come through the short wing. +" + K.growPct + "%. Break the wing to stop it.");
+  }
+  const vel = graft(C, /VELVET LINE/), ver = graft(C, /VERDANT LINE/);
+  if (dead(vel) && dead(ver) && !s.named) {
+   s.named = true;
+   (e.units || []).filter(u => u && u.side === "team").forEach(u => {
+    u.customSpecs = u.customSpecs || [];
+    if (!u.customSpecs.some(x => x.n === "SAY THEIR NAMES")) u.customSpecs.push(SP("SAY THEIR NAMES", 0, 0, "buff", "Both lines are cut. Say the two names out loud and the Conjunction comes apart. They each come back at 25%.", { stageOnly: true }));
+   });
+   say("hit", "[THE CONJUNCTION] Both lines are cut and the thing hesitates. SAY THEIR NAMES is on every body that can still talk.");
+   flash("BOTH LINES ARE CUT", "SAY THEIR NAMES.");
+  }
+  const n = (e.round || 0) - s.at;
+  if (!s.over && n >= K.clock) { setConj(e, C); return; }
+  if (!s.over && n >= K.clock - 3) say("system", "[THE CONJUNCTION] " + (K.clock - n) + " rounds before it sets.");
+ }
+ function setConj(e, C) {
+  const s = C && C.__cfull; if (!s || s.over) return; s.over = true; s.set = true;
+  C.atk = Math.round((+C.atk || 40) * 1.5); C.hpMax = Math.round(hpMaxOf(C) * 1.5); C.hp = C.hpMax;
+  push(C, "Set", 99);
+  say("hit", "[THE CONJUNCTION] The clock runs out. The seam closes over and the two of them stop being two. Whatever is in there is one thing now, and it is stronger for it.");
+  flash("IT SETS", "VERGIL AND YAVIEL DO NOT COME BACK FROM THIS ONE.");
+ }
+ function sayNames(e, a) {
+  const C = theConj(e); const s = C && C.__cfull;
+  if (!C || !s) return "nothing is full";
+  if (s.set) return "it set — there is nothing left to say it to";
+  s.over = true;
+  say("hit", "[THE CONJUNCTION] " + ((a && a.name) || "Someone") + " says both names. The thing stops, and for one second it is two people who are very tired.");
+  flash("THEY COME APART", "BOTH NAMES, OUT LOUD, IN THE SAME BREATH.");
+  C.side = s.side0 || "team"; C.aiControlled = false;
+  C.grafts = (C.grafts || []).filter(g => !/VELVET LINE|VERDANT LINE|SHORT WING|PROMETHEUS HEART — overfed/.test(g.n || ""));
+  C.statuses = (C.statuses || []).filter(x => !/^(THE CONJUNCTION|Cannot Be Killed|Set)$/.test(x.n || ""));
+  delete C.__cfull;
+  const r = T(() => window.__bb66Api && window.__bb66Api.unfuse(), null);
+  if (!r) { setHp(C, hpMaxOf(C) * 0.25); push(C, "Fractured", 99); }
+  T(() => G("render")());
+  return "the Conjunction is broken";
+ }
+
+ /* =========================================================== B. ARCHITECT CHARITY — COLE */
+ const cole = (e) => byName(e, /^Cole Fairwind/) || byName(e, /^Cole\b/);
+ function armArch(e) {
+  const A = theArch(e); if (!A || A.__ac) return; A.__ac = { phase: 0, dahlia: false, chest: 0, over: false };
+  say("hit", "[THE PATIENT ARCHITECT] It is wearing Charity. It has her hand out, and it is standing the way she stands when she means it.");
+  say("system", "[COLE] Every point Cole puts into that body costs him PMF. DIRECT, DON'T SHOOT is on him: name allies and let them do it instead. Break THE MASK before the body, or she does not come back.");
+  flash("SHATTER THE SWORD OR I SHATTER THIS BODY", "IT WAS ALWAYS GOING TO BE THE THING THAT LOOKED MOST LIKE HER.");
+  const c = cole(e);
+  if (c) {
+   c.customSpecs = c.customSpecs || [];
+   if (!c.customSpecs.some(s => s.n === "DIRECT, DON'T SHOOT")) c.customSpecs.push(SP("DIRECT, DON'T SHOOT", 10, 0, "buff", "He does the thing he is actually for. Every ally he names this round hits the Architect for +60%, and none of it comes back on him.", { stageOnly: true }));
+  }
+ }
+ const ARCH_PH = [
+  { at: 0.70, n: "STAY BEHIND ME", d: "It keeps putting the body in front of your shots. It is using her reflex." },
+  { at: 0.40, n: "THE PLASMA CHEST", d: "The dead Pyrelite engine lights. It is venting out of a chest that should be cold." },
+  { at: 0.00, n: "DAHLIA.", d: "It says the name in her voice, and it says it correctly." }
+ ];
+ function archRound(e) {
+  const A = theArch(e); const s = A && A.__ac; if (!A || !s || s.over) return;
+  const i = ARCH_PH.reduce((acc, p, n) => (frac(A) >= p.at && acc < 0 ? n : acc), -1);
+  const idx = i < 0 ? ARCH_PH.length - 1 : i;
+  if (idx !== s.phase) { s.phase = idx; const p = ARCH_PH[idx]; say("hit", "[THE ARCHITECT] " + p.n + ". " + p.d); flash(p.n, p.d); }
+  if (idx >= 1) {
+   s.chest = (s.chest || 0) + 1;
+   if (s.chest % 2 === 0) {
+    (e.units || []).filter(u => live(u) && u.side === "team").forEach(u => setHp(u, (+u.hp || 0) - hpMaxOf(u) * K.chestPct / 100));
+    say("hit", "[THE PLASMA CHEST] It vents the cone Charity used to vent. The whole team, -" + K.chestPct + "%.");
+   }
+  }
+  if (idx >= 2 && !s.dahlia) {
+   s.dahlia = true;
+   const c = cole(e);
+   (e.units || []).filter(u => live(u) && u.side === "team").forEach(u => T(() => G("setPmf")(u, (u.pmf ?? 70) - K.dahliaTeam, "it said her name")));
+   if (c) T(() => G("setPmf")(c, (c.pmf ?? 70) - K.dahliaCole, "it said her name"));
+   const m = graft(A, /MASK/); if (m && m.hp != null) m.hp = Math.round(m.hp * K.maskOpen);
+   say("hit", "[\"DAHLIA.\"] It says the one word Charity says when she goes down, in her voice, correctly. Team -" + K.dahliaTeam + " PMF, Cole -" + K.dahliaCole + ". The mask slips: THE MASK down to " + (m ? m.hp : "?") + ".");
+   flash("DAHLIA.", "IT GOT THE VOICE RIGHT.");
+  }
+  const mask = graft(A, /MASK/), body = (+A.hp || 0);
+  if (dead(mask) && !s.over) { maskWin(e, A); return; }
+  if (body <= 1 && !s.over && !dead(mask)) { bodyLoss(e, A); return; }
+ }
+ function maskWin(e, A) {
+  const s = A.__ac; if (!s || s.over) return; s.over = true; s.won = true;
+  A.down = true; setHp(A, 1);
+  say("hit", "[THE MASK] The half-mask comes off in pieces and the Architect has nothing left in the room to talk through. The body drops and keeps breathing.");
+  say("system", "[CHARITY] She is alive. She is INCAPABLE OF SPEECH and will be for a while. Cole did not have to be the one who hit her.");
+  flash("THE MASK BREAKS", "SHE IS STILL BREATHING.");
+  const c = cole(e); if (c) T(() => G("setPmf")(c, (c.pmf ?? 50) + 15, "she is still breathing"));
+ }
+ function bodyLoss(e, A) {
+  const s = A.__ac; if (!s || s.over) return; s.over = true; s.won = false;
+  A.down = true; A.dead = true; setHp(A, 0);
+  say("hit", "[THE BODY] The body gives out with the mask still on it. The Architect steps out of it the way you step out of a coat, and Charity does not come back.");
+  const c = cole(e);
+  if (c) { c.pmfMax = Math.max(40, Math.round((c.pmfMax || 100) - K.coleFloor)); T(() => G("setPmf")(c, Math.min(c.pmf ?? 50, c.pmfMax), "he went for the body")); push(c, "He Went For The Body", 99); }
+  flash("SHE DOES NOT COME BACK", "THE MASK WAS STILL ON IT.");
+ }
+
+ /* =========================================================== hooks */
+ wrap("nextRound", (o) => function () {
+  const r = o.apply(this, arguments);
+  T(() => { const e = eng(); if (!e || !K.on || !e.proc) return; conjRound(e); archRound(e); });
+  return r;
+ });
+ wrap("resolve", (o) => function () {
+  let a = null, sp = null, e0 = null, pre = null;
+  T(() => {
+   e0 = eng(); a = (e0.units || []).find(u => u.id === $("resActor").value);
+   if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value];
+   const A = theArch(e0), C = theConj(e0);
+   pre = { arch: A ? (+A.hp || 0) : null, conj: C ? (+C.hp || 0) : null };
+  });
+  const r = o.apply(this, arguments);
+  T(() => {
+   if (!e0 || !K.on) return;
+   if (sp && sp.n === "SAY THEIR NAMES") { sayNames(e0, a); return; }
+   if (sp && sp.n === "DIRECT, DON'T SHOOT" && a) { a.__direct = (e0.round || 0); push(a, "Directing", 1); say("hit", "[DIRECT] Cole stops shooting and starts naming people. +" + Math.round(K.directBonus * 100) + "% from his allies this round, and none of it lands on him."); }
+   const C = theConj(e0), s = C && C.__cfull;
+   if (C && s && !s.over) {
+    if (C.hp < 1) { setHp(C, 1); C.down = false; C.dead = false; }
+    const done = pre && pre.conj != null ? pre.conj - (+C.hp || 0) : 0;
+    if (done > 0 && s.phase >= 3 && a && a !== C) { T(() => G("setPmf")(a, (a.pmf ?? 70) - K.lookCost, "it is hard to keep looking at")); say("system", "[NEITHER OF THEM] " + a.name + " keeps looking at it. -" + K.lookCost + " PMF."); }
+    if (done > 0 && s.phase === 0 && a && a !== C) {
+     const al = (e0.units || []).filter(u => live(u) && u.side === a.side && u !== a);
+     const t = al[Math.floor(Math.random() * al.length)];
+     if (t) { dmg(e0, C, t, done * K.secondTarget, "special"); say("hit", "[BOTH HANDS] The other face answers in the same motion. " + t.name + " takes it too."); }
+    }
+   }
+   const A = theArch(e0), as = A && A.__ac;
+   if (A && as && !as.over && pre && pre.arch != null) {
+    const done = pre.arch - (+A.hp || 0);
+    if (done > 0 && a) {
+     const c = cole(e0);
+     const directed = c && c.__direct === (e0.round || 0);
+     if (c && a === c && !directed) {
+      const cost = Math.max(2, Math.round(done / Math.max(1, hpMaxOf(A)) * 100 * K.colePmfPer / 10));
+      T(() => G("setPmf")(c, (c.pmf ?? 70) - cost, "it looked like her"));
+      say("hit", "[THE BODY STILL PROTECTS] It takes Cole's hit the way she takes hits for people. Cole -" + cost + " PMF.");
+     } else if (directed && a !== c) {
+      dmg(e0, a, A, done * K.directBonus, "special");
+      say("hit", "[DIRECT] " + a.name + " was named. +" + Math.round(K.directBonus * 100) + "%, and Cole does not pay for it.");
+     } else if (as.phase === 0 && a !== c) {
+      setHp(A, (+A.hp || 0) + done * K.protectCut);
+      say("system", "[STAY BEHIND ME] The body steps into it. " + Math.round(K.protectCut * 100) + "% of that is refused.");
+     }
+    }
+   }
+  });
+  return r;
+ });
+ T(() => {
+  const PR = window.blackboxProcession; if (!PR || !PR.scripts || !PR.scripts.ACT) return;
+  const A = PR.scripts.ACT;
+  A.conjfull = (e) => goFull(e, "the GM calls it.");
+  A.conjset = (e) => setConj(e, theConj(e));
+  A.saynames = (e) => sayNames(e, null);
+  A.archcharity = (e) => { armArch(e); return "Architect Charity armed"; };
+ });
+ setInterval(() => T(() => {
+  const e = eng(); if (!e || !K.on || !e.proc || e.proc.done) return;
+  if (theArch(e)) armArch(e);
+  const C = theConj(e); if (C && C.__cfull && !C.__cfull.over && C.hp < 1) { setHp(C, 1); C.down = false; C.dead = false; }
+ }), 700);
+ window.__bb67Api = {
+  full: (why) => goFull(eng(), why || "console."),
+  names: () => sayNames(eng(), null),
+  set: () => { const e = eng(); return setConj(e, theConj(e)); },
+  arch: () => { armArch(eng()); return "armed"; },
+  mask: () => { const e = eng(), A = theArch(e); const m = A && graft(A, /MASK/); if (m) m.hp = 0; return m ? "mask broken" : "no mask"; },
+  state: () => { const e = eng(); const C = theConj(e), A = theArch(e); return { conj: C && C.__cfull, arch: A && A.__ac }; },
+  K
+ };
+})();
+/* ==== END BLACKBOX PASS 67 ==== */
+</script>
+<!-- END BLACKBOX PASS 67 -->
+
 </body>
 </html>
