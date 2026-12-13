@@ -50,7 +50,7 @@ OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scrat
 # repeated cell once and points at it twice.
 #        home set twitch JAM held dim  rai HIT   WAIT HIT  seat down home set blade claw flick home
 ORDER   = [  0,  1,   2,   3,  4,  5,   6,  7,     6,  7,   8,   9,  10, 11,  12,  13,  14,  15]
-DUR     = [260,260, 140, 380,260,260, 110,200,  1000,200, 170, 120, 240,260, 200, 130, 150, 260]
+DUR     = [120,110,  80, 300,140,140,  80,150,  1000,150, 100,  80, 110,110, 120,  80,  90, 110]
 CELL    = ["home","settle","finger twitch","JAM: shoulder seizes","held","held + optic dim",
            "raise","IMPACT","seats","hand down","home","settle","blade rewrites",
            "claw re-seats","optic flicker","home (loop)"]
