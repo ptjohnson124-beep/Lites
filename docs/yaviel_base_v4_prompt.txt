@@ -99,11 +99,10 @@ No hard panels, no bevelled edges, no glowing seams. Wrong direction.
 - Copy the CUT from IMAGE C: loose, soft, slightly oversized zip jacket worn
   OPEN down the front, long sleeves bunching at the elbow, hood lying flat
   across the back.
-- BIGGER than IMAGE C's, with a MUCH HIGHER COLLAR - a tall standing collar
-  up to just under the mask, swallowing the back of her neck. Hem reaches
-  her upper thigh.
-- SOFT FABRIC BEHAVING LIKE SOFT FABRIC: real folds, real creases, hem
-  hanging unevenly, the open front falling in soft curves.
+- BIGGER than IMAGE C's, with a MUCH HIGHER COLLAR up to just under the
+  mask, swallowing the back of her neck. Hem reaches her upper thigh.
+- SOFT FABRIC BEHAVING LIKE IT: real folds, real creases, hem hanging
+  unevenly, the open front falling in soft curves.
 - Dark charcoal-black with THIN COLD-BLUE TRIM PIPING along the collar edge,
   zip line, cuffs and hem. Flat piping, not light.
 - UNDERNEATH, filling the open front completely: an opaque HIGH-NECKED BLACK
@@ -111,22 +110,21 @@ No hard panels, no bevelled edges, no glowing seams. Wrong direction.
   cold-blue pips at the collarbone. Dark fitted shorts over the hips. NO
   SKIN at the opening. A strip of THROAT shows between mask and collar.
 - Webbing harness strap across the chest, scuffed utility belt.
-- THE CUFFS: hanging from the belt at her left hip, a short strap carrying
-  FIVE OR SIX HEAVY METAL WRIST-CUFFS - open hinged rings, each a different
-  make and condition, some scratched, one newer, each with a small dark
-  indicator bead. Not spares, not restraints for her. Each one is somebody's
-  life she is holding. Draw them as a COLLECTION, the way someone else
-  carries keys.
+- THE CUFFS: on a short strap at her left hip, FIVE OR SIX HEAVY METAL
+  WRIST-CUFFS - open hinged rings, each a different make and condition, one
+  newer, each with a small dark indicator bead. Not spares and not for her.
+  Each is somebody's life she is holding. Draw them as a COLLECTION, the way
+  someone else carries keys.
 
 ===========================================================================
 THE PROMETHEUS HEART - DO NOT DRAW IT. INDICATE IT.
 ===========================================================================
 A brass-and-glass chamber hand-soldered into her sternum, under the clothes,
-NOT visible. Show it only by: a soft WARM AMBER GLOW bleeding through the
-ribbed undershirt at the centre of her chest, small, round, soft-edged - the
-only warm colour on her, behind cloth; and TWO BARE HAND-SOLDERED COPPER
-STUBS emerging from under the undershirt collar at the base of her throat,
-solder beads visible. Do not open her clothes. No glass, mechanism, anatomy.
+NOT visible. Show it only by a soft WARM AMBER GLOW bleeding through the
+ribbed undershirt at the centre of her chest - small, round, soft-edged, the
+only warm colour on her, behind cloth - and TWO BARE HAND-SOLDERED COPPER
+STUBS emerging from under the collar at the base of her throat. No glass,
+no mechanism, no anatomy.
 
 ===========================================================================
 HER RIGHT ARM - COPY IMAGE D. Her best part, and the only one she chose.
@@ -137,13 +135,12 @@ HER RIGHT ARM - COPY IMAGE D. Her best part, and the only one she chose.
 - ROUND GLOWING RED LENS-NODES in the shoulder, forearm and back of the
   hand, each in a raised bezel. Thin RED SEAMS lit from inside along the
   plate joins. Segmented hand with RED-TIPPED CLAWED FINGERTIPS.
-- Precise, dense, clearly ALIVE. Better made than anything else on her. Not
-  scrappy, not rusted, not improvised. RED AND BLACK - no gold on the arm.
+- Precise, dense, clearly ALIVE. Better made than anything else on her.
+  RED AND BLACK - no gold on the arm.
 - IT IS NOT BOLTED ON. Where it meets her shoulder the join is CLEAN and
   FLUSH - plate and skin in one smooth seam, no bolts, no staples, no
-  scarring, no gap. It looks GROWN ON. This is the deliberate opposite of
-  every scrap join below, and that contrast is the most important thing in
-  the picture.
+  scarring, no gap. GROWN ON. This is the deliberate opposite of every scrap
+  join below, and that contrast is the most important thing in the picture.
 
 ===========================================================================
 THE SCRAP - GARBAGE, AND IT MUST LOOK LIKE GARBAGE
@@ -254,21 +251,16 @@ THE PERJURER'S BOLT - the other long weapon, from IMAGE F
 A heavy two-handed coil rifle, industrial and old-looking next to everything
 else she owns. ABOUT TWO THIRDS HER HEIGHT - visibly far too big for her.
 - BLACK BODY FRAMED IN BRASS AND COPPER: gold-brass side panels, copper
-  pipework, exposed rivets, a carry handle along the top, heavy and ugly.
-- A ROW OF GLASS VACUUM TUBES along the upper body, lit a deep VELVET-VIOLET
-  from inside.
-- A LARGE OPEN HELICAL COIL at the muzzle - several loops of bare silver
-  wire standing clear of the barrel, the widest part of the weapon.
-- IT IS SLUNG AND IDLE, NOT FIRING. No big arcs, no bolt of lightning. Only
-  a few FAINT VIOLET FILAMENTS crawling between the coil loops - it is never
-  quite off.
-- Battered: scratched brass, verdigris in the copper, one tube's clip
-  replaced with wire.
-
-WHY IT IS VIOLET: this weapon is giga-tech, and the virus she talks to is
-what makes her miracles. Violet is that virus. It appears in EXACTLY TWO
-PLACES in the whole picture - inside this rifle, and as the thread running
-inside the gold arcs on the blade. Nowhere else.
+  pipework, exposed rivets, a carry handle along the top. Heavy and ugly.
+- A ROW OF GLASS VACUUM TUBES along the upper body, lit deep VELVET-VIOLET.
+- A LARGE OPEN HELICAL COIL at the muzzle - loops of bare silver wire
+  standing clear of the barrel, the widest part of the weapon.
+- SLUNG AND IDLE, NOT FIRING. No arcs, no lightning bolt. Only a few FAINT
+  VIOLET FILAMENTS crawling between the coil loops - never quite off.
+- Battered: scratched brass, verdigris, one tube's clip replaced with wire.
+- WHY VIOLET: this is giga-tech and her miracles come from a virus. Violet
+  IS that virus, and it appears in exactly two places in the picture - this
+  rifle, and the thread inside the gold arcs on the blade.
 
 ===========================================================================
 HER TWO SIDEARMS
@@ -315,25 +307,21 @@ REFUSALS
 - DO NOT leave the sword or the rifle out, hide either behind her body, or
   let the two merge into a single shape.
 - DO NOT make the jacket armour panels, bevels or glowing seams. Soft cloth.
-- DO NOT make the scrap look like armour, a pauldron, a module or anything
-  deliberate. Rusted, burred, zip-tied garbage.
-- DO NOT draw any scrap graft meeting her skin cleanly. Every one is
-  scarred, stapled, bruised and badly healed where it enters her.
-- DO NOT bolt, staple or scar her RIGHT ARM on. That join is clean and
-  grown together. DO NOT make it gold, liturgical, scrappy or rusted.
-- DO NOT draw her legs as matching, precise or her own work.
-- DO NOT remove the spiked ear-pieces or stop the left optic glowing.
-- DO NOT draw the Prometheus Heart or open her clothes.
-- DO NOT make her skin pale or ambiguous.
+- DO NOT make the scrap look like armour, a pauldron or anything deliberate,
+  and DO NOT let any scrap graft meet her skin cleanly.
+- DO NOT bolt, staple or scar her RIGHT ARM on, or make it gold, liturgical
+  or rusted. Clean grown-on join, black plates, red muscle, red claws.
 - DO NOT make her face sad, pitiable, pleading or wounded. The body carries
   that. The eyes look straight at the viewer and measure.
-- DO NOT leave the cuffs off her belt, and do not draw them on her wrists.
-- DO NOT put violet anywhere except inside the gold arcs and the Bolt.
-- DO NOT draw the Bolt firing or throwing lightning. It is slung and idle.
-- DO NOT draw the Voltlite white or blue. Gold, shaped like script.
-- DO NOT show skin anywhere except her face above the mask, her throat, her
-  left hand, and her right leg from the shorts hem to the knee.
-- DO NOT add wings, a halo, a cape, a third weapon, a second figure, a pet,
+- DO NOT make her skin pale or ambiguous, and DO NOT show skin anywhere
+  except her face above the mask, her throat, her left hand, and her right
+  leg from the shorts hem to the knee.
+- DO NOT put violet anywhere but the gold arcs and the Bolt, and DO NOT draw
+  the Bolt firing. DO NOT draw the Voltlite white or blue.
+- DO NOT leave the cuffs off her belt, or draw them on her wrists.
+- DO NOT remove the spiked ear-pieces or stop the left optic glowing.
+- DO NOT draw the Prometheus Heart or open her clothes.
+- DO NOT add wings, a halo, a cape, another weapon, a second figure, a pet,
   a drone, or any effect beyond the blade's arcs and her right arm's glow.
 - DO NOT write readable text, letters, numbers or symbols anywhere.
-- DO NOT add a background, a shadow, a ground line or a border.
+- DO NOT add a background, shadow, ground line, border or signature.
