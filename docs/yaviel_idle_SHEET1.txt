@@ -1,0 +1,89 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is YAVIEL, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions, every piece of gear -
+and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+THE IDEA, AND EVERYTHING FOLLOWS FROM IT:
+Her body is full of salvage that other people bolted into her, and it fails.
+It catches, seizes and jerks on its own. She fixes it without reacting to it,
+the way you'd swat a fly mid-sentence. SHE NEVER FLINCHES AND SHE NEVER LOOKS
+AT IT. The junk glitches. Her face does not. That contrast is the animation.
+
+===========================================================================
+WHAT NEVER CHANGES - true in all eight cells
+===========================================================================
+- HER FACE AND HER STARE ARE FROZEN. Head tipped slightly down, eyes up and
+  locked on the viewer, half-lidded, flat, brows level with the outer ends
+  low. The head does not turn, tilt, nod, lift or lower. The eyes do not
+  blink, widen, narrow, glance aside or follow anything. TRACE THE FACE
+  IDENTICALLY IN EVERY CELL. Whatever happens to her body, the look does not
+  move. This is the single most important rule on the page.
+- SHE DOES NOT STEP AND DOES NOT TRAVEL. Her centre line stays in exactly the
+  same place in every cell and the soles of her boots stay at exactly the same
+  height. Her overall height never changes.
+- Both boots stay flat on the ground, in the same position, in all eight cells.
+- THE TWO LONG WEAPONS CROSSED ON HER BACK DO NOT MOVE. The coil rifle and the
+  sword are slung and they are drawn IDENTICALLY in all eight cells - same
+  angle, same length, same place, all four ends clear of her body. They do not
+  swing, shift, lengthen or shorten. Only the light on them changes.
+- HER RIGHT ARM - the black-and-red machine arm with the claw fingers - NEVER
+  JITTERS, NEVER STUTTERS, NEVER TWITCHES. It is the one part of her that was
+  built properly and it behaves perfectly. It holds the pistol muzzle-down at
+  her side, fingers closed over the grip, and it is steady as a post.
+- The pistol stays gripped, muzzle down, and never rises or aims.
+- Her jacket, belt, cuffs, shorts, injector, legs and boots stay exactly as
+  drawn in IMAGE A.
+- She faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, zooms or tilts. Every cell is framed identically
+  with the figure at the same size in the same place.
+- Pure white background #FFFFFF in every cell. No floor, no shadow, no ground
+  line, no text, no frame, no border, no gutters and no dividing lines
+  between cells.
+
+===========================================================================
+THE EIGHT FRAMES - THE JAM
+===========================================================================
+1. HOME POSE. Exactly IMAGE A, traced. Nothing moving.
+
+2. SETTLE. The only change: her chest drops a few pixels on a breath out, and
+   the two or three outermost strands of her long hair shift very slightly.
+   Everything else identical to cell 1.
+
+3. THE FIRST TWITCH - HER LEFT HAND. That is her flesh hand, the bare brown
+   one hanging empty at her side. Its FINGERS GO WRONG: the index and middle
+   finger snap straight out while the other two stay curled, held at an angle
+   a hand does not choose. Sharp and sudden, not a flex. Nothing else on her
+   moves. Her face does not react.
+
+4. IT TRAVELS UP THE ARM. The whole left forearm gives ONE HARD JOLT, and the
+   big rusted scrap shoulder above it JERKS UPWARD and STICKS - riding two or
+   three pixels higher than in cell 1, tipped visibly more crooked, the raw
+   seam gap at its edge pulled wider open. The exposed wiring loom on it snaps
+   taut. Her left hand is still locked in the wrong shape.
+
+5. HELD, AND NOTHING HAPPENS. Trace cell 4 exactly. The shoulder is still
+   stuck up and crooked, the fingers still wrong. She has not responded in any
+   way. The stillness is the point - draw this cell identical to the last one.
+
+6. HELD AGAIN, with ONE change elsewhere: her GLOWING YELLOW-GREEN LEFT OPTIC
+   DIMS - the lens goes noticeably darker for this one frame and the light it
+   throws on her cheekbone fades. The eye itself does not move or close. The
+   shoulder and hand stay exactly as in cells 4 and 5.
+
+7. SHE REACHES. Her left arm comes up - the fingers release and close into a
+   loose fist on the way - and the fist arrives beside the scrap shoulder,
+   raised and ready. The movement is SHORT, FLAT AND PRACTISED: no wind-up,
+   no urgency, no wince. She has done this ten thousand times. The optic is
+   back to full brightness. HER HEAD AND EYES DO NOT FOLLOW THE HAND.
+
+8. IMPACT. The heel of her fist strikes the top of the scrap shoulder plate.
+   The plate is driven down and in. Draw the moment of contact: the metal
+   compressed against the mount, a few short hard impact lines at the point of
+   contact only, the wiring loom gone slack, and a small shudder running
+   through the taped cables. Her face is completely unchanged.
