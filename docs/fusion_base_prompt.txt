@@ -1,0 +1,145 @@
+A single full-body character sprite, standing still, facing the viewer. One
+figure only, on a pure white background.
+
+IMAGE A is YAVIEL. IMAGE B is VERGIL. This drawing is BOTH OF THEM IN ONE
+BODY, and it must be obvious at a glance which parts came from which.
+IMAGE C is the cast style sheet - match its line weight, flat cel shading
+and outline colour exactly.
+
+===========================================================================
+WHAT THIS IS - read this first, everything follows from it
+===========================================================================
+A virus tried to make one person out of two and did not have the strength to
+finish. THE FUSION IS INCOMPLETE AND IT ALWAYS WILL BE.
+
+So do NOT blend them into a smooth third character. Draw two people jammed
+into one body, still visibly two, with a SEAM between them that never
+resolved. Both of them are still in there and neither one won.
+
+And it has not stopped. It is still trying. Parts are half-grown, doubled,
+or started and abandoned. Nothing about this body looks settled.
+
+THE VIOLET IS THE VIRUS AND IT IS DOING THE WORK. Violet appears wherever
+the two of them are being forced together - along the seam, in the gaps, in
+anything half-formed. It is the only colour they share, and it is why the
+fusion took at all.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+Total height, crown to sole = 100 UNITS.
+
+  crown 0 | chin 19 | shoulder line 26 | elbow 44 | wrist 56
+  crotch 51 | knee 75 | sole 100
+
+- FIVE AND A HALF HEADS TALL - taller than either of them was, because the
+  body is carrying two skeletons' worth of material.
+- IT IS NOT SYMMETRICAL AND IT CANNOT STAND STRAIGHT. One shoulder sits
+  clearly higher than the other. One leg is longer than the other, so the
+  hips tilt and the whole figure LISTS to one side. Draw it off-balance and
+  standing anyway.
+
+===========================================================================
+THE HEAD - this is the centrepiece, spend the most work here
+===========================================================================
+One skull, two faces that never agreed on where to meet.
+- THE VIEWER'S LEFT HALF IS YAVIEL: deep warm brown skin, the strapped
+  respirator covering that side of the mouth and jaw, a spiked mechanical
+  ear-piece, and her long dark hair with cold blue-white streaks falling
+  past the shoulder and down the back on that side only.
+- THE VIEWER'S RIGHT HALF IS VERGIL: pale skin, his charcoal fringe with the
+  white streak falling over that side, silver-grey tips, the cyan teardrop
+  earring.
+- THE JOIN DOWN THE MIDDLE IS WRONG. The two halves do not line up: her jaw
+  sits lower than his, the mouth-line does not meet, and one brow is higher
+  than the other. Where the two faces fail to meet, a RAGGED VIOLET SEAM of
+  half-formed tissue fills the gap - not a cut, not a wound, but new matter
+  that is neither of theirs.
+- THERE ARE THREE EYES. Her pale ice-blue one and her glowing yellow-green
+  scrap optic on her side, and his violet one on his - and his is set at a
+  different height from hers, because the skull underneath disagrees.
+- THE EXPRESSION IS THE HORROR, NOT THE DAMAGE. Her side is flat,
+  half-lidded, measuring you. His side is calm and level. Both are looking
+  straight at the viewer and NEITHER is in pain, screaming or snarling. Two
+  people quietly still in there, not agreeing, both watching.
+
+===========================================================================
+THE BODY - her side, his side, and the mess between
+===========================================================================
+- HER SIDE (viewer's left): the oversized rusted SCRAP SHOULDER bolted on
+  with its ring of scarring and staples, and below it her RITUALIZED ARM -
+  near-black plates with deep red muscle fibre in the gaps, glowing red
+  lens-nodes, red-tipped claws.
+- HIS SIDE (viewer's right): the tan coat hanging off that shoulder only,
+  torn where the body outgrew it, over the maroon high-necked top, and his
+  dark POWER GAUNTLET hand.
+- A THIRD ARM IS GROWING OUT OF THE SEAM between them, and it is not
+  finished: shorter than the others, thin, half-plated and half-raw, the
+  fingers not fully separated. It hangs useless. One extra arm, not two.
+- THE TORSO IS A PATCHWORK. Her black ribbed undershirt on one side, his
+  maroon on the other, and between them a band of MOTTLED SKIN where her
+  deep brown and his pale tone bleed into each other in patches rather than
+  meeting at a line.
+- THE PROMETHEUS HEART STILL BURNS at the sternum - the same soft warm amber
+  glow through the cloth, steady, unbothered. It is the only part of this
+  body that is working properly, and it is keeping the whole thing alive.
+- LEGS DO NOT MATCH: her bare brown thigh and crude scrap knee-cuff on one
+  side, his dark trouser and Verdlite-threaded shin with its faint green
+  branching on the other. Different lengths. Heavy mismatched boots.
+
+===========================================================================
+THE WINGS - diluted means they failed
+===========================================================================
+Ritualization is supposed to give you wings. This one was too weak.
+- TWO HALF-GROWN WING STRUCTURES push out of the upper back, ASYMMETRIC and
+  clearly non-functional - one larger and further along than the other.
+- THEY ARE NOT FEATHERS. They are made of the wrong things, because the body
+  used whatever it had: lengths of taped CABLE, flat offcuts of SCRAP PLATE,
+  thin BONE-LIKE SPURS, and a few arcs of CANTICLE-GOLD light strung between
+  them like something that meant to be a feather and stopped.
+- They hang rather than spread. Ragged, uneven, too small for the body. They
+  could never lift anything.
+
+===========================================================================
+THE WEAPON - the two of them grew together as well
+===========================================================================
+- ONE OBJECT, made of her LIGHTWEAVER and his ENGINE AXE fused: the broad
+  squared axe head with its circular cut-outs, and her long blue-white
+  plated blade growing out of the same haft at the wrong angle, the two
+  joined by a knot of violet half-formed matter where neither shape wins.
+- GOLD CANTICLE ARCS still crawl along the blade in written script, with the
+  violet thread inside them.
+- IT IS CARRIED BY THE FLOATING GAUNTLET, hovering off the shoulder - but
+  the gauntlet is no longer free. A thick ROPE OF VIOLET TISSUE now runs
+  from it back into the figure's shoulder, tethering it. Whatever let it
+  float loose has grown into the body.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, facing the viewer, but LISTING - hips tilted, shoulders uneven,
+  weight thrown onto the shorter leg. Both arms hang. It is not posing, not
+  attacking, not reaching. It is standing there looking at you, wrong.
+- Whole figure from crown to soles, with the wings and the weapon inside the
+  image and clear margin all round. Nothing crossing the edge.
+- Pure white background #FFFFFF. No floor, no shadow, no ground line, no
+  prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT blend them into one smooth new character. Two people, one body,
+  visibly unfinished.
+- DO NOT draw a clean straight dividing line down the middle. The seam
+  wanders and is filled with half-formed violet matter.
+- DO NOT make it roar, scream, snarl or look anguished. Both faces are calm
+  and looking straight at the viewer.
+- DO NOT give it real feathered wings, or wings that could work.
+- DO NOT give it more than three arms, and do not finish the third one.
+- DO NOT let the amber heart dim or go out.
+- DO NOT make it symmetrical or let it stand level.
+- DO NOT separate the floating gauntlet from the body - it is tethered now.
+- DO NOT add blood, gore, open wounds or exposed anatomy. The horror is that
+  it is calm and unfinished, not that it is injured.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
