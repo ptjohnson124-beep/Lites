@@ -8,17 +8,21 @@ from it. Do NOT take his pose, his proportions or his framing from it - those
 are what this version fixes.
 IMAGE C is the cast style sheet - match its line weight, flat cel shading and
 outline colour exactly.
+IMAGE D is his ENGINE AXE and the FLOATING GAUNTLET that carries it. Take ONLY
+those two objects from it. The girl in that picture is NOT him and nothing
+about her - her hair, her dress, her pose, her colours, the banner behind her
+- goes into this drawing.
+IMAGE E is his RAIL GUN. Take the weapon only; ignore the handwriting, the
+arrows and the smaller inset drawings around it.
 
 ===========================================================================
-THREE THINGS THE CURRENT SPRITE GETS WRONG
+TWO THINGS THE CURRENT SPRITE GETS WRONG
 ===========================================================================
 1. HE IS TURNED. The current sprite is a three-quarter view with his body
    angled and his head turned away. Every other character in this cast
    stands SQUARE TO THE VIEWER and he has to match them - they stand in a
    row together on screen and he is the only one looking off.
-2. HIS AXE RISES ABOVE HIS HEAD. It must not. See the weapon section; this
-   one has a real reason behind it.
-3. HE IS FLAT. The current drawing is a generation behind the rest of the
+2. HE IS FLAT. The current drawing is a generation behind the rest of the
    cast - plain shading, an axe that is a bare grey slab. Everything on him
    should be built out to the same density as the newer sprites.
 
@@ -53,6 +57,14 @@ HIS HEAD - copy IMAGE A exactly
 - A CYAN CRYSTAL EARRING hangs from the visible ear: a long faceted
   teardrop of pale ice-blue, the only cool bright colour on his head.
 - Pale skin. Mouth small and closed, set in a flat line.
+- UNDER THE FRINGE, THAT SIDE OF HIS FACE IS RUINED. The hair hides most of
+  it, but not all: where the fringe parts or lifts, you see a deep, badly
+  healed SCAR running down through the brow and the cheekbone on the covered
+  side - raised, discoloured, the skin pulled tight and wrong around it,
+  still angry-looking after a long time. Show only glimpses of it at the
+  edges of the hair. Do not lift the fringe, do not show the eye socket
+  beneath, and do not draw wounds, blood or anatomy. The scarring where the
+  hair parts is all, and it is enough.
 - He looks at the viewer directly. Not a glare, not a smile - level.
 
 ===========================================================================
@@ -62,7 +74,14 @@ HIS CLOTHES - copy IMAGE B, but built out
   with a wide collar and deep cuffs. It is heavy cloth: real folds, a hem
   that hangs unevenly, weight in the way it falls.
 - Underneath, a DARK MAROON HIGH-NECKED TOP that comes up under his chin.
-- DARK GREY GLOVES, fitted, with a visible seam across the knuckles.
+- HIS GLOVES ARE NOT GLOVES. They are POWER GAUNTLETS integrated into his
+  hands, meant to be easy to miss and impossible to unsee once noticed. Keep
+  the slim dark-grey silhouette of an ordinary fitted glove, then build
+  machinery into it: fine segmented plating over each finger, small ACTUATOR
+  BLOCKS across the knuckles, a hairline seam up the back of each hand, and
+  a narrow port or collar at the wrist where the gauntlet meets his sleeve.
+  No bulk, no claws, no plates standing off the hand. At a glance, gloves.
+  Looked at, machines.
 - Dark trousers tucked into heavy BLACK BOOTS with thick soles and buckles.
 - A narrow belt with a plain square buckle, and a second strap crossing his
   hip for the blade.
@@ -87,19 +106,23 @@ Abel grew it back. It is not the leg that left.
 ===========================================================================
 HIS WEAPONS - and the axe has a hard rule
 ===========================================================================
-THE ENGINE AXE, SLUNG ACROSS HIS BACK:
-- A heavy mechanical axe: a broad squared head with a cut-out through the
-  blade, a long reinforced haft, exposed bolts, panel seams and a vented
-  housing where the head meets the shaft.
-- BUILD IT OUT. The current version is a bare grey slab. Give it plating,
-  a worn edge, a wrapped grip, and visible mechanism at the join.
-- *** THE AXE HEAD MUST NOT RISE ABOVE THE TOP OF HIS HAIR. *** Sling it
-  LOW AND DIAGONAL across his back so the head sits behind his shoulder and
-  the haft runs down past his opposite hip. The very top of the picture is
-  HIS HEAD and nothing else. This is not a style preference: the tracker
-  measures each character's height from their art, and a weapon standing
-  above the head is counted as part of him and makes him scale wrong
-  against everyone else. Keep the whole axe below his crown.
+THE ENGINE AXE - IT FLOATS, AND HE DOES NOT HOLD IT (see IMAGE D):
+- A huge mechanical axe: a broad squared head with large circular cut-outs
+  through the blade, a long reinforced haft, brass-gold fittings, exposed
+  bolts, panel seams, a cylindrical optic housing at the throat and a vented
+  mechanism where the head meets the shaft. Build it out properly - the
+  current sprite draws it as a bare grey slab and it is the most complicated
+  object he owns.
+- IT IS CARRIED BY A SEPARATE FLOATING GAUNTLET: a large detached black
+  mechanical hand and forearm, spiked at the knuckles, hovering in the air
+  with NO ARM CONNECTING IT TO HIM, gripping the haft. There is clear empty
+  space between that gauntlet and his body. Nothing joins them.
+- WHERE IT SITS: floating BESIDE HIM at about shoulder height, off to one
+  side, haft roughly horizontal, its topmost point at or below the top of
+  his hair. Do NOT stack it above his head - not for style but for framing:
+  at sprite size the figure is small, and an axe standing over his crown
+  costs the drawing half its height and makes HIM the small part of his own
+  picture. Beside him it reads bigger, not smaller.
 
 TWINRETURN, AT HIS HIP:
 - A slim mechanical hilt on his belt - segmented grey housing, a trigger
@@ -108,8 +131,17 @@ TWINRETURN, AT HIS HIP:
 - One short PALE CYAN CRYSTAL SHARD sits in the housing, the same ice-blue
   as his earring.
 
-HIS HANDS ARE EMPTY and hang at his sides, fingers relaxed and slightly
-curled. He is not holding, drawing or reaching for anything.
+THE RAIL GUN, IN HIS RIGHT HAND (see IMAGE E):
+- A long angular hand rail gun, carbon-black, built more like a blade than a
+  pistol: a faceted body, a squared grip with a trigger guard, and a long
+  thin spear-like barrel assembly extending well past his hand.
+- VIOLET-MAGENTA ENERGY runs INSIDE it - a bright seam along the length of
+  the barrel and two or three small circular magenta ports set into the
+  body. That violet is his colour and should be the strongest accent on him.
+- Held LOOSELY AT HIS SIDE, MUZZLE DOWN toward the floor, arm relaxed and
+  straight. Never aimed, never raised, never pointing at him, at the viewer,
+  or upward.
+- His LEFT hand hangs empty, fingers relaxed and slightly curled.
 
 ===========================================================================
 POSE AND FRAMING
@@ -128,8 +160,15 @@ POSE AND FRAMING
 REFUSALS
 ===========================================================================
 - DO NOT turn him. Square to the viewer, both shoulders equal.
-- DO NOT let the axe, or anything else, rise above the top of his hair.
+- DO NOT connect the floating gauntlet to his body. No arm, no cable, no
+  contact - it hovers free.
+- DO NOT stack the axe above his head, and DO NOT take anything from IMAGE D
+  except the axe and the gauntlet. The character in it is not him.
 - DO NOT draw TWINRETURN's blade. Hilt only.
+- DO NOT make the gauntlets bulky, clawed or armoured. Glove silhouette with
+  machinery inside it.
+- DO NOT lift the fringe off the scarred side, and do not draw the eye,
+  wounds, blood or anatomy under it. Scarring glimpsed through hair only.
 - DO NOT make him taller or longer-limbed. Head just under a third of his
   height, compact body.
 - DO NOT uncover his hidden eye or change the visible eye from pale violet.
