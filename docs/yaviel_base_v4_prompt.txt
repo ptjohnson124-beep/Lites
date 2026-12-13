@@ -23,6 +23,9 @@ SIX THINGS THE LAST ATTEMPT GOT WRONG. FIX THESE FIRST.
 5. THE SCRAP GRAFTS LOOKED BETTER THAN HER GOOD PARTS. They are garbage.
    They must look like garbage.
 6. HER RIGHT ARM is the one in IMAGE D, not a gold liturgical arm.
+7. THE SCRAP WAS FITTED LIKE SURGERY DONE BY SOMEONE WHO DID NOT CARE. Every
+   scrap graft meets her body at a BRUTAL, CRUDE, BADLY HEALED JOIN that
+   left permanent damage. Her right arm is the only one that does not.
 
 ===========================================================================
 PROPORTIONS - count these, do not eyeball them
@@ -56,7 +59,8 @@ SKIN AND HAIR
   not tan, not olive, not light, not ambiguous. Every patch of skin is that
   same brown: forehead, temples, eyelids, the skin around both eyes, the
   strip of face above the mask, her throat, her LEFT hand, and the bare band
-  of her RIGHT thigh. The mask hides most of her face, so the forehead and
+  of her RIGHT leg between the shorts and the knee. The mask hides most of
+  her face, so the forehead and
   eye area is nearly all the skin there is - it must read unmistakably brown
   there. Shade in DEEPER WARMER BROWNS, never grey, never black. Highlights
   are warm lighter brown, never white.
@@ -138,6 +142,11 @@ HER RIGHT ARM - COPY IMAGE D. This is her best part.
 - It is precise, dense, and clearly ALIVE. It is better made than anything
   else on her and better than the arm they took out. It must not look
   scrappy, rusted or improvised.
+- IT IS NOT BOLTED ON. Where it meets her shoulder the join is CLEAN and
+  FLUSH - plate and skin meeting in one smooth seam, no bolts, no staples,
+  no scarring, no gap, nothing forced. It looks GROWN ON, not fitted. This
+  is the deliberate opposite of every scrap join below, and the contrast
+  between them is the single most important thing in the picture.
 - Keep it RED AND BLACK. No gold on the arm.
 
 ===========================================================================
@@ -170,22 +179,53 @@ WHERE IT IS:
 - A SPINE-BRACE shows over the back of the collar: mismatched grey segments,
   threads that do not match their housings, one segment out of line.
 
-THE TEST: at a glance her right arm should look expensive and her left
-shoulder should look like an injury. If the scrap looks better than the
-right arm, start over.
+HOW IT WAS PUT IN - CRUDE, BRUTAL, AND IT NEVER HEALED RIGHT:
+Every scrap graft was driven into her in a hurry by people who did not care
+whether it hurt or whether it healed. Draw the JOIN, not just the metal.
+At every place where scrap metal meets her brown skin, show:
+- RAISED, PUCKERED SCAR TISSUE ringing the mount, paler and shinier than the
+  skin around it, pulled tight and out of shape where the metal enters;
+- SURGICAL STAPLES AND COARSE SUTURE SCARS still in the skin at the rim,
+  spaced unevenly, some crooked, a few left in and grown over;
+- OLD DISCOLOURED BRUISING spreading out from the mount into the skin
+  around it - darker, mottled, never fully faded;
+- BOLTS DRIVEN STRAIGHT THROUGH into her, with the skin swollen and risen
+  around the heads of them;
+- one place at the rim where the skin NEVER FULLY CLOSED and the edge is
+  still raw and inflamed;
+- the surrounding flesh dented and hollowed where it was crushed under the
+  mount and stayed that way.
+No blood, no open wound, nothing dripping. This is damage that happened a
+while ago and was never going to heal properly. It should look painful to
+live in.
+
+THE TEST: at a glance her right arm should look expensive and every scrap
+graft should look like an injury. If the scrap looks better than the right
+arm, or if any scrap graft meets her skin cleanly, start over.
 
 ===========================================================================
-HER LEGS
+HER LEGS - BOTH ARE SCRAP TOO, AND THEY ARE THE SAME KIND OF SCRAP
 ===========================================================================
-- LEFT LEG mechanical from the hip down: blue-and-white plating, precise,
-  her own work, scuffed at the shin.
-- RIGHT LEG IS FLESH TO MID-THIGH. The mechanical leg begins lower on that
-  side at a POLYMER SOCKET RING clamped round the middle of the thigh, so a
-  BAND OF BARE BROWN THIGH shows between the shorts and the top of the ring.
-  Draw the join honestly: a hard collar gripping the limb, small fasteners,
-  faint scarring in the skin just above the clamp. A limb that was taken and
-  replaced, not a stylish gap.
-- Heavy oversized blue-and-grey boots, thick-soled, scuffed.
+Both leg grafts are the SAME GRADE OF GARBAGE as the shoulder - bare dented
+unpainted metal, burred edges, mismatched bolts, taped wiring, rust at the
+fasteners. They are NOT her own clean blue-and-white work. The two legs do
+not match each other either. They were put in the same brutal way and left
+the same lasting damage described above.
+
+- HER LEFT LEG is scrap from the HIP down, hidden under the shorts at the
+  top. Heavier and bulkier than the other, visibly a different build.
+- HER RIGHT LEG IS FLESH FROM HIP TO KNEE. Its graft STOPS AT THE KNEE -
+  the scrap leg begins there and runs down to the foot.
+- SO THE SKIN SHOWS ON HER RIGHT LEG: a long run of BARE BROWN LEG from the
+  hem of her shorts all the way down to the knee, her own real thigh, with
+  the machine starting beneath it.
+- AT THE KNEE, where the two meet, is the worst join on her: a crude metal
+  CUFF clamped round the bottom of the thigh just above the knee, bolts
+  driven through it into her, and the skin above it ringed with the raised
+  scarring, staple marks, bruising and swelling described above. Her thigh
+  is visibly thinner just above the cuff where the flesh was crushed and
+  wasted under it.
+- Heavy oversized boots, thick-soled, scuffed, mismatched to each other.
 
 ===========================================================================
 THE LIGHTWEAVER - THE SWORD. IT WENT MISSING LAST TIME. PUT IT IN.
@@ -267,7 +307,13 @@ REFUSALS
   her chest.
 - DO NOT make her skin pale or ambiguous.
 - DO NOT show skin anywhere except her face above the mask, her throat, her
-  left hand, and the band of right thigh at the socket ring.
+  left hand, and her right leg from the hem of her shorts to the knee.
+- DO NOT draw any scrap graft meeting her skin cleanly. Every one of them is
+  scarred, stapled, bruised and badly healed where it enters her.
+- DO NOT bolt, staple or scar her RIGHT ARM on. That join is clean, flush
+  and grown together.
+- DO NOT draw her legs as matching, precise or her own work. Both are scrap,
+  and they do not match each other.
 - DO NOT draw the Voltlite white or blue. Gold, shaped like script.
 - DO NOT give her a smirking, smug, snarling, cute or determined expression.
 - DO NOT add wings, a halo, a cape, a third weapon, a second figure, a pet,
