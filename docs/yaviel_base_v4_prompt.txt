@@ -8,6 +8,7 @@ IMAGE C - THE JACKET: copy its cut and how the fabric behaves.
 IMAGE D - HER RIGHT ARM: copy its construction and colours.
 IMAGE E - her POLYMER BLASTER: the weapon only.
 IMAGE F - her PERJURER'S BOLT: the weapon only, not its lighting or text.
+IMAGE G - her INJECTION GUN: the weapon only. IGNORE THE WRITING ON IT.
 
 ===========================================================================
 WHO SHE IS - this decides the whole drawing
@@ -271,12 +272,19 @@ SIDE, MUZZLE DOWN AT THE FLOOR, arm straight and relaxed. Never aimed, never
 raised, never pointing at her, at the viewer, or upward.
 
 THE INJECTION GUN, IN A THIGH HOLSTER ON HER LEFT LEG, and it is for
-herself. Chunky white-silver injector, triangular grip with a large open
-cut-out through it, a HORIZONTAL GLASS CYLINDER of ACID-GREEN FLUID along
-the top with a plunger at the rear - the only green in the picture.
-Hand-modified: copper coil wound round the cylinder, a crack in the glass
-patched with foil tape, scratched tally marks in the flank. Three spare
-ampoules clipped beside it. NO TEXT ON IT.
+herself. From IMAGE G: a chunky WHITE-SILVER injector, its body one big
+TRIANGULAR SLAB with a large open cut-out through the middle forming the
+grip, a fine HEXAGONAL LATTICE PATTERN moulded into the flanks, and a small
+KNURLED METAL KNOB on a short stem underneath.
+Along the top, TWO GLASS CHAMBERS IN LINE, both full of ACID-GREEN FLUID: a
+slim rear cylinder with a bright green core, then a polished metal collar,
+then a FATTER RECTANGULAR GLASS TANK at the front with the fluid visible
+sloshing inside it. That green is the only green in the picture.
+Hand-modified by her: a copper coil wound round the rear cylinder, a crack
+in the forward tank patched with foil tape, scratched tally marks gouged
+into the flank. Three spare green ampoules clipped beside it.
+IMAGE G HAS WRITING STAMPED ON ITS SIDE AND A WATERMARK IN THE CORNER. DO
+NOT COPY EITHER. No readable text, letters or numbers anywhere on it.
 
 ===========================================================================
 POSE AND FRAMING
