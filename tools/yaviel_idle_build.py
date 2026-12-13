@@ -51,14 +51,39 @@ def key(rgb):
     return out
 
 
+# CUT AT THE QUIETEST COLUMN NEAR EACH BOUNDARY, not on the even split. The
+# effects pass put orbiting shards out past the figure on both sides, so the
+# even boundary now lands on 2-30 ink pixels and would slice a shard in half
+# and hand the other half to the neighbouring cell. Searching +/-22 px finds a
+# column with 0-9 ink within 1-6 px of the even line every time. This is the
+# same lesson the Error sheets taught: hunting for a blank RUN fails, but the
+# quietest single column near the expected boundary is reliable.
 cells = []
 for name in ["idle_sheet_1", "idle_sheet_2"]:
     A = np.asarray(Image.open(REF + name + ".webp").convert("RGB")).astype(np.float32)
     H, W, _ = A.shape
-    for c in range(8):
-        x0, x1 = int(round(c * W / 8)), int(round((c + 1) * W / 8))
-        cells.append(key(A[:, x0:x1]))
+    col = (A.sum(axis=2) < 700).sum(axis=0)
+    cuts = [0]
+    for b in range(1, 8):
+        x = int(round(b * W / 8))
+        lo, hi = max(0, x - 22), min(W, x + 23)
+        cuts.append(lo + int(np.argmin(col[lo:hi])))
+    cuts.append(W)
+    print(f"{name} cuts: " + " ".join(f"{c}({col[min(c, W-1)]})" for c in cuts))
+    for i in range(8):
+        cells.append(key(A[:, cuts[i]:cuts[i + 1]]))
 assert len(cells) == 16
+
+# The slices are now slightly different widths, so seat each in a common
+# canvas before anything measures them. Residual offset is what the boot
+# registration below exists to remove.
+CW = max(c.shape[1] for c in cells) + 24
+tmp = []
+for c in cells:
+    pad = np.zeros((c.shape[0], CW, 4), np.float32)
+    pad[:, 12:12 + c.shape[1]] = c
+    tmp.append(pad)
+cells = tmp
 
 figs = []
 for rgba in cells:
