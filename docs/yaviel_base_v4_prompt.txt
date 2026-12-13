@@ -7,6 +7,7 @@ IMAGE B - cast style sheet: match line weight, flat cel shading, outline.
 IMAGE C - THE JACKET: copy its cut and how the fabric behaves.
 IMAGE D - HER RIGHT ARM: copy its construction and colours.
 IMAGE E - her POLYMER BLASTER: the weapon only.
+IMAGE F - her PERJURER'S BOLT: the weapon only, not its lighting or text.
 
 ===========================================================================
 WHO SHE IS - this decides the whole drawing
@@ -55,12 +56,11 @@ SKIN AND HAIR
 ===========================================================================
 - SHE IS BLACK. MEDIUM-DEEP WARM BROWN skin with a warm undertone - not tan,
   not olive, not light, not ambiguous. Same brown everywhere skin shows:
-  forehead, temples, eyelids, around both eyes, the strip of face above the
-  mask, her throat, her LEFT hand, and her RIGHT leg from the shorts hem to
-  the knee. The mask hides most of her face, so the forehead and eye area is
-  nearly all the skin there is - it must read unmistakably brown there.
-  Shade in DEEPER WARMER BROWNS, never grey, never black. Highlights warm
-  lighter brown, never white.
+  forehead, temples, eyelids, around both eyes, the face above the mask, her
+  throat, her LEFT hand, and her RIGHT leg from the shorts hem to the knee.
+  The mask hides most of her face, so the forehead and eye area is nearly all
+  the skin there is - it must read unmistakably brown there. Shade in DEEPER
+  WARMER BROWNS, never grey, never black. Highlights warm lighter brown.
 - HAIR TO THE MIDDLE OF HER BACK. Long, heavy, messy, unbrushed, thick
   uneven strands with flyaways, falling past her shoulders down her back and
   over the jacket, long strands in front of her shoulders too. Dark
@@ -208,12 +208,19 @@ own clean work. Same brutal fitting, same lasting damage as above.
 ===========================================================================
 THE LIGHTWEAVER - THE SWORD. IT WENT MISSING LAST TIME. PUT IT IN.
 ===========================================================================
-PLACEMENT FIRST, because this is why it vanished: a sword flat against the
-back is invisible from the front. SLING IT DIAGONALLY SO IT CROSSES HER
-SILHOUETTE. The TIP must rise clearly ABOVE HER RIGHT SHOULDER and the GRIP
-AND POMMEL must stick out clearly PAST HER LEFT HIP - both ends visible
-against the white, outside the outline of her body. Carried on a hard
-harness over the jacket.
+PLACEMENT FIRST, because this is why it vanished: anything flat against the
+back is invisible from the front. SHE CARRIES TWO LONG WEAPONS CROSSED IN AN
+X BEHIND HER, on a hard harness over the jacket, and ALL FOUR ENDS must stick
+out past her body against the white:
+
+  THE LIGHTWEAVER runs lower-left to upper-right:
+      TIP above her RIGHT SHOULDER, GRIP AND POMMEL past her LEFT HIP.
+  THE PERJURER'S BOLT runs lower-right to upper-left:
+      COIL MUZZLE above her LEFT SHOULDER, STOCK past her RIGHT HIP.
+
+They cross behind her upper back. Neither may be hidden by her body, her
+hair or each other. Keep both readable as separate objects - if the two
+merge into one shape you have failed this section.
 
 - AS LONG AS SHE IS TALL. Long, straight, blue-and-white plated, squared
   tip, a row of deep RECTANGULAR SLOTS along the flat.
@@ -225,12 +232,12 @@ harness over the jacket.
 - A THREAD OF DEEP VIOLET RUNS INSIDE THE GOLD: a thin dark VELVET-PURPLE
   filament twisting through the middle of every gold line, like something
   else is in the current with it. The miracle is not clean - something
-  helped her make it and left a mark. Violet appears NOWHERE ELSE on her.
+  helped her make it and left a mark - the same violet as the Bolt's tubes,
+  and those two are the ONLY violet in the picture.
 - A few small GOLD GLYPH-SHARDS hang in the air within a hand's width of the
   blade, like sparks frozen into letters, each with the same violet core.
-- Build it out: layered panel seams, exposed bolt rows, a vented spine along
-  the back edge, a wrapped grip worn through in one place, a heavy
-  counterweight pommel.
+- Build it out: layered panel seams, exposed bolt rows, a vented spine, a
+  wrapped grip worn through in one place, a heavy counterweight pommel.
 - THE BLANK PLATE: set into the flat near the hilt is a small recessed
   BLESSING PLATE, where a consecration mark belongs. IT IS EMPTY - bare
   unmarked metal with faint scratches where something was attempted and
@@ -242,17 +249,38 @@ harness over the jacket.
 - She is NOT drawing it and NOT reaching for it.
 
 ===========================================================================
+THE PERJURER'S BOLT - the other long weapon, from IMAGE F
+===========================================================================
+A heavy two-handed coil rifle, industrial and old-looking next to everything
+else she owns. ABOUT TWO THIRDS HER HEIGHT - visibly far too big for her.
+- BLACK BODY FRAMED IN BRASS AND COPPER: gold-brass side panels, copper
+  pipework, exposed rivets, a carry handle along the top, heavy and ugly.
+- A ROW OF GLASS VACUUM TUBES along the upper body, lit a deep VELVET-VIOLET
+  from inside.
+- A LARGE OPEN HELICAL COIL at the muzzle - several loops of bare silver
+  wire standing clear of the barrel, the widest part of the weapon.
+- IT IS SLUNG AND IDLE, NOT FIRING. No big arcs, no bolt of lightning. Only
+  a few FAINT VIOLET FILAMENTS crawling between the coil loops - it is never
+  quite off.
+- Battered: scratched brass, verdigris in the copper, one tube's clip
+  replaced with wire.
+
+WHY IT IS VIOLET: this weapon is giga-tech, and the virus she talks to is
+what makes her miracles. Violet is that virus. It appears in EXACTLY TWO
+PLACES in the whole picture - inside this rifle, and as the thread running
+inside the gold arcs on the blade. Nowhere else.
+
+===========================================================================
 HER TWO SIDEARMS
 ===========================================================================
 THE POLYMER BLASTER, IN HER RIGHT HAND (the red-and-black machine hand).
 From IMAGE E: faceted carbon-black body, hard flat planes, squared boxy
 module on top, slim cylindrical barrel over the rear, a cutaway showing
-TRANSLUCENT TEAL INTERNALS with coil windings inside, flip-up sight folded
-down, heat-discoloured vents, frayed lanyard cord.
-A LINE OF FINE CANTICLE SCRIPT is hand-engraved along the slide - the same
-liturgical lettering that runs on the blade, cut into the metal by her
-rather than lit. Decorative marks only, NO READABLE LETTERS. Held LOOSELY AT HER SIDE,
-MUZZLE DOWN AT THE FLOOR, arm straight and relaxed. Never aimed, never
+TRANSLUCENT TEAL INTERNALS with coil windings, flip-up sight folded down,
+heat-discoloured vents, frayed lanyard. A LINE OF FINE CANTICLE SCRIPT is
+hand-engraved along the slide - the same lettering as the blade, cut into
+the metal by her rather than lit. NO READABLE LETTERS. Held LOOSELY AT HER
+SIDE, MUZZLE DOWN AT THE FLOOR, arm straight and relaxed. Never aimed, never
 raised, never pointing at her, at the viewer, or upward.
 
 THE INJECTION GUN, IN A THIGH HOLSTER ON HER LEFT LEG, and it is for
@@ -273,8 +301,9 @@ POSE AND FRAMING
   hanging straight and a bit stiff: the right holding the blaster
   muzzle-down, the flesh left hand half-curled and empty.
 - Whole figure from the crown of her hair to the soles of her boots, with
-  BOTH ENDS OF THE SWORD inside the image and clear margin all round.
-  Nothing touching or crossing the edge.
+  clear margin all round.
+  ALL FOUR ENDS of the crossed blade and rifle inside the image. Nothing
+  touching or crossing the edge.
 - Pure white background #FFFFFF. No floor, no shadow, no horizon, no city,
   no prop, no text, no frame, no border, no logo, no signature.
 
@@ -283,7 +312,8 @@ REFUSALS
 ===========================================================================
 - DO NOT draw her taller than four and three quarter heads.
 - DO NOT draw short hair. It reaches the middle of her back.
-- DO NOT leave the sword out or hide it behind her body.
+- DO NOT leave the sword or the rifle out, hide either behind her body, or
+  let the two merge into a single shape.
 - DO NOT make the jacket armour panels, bevels or glowing seams. Soft cloth.
 - DO NOT make the scrap look like armour, a pauldron, a module or anything
   deliberate. Rusted, burred, zip-tied garbage.
@@ -298,7 +328,8 @@ REFUSALS
 - DO NOT make her face sad, pitiable, pleading or wounded. The body carries
   that. The eyes look straight at the viewer and measure.
 - DO NOT leave the cuffs off her belt, and do not draw them on her wrists.
-- DO NOT put violet anywhere except inside the gold arcs.
+- DO NOT put violet anywhere except inside the gold arcs and the Bolt.
+- DO NOT draw the Bolt firing or throwing lightning. It is slung and idle.
 - DO NOT draw the Voltlite white or blue. Gold, shaped like script.
 - DO NOT show skin anywhere except her face above the mask, her throat, her
   left hand, and her right leg from the shorts hem to the knee.
