@@ -1,158 +1,138 @@
 A single full-body character sprite, standing still, facing the viewer. One
 figure only, on a pure white background.
 
-IMAGE A is VERGIL as he should look - his face, hair, coat and build are all
-correct in it. Copy him from it.
-IMAGE B is his RAIL GUN. Copy the weapon from it part for part. Ignore the
-handwriting, the arrows and the small inset drawings around it.
-IMAGE C is the cast style sheet - match its line weight, flat cel shading
+IMAGE A is VERGIL. His face, hair, coat, gauntlets, boots and build are all
+correct in it - copy him from it.
+IMAGE B is his RAIL GUN. Copy the weapon from it part for part.
+IMAGE C is his SHEATHED SWORD. Copy the grey mechanical sheath from it.
+IMAGE D is the cast style sheet - match its line weight, flat cel shading
 and outline colour exactly.
 
 ===========================================================================
-THE SIDES - read this before anything else, and use the anchor
+THE THREE THINGS THIS PASS IS FOR
 ===========================================================================
-Left and right get confused, so both weapons are placed against something
-unmistakable in the drawing instead: THE WHITE STREAK IN HIS FRINGE.
+1. THE AXE MUST BE RIGHT NEXT TO HIM AND PARTLY OUT OF FRAME.
+2. THE RAIL GUN IS LONG. IT IS STILL FAR TOO SHORT.
+3. HE HOLDS HIS SHEATHED SWORD. IT NEVER LEAVES THE SHEATH.
 
-  *** THE AXE FLOATS ON THE SAME SIDE AS THE WHITE STREAK IN HIS HAIR. ***
-  *** THE RAIL GUN FLOATS ON THE OTHER SIDE, away from the streak.     ***
-
-Find the streak first, put the axe on that side, and put the gun opposite.
-Nothing else in this prompt matters more than getting those two the right
-way round.
+Everything else about him stays exactly as it is in IMAGE A.
 
 ===========================================================================
-HOW HE STANDS - describe it by what you can see, not by degrees
+1 - THE AXE: CLOSE ENOUGH TO CROP
 ===========================================================================
-He is turned slightly toward the axe - toward the streak side.
-- The shoulder on the STREAK SIDE is slightly CLOSER to the viewer and sits
-  a little lower. The far shoulder is slightly further back and higher.
-- His chest is angled a few degrees that way, so the front edge of his open
-  coat falls across him rather than hanging straight.
-- The foot on the streak side is a half-step forward of the other.
-- HIS HEAD AND FACE STAY FRONT-ON, looking straight at the viewer, with both
-  eyes' worth of face visible. Only the body turns.
-- BOTH SHOULDERS STAY VISIBLE and both feet stay planted and visible. If one
-  shoulder hides behind the other it has gone far too far - this is a lean,
-  not a turn.
+It has been drawn floating out in open space with white all around it, which
+makes it look like a separate object parked nearby. It should look like it
+is hanging RIGHT AT HIS SHOULDER, enormous and close.
+
+- PUSH IT IN UNTIL IT TOUCHES THE EDGE OF THE PICTURE. The axe head hovers
+  immediately beside his shoulder - almost brushing his arm - and the haft
+  runs outward and RUNS OFF THE EDGE OF THE IMAGE. The far end of the haft
+  is NOT visible. It is cut off by the frame.
+- Part of the axe HEAD may be cut by the frame too. That is correct and
+  wanted. A weapon this big should not fit.
+- THE FIGURE HIMSELF IS NOT CROPPED. Vergil stays completely inside the
+  image, crown to boot soles, with clear margin around HIM. Only the axe
+  runs off the edge.
+- It floats on the SAME SIDE AS THE WHITE STREAK IN HIS FRINGE. Find the
+  streak, put the axe there.
+- Keep the axe exactly as built: broad squared head with two circular
+  cut-outs, blue-and-gold optic disc, brass booster with flared nozzle and
+  ribbed shroud, gold rings on the haft, panel seams, exposed bolts.
+- Still gripped by the DETACHED BLACK GAUNTLET, spiked at the knuckles, no
+  arm joining it to him, fingers CLOSING OVER THE HAFT FROM ABOVE.
+- A THRUSTER on the back of that gauntlet - squat cylinder, flared nozzle
+  pointing down and back, vents, heat staining. NOT firing.
 
 ===========================================================================
-PROPORTIONS
+2 - THE RAIL GUN: LONGER THAN HE IS TALL
 ===========================================================================
-Total height, crown of hair to sole of boot = 100 UNITS.
-
-  crown 0 | chin 31 | shoulder line 38 | elbow 55 | wrist 68
-  fingertips 73 | crotch 56 | coat hem 70 | knee 78 | sole 100
-
-Head just under A THIRD of his total height - big head, compact body, the
-cast's convention. Do not lengthen his limbs or make him more realistic.
-  shoulder width 1.05 heads | upper arm 0.22 | thigh 0.30 | boot 0.42
-
-===========================================================================
-HIM - copy IMAGE A
-===========================================================================
-- Dark charcoal-black hair, chin length, heavy straight points, the WHITE
-  STREAK down one side of the fringe, lower tips fading to silver-grey.
-- The fringe COVERS ONE EYE completely. The visible eye is PALE VIOLET, flat
-  and calm. A CYAN CRYSTAL TEARDROP EARRING on the visible ear. Pale skin.
-- UNDER THE FRINGE THAT SIDE OF HIS FACE IS RUINED: where the hair parts you
-  catch a deep, badly healed SCAR through the brow and cheekbone, raised and
-  discoloured. Glimpses only. Never lift the fringe, never show the eye
-  beneath, no wounds, no blood, no anatomy.
-- A long TAN-GREY COAT, open, to his upper thigh, with metal clasp buckles
-  down the front, deep cuffs, a worn frayed hem, and stitched panel seams.
-- Underneath, a DARK MAROON HIGH-NECKED TOP. Dark trousers. Heavy black
-  BOOTS with thick soles and double buckles. A plain belt.
-- HIS GLOVES ARE POWER GAUNTLETS, easy to miss and impossible to unsee: keep
-  the slim dark-grey glove silhouette, then build in segmented finger
-  plating, small knuckle actuator blocks, a hairline seam up the back of
-  each hand and a collar at the wrist. No bulk, no claws.
-- TWINRETURN at his hip: a slim segmented grey hilt on the belt with a short
-  PALE CYAN CRYSTAL SHARD in the housing. The blade is not drawn.
-- HIS LEFT LEG IS NOT HIS. Where the trouser falls open above the boot, fine
-  VERDANT GREEN THREADING branches through the limb like grain under the
-  surface. Growth, not machinery - no plating, no bolts, no seams. Subtle.
-- BOTH HANDS HANG EMPTY at his sides, fingers relaxed and slightly curled.
-- NO STRAP, HARNESS, SLING, SATCHEL OR BUCKLE anywhere on his body. Nothing
-  is slung on him.
-
-===========================================================================
-HOW HE CARRIES THEM - the cables are the only thing holding either weapon
-===========================================================================
-Both weapons FLOAT IN THE AIR beside him at about shoulder height, one on
-each side, with a clear band of white between each weapon and his body.
-Neither touches him and neither is in his hands.
-- From EACH WRIST, a bundle of three or four dark VIOLET CABLES runs up the
-  outside of that arm, over that shoulder, and into the weapon on that side.
-  Metal collars where they enter the wrist and where they enter the weapon.
-- They hang in slack curves and pull slightly straighter where the weight
-  is. Violet-magenta light runs inside them, brightest at the weapon.
-- They enter the gauntlets flush and clean. No wound, no open port, no bare
-  flesh.
-- Keep both weapons AT OR BELOW the top of his hair.
-
-===========================================================================
-THE ENGINE AXE - streak side
-===========================================================================
-- A heavy mechanical axe: broad squared head with two circular cut-outs, a
-  blue-and-gold optic disc at the throat, a brass BOOSTER with a flared
-  nozzle and ribbed shroud hanging below, gold rings on the haft, panel
-  seams and exposed bolts along a long reinforced shaft.
-- It is gripped by a DETACHED BLACK GAUNTLET - a large mechanical hand and
-  forearm, spiked at the knuckles, with NO ARM joining it to him. Its
-  fingers CLOSE OVER THE HAFT FROM ABOVE, carrying it. It does not dangle
-  underneath the haft.
-- ON THE BACK OF THAT GAUNTLET, a THRUSTER: a squat cylinder housing with a
-  flared nozzle pointing down and back, vents around the collar, dark heat
-  staining round the mouth. This is what holds it in the air.
-- ON THE REAR EDGE OF THE AXE HEAD, opposite the blade, a SECOND SMALLER
-  EXHAUST: a short angled nozzle with vent slots, heat-stained.
-- NEITHER THRUSTER IS FIRING. No flame, no plume, no glow. Cold hardware and
-  burn marks only.
-- The axe head sits NEAR him and the haft runs away outward - close in, not
-  parked at arm's length with a field of white between them.
-
-===========================================================================
-THE RAIL GUN - the other side, and it is BIG
-===========================================================================
+- IT IS A LONG WEAPON. From the tip of its longest prong to the end of its
+  tail it is LONGER THAN HE IS TALL - noticeably longer than the distance
+  from his crown to his boot soles. Every attempt so far has drawn it at
+  roughly half that and it reads as a toy.
+- LENGTHEN THE BLADE ASSEMBLY to get there. The body and grip stay small. Do
+  not scale the whole weapon up evenly into a cannon.
 - FROM IMAGE B: the front splits into THREE SLIM BLADE PRONGS OF DIFFERENT
-  LENGTHS, layered over one another, longest down the centre, each built of
+  LENGTHS layered over one another, longest down the centre, each built from
   overlapping plates with stepped notches along the edges, tapering to fine
   points. NOT one solid blade.
-- MAGENTA-VIOLET ENERGY twists between and along the prongs, with a small
-  open vent of raw violet where they leave the body.
-- A SMALL faceted black body about a third of the way back, with a
-  one-handed grip and a trigger. Two circular magenta ring-ports in it. A
-  short swept-back notched tail. No stock, no magazine, no tube barrel.
-- SIZE: from longest prong tip to tail end it is ROUGHLY AS LONG AS HE IS
-  TALL. Lengthen the BLADE ASSEMBLY to get there - the body and grip stay
-  small. It must not read as a toy and it must not become a cannon.
-- It floats point-up and angled outward, carried only by its cables.
+- Magenta-violet energy twists between and along the prongs. A small faceted
+  black body a third of the way back with a one-handed grip and trigger, two
+  circular magenta ring-ports, and a short swept notched tail.
+- It floats on the OPPOSITE SIDE TO THE AXE, away from the streak, point-up
+  and angled outward, held only by its cables. It may also run off the top
+  or side edge of the frame if its length needs it.
 
 ===========================================================================
-FRAMING
+3 - TWINRETURN: HELD, AND SHEATHED
 ===========================================================================
-- Whole figure from the crown of his hair to the soles of his boots, with
-  both weapons and all their ends inside the image and clear margin all
-  round. Nothing touching or crossing the edge.
-- Pure white background #FFFFFF. No floor, no shadow, no ground line, no
-  prop, no text, no frame, no border, no logo, no signature.
+He fights with it still in the sheath. He does not draw it.
+- HE HOLDS IT IN ONE HAND, down at his side, gripped around the SHEATH near
+  its mouth - the way you would carry a sword you intend to hit someone
+  with without unsheathing it.
+- THE SHEATH, from IMAGE C: a long straight GREY MECHANICAL SCABBARD, not
+  leather - segmented plated housing with banded joints, small fittings and
+  a squared end cap. Hard-edged and machined.
+- THE BLADE IS NOT DRAWN AT ALL. No blade, no cyan energy blade, no light
+  coming out of it. The sheath is CLOSED. The only hint of what is inside is
+  a small PALE CYAN CRYSTAL SHARD set in the housing near the mouth.
+- The sheath hangs at roughly the angle of his arm, tip toward the floor and
+  slightly back. It is NOT raised, NOT pointed at anything, NOT being drawn.
+- His OTHER hand hangs empty, fingers relaxed and slightly curled.
+- Remove the hilt that was clipped to his belt - the sword is in his hand
+  now, not on his waist.
+
+===========================================================================
+HOW THE WEAPONS ARE CARRIED
+===========================================================================
+- From EACH WRIST a bundle of three or four dark VIOLET CABLES runs up the
+  outside of that arm, over that shoulder, and into the floating weapon on
+  that side. Metal collars where they enter the wrist and the weapon.
+- The cables hang in slack curves, pulling slightly straighter where the
+  weight is, with violet-magenta light inside them, brightest at the weapon.
+  They enter the gauntlets flush - no wound, no open port, no bare flesh.
+- NO STRAP, HARNESS, SLING, SATCHEL OR BUCKLE anywhere on his body.
+- Neither floating weapon touches him.
+
+===========================================================================
+HIM - keep all of this from IMAGE A
+===========================================================================
+Head just under A THIRD of his total height, big head, compact body. Dark
+charcoal hair with the WHITE STREAK in the fringe and silver-grey tips; the
+fringe covering one eye; the visible eye PALE VIOLET, flat and calm; the
+CYAN TEARDROP EARRING; pale skin. Under the fringe that side of his face is
+ruined - a deep badly healed SCAR glimpsed where the hair parts, never with
+the fringe lifted and never with wounds, blood or anatomy shown. The long
+TAN-GREY COAT, open, clasp buckles, frayed hem. The DARK MAROON HIGH-NECKED
+TOP. Dark trousers, heavy black BOOTS with double buckles, plain belt. The
+POWER GAUNTLETS - slim glove silhouette with segmented finger plating,
+knuckle actuators, a hairline seam up each hand and a wrist collar. His LEFT
+LEG shows fine VERDANT GREEN THREADING branching under the surface where the
+trouser falls open above the boot - growth, not machinery.
+
+He stands facing the viewer, leaning slightly toward the axe side: that
+shoulder a little closer and lower, the open coat's front edge falling
+across him, that foot half a step forward, head and face still front-on.
+Both shoulders visible, both feet planted.
 
 ===========================================================================
 REFUSALS
 ===========================================================================
-- DO NOT put the axe and the rail gun on the wrong sides. Axe = streak side.
-- DO NOT draw him square-on with no lean, and DO NOT turn him into a
-  three-quarter or side view. Both shoulders visible, face front.
-- DO NOT put either weapon in his hands or rest either against his body.
-- DO NOT add a strap, harness, sling, satchel or buckle to his body.
-- DO NOT fire either thruster.
-- DO NOT draw the rail gun as a rifle, carbine or cannon, and do not draw
-  its front as one solid blade or spike.
+- DO NOT leave a gap of empty white between him and the axe. It is close
+  enough to be cut by the frame.
+- DO NOT crop the figure. Only the weapons may run off the edge.
+- DO NOT draw the rail gun shorter than he is tall.
+- DO NOT draw its front as one solid blade or spike. Three prongs.
+- DO NOT draw the rail gun as a rifle, carbine or cannon.
+- DO NOT unsheath the sword, draw a blade, or show energy leaving the
+  sheath. It stays closed.
+- DO NOT put the sword back on his belt. It is in his hand.
+- DO NOT put the axe and the rail gun on the same side as each other.
+- DO NOT add a strap, harness, sling or satchel to his body.
+- DO NOT fire the thruster.
 - DO NOT let the gauntlet dangle below the haft.
-- DO NOT put plating, bolts or machinery on his left leg. It was grown.
+- DO NOT put plating, bolts or machinery on his left leg.
 - DO NOT lift the fringe or draw the eye, wounds or anatomy beneath it.
 - DO NOT give him a smirk, scowl or glare. Level and calm.
-- DO NOT add wings, an aura, a glow, effects, a second figure or a pet.
 - DO NOT write readable text, letters, numbers or symbols anywhere.
 - DO NOT add a background, a shadow, a ground line or a border.
