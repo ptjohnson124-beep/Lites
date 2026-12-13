@@ -13,11 +13,10 @@ IMAGE F - her PERJURER'S BOLT: the weapon only, not its lighting or text.
 WHO SHE IS - this decides the whole drawing
 ===========================================================================
 A teenage engineer taken apart by other people and rebuilt out of a scrap
-bin. That damage is real and it is all over her.
-
-She is NOT a victim and must not be drawn as one. She is a liar, and the
-broken kid is the most useful lie she tells. She keeps other people alive on
-hardware only she can release, and she decides how long.
+bin. The damage is real and it is all over her. But she is NOT a victim and
+must not be drawn as one: she is a liar, the broken kid is the most useful
+lie she tells, and she keeps other people alive on hardware only she can
+release.
 
 HER BODY READS WRECKED. HER EYES DO NOT. Everything below the mask says
 "look what they did to me". The eyes say "I have already decided what you
@@ -62,10 +61,10 @@ SKIN AND HAIR
   the skin there is - it must read unmistakably brown there. Shade in DEEPER
   WARMER BROWNS, never grey, never black. Highlights warm lighter brown.
 - HAIR TO THE MIDDLE OF HER BACK. Long, heavy, messy, unbrushed, thick
-  uneven strands with flyaways, falling past her shoulders down her back and
-  over the jacket, long strands in front of her shoulders too. Dark
-  near-black with COLD BLUE-WHITE STREAKS running the length of the strands.
-  Pushed out of shape where the mask straps cross it.
+  uneven strands with flyaways, falling down her back and over the jacket,
+  long strands in front of her shoulders too. Dark near-black with COLD
+  BLUE-WHITE STREAKS running the length of the strands, pushed out of shape
+  where the mask straps cross it.
 
 ===========================================================================
 HER HEAD AND FACE
@@ -77,20 +76,18 @@ HER HEAD AND FACE
   eyes, brows and forehead show above it.
 - MISMATCHED EYES, LEFT ONE GLOWS. Right: her own, pale ice-blue. Left: the
   scrap optic - a GLOWING YELLOW-GREEN lens throwing light onto her
-  cheekbone, in a dull mismatched metal ring sitting proud of her face,
-  housing cracked, one fastener the wrong one.
-- Deep shadows under both eyes. She has not slept.
-- THE EYES ARE THE WHOLE CHARACTER. SHE LOOKS STRAIGHT AT THE VIEWER. Head
+  cheekbone, in a dull mismatched ring sitting proud of her face, housing
+  cracked, one fastener the wrong one. Deep shadows under both: no sleep.
+- THE EYES ARE THE WHOLE CHARACTER. SHE LOOKS STRAIGHT AT THE VIEWER: head
   tipped down, eyes coming UP to lock on, level and unblinking, held a
-  half-second longer than is comfortable. Not avoiding you, not pleading
-  with you. MEASURING you.
+  half-second longer than is comfortable. Not avoiding you, not pleading.
+  MEASURING you.
 - RESTING BITCH FACE, a resting face and not a mood: eyes HALF-LIDDED and
-  FLAT, brows LEVEL and drawn a little together with the OUTER ENDS LOW.
-  Unimpressed, unbothered, already finished thinking about you. Exhaustion
-  is real but lives ONLY in the shadows and the slack lids, never in the
-  look itself.
-- NOT sad-eyed, NOT pleading, NOT wounded, NOT looking away, NOT smirking,
-  NOT smug, NOT snarling, NOT cute, NOT determined.
+  FLAT, brows LEVEL and drawn a little together, OUTER ENDS LOW.
+  Unimpressed, unbothered, already finished thinking about you. The
+  exhaustion is real but lives ONLY in the shadows and the slack lids.
+- NOT sad-eyed, pleading, wounded, looking away, smirking, smug, snarling,
+  cute or determined.
 
 ===========================================================================
 THE JACKET - COPY IMAGE C. IT IS CLOTH.
@@ -105,11 +102,11 @@ No hard panels, no bevelled edges, no glowing seams. Wrong direction.
   unevenly, the open front falling in soft curves.
 - Dark charcoal-black with THIN COLD-BLUE TRIM PIPING along the collar edge,
   zip line, cuffs and hem. Flat piping, not light.
-- UNDERNEATH, filling the open front completely: an opaque HIGH-NECKED BLACK
-  RIBBED UNDERSHIRT from just below her throat down to the belt, three small
-  cold-blue pips at the collarbone. Dark fitted shorts over the hips. NO
-  SKIN at the opening. A strip of THROAT shows between mask and collar.
-- Webbing harness strap across the chest, scuffed utility belt.
+- UNDERNEATH, filling the open front: an opaque HIGH-NECKED BLACK RIBBED
+  UNDERSHIRT from below her throat to the belt, three small cold-blue pips
+  at the collarbone. Dark fitted shorts. NO SKIN at the opening. A strip of
+  THROAT shows between mask and collar. Webbing harness strap across the
+  chest, scuffed utility belt.
 - THE CUFFS: on a short strap at her left hip, FIVE OR SIX HEAVY METAL
   WRIST-CUFFS - open hinged rings, each a different make and condition, one
   newer, each with a small dark indicator bead. Not spares and not for her.
@@ -134,7 +131,7 @@ HER RIGHT ARM - COPY IMAGE D. Her best part, and the only one she chose.
   so it reads as flesh and machine grown together, not bolted together.
 - ROUND GLOWING RED LENS-NODES in the shoulder, forearm and back of the
   hand, each in a raised bezel. Thin RED SEAMS lit from inside along the
-  plate joins. Segmented hand with RED-TIPPED CLAWED FINGERTIPS.
+  joins. Segmented hand, RED-TIPPED CLAWED FINGERTIPS.
 - Precise, dense, clearly ALIVE. Better made than anything else on her.
   RED AND BLACK - no gold on the arm.
 - IT IS NOT BOLTED ON. Where it meets her shoulder the join is CLEAN and
@@ -191,15 +188,13 @@ unpainted metal, burred edges, mismatched bolts, taped wiring, rust. NOT her
 own clean work. Same brutal fitting, same lasting damage as above.
 - LEFT LEG: scrap from the HIP down, hidden under the shorts at the top.
   Heavier and bulkier than the other, visibly a different build.
-- RIGHT LEG: FLESH FROM HIP TO KNEE. Its graft STOPS AT THE KNEE and runs
-  down to the foot from there.
-- SO THE SKIN SHOWS ON HER RIGHT LEG: a long run of BARE BROWN LEG from the
+- RIGHT LEG: FLESH FROM HIP TO KNEE, the graft starting AT THE KNEE and
+  running down to the foot. So a long run of BARE BROWN LEG shows from the
   hem of her shorts down to the knee - her own real thigh, machine beneath.
 - AT THE KNEE is the worst join on her: a crude metal CUFF clamped round the
-  bottom of the thigh just above the knee, bolts driven through it into her,
-  the skin above ringed with the scarring, staples, bruising and swelling
-  described above. Her thigh is visibly THINNER just above the cuff where
-  the flesh was crushed and wasted under it.
+  thigh just above the knee, bolts driven through into her, the skin above
+  ringed with the scarring, staples and bruising described above. Her thigh
+  is visibly THINNER just above the cuff where the flesh wasted under it.
 - Heavy oversized boots, thick-soled, scuffed, mismatched to each other.
 
 ===========================================================================
