@@ -36,26 +36,28 @@ OUT = "/tmp/claude-0/-home-user-Lites/c367c56d-bfa6-58c3-872e-3677de67f2b0/scrat
 # 380 ms and cuts the dead hold to 520, which makes the jam more visible and
 # the clip shorter at the same time.
 #
-# THE SLAM HAPPENS TWICE, WITH A BEAT BETWEEN THEM. One strike read as a
-# magic fix; two back to back read as a drum roll. So the raise cell is
-# replayed after the first impact and HELD at 340 ms -- her fist is up, she
-# has not lowered it, and she is waiting to see whether that took. It has
-# not, so she hits it again. The pause is what makes the second strike mean
-# something rather than just doubling the first.
+# THE SLAM HAPPENS TWICE WITH A 150 ms CATCH BETWEEN THEM, and nothing else
+# is hurried to pay for it. Five passes of moving one number at a time found
+# the shape. The gap: a third of a second was a stumble, one second stalled,
+# two seconds killed it. The body: cutting the dead air to compensate for a
+# long gap made the whole clip read as rushed. So the dead air comes back to
+# 3600 ms of non-gap time and the gap becomes a beat you FEEL rather than
+# watch -- just enough that the second strike reads as a second strike and
+# not a double tap.
 #
-# The interval is bought entirely by holding a cell longer, not by drawing
+# The gap is bought entirely by holding a cell longer, not by drawing
 # anything: ORDER replays cells 7 and 8 -- the raise and the impact, sparks
 # and all -- before cell 9 lets the shoulder seat. Eighteen frames from
 # sixteen unique cells, so the atlas does not grow at all; bb_atlas stores a
 # repeated cell once and points at it twice.
-#        home set twitch JAM held dim  rai HIT   WAIT HIT  seat down home set blade claw flick home
+#        home set twitch JAM held dim  rai HIT  CATCH HIT  seat down home set blade claw flick home
 ORDER   = [  0,  1,   2,   3,  4,  5,   6,  7,     6,  7,   8,   9,  10, 11,  12,  13,  14,  15]
-DUR     = [120,110,  80, 300,140,140,  80,150,  1000,150, 100,  80, 110,110, 120,  80,  90, 110]
+DUR     = [260,260, 140, 380,260,260, 110,200,   150,200, 170, 120, 240,260, 200, 130, 150, 260]
 CELL    = ["home","settle","finger twitch","JAM: shoulder seizes","held","held + optic dim",
            "raise","IMPACT","seats","hand down","home","settle","blade rewrites",
            "claw re-seats","optic flicker","home (loop)"]
 BEATS   = [CELL[i] for i in ORDER]
-BEATS[8] = "WAIT - fist still up, it did not take"
+BEATS[8] = "CATCH - fist still up, it did not take"
 
 
 def key(rgb):
