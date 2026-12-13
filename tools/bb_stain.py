@@ -185,6 +185,11 @@ def main():
     ap.add_argument("--soak", type=float, default=1.0)
     ap.add_argument("--runs", type=float, default=1.0)
     ap.add_argument("--pool", type=float, default=1.0)
+    ap.add_argument("--pool-start", type=int, default=-1,
+                    help="first frame with a pool; -1 = same as --start. "
+                         "Blood takes time to reach the floor, so a figure "
+                         "that stays standing for a few frames wants this "
+                         "later than the soak.")
     ap.add_argument("--spatter", type=float, default=1.0)
     ap.add_argument("--radius", type=float, default=52.0, help="soak falloff, px")
     ap.add_argument("--pad-bottom", type=int, default=0,
@@ -223,7 +228,8 @@ def main():
         add_soak(f, mask, src, args.soak * t, args.radius)
         add_runs(f, mask, src, args.runs * t, rng)
         add_spatter(f, mask, src, args.spatter * t * 0.6, rng)
-        add_pool(f, mask, args.pool * t, rng)
+        ps = args.start if args.pool_start < 0 else args.pool_start
+        add_pool(f, mask, args.pool * ramp(i, ps, n, args.curve), rng)
         print(f"  frame {i+1:2d}  ramp {t:4.2f}" + (f"  wound at {src[0]:.0f},{src[1]:.0f}" if src else ""))
 
     imgs = [Image.fromarray(np.uint8(np.clip(f, 0, 255)), "RGBA") for f in frames]
