@@ -5,7 +5,12 @@ IMAGE A is VERGIL'S MASK. This is YAVIEL'S MASK, and the two are a MATCHED
 PAIR from the same ritual set. Copy from IMAGE A exactly:
   - the presentation: flat line-art, clean visible ink outlines, almost no
     shading, no gradients, no texture, no rendering
-  - the plum-violet body colour and the gold accent colour
+  - the gold accent colour, and the exact same ink line weight
+  - BUT NOT HIS BODY COLOUR. HIS MASK IS PLUM-VIOLET. HERS IS A DEEP
+    NAVY BLUE - clearly and obviously blue, not purple, not black. It
+    is the one colour the two masks do not share, and it must read as
+    blue at a glance. Shade it the way his is shaded: one flat darker
+    navy for the recessed facets, nothing more.
   - the dark olive vertical banner behind it, same proportions, with the
     mask centred on it
   - a small white line-art glyph at the bottom of the banner
@@ -95,6 +100,7 @@ REFUSALS
 - DO NOT draw straight horizontal slots across it - the rings are curved.
 - DO NOT mirror the three apertures onto the right side.
 - DO NOT centre the ring pattern - its origin sits low and off to one side.
+- DO NOT make the mask purple, plum or violet. It is NAVY BLUE.
 - DO NOT use gradients, soft shading, airbrushing, texture or rendering.
 - DO NOT change the banner colour, the banner shape or the layout.
 - DO NOT write readable text, letters or numbers anywhere.

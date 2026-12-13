@@ -102046,5 +102046,843 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 64 -->
 
+<!-- BEGIN BLACKBOX PASS 65 — STAGE 3-4 THE CRACK (John snaps) — injected block, delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 65 ====
+ * module TheCrack {                                   // Stage 3-4 // branch // Day Two 10:40 a.m.
+ *   track CRACK: 0..12    start 4
+ *   phase HAIRLINE (4..7) +1/rd   John is still John, on the party's side
+ *   phase CRACKED  (8..11) +2/rd  THE SNAP: John flips hostile, atk 30->44, no stun on spew, RUN THROUGH + BONE BREAK
+ *   phase FLOOD    (>=12)         OPEN THE RESERVOIR on every body; CRACK -> 8; a second flood is LOST
+ *   +1 per WRIT-SHADE that reaches him at round end   +2/rd if Lass is Down   -2 per Rev CLEAR   -1/rd while John is pinned
+ *   SEAL = PIN + CLEAR(CRACK<=4) + NAME, all in the SAME round. NAME: Lass free; Gadara one step harder (CRACK<=3)
+ *   FRACTURED: arm(-4 ATK) | leg(-6 EVA) | ribs(-2 ATK, -4 EVA, -1 action next round)   3 rounds
+ *   outcomes: CLEAN (CRACK<=2) | HARD (<=4) | LATE (a flood fired first) | LOST (second flood)
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.__bb65Build || window.__BB_STREAM) return; window.__bb65Build = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const K = window.__bb65 = Object.assign({ on: true, start: 4, snapAt: 8, floodAt: 12, floodTo: 8, hairlineGain: 1, crackedGain: 2, perShade: 1, lassDown: 2, perClear: 2, pinned: 1, shadesPerRound: 2, shadeRounds: 8, atk: 44, dmgMult: 1.35, runDmg: 1.4, ledgerHit: 6, ledgerHouse: 12, floodDmg: 55, cardMs: 5200 }, window.__bb65 || {});
+ const IMG = ""; /* loading card removed (the sprite replaces it) */
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+
+ /* ---------------------------------------------------------------- the Writ-Shade */
+ const SHADE = { g: "Choir Storm", name: "Writ-Shade", lvl: 30, sub: "Rendered off the Ledger", cat: "Angel", ico: "signal", virtualized: true, pmf: 40, mf: 60, eva: 30, atk: 1, integMax: 40, count: 1,
+  role: "a Fractal the lens renders off the House's Ledger. It does not attack. It walks at John, and if it reaches him the crack gets wider.",
+  d: "A clock, not a fight. Kill it in the corridor and the meter slows.",
+  gearBio: "IMPRINT NODE — none. // LEDGER-RENDER_v0\nmodule WritShade {\n  integrity: 40 ; attacks: NONE\n  walk(target: John) ; on_reach -> CRACK += 1 ; dissolve()\n  render: 2 per round while the Guise's lens is open\n}" };
+ T(() => { const TPL = G("ENEMY_TPL"); if (TPL && !TPL.some(x => x.name === SHADE.name)) TPL.push(SHADE); });
+
+ /* ---------------------------------------------------------------- Fractured, with a limb */
+ const LIMBS = { arm: { atk: -4, eva: 0, say: "arm — two-handed weapons unusable, −4 ATK" }, leg: { atk: 0, eva: -6, say: "leg — movement halved, −6 EVA" }, ribs: { atk: -2, eva: -4, act: 1, say: "ribs — −2 ATK, −4 EVA and −1 action next round" } };
+ function fracture(u, limb, why) {
+  if (!u) return; const L = LIMBS[limb]; if (!L) return;
+  u.statuses = u.statuses || [];
+  if (u.statuses.some(s => s && s.n === "Fractured" && s.limb === limb)) return;
+  u.statuses.push({ n: "Fractured", roundsLeft: 3, limb, tag: "crack" });
+  u.__fx = u.__fx || []; u.__fx.push({ limb, atk: L.atk, eva: L.eva, act: L.act || 0, fresh: 1 });
+  u.atk = (u.atk || 0) + L.atk; u.eva = (u.eva || 0) + L.eva;
+  u.fracCount = (u.fracCount || 0) + 1;
+  say("hit", "[FRACTURED] " + u.name + " — " + L.say + (why ? " (" + why + ")" : "") + ". Three rounds, or until someone sets it.");
+ }
+ function settleFx(e) {
+  (e.units || []).forEach(u => {
+   if (!u || !u.__fx || !u.__fx.length) return;
+   u.__fx = u.__fx.filter(f => {
+    const still = (u.statuses || []).some(s => s && s.n === "Fractured" && s.limb === f.limb);
+    if (!still) { u.atk = (u.atk || 0) - f.atk; u.eva = (u.eva || 0) - f.eva; say("system", "[FRACTURED] " + u.name + "'s " + f.limb + " is set again."); }
+    return still;
+   });
+  });
+ }
+ const pickLimb = () => ["arm", "leg", "ribs"][Math.floor(Math.random() * 3)];
+ const isDownish = (u) => !u || u.down || (u.statuses || []).some(s => s && /^Knocked Down$/.test(s.n || ""));
+ const pinnedNow = (j) => (j.statuses || []).some(s => s && /^(Grabbed|Rooted|Knocked Down|Pinned)/.test(s.n || ""));
+
+ /* ---------------------------------------------------------------- the meter */
+ const on34 = (e) => !!(e && e.proc && e.proc.id === "3-4" && !e.proc.done);
+ const C = (e) => e && e.crack;
+ const phaseOf = (c) => c.sealed ? "SEALED" : c.v >= K.floodAt ? "FLOOD" : c.snapped ? "CRACKED" : "HAIRLINE";
+ function bump(e, d, why) {
+  const c = C(e); if (!c || c.sealed === "LOST" || c.sealed && c.sealed !== "") return;
+  const was = c.v; c.v = Math.max(0, Math.min(K.floodAt, c.v + d)); c.peak = Math.max(c.peak || 0, c.v);
+  if (d && why) say("system", "[CRACK " + (d > 0 ? "+" : "") + d + "] " + why + " — " + was + " → " + c.v + "/" + K.floodAt + ".");
+ }
+ function johnOf(e) { return byName(e, /^John$/); }
+ function lassOf(e) { return byName(e, /^Lass$/); }
+
+ function init(e) {
+  if (e.crack) return;
+  e.crack = { v: K.start, peak: K.start, snapped: false, floods: 0, sealed: "", pin: 0, name: 0, nameBy: "", shadeN: 0, lastP: 5, born: e.round || 1 };
+  const j = johnOf(e); if (j) { j.reservoirPressure = Math.max(j.reservoirPressure || 0, 5); e.crack.lastP = j.reservoirPressure; }
+  say("hit", "[THE CRACK] The last Guise does not leave. Its lens opens on John's chest and a voice that is nobody's reads out the first line of a writ. CRACK 4/12. Lass puts Charity down against the wall without being asked and walks in front of him.");
+  T(() => G("satanFlash")("THE CRACK", "THE SEAL IS A MAN'S CHEST. THE LENS HAS FOUND IT."));
+  showCard();
+ }
+
+ function snap(e) {
+  const c = C(e), j = johnOf(e); if (!j || c.snapped) return; c.snapped = true;
+  say("hit", "[THE SNAP] There is a sound like a jar cracking in a cold room. The red lenses of the respirator flare, hold, go out. The seal on John's chest opens, not like a door, like a bone. The mask comes apart on his face.");
+  if (j.side === "team") T(() => G("switchUnitSide")(j));
+  j.__cracked = true; j.__atk0 = j.atk; j.atk = Math.max(j.atk || 0, K.atk); j.reservoirEmpty = false;
+  j.blackboxContractBonus = { dmgMult: K.dmgMult, roundsLeft: 99 };
+  j.customSpecs = j.customSpecs || [];
+  if (!j.customSpecs.some(s => s.n === "RUN THROUGH")) j.customSpecs.push(SP("RUN THROUGH", 10, 6, "attack", "He does not fight. He runs, the way a flooded river runs: through. Up to three bodies on the line take blunt damage, are Knocked Down and Fractured. Felix steps into it and stops it for a round.", { dmgType: "blunt", stageOnly: true }));
+  if (!j.customSpecs.some(s => s.n === "BONE BREAK")) j.customSpecs.push(SP("BONE BREAK", 8, 8, "attack", "A grab and a twist. The target is Fractured (arm, leg or ribs) and Grabbed a round. It is not anger. They were in the way.", { dmgType: "blunt", stageOnly: true }));
+  const lass = lassOf(e);
+  if (lass && live(lass)) {
+   T(() => G("facSpecDmg")(e, j, lass, Math.round(j.atk * 1.2), 1, "blunt"));
+   fracture(lass, "arm", "he puts his hand through her; she is in the way"); T(() => G("pushStatus")(lass, "Knocked Down", 2));
+   say("hit", "[THE SNAP] The arm goes in the wrong direction at the elbow with a wet crack the corridor carries both ways. Lass goes down. She is slow, and she gets up, but not this round.");
+  }
+  bump(e, 0); T(() => G("satanFlash")("HE SNAPPED", "THE SEAL OPENED LIKE A BONE."));
+  T(() => G("render")());
+ }
+
+ function runThrough(e, a, t) {
+  const felix = byName(e, /^Felix\b/); const foes = (e.units || []).filter(u => live(u) && u.side !== a.side && u !== a);
+  let hit = []; 
+  const felixOK = felix && live(felix) && felix.side !== a.side && !(felix.__fx || []).some(f => f.limb === "ribs");
+  if (felixOK) { hit = [felix]; say("hit", "[RUN THROUGH] Felix steps into his path with his arms open and is hit hard enough that his ribs go in six places. John does not slow down — but nothing behind Felix is touched this round."); fracture(felix, "ribs", "he took the run for everyone"); }
+  else { if (felix && live(felix) && felix.side !== a.side) say("hit", "[RUN THROUGH] Felix tries to step in again with his ribs already gone. He cannot take it twice. It goes through him."); hit = foes.filter(u => u !== t).sort(() => Math.random() - .5).slice(0, 2); if (t && live(t)) hit.unshift(t); say("hit", "[RUN THROUGH] He runs the way a flooded river runs: through. " + hit.map(u => u.name).join(", ") + (hit.length ? " — " : "") + "something that was a shoulder is, for a second, on the wall."); hit.forEach(u => fracture(u, pickLimb(), "run through")); }
+  hit.forEach(u => { T(() => G("facSpecDmg")(e, a, u, Math.round((a.atk || 44) * K.runDmg), 1, "blunt")); T(() => G("pushStatus")(u, "Knocked Down", 1)); });
+ }
+ function boneBreak(e, a, t) {
+  if (!t || !live(t)) return; fracture(t, pickLimb(), "BONE BREAK"); T(() => G("pushStatus")(t, "Grabbed", 1));
+  say("hit", "[BONE BREAK] " + t.name + " is taken by the arm and turned. Grabbed a round.");
+ }
+
+ function flood(e) {
+  const c = C(e), j = johnOf(e); c.floods++;
+  if (c.floods >= 2) { lost(e); return; }
+  say("hit", "[FLOOD] It opens. Everything near him takes it, allies, enemies and the girl on the floor. OPEN THE RESERVOIR on every body. CRACK drops to " + K.floodTo + " and the stage is one flood from lost.");
+  (e.units || []).filter(u => live(u) && u !== j).forEach(u => { T(() => G("facSpecDmg")(e, j || u, u, K.floodDmg, 1, "corruption")); T(() => G("pushStatus")(u, "Corroding", 3)); T(() => G("setPmf")(u, (u.pmf ?? 90) - 10, "the crack")); });
+  T(() => G("satanFlash")("FLOOD", "IT CAME OUT OF A MAN. IT WAS NEVER SUPPOSED TO FIT IN ONE."));
+  c.v = K.floodTo;
+ }
+ function lost(e) {
+  const c = C(e), j = johnOf(e); c.sealed = "LOST";
+  if (j) { j.down = true; j.benched = true; j.__cracked = false; }
+  (e.units || []).filter(u => u && u.side === "enemy" && /^(Writ-Shade|Choir Proxy)/.test(u.name || "")).forEach(u => { u.benched = true; });
+  say("hit", "[LOST] The crack stays open. John is down for the rest of the storm and Lass carries him. The Guise log it. Open the rating screen when you are ready.");
+  e.proc && (e.proc.flags = e.proc.flags || {}, e.proc.flags.crackLost = true);
+ }
+ const FLOOR = { CLEAN: 1, HARD: 2, LATE: 3 };
+ function seal(e, how) {
+  const c = C(e), j = johnOf(e); if (!j) return;
+  const twice = (e.units || []).some(u => (u.fracCount || 0) >= 2 && u.side === "team");
+  const res = c.floods > 0 ? "LATE" : (c.v <= 2 && !twice) ? "CLEAN" : "HARD";
+  c.sealed = res; j.__cracked = false; j.blackboxContractBonus = null; if (j.__atk0 != null) j.atk = j.__atk0;
+  j.customSpecs = (j.customSpecs || []).filter(s => !/^(RUN THROUGH|BONE BREAK)$/.test(s.n));
+  if (j.side === "enemy") T(() => G("switchUnitSide")(j));
+  j.reservoirPressure = FLOOR[res]; j.pressureFloor = FLOOR[res]; j.reservoirEmpty = false;
+  (e.units || []).filter(u => u && u.side === "enemy" && /^(Writ-Shade|Choir Proxy)/.test(u.name || "")).forEach(u => { u.benched = true; });
+  const tail = { CLEAN: "The respirator is gone. John is a man with a bare face and a cracked chest. Lass refits a House respirator by hand. Pressure floor 1.",
+   HARD: "The respirator is gone. One ally carries a Fracture that does not set. The GM names it. Pressure floor 2.",
+   LATE: "The flood fired first. Floor 3, and the Mad God field hangs in the south spur until Day 26." }[res];
+  say("hit", "[SEALED · " + res + "] " + how + " The crack closes. " + tail + " Open the rating screen when you are ready.");
+  e.proc && (e.proc.flags = e.proc.flags || {}, e.proc.flags.crackSealed = res);
+  T(() => G("satanFlash")("SEALED", "SOMEONE SAID THE NAME. HE STOPPED."));
+  T(() => G("render")());
+ }
+ function trySeal(e, quiet) {
+  const c = C(e), j = johnOf(e); if (!c || !j || c.sealed) return false;
+  const rd = e.round || 0, pinOK = c.pin === rd || pinnedNow(j), nameOK = c.name === rd;
+  const clearOK = c.v <= (c.nameBy === "gadara" ? 3 : 4);
+  if (!(pinOK && nameOK && clearOK)) { if (!quiet) say("system", "[THE SEAL] Not yet. PIN " + (pinOK ? "✓" : "✗") + " · CLEAR (CRACK ≤ " + (c.nameBy === "gadara" ? 3 : 4) + ") " + (clearOK ? "✓" : "✗ at " + c.v) + " · NAME " + (nameOK ? "✓" : "✗") + ". All three in the same round."); return false; }
+  seal(e, "John is held, the pressure is down, and " + (c.nameBy === "gadara" ? "Gadara takes off the disguise rig to say it" : "Lass says it from the floor, level, the way you would call a child in") + ": the name he kept. He turns his head like an animal hearing its own name for the first time in years.");
+  return true;
+ }
+
+ /* ---------------------------------------------------------------- the round tick */
+ const wrap = (name, make) => T(() => { const o = window[name]; if (typeof o !== "function" || o.__b45) return; const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b45 = true; window[name] = n; });
+ function tick(e) {
+  const c = C(e); if (!c || c.sealed) return;
+  settleFx(e);
+  /* ribs: one fewer action for the team this round */
+  if ((e.units || []).some(u => u && u.side === "team" && live(u) && (u.__fx || []).some(f => f.act && f.fresh))) { T(() => { const b = e.pools.battle; b.used = Math.min(b.max, (b.used || 0) + 1); }); say("system", "[FRACTURED] Broken ribs cost the team one action this round."); }
+  (e.units || []).forEach(u => (u.__fx || []).forEach(f => { f.fresh = 0; }));
+  /* the Writ-Shades that were not killed reach him */
+  const shades = (e.units || []).filter(u => live(u) && u.side === "enemy" && u.name === "Writ-Shade");
+  const nSh = shades.reduce((n, u) => n + Math.max(1, u.count || 1), 0);
+  if (nSh) { bump(e, K.perShade * nSh, nSh + " Writ-Shade" + (nSh > 1 ? "s" : "") + " reached him"); shades.forEach(u => { u.benched = true; }); }
+  bump(e, c.snapped ? K.crackedGain : K.hairlineGain, "the lens keeps reading");
+  const lass = lassOf(e); if (lass && isDownish(lass)) bump(e, K.lassDown, "Lass is down; the crack widens when the one thing that holds it is on the floor");
+  const j = johnOf(e); if (j && pinnedNow(j)) bump(e, -K.pinned, "John is held; the run cannot feed while he cannot run");
+  /* THE RUN — he does not fight, he runs. Every round once cracked, unless he is held. */
+  if (c.snapped && j && j.side === "enemy" && live(j)) {
+   if (pinnedNow(j)) say("hit", "[THE RUN] John is held. A flooded river that is dammed does not run; it rises. (A pinned John cannot run through anyone.)");
+   else { const tg = (e.units || []).filter(u => live(u) && u.side === "team"); const t0 = tg[Math.floor(Math.random() * tg.length)]; if (t0) runThrough(e, j, t0); }
+  }
+  /* THE LEDGER READS — only once he has snapped */
+  if (c.snapped) {
+   const pool = (e.units || []).filter(u => live(u) && u.side === "team" && u !== j);
+   const v = pool[Math.floor(Math.random() * pool.length)];
+   if (v) { const house = /^(Lass|Mr\. Namesin|Felix)/.test(v.name || ""); T(() => G("setPmf")(v, (v.pmf ?? 90) - (house ? K.ledgerHouse : K.ledgerHit), "the Ledger")); say("hit", "[THE LEDGER READS] In a clerk's cadence, a writ is read out with " + v.name + "'s name in it. PMF −" + (house ? K.ledgerHouse : K.ledgerHit) + (house ? " (they served, or were served by, the House)" : "") + "."); }
+  }
+  /* the next two Shades */
+  if (((e.round || 1) - (c.born || 1)) < K.shadeRounds) { const tpl = T(() => G("ENEMY_TPL").find(x => x.name === "Writ-Shade"), null); if (tpl) T(() => window.blackboxBoot.deployHostile(tpl, K.shadesPerRound)); say("system", "[WRIT-SHADES] The lens renders " + K.shadesPerRound + " more off the Ledger. Each one that reaches John adds 1 CRACK. Kill them in the corridor."); }
+  if (!c.snapped && c.v >= K.snapAt) snap(e);
+  if (c.v >= K.floodAt) flood(e);
+  paint();
+ }
+ wrap("nextRound", (o) => function () { const r = o.apply(this, arguments); T(() => { const e = eng(); if (on34(e) && C(e)) tick(e); }); return r; });
+
+ /* ---------------------------------------------------------------- the specs and Rev's CLEAR */
+ wrap("resolve", (o) => function () {
+  let a = null, sp = null, t = null, p0 = 0, e0 = null;
+  T(() => { e0 = eng(); if (!on34(e0) || !C(e0)) return; a = (e0.units || []).find(u => u.id === $("resActor").value); t = (e0.units || []).find(u => u.id === $("resTarget").value); const j = johnOf(e0); p0 = j ? (j.reservoirPressure || 0) : 0; if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value]; });
+  const r = o.apply(this, arguments);
+  T(() => {
+   if (!a || !on34(e0) || !C(e0)) return; const e = e0;
+   if (sp && a.__cracked && sp.n === "RUN THROUGH") runThrough(e, a, t);
+   if (sp && a.__cracked && sp.n === "BONE BREAK") boneBreak(e, a, t);
+   const j = johnOf(e);
+   if (j && /^Rev\b/.test(a.name || "") && (j.reservoirPressure || 0) < p0) bump(e, -K.perClear * (p0 - (j.reservoirPressure || 0)) / 2, "Rev's CLEAR takes pressure off the seal");
+   const c = C(e); if (c) { if (j && /^(Grabbed|Rooted|Knocked Down)/.test((j.statuses || []).map(s => s.n).join("|")) ) c.pin = e.round || 0; }
+   if (c && !c.sealed && c.snapped && c.v >= K.floodAt) flood(e);
+   paint();
+  });
+  return r;
+ });
+
+ /* ---------------------------------------------------------------- the panel and the loading card */
+ function paint() {
+  const e = eng(); let el = $("bbCrackHud");
+  if (!on34(e) || !C(e)) { if (el) el.style.display = "none"; return; }
+  const c = C(e), j = johnOf(e), lass = lassOf(e);
+  if (!el) {
+   el = document.createElement("div"); el.id = "bbCrackHud";
+   el.style.cssText = "position:fixed;left:10px;bottom:112px;z-index:9600;width:330px;background:rgba(14,6,8,.94);border:1px solid #c23a3a;border-radius:8px;padding:9px 11px;font:12px/1.35 system-ui,Segoe UI,sans-serif;color:#f1d6d6;box-shadow:0 0 18px rgba(194,58,58,.35)";
+   document.body.appendChild(el);
+  }
+  el.style.display = "block";
+  if (!el.__drag) { el.__drag = 1; let sx = 0, sy = 0, ox = 0, oy = 0, dr = false;
+   el.addEventListener("mousedown", (ev) => { if (ev.target.closest("button")) return; dr = true; sx = ev.clientX; sy = ev.clientY; const r = el.getBoundingClientRect(); ox = r.left; oy = r.top; ev.preventDefault(); });
+   window.addEventListener("mousemove", (ev) => { if (!dr) return; el.style.left = (ox + ev.clientX - sx) + "px"; el.style.top = (oy + ev.clientY - sy) + "px"; el.style.bottom = "auto"; });
+   window.addEventListener("mouseup", () => { dr = false; }); }
+  const ph = phaseOf(c), rd = e.round || 0, pinOK = c.pin === rd || (j && pinnedNow(j)), nameOK = c.name === rd, clearOK = c.v <= (c.nameBy === "gadara" ? 3 : 4);
+  const pct = Math.round(100 * c.v / K.floodAt), col = c.v >= 8 ? "#ff4d4d" : c.v >= 5 ? "#ffb347" : "#e8d27a";
+  const tick = (ok) => '<span style="color:' + (ok ? "#7be07b" : "#ff7b7b") + '">' + (ok ? "✓" : "✗") + "</span>";
+  const shades = (e.units || []).filter(u => live(u) && u.name === "Writ-Shade").reduce((n, u) => n + Math.max(1, u.count || 1), 0);
+  el.innerHTML = '<div style="display:flex;justify-content:space-between;font-weight:700;letter-spacing:.08em"><span style="color:#ff6b70">THE CRACK</span><span>' + ph + (c.floods ? " · FLOOD ×" + c.floods : "") + '</span></div>' +
+   '<div style="margin:6px 0 4px;height:10px;background:#2a1214;border-radius:5px;overflow:hidden"><i style="display:block;height:100%;width:' + pct + '%;background:' + col + '"></i></div>' +
+   '<div style="display:flex;justify-content:space-between"><span>CRACK ' + c.v + "/" + K.floodAt + '</span><span>Shades ' + shades + " · Round " + rd + '</span></div>' +
+   (c.sealed ? '<div style="margin-top:6px;font-weight:700;color:' + (c.sealed === "LOST" ? "#ff6b70" : "#7be07b") + '">' + (c.sealed === "LOST" ? "LOST — the crack stays open" : "SEALED · " + c.sealed) + "</div>" :
+   '<div style="margin-top:6px">PIN ' + tick(pinOK) + " &nbsp; CLEAR (≤" + (c.nameBy === "gadara" ? 3 : 4) + ") " + tick(clearOK) + " &nbsp; NAME " + tick(nameOK) + '</div>' +
+   '<div style="margin-top:7px;display:flex;flex-wrap:wrap;gap:5px">' +
+   '<button data-k="pin" style="' + BTN + '">PIN HELD</button>' +
+   '<button data-k="lass" style="' + BTN + (lass && !isDownish(lass) ? "" : ";opacity:.45") + '">NAME — LASS (free)</button>' +
+   '<button data-k="gad" style="' + BTN + '">NAME — GADARA (−1 step)</button></div>' +
+   '<div style="margin-top:5px;color:#b99;font-size:11px">All three in the same round. The GM picks the name; do not hand it to the table.</div>');
+  Array.prototype.forEach.call(el.querySelectorAll("button[data-k]"), (b) => { b.onclick = () => press(b.getAttribute("data-k")); });
+ }
+ const BTN = "background:#3a1519;color:#ffd9d9;border:1px solid #c23a3a;border-radius:5px;padding:4px 8px;cursor:pointer;font:11px system-ui";
+ function press(k) {
+  const e = eng(); if (!on34(e) || !C(e)) return; const c = C(e), rd = e.round || 0, lass = lassOf(e);
+  if (c.sealed) return;
+  if (k === "pin") { c.pin = rd; say("system", "[THE SEAL] John is held this round. PIN ✓."); }
+  if (k === "lass") { if (!lass || isDownish(lass) || (lass.__fx || []).some(f => f.limb === "ribs")) { say("system", "[THE SEAL] Lass cannot say it: she is down or her ribs will not give her the breath. Gadara can, one step harder."); paint(); return; } c.name = rd; c.nameBy = "lass"; say("hit", "[NAME HIM] From the floor, level, a body that should not be talking. Lass says the name he gave himself. NAME ✓ (free action)."); }
+  if (k === "gad") { const g = byName(e, /^Mr\. Namesin/); if (!g || !live(g)) { say("system", "[THE SEAL] Gadara is not standing."); paint(); return; } c.name = rd; c.nameBy = "gadara"; say("hit", "[NAME HIM] Gadara takes off his own disguise rig to say a name that is not the House's. NAME ✓. The seal now needs CRACK ≤ 3."); }
+  trySeal(e); paint(); T(() => G("render")());
+ }
+ function showCard() {
+  return; /* card removed */
+  if ($("bbCrackCard")) return; const d = document.createElement("div"); d.id = "bbCrackCard";
+  d.style.cssText = "position:fixed;inset:0;z-index:99999;background:rgba(4,0,0,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:opacity .6s";
+  d.innerHTML = '<img src="' + IMG + '" style="max-height:72vh;max-width:90vw;border:1px solid #6b1a1a;box-shadow:0 0 60px rgba(255,40,40,.35)">' +
+   '<div style="margin-top:14px;font:700 22px system-ui;letter-spacing:.35em;color:#ff5a5a">3-4 · THE CRACK</div>' +
+   '<div style="margin-top:6px;font:13px system-ui;color:#c9a0a0;letter-spacing:.12em">DAY TWO · 10:40 A.M. · SEAL THE CRACK</div>';
+  const close = () => { d.style.opacity = "0"; setTimeout(() => d.remove(), 650); };
+  d.onclick = close; document.body.appendChild(d); setTimeout(close, K.cardMs);
+ }
+
+ /* ---------------------------------------------------------------- watcher: starts the stage, keeps the panel honest */
+ setInterval(() => {
+  T(() => {
+   const e = eng(); if (!K.on) return;
+   if (on34(e)) { if (!C(e)) init(e); else { settleFx(e); paint(); } }
+   else { const el = $("bbCrackHud"); if (el) el.style.display = "none"; }
+  });
+ }, 700);
+ window.__bb65Api = { init: () => init(eng()), press, tick: () => tick(eng()), seal: () => seal(eng(), "(forced)"), snap: () => snap(eng()), bump: (d) => bump(eng(), d, "GM"), state: () => C(eng()), fracture };
+ say("system", "[THE CRACK] Pass 45 loaded: Stage 3-4 SEAL THE CRACK is on the Stage Select (Day Two, after 3-3).");
+})();
+/* ==== END BLACKBOX PASS 65 ==== */
+</script>
+<!-- END BLACKBOX PASS 65 -->
+
+<!-- BEGIN BLACKBOX PASS 66 — THE CONJUNCTION ARC (3-5 THE PARRY, 3-6 THE CONJUNCTION, 3-7 THE CHAPEL) — injected block, delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 66 ====
+ * module ConjunctionArc {                              // Day Two, Vergil track, after 3-4
+ *   BLADE      crack 0..3 (a Guise parry cracks it once); BREAK THE BLADE (Vergil, 3-7) = broken, ATK x0.7, stops the bargain clock
+ *   CABLES     4 x VIRUS CABLE grafts on the Architect (3-5/3-6); each intact cable +2 ATK on Vergil and a 20% lash at round end
+ *   CONJUNCTION  fuse(Vergil, Yaviel): stat = max + 0.25*min; hp = sum*0.80; pmfMax = mfMax = 200; faces alternate; every second action a round is refunded
+ *   BARGAIN    3-7: round 1 line, round 2 line, round 3 unbroken blade -> the relic of a body is handed to the Guises (-35% integrity)
+ *   GOOD GOOD  stage-only spec on every body: 3 rounds ATK x1.35, PMF +12, MF +8/rd; crash PMF -25 and Stunned 1; addiction counter
+ *   SNAKE CELLS  the dead of the chapel come back at 25% with Cell-Healed (+5%/rd for 2 rounds, then -20%)
+ *   FELIX      dies in 3-6, is out of the next two stages (localStorage bb_p46_felix)
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.__bb66Build || window.__BB_STREAM) return; window.__bb66Build = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const K = window.__bb66 = Object.assign({ on: true, bladeMax: 3, bladeAtk: 0.7, conjPmf: 200, conjMf: 200, conjHp: 0.8, cover: 0.25, lashChance: 0.2, lashPct: 8, cableAtk: 2, bargainRound: 3, handoverPct: 35, cellHeal: 0.25, cellRegen: 0.05, cellCrash: 0.2, felixStages: 2, ggAtk: 1.35, ggPmf: 12, ggMf: 8, ggRounds: 3, ggCrash: 25, arcMult: 1.6 }, window.__bb66 || {});
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+ const IDS = ["3-5", "3-6", "3-7"];
+ const sid = (e) => (e && e.proc && !e.proc.done) ? e.proc.id : null;
+ const in46 = (e) => IDS.indexOf(sid(e)) >= 0;
+ const P = (e) => e && e.p66;
+ const wrap = (name, make) => T(() => { const o = window[name]; if (typeof o !== "function" || o.__b46) return; const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b46 = true; window[name] = n; });
+ const push = (u, n, r) => T(() => G("pushStatus")(u, n, r));
+ const hasSt = (u, re) => (u.statuses || []).some(s => s && re.test(s.n || ""));
+ const setHp = (u, v) => { u.hp = Math.max(0, Math.min(hpMaxOf(u), Math.round(v))); };
+ const poolOf = (e, a) => (a.side === e.acting) ? (e.pools && e.pools.battle) : (e.pools && e.pools.retal);
+ const LS = { get: (k) => T(() => JSON.parse(localStorage.getItem(k) || "null"), null), set: (k, v) => T(() => localStorage.setItem(k, JSON.stringify(v))) };
+
+ /* a box of GG is Maverick's: six pieces, a permanent spec, works in any stage */
+ T(() => { const L = G("LEADER_DROPDOWN_SPECS"); if (!L) return; L["Maverick"] = L["Maverick"] || []; if (!L["Maverick"].some(s => s.n === "GOOD GOOD")) L["Maverick"].push(SP("GOOD GOOD", 0, 0, "buff", "A box of GG, given to him: six pieces. Bite one: ATK x1.35, PMF +12, MF +8 a round for 3 rounds. Then the crash. The box does not refill.")); });
+ /* ------------------------------------------------------------ state */
+ function init(e) {
+  e.p66 = { blade: { n: 0, broken: false }, bargain: { r: 0, handed: false }, conj: null, cells: [], dead: [], lastRound: 0, specsOn: false };
+  say("system", "[PASS 66] " + sid(e) + " is on the table. Blade 0/" + K.bladeMax + ". The GM prompts run the beats; the HUD (bottom left) shows the state.");
+ }
+ function addSpecs(e) {
+  const p = P(e); if (!p || p.specsOn) return; p.specsOn = true;
+  (e.units || []).filter(u => u && u.side === "team").forEach(u => {
+   u.customSpecs = u.customSpecs || [];
+   if (!u.customSpecs.some(s => s.n === "GOOD GOOD")) u.customSpecs.push(SP("GOOD GOOD", 0, 0, "buff", "Bite the candy. Soul engine and flesh run as one, in perfect chaotic harmony: ATK x1.35, PMF +12, MF +8 a round for 3 rounds. Then the crash. It asks for more.", { stageOnly: true }));
+  });
+  const J = byName(e, /^The Justice Seeker/);
+  if (J && sid(e) === "3-7") { J.customSpecs = J.customSpecs || []; if (!J.customSpecs.some(s => s.n === "EAT THE PILL")) J.customSpecs.push(SP("EAT THE PILL", 0, 0, "buff", "Their own soul engine, pressed into a pill by a body wearing Charity's engine and a virus. They swallow it. Engine back, ATK x1.4, PMF +20, 4 rounds; then PMF -10. Only after the Charity beat.", { stageOnly: true })); }
+  const V = byName(e, /^Vergil$/);
+  if (V && sid(e) === "3-7" && !V.customSpecs.some(s => s.n === "BREAK THE BLADE")) V.customSpecs.push(SP("BREAK THE BLADE", 0, 0, "buff", "He breaks the Black blade himself. ATK x0.7 for the rest of the night; the Architect's bargain stops.", { stageOnly: true }));
+ }
+
+ /* ------------------------------------------------------------ blade, cables, lash */
+ function crackBlade(e, why) {
+  const p = P(e); if (!p) return "no p66"; const b = p.blade; if (b.broken) return "the blade is already broken";
+  b.n = Math.min(K.bladeMax, b.n + 1);
+  const V = byName(e, /^Vergil$/);
+  if (V) T(() => G("setPmf")(V, (V.pmf ?? 90) - 18, "the blade cracked"));
+  say("hit", "[BLACK BLADE] It cracks — " + b.n + "/" + K.bladeMax + (why ? " (" + why + ")" : "") + ". Vergil's PMF takes it first.");
+  if (b.n >= K.bladeMax) say("hit", "[BLACK BLADE] It will not hold another blow. The Architect has his leverage: shatter the sword, or he shatters the body.");
+  return "Black blade " + b.n + "/" + K.bladeMax;
+ }
+ function breakBlade(e, a) {
+  const p = P(e); if (!p || p.blade.broken) return;
+  p.blade.broken = true; const V = a || byName(e, /^Vergil$/);
+  if (V) { V.__atkBB = V.atk; V.atk = Math.round((V.atk || 20) * K.bladeAtk); }
+  say("hit", "[BLACK BLADE] Vergil breaks it himself. ATK x" + K.bladeAtk + " for the night. The bargain is paid; the body is not shattered.");
+ }
+ const cables = (e) => (e.units || []).filter(u => u && u.side === "enemy" && /PATIENT ARCHITECT/.test(u.name || "")).reduce((n, u) => n + (u.grafts || []).filter(g => /VIRUS CABLE/.test(g.n || "") && (g.hp == null || g.hp > 0)).length, 0);
+ function lash(e) {
+  const V = byName(e, /^Vergil$/); if (!V || !live(V) || !hasSt(V, /^Wired$/)) return;
+  const n = cables(e); if (!n) { V.statuses = (V.statuses || []).filter(s => !/^Wired$/.test(s.n || "")); if (V.__cabAtk) { V.atk -= V.__cabAtk; V.__cabAtk = 0; say("system", "[WIRED] Every cable is cut. Vergil's limbs are his again."); } return; }
+  const want = n * K.cableAtk; if ((V.__cabAtk || 0) !== want) { V.atk = (V.atk || 0) - (V.__cabAtk || 0) + want; V.__cabAtk = want; }
+  if (Math.random() < K.lashChance * n) {
+    const foes = (e.units || []).filter(u => live(u) && u.side === V.side && u !== V);
+    const t = foes[Math.floor(Math.random() * foes.length)];
+    if (t) { T(() => G("facSpecDmg")(e, V, t, Math.round((V.atk || 30) * 0.5), 1, "special")); say("hit", "[WIRED] A cable moves Vergil's arm. " + t.name + " takes it. He is not the one swinging."); }
+  }
+ }
+
+ /* ------------------------------------------------------------ the Conjunction */
+ function fuse(e, why) {
+  const V = byName(e, /^Vergil$/), Y = byName(e, /^Yaviel$/); if (!V || !Y || V.__conj) return false;
+  const p = P(e) || (e.p66 = { blade: { n: 0, broken: false }, bargain: { r: 0 }, conj: null, cells: [], dead: [] });
+  ["atk", "def", "eva", "soul", "prec", "pow"].forEach(k => { const a = +V[k] || 0, b = +Y[k] || 0; V[k] = Math.round(Math.max(a, b) + K.cover * Math.min(a, b)); });
+  V.__pre = { hp: V.hp, hpMax: V.hpMax, pmf: V.pmf, mf: V.mf, pmfMax: V.pmfMax, mfMax: V.mfMax };
+  Y.__pre = { hp: Y.hp, hpMax: Y.hpMax, benched: Y.benched, down: Y.down };
+  const hm = Math.round((hpMaxOf(V) + hpMaxOf(Y)) * K.conjHp), hh = Math.round(((+V.hp || 0) + (+Y.hp || 0)) * K.conjHp);
+  V.hpMax = hm; V.hp = Math.min(hm, Math.max(1, hh));
+  V.pmfMax = K.conjPmf; V.mfMax = K.conjMf;
+  V.pmf = Math.min(K.conjPmf, Math.round((V.pmf || 0) + (Y.pmf || 0) * 0.5)); V.mf = Math.min(K.conjMf, Math.round((V.mf || 0) + (Y.mf || 0)));
+  Y.benched = true; Y.down = false; Y.__fusedInto = V.id;
+  V.customSpecs = V.customSpecs || [];
+  const add = (sp) => { if (!V.customSpecs.some(s => s.n === sp.n)) V.customSpecs.push(sp); };
+  T(() => { const have = new Set((G("specsFor")(V) || []).map(s => s.n)); const mine = (G("specsFor")(Y) || []).filter(s => !s.stageOnly && !have.has(s.n)).slice(0, 18); mine.forEach(s => add(Object.assign({}, s, { from: "YAVIEL" }))); say("system", "[CONJUNCTION] Yaviel's kit merges in: " + mine.length + " specs."); });
+  add(SP("CONJOINED ARC", 16, 12, "attack", "Vergil's cut and Yaviel's arc in one swing. Two half-actions, one blow: x1.6 against the Ritualized, hit +12.", { dmgType: "special", stageOnly: true }));
+  add(SP("TWO HANDS", 10, 0, "heal", "One hand guards, one mends. Shell +15%, heal 10%.", { stageOnly: true }));
+  add(SP("ONE BREATH", 24, 0, "attack", "Both faces fire a spec in the same breath. PMF -14 on both. Floor 60.", { dmgType: "special", stageOnly: true }));
+  V.__conj = { y: Y.id, f: 0, k: 0, rd: -1 }; push(V, "Conjoined", 99); p.conj = { fusedAt: e.round || 0, why: why || "" };
+  say("hit", "[THE CONJUNCTION] Vergil and Yaviel are one body, and neither asked. PMF and MF cap at " + K.conjPmf + ". Stats are the better of each plus a quarter of the other. One face acts at a time; the second action each round is free. " + (why || ""));
+  T(() => G("satanFlash")("CONJUNCTION", "TWO OF THEM. ONE BODY. NEITHER CHOSE IT."));
+  T(() => G("render")()); return true;
+ }
+ function unfuse(e) {
+  const V = byName(e, /^Vergil$/), Y = byName(e, /^Yaviel$/); if (!V || !V.__conj || !Y) return "no conjunction";
+  const pre = V.__pre || {}, ypre = Y.__pre || {};
+  V.hpMax = pre.hpMax || V.hpMax; Y.hpMax = ypre.hpMax || Y.hpMax;
+  V.hp = Math.round(hpMaxOf(V) * 0.25); Y.hp = Math.round(hpMaxOf(Y) * 0.25);
+  V.pmfMax = pre.pmfMax; V.mfMax = pre.mfMax; V.pmf = Math.min(100, V.pmf || 40); V.mf = Math.min(100, V.mf || 40);
+  Y.benched = false; Y.down = false; Y.__fusedInto = null;
+  V.customSpecs = (V.customSpecs || []).filter(s => !/^(CONJOINED ARC|TWO HANDS|ONE BREATH)$/.test(s.n) && s.from !== "YAVIEL");
+  V.statuses = (V.statuses || []).filter(s => !/^Conjoined$/.test(s.n || "")); delete V.__conj;
+  const MSt = byName(e, /^Mr\. Stranger$/); if (MSt) { MSt.statuses = (MSt.statuses || []).filter(s => !/^Knocked Down$/.test(s.n || "")); MSt.down = false; setHp(MSt, hpMaxOf(MSt) * 0.4); }
+  say("hit", "[THE CONJUNCTION] Neven breaks it. Vergil and Yaviel come apart at 25% each. Mr. Stranger is on his feet at 40%.");
+  T(() => G("render")()); return "unfused";
+ }
+ function behead(e) {
+  const Y = byName(e, /^Yaviel$/); const p = P(e);
+  if (Y) { Y.down = true; push(Y, "Beheaded", 1); setHp(Y, 1); }
+  say("hit", "[THE BEHEADING] Vergil's arm goes through an attack Yaviel tried to stop. Her head leaves the room. The cuff starts her again almost at once, midway through the fusion — and it is too late.");
+  if (p) p.pending = (e.round || 0) + 1;
+  felixDie(e); return "Yaviel is down; the cuff brings her back next round";
+ }
+ function felixDie(e) {
+  const F = byName(e, /^Felix\b/); if (!F) return; F.down = true; setHp(F, 0); F.benched = true;
+  LS.set("bb_p46_felix", { left: K.felixStages, from: sid(e) });
+  say("hit", "[FELIX] Felix dies. His flesh rekindles weakly, but not tonight: he is out of the next " + K.felixStages + " stages.");
+ }
+
+ /* ------------------------------------------------------------ Snake cells and the kill list */
+ const KILL = [/^Merov/, /^Vixen/, /^Rio Lalin/, /^Nina/];
+ function killList(e) {
+  const p = P(e); if (!p) return "no p66";
+  const names = [];
+  KILL.forEach(re => { const u = byName(e, re); if (u && live(u)) { u.down = true; setHp(u, 0); names.push(u.name); p.dead.push(u.name); } });
+  say("hit", "[THE CHAPEL] " + (names.join(", ") || "nobody") + " go down. Nina's skull is severed. The Snake goes with Merov; the Snake's cells are what is left. Vireth is not in this room.");
+  return names.join(", ");
+ }
+ function snakeCells(e) {
+  const p = P(e); if (!p) return "no p66"; const back = [];
+  (e.units || []).filter(u => u && (u.down || u.dead) && (p.dead.indexOf(u.name) >= 0)).forEach(u => {
+   u.down = false; u.dead = false; u.benched = false; setHp(u, hpMaxOf(u) * K.cellHeal); push(u, "Cell-Healed", 2); u.__cell = { left: 2 }; p.cells.push(u.name); back.push(u.name);
+  });
+  say("hit", "[SNAKE CELLS] " + (back.join(", ") || "nobody") + " come back at 25%. Cell-Healed: +5% a round for two rounds, then the crash (-20%).");
+  T(() => G("render")()); return back.join(", ");
+ }
+
+ /* ------------------------------------------------------------ Jusstar's pill */
+ function pillMade(e) {
+  const J = byName(e, /^The Justice Seeker/); if (!J || J.__pill) return "no Seeker";
+  J.__pill = { eaten: false }; J.skip = true; push(J, "Fainted", 2); push(J, "Engine-Pilled", 99); T(() => G("setPmf")(J, 5, "the engine left"));
+  say("hit", "[THE PILL] Charity's soul engine, perverted by the virus, reaches into the Justice Seeker and presses their engine out as a pill. They faint. The pill is in their hand when they wake. EAT THE PILL is now open to them.");
+  T(() => G("satanFlash")("THE ENGINE IS A PILL NOW", "JUSSTAR FAINTS WITH IT IN THEIR FIST."));
+  return "pilled";
+ }
+ function pillEat(e, J) {
+  const p = J.__pill; if (!p || p.eaten) return; p.eaten = true; J.__pa = J.atk || 20; J.atk = Math.round(J.__pa * 1.4); T(() => G("setPmf")(J, Math.min(J.pmfMax || 100, 60 + 20), "the pill")); J.statuses = (J.statuses || []).filter(s => !/^Engine-Pilled$/.test(s.n || "")); push(J, "Pill-Powered", 4); p.left = 4;
+  say("hit", "[THE PILL] The Justice Seeker eats their own engine. ATK x1.4, PMF +20, 4 rounds. It will cost them after.");
+ }
+ function pillTick(e) { (e.units || []).forEach(u => { const p = u && u.__pill; if (p && p.eaten && p.left > 0) { p.left--; if (p.left <= 0) { u.atk = u.__pa; T(() => G("setPmf")(u, (u.pmf ?? 60) - 10, "the pill wears off")); say("hit", "[THE PILL] It wears off. PMF -10."); } } }); }
+ /* ------------------------------------------------------------ Good Good */
+ function bite(e, u) {
+  const g = u.__gg = u.__gg || { left: 0, add: 0 };
+  if (g.left > 0) { say("system", "[GG] " + u.name + " is already on it."); return; }
+  if (/^Maverick/.test(u.name || "")) { if (u.__ggBox == null) u.__ggBox = 6; if (u.__ggBox <= 0) { say("system", "[GG] Maverick's box is empty."); return; } u.__ggBox--; say("system", "[GG] Maverick takes one from the box. " + u.__ggBox + " left."); }
+  g.left = K.ggRounds; g.atk0 = u.atk || 0; g.add++; u.atk = Math.round(g.atk0 * K.ggAtk);
+  T(() => G("setPmf")(u, Math.min(u.pmfMax || 100, (u.pmf ?? 80) + K.ggPmf), "Good Good")); push(u, "Good Good", K.ggRounds);
+  say("hit", "[GOOD GOOD] " + u.name + " bites down. Flesh and engine run as one, in perfect chaotic harmony. ATK x" + K.ggAtk + ", PMF +" + K.ggPmf + ", " + K.ggRounds + " rounds.");
+  if (g.add >= 2) say("system", "[GG] " + u.name + " has bitten " + g.add + " times. It will ask for the next one before the round starts.");
+ }
+ function ggTick(e) {
+  (e.units || []).forEach(u => {
+   const g = u && u.__gg; if (!g || g.left <= 0) return;
+   u.mf = Math.min(u.mfMax || 100, (u.mf || 0) + K.ggMf); g.left--;
+   if (g.left <= 0) { u.atk = g.atk0; T(() => G("setPmf")(u, (u.pmf ?? 80) - K.ggCrash, "the crash")); push(u, "Stunned", 1); u.skip = true; say("hit", "[GOOD GOOD] The crash. " + u.name + " drops: PMF -" + K.ggCrash + ", Stunned 1. It wants another.");
+    if (g.add >= 3) say("system", "[GG] " + u.name + " will not fight without it now."); }
+  });
+ }
+ function cellTick(e) {
+  (e.units || []).forEach(u => {
+   const c = u && u.__cell; if (!c) return;
+   if (c.left > 0) { setHp(u, (+u.hp || 0) + hpMaxOf(u) * K.cellRegen); c.left--; }
+   else { setHp(u, (+u.hp || 0) - hpMaxOf(u) * K.cellCrash); say("hit", "[SNAKE CELLS] " + u.name + " crashes: the cells are spent. -20%."); delete u.__cell; }
+  });
+ }
+
+ /* ------------------------------------------------------------ the round tick and the resolver hook */
+ function tick(e) {
+  const p = P(e); if (!p) return;
+  lash(e); ggTick(e); cellTick(e); pillTick(e);
+  (e.units || []).forEach(u => { if (u && p.dead.indexOf(u.name) >= 0 && p.cells.indexOf(u.name) < 0 && sid(e) === "3-7") { u.down = true; u.hp = 0; } });
+  if (p.pending != null && (e.round || 0) >= p.pending) { p.pending = null; fuse(e, "The Architect forced it; the cuff brought her back too late."); }
+  if (sid(e) === "3-7" && !p.blade.broken && !p.bargain.handed) {
+   p.bargain.r++;
+   if (p.bargain.r >= K.bargainRound) {
+    const body = byName(e, /PATIENT ARCHITECT.*Charity/);
+    if (body) { const key = T(() => G("integPoolKey")(body)); const cur = T(() => G("poolInteg")(e, key), 0); const dmg = Math.round((cur || body.integMax || 1400) * K.handoverPct / 100); T(() => G("setPoolInteg")(e, key, Math.max(1, (cur || 0) - dmg))); body.__handed = true; say("hit", "[THE BARGAIN] The shell loses " + dmg + " integrity to the Guises' hands."); }
+    p.bargain.handed = true;
+    say("hit", "[THE BARGAIN] Round " + p.bargain.r + ". \"I will hand the relic of a body over to the Guises.\" The blade is whole. The body is handed over, and the Guises take it for what it is: " + K.handoverPct + "% of the shell is gone.");
+    T(() => G("satanFlash")("HANDED OVER", "THE RELIC OF A BODY WENT TO THE GUISES."));
+   }
+  }
+ }
+ wrap("nextRound", (o) => function () { const r = o.apply(this, arguments); T(() => { const e = eng(); if (in46(e) && P(e)) tick(e); else if (e) ggTick(e); }); return r; });
+ wrap("resolve", (o) => function () {
+  let a = null, sp = null, t = null, e0 = null;
+  T(() => { e0 = eng(); if (!e0) return; a = (e0.units || []).find(u => u.id === $("resActor").value); t = (e0.units || []).find(u => u.id === $("resTarget").value); if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value]; });
+  const r = o.apply(this, arguments);
+  T(() => {
+   if (!a || !e0) return;
+   if (sp && sp.n === "GOOD GOOD") bite(e0, a);
+   if (sp && sp.n === "EAT THE PILL") pillEat(e0, a);
+   if (sp && sp.n === "BREAK THE BLADE" && P(e0)) breakBlade(e0, a);
+   if (a.__conj) {
+    const c = a.__conj; if (c.rd !== (e0.round || 0)) { c.rd = e0.round || 0; c.k = 0; } c.k++;
+    const face = (c.k % 2 === 1) ? "VERGIL" : "YAVIEL";
+    if (c.k % 2 === 0) { const pool = poolOf(e0, a); if (pool && pool.used > 0) { pool.used -= 1; say("system", "[CONJUNCTION] " + face + "'s hand: the second action this round is free."); } }
+    else say("system", "[CONJUNCTION] " + face + "'s hand.");
+    if (sp && sp.n === "CONJOINED ARC" && t && live(t)) { T(() => G("facSpecDmg")(e0, a, t, Math.round((a.atk || 40) * K.arcMult), 1, "special")); say("hit", "[CONJOINED ARC] Two blows in the space of one."); }
+    if (sp && sp.n === "TWO HANDS") { setHp(a, (+a.hp || 0) + hpMaxOf(a) * 0.1); say("hit", "[TWO HANDS] One guards. One mends."); }
+    if (sp && sp.n === "ONE BREATH") { T(() => G("setPmf")(a, Math.max(60, (a.pmf || 100) - 14), "ONE BREATH")); }
+   }
+  });
+  return r;
+ });
+
+ /* ------------------------------------------------------------ script actions */
+ T(() => { const PR = window.blackboxProcession; if (!PR || !PR.scripts || !PR.scripts.ACT) return; const A = PR.scripts.ACT;
+  A.crackblade = (e, a) => { crackBlade(e, a.label); return "Black blade cracked"; };
+  A.breakblade = (e) => { breakBlade(e); return "Black blade broken"; };
+  A.fuse = (e) => { fuse(e, ""); return "Conjunction"; };
+  A.unfuse = (e) => unfuse(e);
+  A.behead = (e) => behead(e);
+  A.killlist = (e) => killList(e);
+  A.snakecells = (e) => snakeCells(e);
+  A.pill = (e) => pillMade(e);
+  const add = (id, sc, extra) => { const s = (PR.STAGES || []).find(x => x.id === id); if (!s) return; const f = (s.scripts || []).find(x => x.id === sc); if (f && !f.__b46) { f.do = (f.do || []).concat(extra); f.__b46 = true; } };
+  add("3-5", "parry", [{ t: "crackblade", label: "a Guise parries Vergil" }]);
+  add("3-6", "behead", [{ t: "behead" }]);
+  add("3-7", "neven", [{ t: "unfuse" }, { t: "snakecells" }]);
+  const s7b = (PR.STAGES || []).find(x => x.id === "3-7");
+  if (s7b && !(s7b.scripts || []).some(x => x.id === "pill")) s7b.scripts = (s7b.scripts || []).concat([{ id: "pill", label: "THE ENGINE BECOMES A PILL", when: { type: "round", n: 3 }, do: [{ t: "pill" }], ask: true, q: "Round 3. Charity's perverted engine presses the Justice Seeker's engine into a pill?", btn: { ok: "PRESS IT \u25b8", skip: "NOT YET" } }]);
+  const s7 = (PR.STAGES || []).find(x => x.id === "3-7");
+  if (s7 && !(s7.scripts || []).some(x => x.id === "kills")) s7.scripts = (s7.scripts || []).concat([{ id: "kills", label: "THE KILL LIST", when: { type: "round", n: 4 }, do: [{ t: "killlist" }], ask: true, q: "Round 4. The Architect works through the chapel: Merov, the Snake, Vixen, Rio, Nina. Run the kill list?", btn: { ok: "RUN THE LIST ▸", skip: "NOT YET" } }]);
+ });
+
+ /* ------------------------------------------------------------ Felix's two stages, the specs, the HUD, the watcher */
+ function felixCarry(e) {
+  const f = LS.get("bb_p46_felix"); if (!f || f.left <= 0 || !e || !e.proc || e.proc.__f46) return;
+  e.proc.__f46 = true; if (e.proc.id === f.from) return;
+  const F = byName(e, /^Felix\b/); if (F) { F.benched = true; F.down = true; say("system", "[FELIX] Still out. " + f.left + " stage(s) of rekindling left, counting this one."); }
+ }
+ function felixDone(e) {
+  const f = LS.get("bb_p46_felix"); if (!f || !e.proc || e.proc.__f46d || e.proc.id === f.from) return; e.proc.__f46d = true; f.left--; LS.set("bb_p46_felix", f);
+ }
+ function paint() {
+  const e = eng(); let el = $("bb46Hud");
+  if (!in46(e) || !P(e)) { if (el) el.style.display = "none"; return; }
+  const p = P(e), V = byName(e, /^Vergil$/);
+  if (!el) { el = document.createElement("div"); el.id = "bb46Hud"; el.style.cssText = "position:fixed;left:10px;bottom:112px;z-index:9600;width:300px;background:rgba(18,8,28,.94);border:1px solid #7a4ac2;border-radius:8px;padding:9px 11px;font:12px/1.35 system-ui,Segoe UI,sans-serif;color:#e6d6f1;box-shadow:0 0 18px rgba(122,74,194,.35)"; document.body.appendChild(el); }
+  el.style.display = "block";
+  const row = (k, v) => '<div style="display:flex;justify-content:space-between"><span style="color:#a98ccf">' + k + '</span><b>' + v + '</b></div>';
+  el.innerHTML = '<div style="letter-spacing:.2em;font-size:10px;color:#a98ccf;margin-bottom:4px">THE CONJUNCTION ARC · ' + sid(e) + '</div>' +
+   row("BLACK BLADE", p.blade.broken ? "BROKEN" : p.blade.n + "/" + K.bladeMax) +
+   row("CABLES INTACT", cables(e) + "/4") +
+   row("CONJUNCTION", V && V.__conj ? "FUSED · " + (V.__conj.k % 2 ? "YAVIEL next" : "VERGIL next") : "apart") +
+   (sid(e) === "3-7" ? row("BARGAIN", p.bargain.handed ? "HANDED OVER" : p.blade.broken ? "paid" : "round " + p.bargain.r + "/" + K.bargainRound) : "") +
+   row("SNAKE CELLS", p.cells.length ? p.cells.join(", ") : "—");
+ }
+ setInterval(() => T(() => {
+  const e = eng(); if (!e || !K.on) return;
+  felixCarry(e); if (e.proc && e.proc.done) felixDone(e);
+  if (in46(e)) { if (!P(e)) init(e); addSpecs(e); }
+  paint();
+ }), 700);
+ window.__bb66Api = { init: () => init(eng()), crackBlade: () => crackBlade(eng(), "console"), breakBlade: () => breakBlade(eng()), fuse: () => fuse(eng(), "console"), unfuse: () => unfuse(eng()), behead: () => behead(eng()), killList: () => killList(eng()), snakeCells: () => snakeCells(eng()), pill: () => pillMade(eng()), bite: (re) => { const e = eng(); const u = byName(e, re || /^Vergil$/); if (u) bite(e, u); }, state: () => { const e = eng(); return e && e.p66; }, K };
+})();
+/* ==== END BLACKBOX PASS 66 ==== */
+</script>
+<!-- END BLACKBOX PASS 66 -->
+<!-- BEGIN BLACKBOX PASS 66B — THE WIFE IN THE DARK (1-6) fear, engine reworks, Riv's tell — delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 66B ====
+ * module NamesinFear_v1 {                               // stage 1-6, Mwelyn's PANIC meter drives it
+ *   KALLIM   PTSD episode: RECOGNITION (round N, he freezes — hazard) -> FLASHBACK (round N+1, he swings at an ally: 50% of THEIR max HP)
+ *            episodes: max 2. STILL during RECOGNITION cancels the swing. After episode 2 he is Still for good ("learns to still himself").
+ *   VIXEN, REV   panic >= 80 -> they RUN (benched), back after 2 rounds at -15 PMF
+ *   PAE      runs with them, SNEAKS BACK at +2: free stagger on Mwelyn (-8 PANIC), then CHOOSES to be Still (fear-proof, +10% ATK)
+ * }
+ * module RivBloodTell_v1 {  half-mask, storm-tuned. An ally bleeding (Bleed, or under 50%) -> 30% a round the mask SLIPS:
+ *   Riv hits a foe with the storm (ATK x1.2), loses 5% HP, Disoriented 1.  HALF-MASK SLIP (spec) = the same on purpose.
+ * }
+ * engines: KALLIM (THE UNEXPLAINED, FULL / FUNDING TRAIL / STILL), PAE (ERASE THE SOUND / RESTRAIN / EVASIVE MOMENTUM),
+ *          NINA (BRACE AND RELEASE / SHOCKWAVE, SCALED by DEF), ZAZZ (CODEX AWAKENING), RIV (HALF-MASK SLIP)
+ */
+(function () {
+ "use strict";
+ if (window.__bb66fBuild || window.__BB_STREAM) return; window.__bb66fBuild = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const F = window.__bb66f = Object.assign({ on: true, runPanic: 80, runRounds: 2, runPmf: 15, kallimEp: 2, kallimFlash: 0.5, kallimR1: 2, rivChance: 0.3, rivAtk: 1.2, rivSelf: 5, rivGlobal: true, paeStagger: 8, paeAtk: 1.1, unexpl: 1.8, unexplPer: 0.6, nina: 1.2, nov: 1.35 }, window.__bb66f || {});
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+ const push = (u, n, r) => T(() => G("pushStatus")(u, n, r));
+ const hasSt = (u, re) => (u.statuses || []).some(s => s && re.test(s.n || ""));
+ const setHp = (u, v) => { u.hp = Math.max(0, Math.min(hpMaxOf(u), Math.round(v))); if (u.hp <= 0) u.down = true; };
+ const sid = (e) => (e && e.proc && !e.proc.done) ? e.proc.id : null;
+ const wrap2 = (name, make) => T(() => { const o = window[name]; if (typeof o !== "function" || o.__b46f) return; const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b46f = true; window[name] = n; });
+ const mw = (e) => (e.units || []).find(u => u && u.__panic != null && u.side === "enemy" && !u.down);
+
+ /* ---------- engine reworks: permanent specs on the global spec table ---------- */
+ T(() => {
+  const L = G("LEADER_DROPDOWN_SPECS"); if (!L) return;
+  const add = (who, list) => { L[who] = L[who] || []; list.forEach(s => { if (!L[who].some(x => x.n === s.n)) L[who].push(s); }); };
+  add("Kallim Voshan", [
+   SP("THE UNEXPLAINED, FULL", 24, 14, "attack", "Every charge of the Unexplained goes into one piece of gear that should not exist. Damage scales with the charge (x1.8 + 0.6 per charge), then the charge resets. The funding is not confirmed. The bruise is."),
+   SP("FUNDING TRAIL", 14, 0, "buff", "He lets the money show for one breath. Charge to 3 and the next two hits +35%. It is not a gift; it is a lead."),
+   SP("STILL", 0, 0, "buff", "He goes quiet on purpose. Ends a PTSD episode if it is running; after two episodes he is Still for the rest of the night."),
+  ]);
+  add("Rough Pae", [
+   SP("ERASE THE SOUND", 14, 6, "debuff", "She takes the sound out of a room: Muted 2 rounds (-16% hit/dodge, no call-outs, no signal specs)."),
+   SP("RESTRAIN", 16, 8, "debuff", "Hood, hands, a rope she did not mention. Grabbed 2 rounds; the target cannot reposition and loses 20% EVA."),
+   SP("EVASIVE MOMENTUM", 12, 0, "buff", "+25% dodge for 2 rounds, and every dodge stores a push: her next hit +10% per dodge, up to +30%."),
+  ]);
+  add("Nina", [
+   SP("BRACE AND RELEASE", 13, 0, "buff", "She takes it and stores it. +30% def this round; the damage she eats is banked and goes out on the next SHOCKWAVE."),
+   SP("SHOCKWAVE, SCALED", 17, 8, "attack", "Her defence is the weapon: damage = DEF x 1.2 + banked damage, to every foe in front of her at 60%. The harder the hit she took, the louder the wave."),
+  ]);
+  add("Zazz", [SP("CODEX AWAKENING", 26, 0, "buff", "Her eyes go gold and the codex reads back. +20% to every stat for 3 rounds, +15 PMF. Once per stage. In 3-6 the Guises may take the eyes.", {})]);
+  add("Riv", [SP("HALF-MASK SLIP", 18, 8, "attack", "He lets the half-mask drop on purpose. Storm-tuned: ATK x1.7 if an ally is bleeding, ATK x1.2 if not; Riv loses 5% HP and is Disoriented 1.")]);
+ });
+
+ /* ---------- seat Kallim, Vixen and Pae for 1-6 (later roster passes re-bench them; take them off the reserves) ---------- */
+ T(() => { const PR = window.blackboxProcession; const st = PR && (PR.STAGES || []).find(x => x.id === "1-6"); if (!st) return; const SEAT = ["Kallim Voshan", "Vixen", "Rough Pae"]; SEAT.forEach(n => { if ((st.party || []).indexOf(n) < 0) st.party = (st.party || []).concat([n]); }); st.reserves = (st.reserves || []).filter(n => SEAT.indexOf(typeof n === "string" ? n : n.n) < 0); st.allies = (st.allies || []).filter(n => SEAT.indexOf(typeof n === "string" ? n : n.n) < 0); });
+ /* ---------- state ---------- */
+ function init(e) {
+  e.p66f = { k: { eps: 0, phase: 0, still: false, round: -9 }, fled: {}, pae: { back: false }, init: true };
+  say("system", "[PASS 66B] The wife in the dark: PANIC drives the fear. Kallim's episodes (max 2), Vixen/Rev/Pae run at PANIC " + F.runPanic + ".");
+ }
+ const here = (e) => sid(e) === "1-6";
+
+ /* ---------- Kallim's recognition ---------- */
+ function kallimRecog(e, why) {
+  const p = e.p66f, K = byName(e, /^Kallim/); if (!K || !live(K) || p.k.still || p.k.phase) return false;
+  if (p.k.eps >= F.kallimEp) return false;
+  p.k.phase = 1; p.k.round = e.round || 0; p.k.eps++;
+  push(K, "Recognizing", 2);
+  say("hit", "[KALLIM] He sees the weapon. The Seraphite that was tasked with burning out the public-defacement unit is standing in a room with the sirens on. Episode " + p.k.eps + "/" + F.kallimEp + ". He is a hazard next round. " + (why || ""));
+  T(() => G("satanFlash")("HE KNOWS THAT BLADE", "RECOGNITION. NEXT ROUND IS THE FLASHBACK."));
+  return true;
+ }
+ function kallimFlash(e) {
+  const p = e.p66f, K = byName(e, /^Kallim/); if (!K) return;
+  p.k.phase = 0; K.statuses = (K.statuses || []).filter(s => !/^Recognizing$/.test(s.n || ""));
+  const foes = (e.units || []).filter(u => live(u) && u.side === K.side && u !== K);
+  const t = foes[Math.floor(Math.random() * foes.length)];
+  if (t && !p.k.cancel) { const d = Math.round(hpMaxOf(t) * F.kallimFlash); setHp(t, (+t.hp || 0) - d); say("hit", "[KALLIM — FLASHBACK] He is not in the room. He swings at " + t.name + " for " + d + ". " + (t.down ? t.name + " is down." : "")); }
+  else if (p.k.cancel) say("system", "[KALLIM] STILL held. The swing never comes.");
+  p.k.cancel = false;
+  if (p.k.eps >= F.kallimEp) { p.k.still = true; push(K, "Still", 99); say("hit", "[KALLIM] He has done this twice. He learns to hold himself. From here the flashback does not take him again."); }
+ }
+ /* ---------- the run ---------- */
+ function runAway(e, u, tag) {
+  const p = e.p66f; if (!u || !live(u) || p.fled[u.name] != null) return;
+  p.fled[u.name] = { at: e.round || 0, back: false }; u.benched = true; push(u, "Fled", 2);
+  say("hit", "[FEAR] " + u.name + " runs. The room is too loud and the halo is open." + (tag || ""));
+ }
+ function comeBack(e, u) {
+  const p = e.p66f, f = p.fled[u.name]; f.back = true; u.benched = false; u.down = false; u.statuses = (u.statuses || []).filter(s => !/^Fled$/.test(s.n || ""));
+  T(() => G("setPmf")(u, (u.pmf ?? 70) - F.runPmf, "back in the room"));
+  say("hit", "[FEAR] " + u.name + " comes back, shaking (PMF -" + F.runPmf + ").");
+  if (/Pae/.test(u.name)) {
+   const m = mw(e); if (m) { push(m, "Staggered", 1); m.__panic = Math.max(0, (m.__panic || 0) - F.paeStagger); T(() => G("facSpecDmg")(e, u, m, Math.round((u.atk || 20) * F.paeAtk), 1, "special")); }
+   push(u, "Still", 99); u.atk = Math.round((u.atk || 20) * 1.1); p.pae.back = true;
+   say("hit", "[PAE] She sneaks in from the side, staggers the halo, and chooses to hold herself still. She is not running again.");
+  }
+ }
+ function fearTick(e) {
+  const p = e.p66f, m = mw(e); if (!p || !m) return;
+  const pan = m.__panic || 0;
+  if (pan >= F.runPanic) ["Vixen", "Rev", "Rough Pae"].forEach(n => { const u = (e.units || []).find(x => x && new RegExp("^" + n).test(x.name || "")); if (u && !hasSt(u, /^Still$/)) runAway(e, u); });
+  Object.keys(p.fled).forEach(n => { const f = p.fled[n]; if (!f.back && (e.round || 0) - f.at >= F.runRounds) { const u = (e.units || []).find(x => x && x.name === n); if (u) comeBack(e, u); } });
+  const k = p.k;
+  if (k.phase === 1 && (e.round || 0) > k.round) kallimFlash(e);
+  else if (!k.phase && !k.still) { if ((e.round || 0) >= F.kallimR1 && k.eps === 0) kallimRecog(e, "the siren pitch."); else if (k.eps === 1 && pan >= 95) kallimRecog(e, "the surge."); }
+ }
+ /* ---------- Riv ---------- */
+ function rivTick(e) {
+  const R = byName(e, /^Riv$/); if (!R || !live(R) || !F.rivGlobal) return;
+  const hurt = (e.units || []).some(u => live(u) && u.side === R.side && u !== R && (hasSt(u, /^Bleed/) || (+u.hp || 0) < 0.5 * hpMaxOf(u)));
+  if (!hurt || Math.random() >= F.rivChance) return;
+  const foes = (e.units || []).filter(u => live(u) && u.side !== R.side); const t = foes[Math.floor(Math.random() * foes.length)];
+  if (t) T(() => G("facSpecDmg")(e, R, t, Math.round((R.atk || 18) * F.rivAtk * 2), 1, "special"));
+  setHp(R, (+R.hp || 0) - hpMaxOf(R) * F.rivSelf / 100); push(R, "Disoriented", 1);
+  say("hit", "[RIV — BLOOD TELL] Someone's blood hit the floor. The half-mask slips and the storm comes through. Riv loses " + F.rivSelf + "% and is Disoriented.");
+ }
+ /* ---------- resolve hook for the new specs ---------- */
+ const poolOf = (e, a) => (a.side === e.acting) ? (e.pools && e.pools.battle) : (e.pools && e.pools.retal);
+ wrap2("resolve", (o) => function () {
+  let a = null, sp = null, t = null, e0 = null;
+  T(() => { e0 = eng(); if (!e0) return; a = (e0.units || []).find(u => u.id === $("resActor").value); t = (e0.units || []).find(u => u.id === $("resTarget").value); if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value]; });
+  const r = o.apply(this, arguments);
+  T(() => {
+   if (!a || !sp || !e0) return; const n = sp.n; const fd = (base, kind) => T(() => G("facSpecDmg")(e0, a, t, base, 1, kind || "special"));
+   if (n === "STILL") { const p = e0.p66f; push(a, "Still", 2); if (p && p.k.phase === 1) { p.k.cancel = true; say("hit", "[STILL] Kallim holds. The next round's swing is cancelled."); } else say("system", "[STILL] " + a.name + " is steady."); }
+   else if (n === "THE UNEXPLAINED, FULL" && t) { const c = Math.max(1, a.unexplainedCharge || 0); fd(Math.round((a.atk || 26) * (F.unexpl + F.unexplPer * c))); a.unexplainedCharge = 0; say("hit", "[THE UNEXPLAINED] " + c + " charge(s) go into gear nobody has seen. The charge resets."); }
+   else if (n === "FUNDING TRAIL") { a.unexplainedCharge = 3; a.__trail = 2; a.atk = Math.round((a.atk || 26) * 1.0); say("hit", "[FUNDING TRAIL] Charge 3. The next two hits go out at +35%."); }
+   else if (n === "ERASE THE SOUND" && t) { push(t, "Muted", 2); say("hit", "[ERASE THE SOUND] " + t.name + " opens their mouth and nothing comes out. Muted, 2 rounds."); }
+   else if (n === "RESTRAIN" && t) { push(t, "Grabbed", 2); say("hit", "[RESTRAIN] " + t.name + " is held. Grabbed 2 rounds."); }
+   else if (n === "EVASIVE MOMENTUM") { push(a, "Flickering", 2); a.__mom = 0; say("hit", "[EVASIVE MOMENTUM] Pae is already somewhere else. +25% dodge for 2 rounds."); }
+   else if (n === "BRACE AND RELEASE") { a.__bank = a.__bank || 0; a.__braced = (e0.round || 0) + 1; push(a, "Guarded", 1); say("hit", "[BRACE AND RELEASE] Nina plants. +30% def; what she eats is banked."); }
+   else if (n === "SHOCKWAVE, SCALED") { const base = Math.round((a.def || 10) * F.nina * 10 + (a.__bank || 0)); (e0.units || []).filter(u => live(u) && u.side !== a.side).forEach((u, i) => fd2(u, i === 0 ? base : Math.round(base * 0.6))); a.__bank = 0; say("hit", "[SHOCKWAVE] Ground-wave, scaled by her defence. The bank is spent."); }
+   else if (n === "CODEX AWAKENING") { if (a.__awake) { say("system", "[CODEX] Already awake this stage."); return; } a.__awake = true; ["atk", "def", "eva", "soul", "prec", "pow"].forEach(k => { if (+a[k]) a[k] = Math.round(a[k] * 1.2); }); T(() => G("setPmf")(a, (a.pmf ?? 70) + 15, "the codex")); push(a, "Codex-Awake", 3); say("hit", "[CODEX AWAKENING] Zazz's eyes go gold. +20% across the board for 3 rounds."); }
+   else if (n === "HALF-MASK SLIP" && t) { const bleed = (e0.units || []).some(u => live(u) && u.side === a.side && u !== a && (hasSt(u, /^Bleed/) || (+u.hp || 0) < 0.5 * hpMaxOf(u))); fd(Math.round((a.atk || 18) * (bleed ? 1.7 : 1.2) * 2)); setHp(a, (+a.hp || 0) - hpMaxOf(a) * 0.05); push(a, "Disoriented", 1); say("hit", "[HALF-MASK SLIP] The mask drops on purpose. " + (bleed ? "Someone is bleeding. It is louder." : "No one is bleeding. It is quieter.")); }
+   function fd2(u, base) { T(() => G("facSpecDmg")(e0, a, u, base, 1, "special")); }
+  });
+  return r;
+ });
+ wrap2("nextRound", (o) => function () {
+  const e0 = T(() => eng()); const pre = {};
+  T(() => { (e0.units || []).forEach(u => { if (u && (u.name || "") === "Nina") pre.nina = +u.hp || 0; }); });
+  const r = o.apply(this, arguments);
+  T(() => {
+   const e = eng(); if (!e || !F.on) return;
+   if (here(e)) { if (!e.p66f) init(e); fearTick(e); }
+   rivTick(e);
+   const N = byName(e, /^Nina$/); if (N && N.__braced && pre.nina != null) { const lost = Math.max(0, pre.nina - (+N.hp || 0)); N.__bank = (N.__bank || 0) + lost; }
+  });
+  return r;
+ });
+ /* ---------- HUD ---------- */
+ setInterval(() => T(() => {
+  const e = eng(); let el = $("bb46fHud");
+  if (!e || !here(e) || !e.p66f) { if (el) el.style.display = "none"; return; }
+  const p = e.p66f, m = mw(e);
+  if (!el) { el = document.createElement("div"); el.id = "bb46fHud"; el.style.cssText = "position:fixed;left:10px;bottom:112px;z-index:9600;width:300px;background:rgba(18,8,28,.94);border:1px solid #c24a6a;border-radius:8px;padding:9px 11px;font:12px/1.35 system-ui,Segoe UI,sans-serif;color:#f1d6de;box-shadow:0 0 18px rgba(194,74,106,.35)"; document.body.appendChild(el); }
+  el.style.display = "block"; const row = (k, v) => '<div style="display:flex;justify-content:space-between"><span style="color:#cf8ca0">' + k + '</span><b>' + v + '</b></div>';
+  const fled = Object.keys(p.fled).filter(n => !p.fled[n].back).join(", ") || "—";
+  el.innerHTML = '<div style="letter-spacing:.2em;font-size:10px;color:#cf8ca0;margin-bottom:4px">THE WIFE IN THE DARK · FEAR</div>' + row("PANIC", m ? m.__panic + "/100" : "—") + row("KALLIM", p.k.still ? "STILL" : p.k.phase ? "HAZARD — flashback next" : "episodes " + p.k.eps + "/" + F.kallimEp) + row("FLED", fled) + row("PAE", p.pae.back ? "back · Still" : "with the room");
+ }), 700);
+ window.__bb66fApi = { recog: () => kallimRecog(eng(), "console"), flash: () => kallimFlash(eng()), run: (re) => { const e = eng(); const u = byName(e, re); runAway(e, u); }, riv: () => rivTick(eng()), state: () => { const e = eng(); return e && e.p66f; }, F };
+})();
+/* ==== END BLACKBOX PASS 66B ==== */
+</script>
+<!-- END BLACKBOX PASS 66B -->
+<!-- BEGIN BLACKBOX PASS 66C — 4-5 Gadget tuned II, 4-6 THE ARM (Callisto, hero's mark) — delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 66C ====
+ * module GadgetTunedII_v1 { 4-5, round 2: Freaked 3 rounds, then the engine tunes her a second time.
+ *   Tuned II: ATK x1.3, EVA +20%, and a 25% round-end lash at a random ally (8% of its max) until she CHOOSES it (spec TUNED, SECOND, 12 MF: the lash stops, +10% PMF)
+ * }
+ * module HerosMark_v1 { 4-6, round 3: Cole +25% ATK/DEF, PMF +20, 3 rounds }
+ * module OneArm_v1    { 4-6: Callisto Maimed (cauterized) at 55% HP }
+ */
+(function () {
+ "use strict";
+ if (window.__bb66cBuild || window.__BB_STREAM) return; window.__bb66cBuild = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const G = (n) => T(() => (__bbFn("return typeof " + n + '!=="undefined"?' + n + ":null"))(), null);
+ const eng = () => T(() => G("S").eng, null);
+ const say = (k, m) => T(() => G("addLog")(k, m));
+ const $ = (id) => document.getElementById(id);
+ const C = window.__bb66c = Object.assign({ gAtk: 1.3, gEva: 20, lash: 0.25, lashPct: 8, cAtk: 1.25, cDef: 1.25, cPmf: 20, callHp: 0.55 }, window.__bb66c || {});
+ const hpMaxOf = (u) => u.hpMax || u.integMax || u.hp || 1;
+ const live = (u) => u && !u.down && !u.dead && !u.benched;
+ const byName = (e, re) => (e.units || []).find(u => u && re.test(u.name || ""));
+ const push = (u, n, r) => T(() => G("pushStatus")(u, n, r));
+ const sid = (e) => (e && e.proc && !e.proc.done) ? e.proc.id : null;
+ const SP = (n, mf, hit, type, d, extra) => Object.assign({ n, mf, hit, bypass: false, type, d }, extra || {});
+ const wrap3 = (name, make) => T(() => { const o = window[name]; if (typeof o !== "function" || o.__b46c) return; const n = make(o); Object.keys(o).forEach(k => { n[k] = o[k]; }); n.__b46c = true; window[name] = n; });
+
+ function gadgetTune(e) {
+  const g = byName(e, /^Gadget/); if (!g || g.__tuned2) return "no Gadget";
+  g.__tuned2 = { chose: false }; g.atk = Math.round((g.atk || 14) * C.gAtk); g.eva = Math.round((g.eva || 20) + C.gEva); push(g, "Tuned II", 99);
+  say("hit", "[GADGET] The room is too loud and Angi is all the way out. Gadget freaks. The engine tunes her a second time, and this one does not ask. ATK x" + C.gAtk + ", EVA +" + C.gEva + ".");
+  T(() => G("satanFlash")("TUNED A SECOND TIME", "SHE DID NOT ASK FOR THIS ONE EITHER."));
+  return "Gadget tuned II";
+ }
+ function heroMark(e) {
+  const c = byName(e, /^Cole Fairwind/); if (!c || c.__mark) return "no Cole";
+  c.__mark = true; c.atk = Math.round((c.atk || 20) * C.cAtk); c.def = Math.round((c.def || 10) * C.cDef); T(() => G("setPmf")(c, (c.pmf ?? 70) + C.cPmf, "hero's mark")); push(c, "Hero's Mark", 3);
+  say("hit", "[HERO'S MARK] The mark on Cole wakes. It does not ask who he is angry at. +25% ATK/DEF, +" + C.cPmf + " PMF, 3 rounds.");
+  T(() => G("satanFlash")("THE MARK WAKES", "CALLISTO IS IN THE DOORWAY. HE SEES HER ARM."));
+  return "Hero's mark";
+ }
+ function arm(e) {
+  const c = byName(e, /^Callisto/); if (!c || c.__arm) return; c.__arm = true;
+  c.hp = Math.round(hpMaxOf(c) * C.callHp); push(c, "Maimed Left Arm", 99); push(c, "Cauterized", 99);
+  say("system", "[CALLISTO] The arm is gone and sealed with fire. 55% HP, Maimed Left Arm (-30% ATK for the stage).");
+ }
+ T(() => { const PR = window.blackboxProcession; if (!PR || !PR.scripts || !PR.scripts.ACT) return; const A = PR.scripts.ACT;
+  A.gadgettune = (e) => gadgetTune(e); A.heromark = (e) => heroMark(e); });
+
+ wrap3("nextRound", (o) => function () {
+  const r = o.apply(this, arguments);
+  T(() => { const e = eng(); if (!e || !e.proc) return;
+   (e.units || []).forEach(g => { if (g && g.__tuned2 && !g.__tuned2.chose && live(g) && Math.random() < C.lash) {
+    const al = (e.units || []).filter(u => live(u) && u.side === g.side && u !== g); const t = al[Math.floor(Math.random() * al.length)];
+    if (t) { t.hp = Math.max(1, Math.round((+t.hp || 0) - hpMaxOf(t) * C.lashPct / 100)); say("hit", "[GADGET] The tune flares and she swings at " + t.name + " without seeing them. -" + C.lashPct + "%."); } } }); });
+  return r;
+ });
+ wrap3("resolve", (o) => function () {
+  let a = null, sp = null, e0 = null;
+  T(() => { e0 = eng(); a = (e0.units || []).find(u => u.id === $("resActor").value); if (a && $("resAction").value === "spec") sp = (G("specsFor")(a) || [])[+$("specSel").value]; });
+  const r = o.apply(this, arguments);
+  T(() => { if (sp && sp.n === "TUNED, SECOND" && a && a.__tuned2) { a.__tuned2.chose = true; T(() => G("setPmf")(a, (a.pmf ?? 60) + 10, "choosing it")); say("hit", "[GADGET] She chooses it. The lash stops. +10 PMF."); } });
+  return r;
+ });
+ setInterval(() => T(() => { const e = eng(); if (!e || !e.proc || e.proc.done) return; const id = sid(e);
+  if (id === "4-5" || id === "4-6") { const g = byName(e, /^Gadget/); if (g) { g.customSpecs = g.customSpecs || []; if (!g.customSpecs.some(s => s.n === "TUNED, SECOND")) g.customSpecs.push(SP("TUNED, SECOND", 12, 0, "buff", "She does not run from the tuning. She takes the engine's hand and decides. The lash stops; +10 PMF. Only if Tuned II is on.", { stageOnly: true })); } }
+  if (id === "4-6" && !e.__arm46) { e.__arm46 = true; arm(e); }
+ }), 700);
+ window.__bb66cApi = { gadget: () => gadgetTune(eng()), mark: () => heroMark(eng()), arm: () => arm(eng()), C };
+})();
+/* ==== END BLACKBOX PASS 66C ==== */
+</script>
+<!-- END BLACKBOX PASS 66C -->
+<!-- BEGIN BLACKBOX PASS 66D — STAGE INDEX (ranks E to Omega) — delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 66D ====
+ * module StageIndex_v1 {
+ *   BTI = 0.45 * authored threat (10..90) + 0.35 * level band ((top level - 14) / 116) + 0.20 * measured pressure (capped 55) + 6 if boss
+ *   measured pressure = (hostile ATK / team HP) * (hostile mass / team ATK), read off the deployed stage; the table below is baked from a full deploy of every stage
+ *   ranks: E <12, D <22, C <32, B <42, A <52, AA <62, S <72, SS <82, SSS <92, OMEGA >= 92
+ *   rating: harder ranks forgive: bonus = 1.2 per step; each round over par costs 4 (E) down to 3 (OMEGA)
+ *   manual: 6-2 pinned at 97 (the M.C.P. is the top of the ladder), 3-7 pinned at 90
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.blackboxStageIndex) return;
+ const RANKS = ["E", "D", "C", "B", "A", "AA", "S", "SS", "SSS", "\u03a9"], CUT = [12, 22, 32, 42, 52, 62, 72, 82, 92];
+ const TABLE = {"1-1": [21, "D"], "1-2": [34, "B"], "1-3": [41, "B"], "1-2b": [43, "A"], "1-4": [26, "C"], "1-5": [35, "B"], "1-6": [74, "SS"], "2-1": [26, "C"], "2-2": [38, "B"], "2-3": [35, "B"], "3-1": [43, "A"], "3-2": [61, "AA"], "3-3": [57, "AA"], "3-4": [63, "S"], "3-5": [73, "SS"], "3-6": [78, "SS"], "3-7": [90, "SSS"], "4-1": [40, "B"], "4-2": [72, "SS"], "4-3": [73, "SS"], "4-4": [53, "AA"], "4-5": [52, "AA"], "4-6": [55, "AA"], "5-1": [73, "SS"], "5-2": [46, "A"], "5-3": [53, "AA"], "6-1": [52, "AA"], "6-2": [97, "\u03a9"]};
+ const MEAS = {"1-1": {"mass": 320, "atk": 60, "teamHp": 3868, "teamAtk": 219}, "1-2": {"mass": 1325, "atk": 90, "teamHp": 3868, "teamAtk": 219}, "1-3": {"mass": 5239, "atk": 296, "teamHp": 3948, "teamAtk": 221}, "1-2b": {"mass": 4113, "atk": 208, "teamHp": 3868, "teamAtk": 219}, "1-4": {"mass": 1286, "atk": 146, "teamHp": 4379, "teamAtk": 278}, "1-5": {"mass": 1291, "atk": 146, "teamHp": 4529, "teamAtk": 290}, "1-6": {"mass": 3380, "atk": 139, "teamHp": 5077, "teamAtk": 348}, "2-1": {"mass": 966, "atk": 86, "teamHp": 2027, "teamAtk": 156}, "2-2": {"mass": 1326, "atk": 112, "teamHp": 1860, "teamAtk": 134}, "2-3": {"mass": 966, "atk": 86, "teamHp": 2027, "teamAtk": 152}, "3-1": {"mass": 2747, "atk": 215, "teamHp": 5837, "teamAtk": 350}, "3-2": {"mass": 3280, "atk": 120, "teamHp": 5586, "teamAtk": 332}, "3-3": {"mass": 4855, "atk": 176, "teamHp": 5759, "teamAtk": 336}, "3-4": {"mass": 1615, "atk": 57, "teamHp": 5122, "teamAtk": 293}, "3-5": {"mass": 5300, "atk": 174, "teamHp": 5595, "teamAtk": 327}, "3-6": {"mass": 3920, "atk": 109, "teamHp": 3699, "teamAtk": 292}, "3-7": {"mass": 4480, "atk": 129, "teamHp": 1572, "teamAtk": 151}, "4-1": {"mass": 2545, "atk": 140, "teamHp": 2426, "teamAtk": 192}, "4-2": {"mass": 4026, "atk": 115, "teamHp": 2247, "teamAtk": 170}, "4-3": {"mass": 5701, "atk": 173, "teamHp": 2247, "teamAtk": 170}, "4-4": {"mass": 1600, "atk": 94, "teamHp": 2067, "teamAtk": 146}, "4-5": {"mass": 1700, "atk": 48, "teamHp": 2048, "teamAtk": 136}, "4-6": {"mass": 1140, "atk": 56, "teamHp": 2198, "teamAtk": 144}, "5-1": {"mass": 5883, "atk": 210, "teamHp": 5414, "teamAtk": 314}, "5-2": {"mass": 372, "atk": 42, "teamHp": 2067, "teamAtk": 146}, "5-3": {"mass": 3050, "atk": 111, "teamHp": 5414, "teamAtk": 314}, "6-1": {"mass": 2490, "atk": 83, "teamHp": 14291, "teamAtk": 934}, "6-2": {"mass": 11150, "atk": 101, "teamHp": 15423, "teamAtk": 1048}};
+ const idxOf = (b) => { let i = 0; while (i < CUT.length && b >= CUT[i]) i++; return i; };
+ const rec = (id) => TABLE[id] || null;
+ const api = window.blackboxStageIndex = {
+  RANKS, CUT, TABLE, MEAS,
+  btiOf: (id) => rec(id) ? rec(id)[0] : null,
+  rankOf: (id) => rec(id) ? RANKS[idxOf(rec(id)[0])] : "?",
+  chip: (id) => rec(id) ? "RANK " + RANKS[idxOf(rec(id)[0])] + " \u00b7 BTI " + rec(id)[0] : "",
+  bonus: (id) => rec(id) ? Math.round(idxOf(rec(id)[0]) * 1.2) : 0,
+  penalty: (id) => rec(id) ? 4 - idxOf(rec(id)[0]) / 9 : 4,
+  /* read the pressure off the engine that is on the table right now */
+  pressure: () => { try { const e = S.eng; const en = (e.units || []).filter(u => u.side === "enemy"), tm = (e.units || []).filter(u => u.side === "team" && !u.benched);
+   const mass = en.reduce((a, u) => a + (+u.integMax || +u.hpMax || +u.hp || 0) + (u.grafts || []).reduce((x, g) => x + (+g.hp || 0), 0) + (+u.exo || 0), 0), atk = en.reduce((a, u) => a + (+u.atk || 0) * (u.elite ? 1.4 : 1), 0);
+   const th = tm.reduce((a, u) => a + (+u.hpMax || 0), 0), ta = tm.reduce((a, u) => a + (+u.atk || 0), 0); return Math.round((atk / Math.max(1, th)) * (mass / Math.max(1, ta)) * 100) / 100; } catch (x) { return null; } },
+  table: () => Object.keys(TABLE).map(k => k + "  BTI " + TABLE[k][0] + "  " + RANKS[idxOf(TABLE[k][0])]).join("\n")
+ };
+})();
+/* ==== END BLACKBOX PASS 66D ==== */
+</script>
+<!-- END BLACKBOX PASS 66D -->
+
 </body>
 </html>
