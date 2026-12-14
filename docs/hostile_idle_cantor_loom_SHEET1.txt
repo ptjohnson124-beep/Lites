@@ -1,0 +1,122 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is the WIRE-BOUND CANTOR, cable-loom build, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+The body is dead weight. The conduits are what is alive, and they move it the
+way a hand moves a puppet that stopped cooperating a long time ago.
+
+===========================================================================
+LOCKED - these do not change in any cell
+===========================================================================
+- ITS FEET stay in the same two spots, toes down and heels lifted. It never
+  steps and never takes its own weight.
+- The halo of bolted collars around its skull stays exactly where it is -
+  same size, same place, same angle. It does not spin, tip or glow.
+- The scripture plates wired to its chest stay in the same places, with the
+  same stamped marks.
+- Its arms hang limp at its sides for the ENTIRE loop. They never lift, never
+  gesture, never bend.
+- Where each conduit plugs into the body - every coupling, socket and bolt -
+  stays fixed. The couplings never move on the skin.
+- The number of conduits never changes.
+- It faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, never zooms and never tilts. Every cell is framed
+  identically, with the figure at the same size in the same place.
+- Pure white background, #FFFFFF, in every cell. No floor, no shadow, no
+  horizon, no background prop, no text, no frame, no border, no cell numbers
+  and no dividing lines between cells.
+
+===========================================================================
+HOW IT MOVES - THE CABLES BREATHE, THE BODY DOES NOT
+===========================================================================
+The single idea: SOMETHING IS BREATHING THROUGH THE CONDUITS, and the body
+is only along for it. The body itself never initiates a motion in this loop.
+
+1. THE CONDUIT ARCS SWELL AND SUBSIDE. Each thick arc widens slightly along
+   its length and then narrows again, like something passing through it.
+   Crucially they are OUT OF STEP with each other: the swell starts in the
+   outermost arc and travels inward, one arc per cell, so at any moment some
+   are fat and some are thin. Two full passes across the 16 frames.
+2. THE BODY IS LIFTED AND DROPPED BY IT. When the arcs nearest the shoulders
+   swell, the whole body is pulled UP by a small amount - head, torso, hanging
+   arms and feet together, rigid, as one piece. When they subside it drops
+   back. It never bends, sags or braces. A dead weight on a line.
+3. THE JAW GRINDS. The clenched grimace opens and closes in HARD MECHANICAL
+   STEPS - four fixed openings only: shut, barely parted, half open, wide.
+   It jumps between them with no in-between, and it does not follow the
+   breathing. It runs on its own wrong count.
+4. THE LOOSE WIRE ENDS TRAVEL. The frayed open-ended wires hanging from the
+   junctions lift and fall in a wave that runs from the figure's left side to
+   its right across eight cells, then repeats. Only two or three are lifted at
+   any time.
+5. THE HEAD LOLLS, SLOWLY AND WRONGLY. It rolls a small amount, holding each
+   position for two or three cells, and it never returns through the middle -
+   it goes left, holds, cuts to right, holds, cuts to forward.
+
+===========================================================================
+THE FREQUENCY AROUND IT
+===========================================================================
+A STANDING WAVE ACROSS ITS OWN BODY, and nowhere else. Flat horizontal bands,
+one and a half pixels of a shade darker than whatever they cross, lying across
+the figure only - they stop dead at its outline and never appear on the white.
+Eight or nine of them, evenly spaced, spanning from the collarbone to the
+ankles. Every cell they step DOWNWARD by a fraction of their own spacing, so
+the pattern crawls slowly down the body and wraps around - a band leaving at
+the ankles as a new one arrives at the collarbone. They do not bend around
+the body's form. They are dead straight, as if something else is measuring it.
+
+===========================================================================
+FRAME BY FRAME
+===========================================================================
+1. HOME POSE, exactly as IMAGE A. All arcs at mid-thickness. Jaw SHUT. Head
+   forward. Bands at their starting height.
+2. The OUTERMOST arcs on both sides swell. Jaw jumps to HALF OPEN. Body still.
+   Bands step down. The leftmost loose wires lift.
+3. The swell moves one arc inward. Jaw stays half open. Head cuts to the LEFT.
+   Bands step down.
+4. The swell reaches the arcs nearest the shoulders - THE BODY IS PULLED UP,
+   rigid, by a small amount. Jaw jumps to WIDE. Head holds left.
+5. The shoulder arcs subside - THE BODY DROPS BACK to its frame 1 height. Jaw
+   jumps to BARELY PARTED. Head holds left. Wires lifted at centre now.
+6. The swell has passed; the outer arcs begin a second pass. Jaw SHUT. Head
+   cuts to the RIGHT with no middle position.
+7. Second swell travelling inward. Jaw jumps to HALF OPEN. Head holds right.
+   Wires lifting on the right side.
+8. The swell nears the shoulders again; the body is just beginning to lift.
+   Jaw WIDE. Head holds right.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let the body act. It does not brace, flinch, reach, struggle or look
+  around. Everything that happens to it is done BY the conduits.
+- Do not let the body bend or sag when it is lifted. It moves as one rigid
+  piece.
+- Do not swell the arcs in unison. They go out of step, one after another, and
+  that is the whole effect.
+- Do not open the jaw smoothly. Four fixed openings, hard cuts between them.
+- Do not lift, bend or move the arms at any point.
+- Do not let the bands curve, wrap or follow the body's form, and do not let
+  them appear on the white background.
+- Do not add sparks, electricity, fluid, steam or energy effects.
+- Do not animate SMOOTHLY. Nothing here eases in or out, and nothing travels
+  through the positions between its poses. Every change is a hard cut from
+  one held pose to the next.
+- Do not add digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration, no VHS
+  artefacts. The wrongness is in how the BODY behaves, not in the picture.
+- Do not change the design between cells. The build, palette and proportions
+  stay exactly as IMAGE A.
+- Do not change the figure's overall size or position in the frame.
+- Do not add motion blur, speed lines, trails, afterimages or ghosting.
+- Do not add gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges throughout.
+- Do not let anything cross or touch a cell edge.
+- Do not draw a dark background. Every cell is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

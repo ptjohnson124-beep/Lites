@@ -1,0 +1,122 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH ONLY IMAGE A AND IMAGE B. ===
+=== This is the BLACK BLOOM Cantor. There is a second Wire-Bound Cantor ===
+=== (the CABLE LOOM) with its own prompt. They must NOT come out alike. ===
+
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is the WIRE-BOUND CANTOR, BLACK BLOOM BUILD - the construction to
+copy. Note that IMAGE A is a dark, glossy, heavily-lit painting; you are to
+take its STRUCTURE and ignore its rendering entirely.
+IMAGE B is the cast style reference - match its line weight, its FLAT CEL
+shading and its outline colour.
+
+===========================================================================
+WHAT THIS ONE IS
+===========================================================================
+The same kind of husk as the cable-loom Cantor, finished by a different thing.
+Where that one was grown through scrap wiring, this one was finished by
+something that FLOWERED through it. Wire where hair should be, running
+root-deep under the body instead of stopping at the collar.
+
+It is categorised as an ANGEL, and a ruined one.
+
+===========================================================================
+WHAT MAKES THIS ONE ITSELF - HOLD ALL FIVE
+===========================================================================
+1. BLACK, NOT OLIVE. The upper body and all growth are DEEP BLACK, read as
+   hard lacquered shell. Flat black fills with a single lighter grey rim
+   light - not a gradient, a hard-edged rim shape.
+2. IT BLOOMS. The growth opens into broad PETAL PLATES - wide, flat, slightly
+   curled, edged like torn mesh. Four large ones at the chest and shoulders,
+   three or four smaller ones lower down.
+3. RED FILAMENT CORES. At the centre of each bloom, a tight knot of thin
+   BRIGHT RED lines radiating outward across the petals like veins in a leaf.
+   Flat pure red, hard-edged, no glow and no bloom effect. These are the only
+   colour in the drawing.
+4. A WHITE LOWER BODY. From the hips down the figure is bone-white and
+   vertically FLUTED, like a fallen column - straight parallel grooves running
+   top to bottom. Smooth, matte, hard. It is not skin and not cloth.
+5. UPRIGHT AND NARROW. This silhouette is a TALL COLUMN. It does not sprawl
+   sideways. Any trailing strands stay close to the body.
+
+===========================================================================
+HOW IT IS BUILT
+===========================================================================
+- THE HEAD is small, smooth and black, set low between the shoulder blooms and
+  tipped slightly back. No face at all - no eyes, no mouth, no features.
+- THE CHEST BLOOM is the largest single element, centred on the sternum,
+  roughly two head-widths across, its red core sitting where the heart would.
+- THIN BLACK STRANDS, a few dozen, rise from the shoulders and fall around the
+  figure in long slack curves - hair that became wire.
+- THE JOIN between black upper and white lower is RAGGED: the black runs down
+  over the white in long drips and tongues that stop at different heights.
+- Palette, total: black, two greys, bone white, one red. Nothing else.
+
+===========================================================================
+THE ANGELIC PART - REQUIRED
+===========================================================================
+- THE PETALS ARE THE WINGS. The four large blooms are arranged as TWO MATCHED
+  PAIRS - an upper pair swept up and out from the shoulders, a lower pair
+  swept down and out from the ribs. Read together they are four wings. Draw
+  them symmetrically and deliberately as a two-pair arrangement.
+- THE HALO IS DISPLACED. There is no ring at the head. The chest bloom's red
+  core IS the halo, moved to the sternum - draw a clean thin RED CIRCLE
+  outline around that core, one head-width across, flat and hard-edged, sat
+  across the petals.
+- TOO MANY EYES, NONE ON THE FACE. Four or five small flat red almond shapes
+  scattered along the white fluted lower body, at irregular heights. No pupils,
+  no lids, no shading. The face stays blank.
+
+===========================================================================
+THE RENDERED STATE OF BEING - REQUIRED
+===========================================================================
+The white fluted lower body IS the unresolved part, and must be drawn as such:
+no surface detail inside it at all beyond the vertical flutes - no anatomy, no
+knees, no feet, no shading, no outline weight variation. It is placeholder
+geometry standing in for legs that were never rendered, and it meets the floor
+line as a plain flat end, cut square, not tapered and not a foot.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- SEVEN AND A HALF HEADS TALL counting the upper blooms; the head is about 9%
+  of the total and is deliberately SMALL for the body.
+- Shoulders broad with bloom, waist narrow, lower body widening slightly
+  toward the base like a plinth.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing upright, body square and DEAD-ON to the viewer, head tipped very
+  slightly back. Arms are not visible as arms - they are absorbed into the
+  shoulder blooms. Not a side view, not a three-quarter view, not mirrored,
+  not an action pose.
+- Whole figure visible INCLUDING all four large petals, with clear margin all
+  round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not make this one olive, drab, matte-green or industrial. That is the
+  OTHER Wire-Bound Cantor. This one is black lacquer, bone white and red.
+- Do not give it thick ribbed conduits, metal collars, bolted couplings or
+  plugged sockets. Those belong to the other one.
+- Do not give it a bare gaunt human torso with visible ribs. The torso here is
+  shell, not skin.
+- Do not render the red as glowing, blooming, blurred or neon. Flat pure red
+  lines with hard edges.
+- Do not use gradients, soft shading, airbrushing, specular highlights, wet
+  gloss or painterly texture anywhere, however much IMAGE A has them. Flat cel
+  colour with hard edges.
+- Do not put a ring halo above or behind the head. The halo is the red circle
+  on the chest.
+- Do not give the face eyes or a mouth. The eyes are on the lower body.
+- Do not draw actual flowers, roses, lilies or botanical detail. These are
+  torn plates, not petals from a plant.
+- Do not add clothing, armour, weapons or gear.
+- Do not let it sprawl sideways or fill the frame with trailing cables.
+- Do not draw a dark background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

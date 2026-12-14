@@ -1,0 +1,100 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is Brit - copy her hair, her headset, her clothes and her colours
+exactly from it. IMAGE B is the cast style reference - match its line weight,
+flat cel shading and outline colour exactly.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+- A young woman, SIX HEADS TALL, her head about 17% of her total height.
+  Adult proportions, just SMALL - she is short, not chibi and not a child.
+- SLIM AND LONG-LIMBED. Narrow shoulders, thin arms, long legs. Light.
+
+===========================================================================
+HER HAIR - it is half the drawing, so get it right
+===========================================================================
+- VERY LONG, hanging well past her waist, and MESSY: loose uneven strands
+  escaping everywhere, flyaways standing up from the crown, nothing tidy.
+- Mostly WHITE-SILVER, shot through with streaks of SOFT LAVENDER-PURPLE that
+  run the length of the strands - not dyed tips, not a gradient, but individual
+  purple strands mixed in among the white ones.
+- A ragged fringe falling into her eyes, with strands crossing her face.
+
+===========================================================================
+HER HEADSET - clamped on, and it is always on
+===========================================================================
+- A DARK GREY MECHANICAL HEADSET clamped over ONE ear and the side of her
+  head, part headphone and part visor mount, with panel lines and small vents.
+- A short arm reaches forward from it toward her eye but stops short of
+  covering it, carrying two or three TINY GREEN INDICATOR LIGHTS.
+- Her hair is pushed up and out of shape where the headset grips it.
+
+===========================================================================
+HER CLOTHES - copy IMAGE A
+===========================================================================
+- An OVERSIZED BLACK CROPPED HOODIE, loose and slouchy, sleeves long enough to
+  swallow her hands at the cuff, hem cut short so her midriff is bare.
+  The hood and the inside of the cuffs are lined in BRIGHT YELLOW, which shows
+  wherever the fabric turns back.
+- Dark fitted shorts, with GREY PANELS at the hips carrying scrawled dark
+  graffiti-like marks - shapes only, not readable letters.
+- Narrow BLACK SUSPENDER STRAPS hanging loose down her thighs from the
+  waistband, not over her shoulders. One has a small metal fitting on it.
+- TALL WHITE BOOTS reaching over the knee to mid-thigh, smooth and glossy,
+  with a slim raised heel and a dark sole.
+- Bright GREEN eyes, visible through the fringe.
+
+===========================================================================
+THE PHONE - she never looks away from it
+===========================================================================
+- She holds a PHONE up in ONE HAND, near chest height, close to her face, and
+  her eyes are LOCKED ON IT. She is not looking at the viewer and never does.
+- Keep her face visible and readable past the phone and the fringe. Do not let
+  the phone cover her face.
+- Her other hand hangs loose at her side, fingers half-curled, forgotten.
+- THE SCREEN IS TIME-DAMAGED, and this is the important part. It does not
+  show a normal display. It shows:
+  - the whole image GHOSTED AND DOUBLED, as though two moments are on screen
+    at once, offset from each other
+  - faint CLOCK FACES overlapping each other at different angles, their hands
+    pointing different ways
+  - a pale smeared streak dragging across the glass, like a frame that never
+    finished
+  The screen glows a cold pale cyan-white and lights her face and chin from
+  below. No readable text, no numbers, no letters, no app icons.
+- Her expression is SLACK AND ABSORBED. Lips slightly parted, eyes wide and
+  unfocused, brows flat. Not happy, not sad, not surprised - simply gone.
+  She has been standing like this for a long time.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer, weight settled onto one hip
+  so she looks slouched and idle, head tipped slightly down toward the phone.
+  Not a side view, not a three-quarter view, not mirrored, not an action pose.
+- The whole figure visible from the top of her hair to the soles of her boots,
+  WITH THE FULL LENGTH OF HER HAIR INSIDE THE IMAGE, and clear margin all
+  round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no
+  background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not make her look at the viewer. Her eyes stay on the screen.
+- Do not give her a cheerful, cute, smug or surprised expression. She is slack
+  and absorbed and barely present.
+- Do not tidy her hair. It is long and messy with flyaways.
+- Do not make the purple a dip-dye or a gradient. It is individual lavender
+  strands mixed through the white.
+- Do not put the headset over both ears, and do not cover her eye with it.
+- Do not lengthen the hoodie to cover her midriff, and do not lose the yellow
+  lining.
+- Do not put the suspender straps over her shoulders. They hang down her
+  thighs.
+- Do not draw a normal phone screen. It is ghosted, doubled, with overlapping
+  clock faces and a smeared streak.
+- Do not write readable text, letters, numbers or app icons anywhere.
+- Do not add a background, a shadow, a ground line or a second figure.

@@ -1,0 +1,116 @@
+Two sprite sheets for a 16-frame looping idle animation of TWO characters standing
+together. IMAGE A is Cole. IMAGE B is Mira. IMAGE C is the cast style reference —
+match its line weight, flat cel shading and outline colour exactly.
+
+===========================================================================
+DO NOT CHANGE ANY OF THESE, IN ANY FRAME
+===========================================================================
+- Cole is 3 heads tall. His head is 1/3 of his total height. Not 4 heads, not 5.
+- Mira's total height is 90% of Cole's. Her crown reaches his eyebrows.
+- MIRA HAS NO NECK. Her green hair and her raised white collar form ONE unbroken
+  mass from the crown of her head to her shoulders. Do not draw a neck. Do not
+  lower her collar. Her lower face stays inside the collar in every frame.
+- Cole's RED MECHANICAL ARM IS NOT ATTACHED TO HIM. It floats, separated from his
+  shoulder by a visible gap, in all 16 frames. Never join it to his body.
+- Cole's other arm carries an ORANGE FLAME at the hand. The flame is always lit.
+- Cole holds a REVOLVER. Mira carries NO weapon.
+- Mira's white lab coat has CYAN trim. Her floating holo panels are flat cyan
+  rectangles with no readable text. Her halo is a ring of SEPARATE CYAN DASHES,
+  never a solid ring.
+- Both characters face DEAD-ON toward the viewer the whole time. Their bodies
+  rotate and twist but neither ever turns to a side view or a back view, and
+  neither is ever mirrored.
+- The ground line is at the SAME height in all 16 cells. Both characters' feet
+  rest on it (except where a frame says one foot is lifted).
+- The pair's scale never changes. The camera never moves, zooms or tilts.
+- Mira stands on the LEFT of the pair as the viewer sees it, Cole on the RIGHT,
+  until frame 10. Do not swap them before then.
+
+===========================================================================
+SHEET FORMAT — both sheets identical
+===========================================================================
+- Pure white background, #FFFFFF, nothing else behind the figures.
+- 2 rows x 4 columns = 8 equal rectangular cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Generous margin inside every cell. No part of either figure, and no floating
+  arm, holo panel, flame or glitch band, may touch or cross a cell edge.
+- Do not draw a floor, a shadow, a horizon, a platform or a background prop.
+- Both characters appear in every single cell.
+
+===========================================================================
+SHEET 1 — frames 1 to 8
+===========================================================================
+The two of them fumble, then settle, then Mira aims him at something.
+
+1. Both off balance. Cole is up on his right foot alone, torso tipped toward Mira,
+   revolver hand swung out wide. Mira is mid-stumble leaning AWAY from him, one arm
+   out for balance. Her holo panels are scattered at crooked angles. Her halo
+   dashes are uneven.
+2. Cole plants his second foot too hard, knees bent at different depths. Mira
+   over-corrects and leans the opposite way. Panels still swinging.
+3. The lowest point. Both half-crouched, shoulders uneven, Cole's floating red arm
+   drifting out of position behind him. Mira's coat hem still settling.
+4. They catch it. Cole squares his shoulders and levels his feet. Mira straightens,
+   her coat falls, and her halo dashes come even for the first time.
+5. A PROPER STANCE, HELD. Cole braced, feet level, revolver held low at his hip,
+   flame arm steady. Mira upright at his left, her holo panels locked into a tidy
+   arc around her, halo fully even.
+6. Mira winds up: her elbow leads, her hand is not yet extended, and her head
+   turns toward the viewer's right. Cole is still, watching her.
+7. MIRA POINTS. Her arm is fully extended past Cole toward the viewer's RIGHT,
+   index finger out. One of her holo panels snaps around to the same bearing like
+   a targeting readout. Cole's head is just beginning to track that way.
+8. Cole's head and shoulders rotate to the right and the revolver starts to swing
+   up. Mira holds the point exactly as in frame 7.
+
+===========================================================================
+SHEET 2 — frames 9 to 16
+===========================================================================
+Cole aims, Mira glitch-steps behind him and encourages him, they high five, and
+the high five itself knocks them back into the fumble.
+
+9.  COLE AIMS. The revolver is up and level along the bearing Mira is pointing
+    along. His aiming arm is locked. His flame arm is tucked back as a
+    counterweight. His eyes are bright violet. Mira still points, holding the line.
+10. MIRA GLITCHES OUT. Her figure tears apart into HORIZONTAL SCAN BANDS that are
+    offset sideways from one another, and a flat cyan after-image of her is left
+    standing where she was. Her pointing arm is the last part of her still solid.
+    This is a signal-replay effect, not smoke and not sparkles. Cole has not
+    noticed and is still aiming exactly as in frame 9.
+11. MIRA REAPPEARS BEHIND COLE, at his left shoulder from the viewer's side,
+    assembling out of the same horizontal scan bands, with a thin bright cyan
+    seam where she arrived. A faint ghost outline of her still hangs at her old
+    position. Cole is still aiming.
+12. THE PAT. Mira's palm lands flat on Cole's back between his shoulder blades,
+    with a small cyan impact ring at the contact point. Cole's aim jolts and his
+    shoulders rise.
+13. Her hand lifts off. Cole's posture softens, the revolver drops out of aim, and
+    there is the first hint of a smile on him.
+14. Cole turns his head back over his left shoulder to look at her. His DETACHED
+    RED ARM floats up over that same shoulder on its own, palm open and waiting.
+    Mira is raising her hand to meet it.
+15. THE HIGH FIVE. Mira's palm meets the floating red hand ABOVE AND BEHIND Cole's
+    shoulder, with a bright cyan-and-orange flash at the contact point. Cole is
+    twisted hard around, his weight up on one foot, his revolver swung out wide
+    and pointing at nothing.
+16. THE RECOIL. The impact has run back into Cole's shoulder and spun him. He is
+    off his footing, his flame arm flaring as he grabs for balance, his torso
+    tipped toward Mira. Mira is knocked back a half-step, laughing down into her
+    collar, her panels scattering and her halo dashes ragged again.
+
+Frame 16 must leave both of them in almost exactly the off-balance posture of
+frame 1, so that the animation loops without a visible jump.
+
+===========================================================================
+REFUSALS — do none of these
+===========================================================================
+- Do not make them look competent in frames 1-3 or 16. The fumbling is the point.
+- Do not put a weapon, a tool or a clipboard in Mira's hands.
+- Do not attach Cole's red arm to his shoulder.
+- Do not give Mira a visible neck or expose her mouth and chin.
+- Do not render the glitch as smoke, sparkle, magic circle, lightning or portal.
+  It is horizontal scan-band displacement with a lingering flat cyan copy of her.
+- Do not add a second Mira as a character. The after-images in frames 10 and 11
+  are flat, featureless cyan silhouettes, not drawn figures.
+- Do not change the pair's size, the camera, or the ground line between cells.
+- Do not add text, numbers, borders, gridlines, backgrounds or shadows.

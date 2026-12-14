@@ -1,0 +1,75 @@
+REPAINT THIS IMAGE. Do not generate a new character.
+
+Almost all of it is right. KEEP: his face, hair, the white streak, the hidden
+eye, the violet eye, the cyan earring, the tan coat and its buckles, the
+maroon high-necked top, the dark trousers, the heavy boots, the belt, the
+TWINRETURN hilt at his hip with its cyan shard, the dark power gauntlets, the
+green verdant threading showing on his left shin, his proportions, his square
+dead-on stance, the line weight, the shading and the white background.
+
+THREE FIXES. Change nothing else.
+
+===========================================================================
+FIX 1 - THE RAIL GUN LIVES ON HIS BACK, NOT IN HIS HAND
+===========================================================================
+He only holds it when he draws it, and he has not drawn it.
+- TAKE THE RAIL GUN OUT OF HIS HAND. His right hand hangs empty at his side,
+  fingers relaxed and slightly curled, exactly like his left.
+- MOUNT IT ACROSS HIS BACK, on a hard dorsal rack over the coat, angled so
+  it reads clearly from the front: the long spear-like barrel rising past
+  ONE SHOULDER and the grip end showing past the OPPOSITE HIP. Both ends
+  must be visible against the white, clear of his outline - if it sits flat
+  behind him it disappears and the drawing has no rail gun in it.
+- Keep it exactly as drawn otherwise: carbon-black faceted body, the long
+  thin blade-like barrel, the violet-magenta energy seam running its length
+  and the small circular magenta ports.
+
+===========================================================================
+FIX 2 - IT IS WIRED INTO HIM AT THE WRIST
+===========================================================================
+The weapon is not carried, it is CONNECTED.
+- A BUNDLE OF CABLES runs from the INSIDE OF HIS RIGHT WRIST, where the
+  power gauntlet meets his sleeve, up along the outside of his arm and over
+  his shoulder to the rail gun on his back.
+- Three or four separate dark cables twisted loosely together, with a metal
+  collar or clamp where they enter the wrist port and another where they
+  enter the weapon. They are slack, not taut - they hang in soft curves and
+  move with him.
+- A faint violet-magenta glow runs INSIDE the cables, the same colour as the
+  weapon, strongest near the gun and fading toward his wrist. It should read
+  as the gun being fed from him.
+- The cables are PART OF HIM. They enter the wrist cleanly, flush, no wound
+  and no bare flesh - the gauntlet port is where they live.
+
+===========================================================================
+FIX 3 - THE AXE SITS TOO FAR OUT, AND IT HAS NO BOOSTER
+===========================================================================
+- BRING IT IN CLOSE. Right now it floats off at arm's length with a wide gap
+  of empty space between it and him. Move it so the floating gauntlet hovers
+  JUST OFF HIS SHOULDER - near enough to read as his, with only a small gap
+  of white between the gauntlet and his arm. Still no arm, no cable and no
+  contact joining them, but close.
+- IT IS AN ENGINE AXE AND THE ENGINE SHOULD BE OBVIOUS. The brass-and-blue
+  cylinder at the throat is the BOOSTER and it is currently a small fitting.
+  Build it into a real thruster: a thick cylindrical housing with a FLARED
+  NOZZLE opening away from the blade, a ribbed heat shroud around it,
+  exhaust vents cut into the collar, and dark heat-staining burnt into the
+  metal around the mouth. It is what drives the swing.
+- Keep the rest of the axe as drawn: the broad squared head with the two
+  circular cut-outs, the blue-and-gold optic disc, the gold rings on the
+  haft, the long haft, and the spiked black gauntlet gripping it.
+- The axe stays at or below the top of his hair.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not put the rail gun back in his hand or leave his hand holding
+  anything. Both hands empty.
+- Do not hide the rail gun flat behind his body - both ends stick out.
+- Do not run the cables to his chest, neck or back of the head. Wrist only.
+- Do not draw a wound, an open port or bare flesh where the cables enter.
+- Do not connect the floating gauntlet to him. Close, but not touching.
+- Do not fire the booster, and do not draw flame, exhaust or thrust. It is
+  idle - only the hardware shows.
+- Do not change his face, hair, coat, boots, stance or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.

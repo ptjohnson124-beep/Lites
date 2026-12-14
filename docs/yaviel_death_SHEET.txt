@@ -1,0 +1,114 @@
+ONE sprite sheet: an EIGHT-FRAME DEATH, played once, not looped. EIGHT CELLS
+in one row, evenly spaced, same size, in order left to right.
+
+IMAGE A is YAVIEL, already drawn and approved. That exact drawing is CELL 1.
+Copy it - the build, the palette, the proportions, every piece of gear.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+===========================================================================
+WHAT THIS IS
+===========================================================================
+She is beheaded by something that never enters the frame, and her body does
+not stop. A graft in her chest runs her circulation on its own for six
+minutes after she dies - it is the one piece of her the people who took her
+apart left in, because removing it would have ended their experiment. So the
+machinery keeps working on a body that has no one in it.
+
+THE CAMERA DOES NOT LOOK AT THE WOUND. The horror here is the amber light
+still glowing in her chest while she falls, not the neck. Compose it so the
+neck is never the subject and never clearly visible.
+
+===========================================================================
+HARD LIMITS ON HOW IT IS DRAWN - these are not suggestions
+===========================================================================
+- NO BLOOD SPRAY, NO ARC, NO SPATTER, NO POOL, NO DROPS.
+- NO ANATOMY AT THE CUT. No flesh detail, no bone, no tissue, no interior.
+- THE NECK IS OCCLUDED AT EVERY MOMENT IT WOULD BE VISIBLE: her long hair
+  swings across it, her tall standing collar is in the way, or her shoulder
+  is between it and the viewer. Where nothing covers it, the cut reads as a
+  FLAT DARK SHAPE inside the collar and nothing more.
+- HER HEAD IS NEVER DRAWN SEPARATED FROM HER BODY IN THE FRAME. It leaves
+  upward past the top edge of the cell in a blur and does not come back.
+  Never show it lying anywhere, never show it falling, never show her face
+  after cell 2.
+- NO WEAPON, NO ATTACKER, NO ARM, NO BLADE enters the picture at any point.
+  Whatever did this is outside the frame in every cell.
+- Keep it in the cast's flat cel style. No realism, no rendered gore.
+
+===========================================================================
+WHAT NEVER CHANGES
+===========================================================================
+- The camera never moves, zooms or tilts. Every cell is framed identically.
+- She does not travel sideways. Her centre line stays put; she goes DOWN.
+- Pure white background #FFFFFF, in every cell. No floor, no shadow, no
+  ground line, no text, no frame, no border, no gutters, no dividing lines.
+- The coil rifle and the sword stay crossed on her back the whole way down,
+  and they land with her. They are heavy and they drag her.
+- THE AMBER GLOW AT THE CENTRE OF HER CHEST NEVER DIMS, NEVER FLICKERS AND
+  NEVER GOES OUT. Not in any cell. It is the same soft warm amber in cell 8
+  that it is in cell 1. This is the point of the whole sheet.
+
+===========================================================================
+THE EIGHT CELLS
+===========================================================================
+1. HOME. Exactly IMAGE A, traced. Standing, dead-on, pistol muzzle-down in
+   her right hand, flat stare. Nothing has happened yet.
+
+2. THE ONLY FRAME WITH ANY FORCE IN IT. Her head snaps up and back, hard,
+   and her whole long mane of hair is thrown up and forward across the top
+   of the cell by the motion. Her face is already mostly hidden behind the
+   flying hair - you catch the mask and nothing more. Two or three gold
+   shards near her shoulder are knocked out of their orbit.
+
+3. SHE IS GONE AND THE BODY IS STILL STANDING. The head has left the frame
+   upward; the hair that was thrown up is still in the air, drifting, a
+   curtain hanging across where her neck and shoulders are. Below it her
+   body is UNCHANGED from cell 1 - same stance, same weight on both feet,
+   the pistol still held muzzle-down, the fingers still closed on the grip.
+   Nothing has slackened yet. The amber is steady. The arm nodes still
+   pulse. It does not know.
+
+4. THE FIRST THING TO FAIL IS HER GRIP. Her right hand opens and the pistol
+   falls - drawn a little below her hand, in the air, tilting. Her arm is
+   still up where it was. The hair is beginning to settle. Still standing.
+
+5. THE KNEES GO. Her legs buckle and she drops straight down, maybe a
+   quarter of her height, shoulders still level, arms hanging loose and
+   lagging behind the fall. The scrap leg on one side folds the wrong way at
+   the knee cuff. The weapons on her back begin to tip her backwards.
+
+6. THE WEIGHT TAKES HER. The crossed rifle and sword drag her over; she is
+   folding down and back, head-end lower than her hips, hair spread out
+   across the white. The pistol has reached the ground.
+
+7. DOWN. Her body comes to rest on its side, knees drawn up a little, one
+   arm underneath her and the other across her chest. Her hair covers her
+   shoulders and the top of her entirely - a dark mass with no features in
+   it. The rifle and sword are pinned under and across her, still crossed.
+
+8. STILL RUNNING. Identical to cell 7, settled - no motion left anywhere in
+   her. The only things alive in the picture:
+   - the AMBER GLOW in her chest, as steady and as bright as cell 1, showing
+     faintly through her clothes and through the hair lying over her;
+   - the RED NODES in her right arm, still pulsing in their slow out-of-
+     phase cycle;
+   - the GOLD CANTICLE ARCS still crawling along the blade across her back,
+     still writing;
+   - three or four gold shards still drifting slowly above her.
+   Everything she was made of is still working. She is not in it.
+   THIS CELL IS ALSO HER RESTING DEAD POSE, so it must read correctly as a
+   still image on its own.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw blood in any form.
+- DO NOT draw the cut, the neck interior, or any anatomy.
+- DO NOT draw her severed head anywhere in any cell.
+- DO NOT show her face after cell 2.
+- DO NOT bring a weapon, a hand, an arm or an attacker into the frame.
+- DO NOT let the amber chest glow dim, flicker or go out at any point.
+- DO NOT move the camera or slide her sideways. She goes straight down.
+- DO NOT separate the rifle and sword from her back.
+- DO NOT add a background, a shadow, a ground line, text or a border.

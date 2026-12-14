@@ -1,0 +1,106 @@
+A single ritual mask, shown straight on, as flat line-art illustration.
+One object only. No person, no face behind it, no body.
+
+IMAGE A is VERGIL'S MASK. This is YAVIEL'S MASK, and the two are a MATCHED
+PAIR from the same ritual set. Copy from IMAGE A exactly:
+  - the presentation: flat line-art, clean visible ink outlines, almost no
+    shading, no gradients, no texture, no rendering
+  - the gold accent colour, and the exact same ink line weight
+  - BUT NOT HIS BODY COLOUR. HIS MASK IS PLUM-VIOLET. HERS IS A DEEP
+    NAVY BLUE - clearly and obviously blue, not purple, not black. It
+    is the one colour the two masks do not share, and it must read as
+    blue at a glance. Shade it the way his is shaded: one flat darker
+    navy for the recessed facets, nothing more.
+  - the dark olive vertical banner behind it, same proportions, with the
+    mask centred on it
+  - a small white line-art glyph at the bottom of the banner
+
+Everything about the mask's SHAPE is different, and the differences below
+are the point. His is a creature. Hers is an instrument.
+
+===========================================================================
+THE SHAPE
+===========================================================================
+TALL AND NARROW - clearly TALLER THAN IT IS WIDE. His is broad and squat;
+hers is elongated. A long shield that tapers to a blunt point at the chin.
+
+AT THE TOP, TWO HARD SPIKES rise from the upper corners and SWEEP BACKWARD
+AND OUTWARD, straight and sharp, like a pair of blades. Where his mask has
+soft rounded lobes, hers has spikes. They are the longest things on it.
+
+The edges are HARD AND MACHINED - straight runs and crisp corners, cut
+rather than grown. No soft swells, no organic bulges, no shell lobes.
+
+===========================================================================
+THE SURFACE - CONCENTRIC RINGS
+===========================================================================
+Where his mask has straight horizontal slots stacked across it, hers has
+CONCENTRIC RINGS - ripples spreading outward from a single point set LOW
+AND OFF-CENTRE, toward the lower right of the mask.
+
+  - Five or six rings, drawn as fine raised ridges, each a complete loop
+    around the one inside it, pushed out of true by the mask's outline.
+  - EACH RING IS CUT BY THIN RADIAL SLOTS - short straight gaps running
+    outward from the centre point, breaking every ring into segments, the
+    way a speaker grille or a sound baffle is cut.
+  - The rings are DENSE AND TIGHT near the centre point and spread wider
+    apart toward the edges of the mask.
+
+It should read as a frequency spreading across a plate.
+
+===========================================================================
+THE APERTURES
+===========================================================================
+His mask has two small symmetrical eye-dots. Hers has a VERTICAL COLUMN OF
+THREE APERTURES running down the UPPER LEFT SIDE of the mask only.
+
+  - Graduated: the top one largest, the middle smaller, the bottom smallest.
+  - Each is a clean round hole with a FINE GOLD RIM.
+  - THE RIGHT SIDE OF THE MASK HAS NONE. It is blank there.
+
+The asymmetry is deliberate. Do not mirror them.
+
+===========================================================================
+THE MOUTH - THERE ISN'T ONE
+===========================================================================
+This is the most important inversion, so draw it carefully.
+
+His mask has an open mouth full of blunt gold teeth. HERS HAS NO MOUTH AND
+NO OPENING OF ANY KIND. The lower third is a single solid unbroken plate.
+
+Across that plate runs A BAND OF GOLD STITCHING - a neat horizontal row of
+fine gold wire sutures sewing the plate shut, each a short gold stroke
+crossing a hairline seam, with the small puncture points visible at both
+ends of every stitch. Eight to ten stitches, evenly spaced, running the
+full width.
+
+The seam under the stitches is drawn as a thin dark line, closed. Nothing
+behind it, nothing showing through, no gap, no teeth.
+
+A mouth sewn shut in gold, where his has a mouth of gold.
+
+===========================================================================
+THE BANNER GLYPH
+===========================================================================
+Small, white, line-art only, centred at the bottom of the olive banner, in
+the same position and at the same scale as the glyph in IMAGE A.
+
+Draw it as: a single vertical stroke, crossed by THREE SHORT HORIZONTAL
+BARS that get shorter from top to bottom, with a small open RING sitting at
+the top of the stroke. Thin even line weight. Abstract.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw a face, a head, a person or a body. The mask alone.
+- DO NOT give the mask a mouth, teeth, a jaw, a gap or any opening in the
+  lower third.
+- DO NOT make it wider than it is tall.
+- DO NOT give it soft rounded lobes or an insect-shell outline.
+- DO NOT draw straight horizontal slots across it - the rings are curved.
+- DO NOT mirror the three apertures onto the right side.
+- DO NOT centre the ring pattern - its origin sits low and off to one side.
+- DO NOT make the mask purple, plum or violet. It is NAVY BLUE.
+- DO NOT use gradients, soft shading, airbrushing, texture or rendering.
+- DO NOT change the banner colour, the banner shape or the layout.
+- DO NOT write readable text, letters or numbers anywhere.

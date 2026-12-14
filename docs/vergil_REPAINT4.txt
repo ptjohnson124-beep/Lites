@@ -1,0 +1,82 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is the drawing to repaint.
+IMAGE B is the RAIL GUN reference - copy the weapon from it part for part.
+Ignore the handwriting, the arrows and the small inset drawings.
+
+KEEP: his face, hair, white streak, hidden eye, violet eye, cyan earring,
+tan coat, maroon high-necked top, dark trousers, heavy boots, belt, the
+TWINRETURN hilt at his hip, the dark power gauntlets, the green verdant
+threading on his left shin, his proportions, his stance, the line weight,
+the shading and the white background.
+
+THREE FIXES.
+
+===========================================================================
+FIX 1 - THE RAIL GUN IS FAR TOO SHORT. IT LOOKS LIKE A TOY.
+===========================================================================
+- MAKE IT AS LONG AS HE IS TALL. Measure it against him: the weapon from
+  the tip of its longest prong to the end of its swept tail should be
+  roughly the distance from the top of his head to the soles of his boots.
+  Right now it is about half that and it reads as a prop.
+- Keep its build exactly as in IMAGE B and as already drawn: the three slim
+  BLADE PRONGS of different lengths layered over one another, the magenta
+  energy running between them, the compact faceted body with the small grip
+  and trigger about a third of the way back, the two circular magenta
+  ring-ports, the swept notched tail. It is correct - it is only too small.
+- Lengthening it means the BLADE ASSEMBLY gets longer. The body and grip
+  stay compact. Do not scale the whole thing up evenly into a cannon.
+
+===========================================================================
+FIX 2 - NO STRAP, NO HARNESS, NO SATCHEL. THE WIRES HOLD IT.
+===========================================================================
+- DELETE the dark shoulder strap. Nothing is buckled to him and nothing is
+  slung on him.
+- THE VIOLET CABLES ARE THE ONLY THING HOLDING THE RAIL GUN. They run out
+  of his wrist, up the arm, over the shoulder, and into the weapon - and the
+  weapon HANGS IN THE AIR from them, floating just off his back at the
+  angle it already sits.
+- Draw a visible gap of white between the rail gun and his body. It is not
+  resting on him, not touching his coat, not clipped anywhere. The cables
+  are taking its weight and the slack in them shows it: they pull slightly
+  straighter where the weight hangs and stay loose elsewhere.
+
+===========================================================================
+FIX 3 - THE AXE IS ADRIFT. WIRE IT TO HIM TOO.
+===========================================================================
+The axe is parked out in empty space with nothing connecting it to him, so
+it reads as a separate object that happens to be nearby. Same solution as
+the gun.
+- RUN A SECOND BUNDLE OF VIOLET CABLES from his OTHER wrist, up that arm and
+  over that shoulder, to the floating gauntlet. Same look as the first set:
+  three or four dark cables loosely twisted, metal collars where they enter
+  the wrist and the gauntlet, violet glow inside them, hanging in slack
+  curves. Now both weapons are held the same way and the picture makes
+  sense.
+- BRING THE AXE IN CLOSER. Move the whole assembly toward him so the
+  gauntlet hovers just off his shoulder with only a small gap of white
+  between them. Close the dead space.
+- FIX THE GRIP. The gauntlet currently dangles BELOW the haft like it is
+  hanging off it. It should CLOSE AROUND the haft from above and behind,
+  fingers wrapped over the top, carrying the axe rather than swinging from
+  it.
+- Keep the axe itself exactly as drawn: the broad squared head, the circular
+  cut-outs, the blue-and-gold optic disc, the brass booster with its flared
+  nozzle and ribbed shroud, the gold rings on the haft.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not scale the rail gun up evenly into a cannon. The blade assembly
+  lengthens; the body and grip stay small.
+- Do not draw its front as one solid blade. THREE prongs of different
+  lengths.
+- Do not put a strap, harness, sling, satchel or buckle anywhere on him.
+- Do not rest either weapon against his body. Both hang clear, held by
+  cables.
+- Do not put either weapon in his hands. Both hands stay empty.
+- Do not run cables across his chest or behind his neck. One wrist to the
+  matching shoulder on each side.
+- Do not draw a wound or open port where the cables enter the gauntlets.
+- Do not change his face, hair, coat, boots, stance or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.

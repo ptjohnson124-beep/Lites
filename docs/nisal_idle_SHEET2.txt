@@ -1,0 +1,109 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of a single
+character, standing still. This is the SECOND HALF of a loop whose first half
+already exists.
+
+IMAGE A is Nisal, already drawn and approved. This exact drawing - the stance,
+the sack, the blade, the phone - is the home pose. Copy him from it.
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour.
+
+IMAGE C IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match it
+exactly - line weight, colours, sizes, and the ground line. THE TOP-LEFT CELL
+OF IMAGE C IS FRAME 1, and the last cell of this new sheet, frame 16, must be
+a near-copy of it. Look at it before you draw anything.
+
+He is a scavenger reading old messages from someone who is gone. He is tired
+and he has been standing here a while. Almost nothing about him moves.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- HIS FEET stay in the same two spots on the ground. He never steps, shifts
+  his weight, leans or turns. His body stays square to the camera.
+- He faces DEAD-ON toward the viewer. No side view, no three-quarter view, no
+  mirroring.
+- THE SACK NEVER MOVES AT ALL. Not a fold, not a wrinkle, not a shift. It is
+  far too heavy to stir on its own and it is simply sitting there. Draw it
+  identically in every cell.
+- THE BLADE'S HAFT stays planted in exactly the same spot on the ground, at
+  the same angle, held in the same hand at the same height. The weapon does
+  not lift, tilt, turn or swing.
+- The rope over his shoulder, his shirt, his trousers, his boots and the dark
+  PORTS below his collarbone are identical in every frame.
+- His hair does not blow around. It sits as it does in IMAGE A.
+- The ground line matches IMAGE C in all 8 cells. The camera never moves.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE C
+===========================================================================
+Frame 8, the last cell of IMAGE C: he has lowered the phone to his waist and
+is looking out past it at nothing, head up, face blank. His second mechanical
+breath is rising. The blade's solid/translucent boundary has crept to its
+highest point and the glow is at its brightest. He has NOT put the phone away.
+
+This sheet is him not putting it away.
+
+===========================================================================
+WHAT MOVES
+===========================================================================
+1. HIS BREATHING, mechanical and perfectly even - the second of the two
+   identical breaths peaks around frame 10 and falls, and he is back to the
+   lowest point of frame 1 by frame 16. No variation, no deep breath, no sigh.
+2. THE BLADE. Its solid/translucent boundary now CREEPS BACK DOWN, and the
+   cold glow dims with it, so that by frame 16 both are exactly where they
+   were in frame 1. Motes of light keep drifting inward toward the unfinished
+   edge throughout.
+3. THE PALE RIBBON on the haft finishes its slow drift and is back exactly
+   where it started by frame 16.
+4. THE PHONE comes back up, described per frame below.
+
+===========================================================================
+SHEET FORMAT - identical to IMAGE C
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 9 TO 16
+===========================================================================
+9.  He is still looking out at nothing, phone down at his waist, unmoved from
+    frame 8. The pause is holding. Breath rising.
+10. STILL NOTHING. He has not put it away and he has not looked back at it.
+    This is the longest he goes without doing either. Breath at the top of the
+    second one.
+11. HE GIVES IN. The phone starts coming back UP - elbow lifting, forearm
+    rising - and his head begins to tip back down toward it.
+12. The phone is up at his chest again and his head is most of the way down.
+    His eyes have found the screen. Breath falling.
+13. He is reading again. Phone back where it was in frame 1, head fully down,
+    eyes on the cracked glass. His thumb is not on the screen yet.
+14. His THUMB COMES BACK TO THE GLASS and settles on it, ready to scroll
+    again. Breath low.
+15. Settled. Reading. Thumb resting on the screen. Breath at its lowest.
+    Nothing moves now but the blade and the ribbon.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE C. Head down, eyes on the
+    screen, thumb resting on the glass, breath at its lowest, the blade's
+    boundary and glow back exactly where they were, the ribbon back where it
+    started. The ONLY difference from that cell is that the message bubbles
+    behind the cracks sit a few pixels lower, because he has scrolled since.
+    Draw this frame by copying the top-left cell of IMAGE C and changing only
+    that.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let him step, lean, shift his weight or turn his body.
+- Do not move the sack. Not at all, in any frame.
+- Do not move, lift, tilt or swing the blade. Only its manifestation changes.
+- Do not make the blade fully solid or fully transparent at any point.
+- Do not give him an expression, and do NOT make frames 9 and 10 look sad,
+  wistful or meaningful. His face does not change. The stillness carries it.
+- Do not make his breathing irregular, deep or heavy, and do not give him a
+  sigh. It is small, even and mechanical.
+- Do not show readable text, letters or numbers on the phone screen.
+- Do not put the phone away, pocket it, or drop it. He never does.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

@@ -1,0 +1,72 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is Vergil and he is almost finished. KEEP everything: his face,
+hair, the white streak, the fringe over one eye, the violet eye, the cyan
+earring, the tan coat with its buckles, the maroon high-necked top, the dark
+trousers, the heavy boots, the power gauntlets, the verdant green threading
+on his left leg, his proportions, his stance, the axe behind his head with
+its gauntlet at his shoulder and the haft running off the frame, the rail
+gun's prongs past his shoulder, the cable, the line weight, the shading and
+the white background.
+
+IMAGE B shows HOW HE SHOULD HOLD THE SWORD. Copy the grip from it, nothing
+else - not the character, not his clothes, not his sword's design.
+
+THREE SMALL FIXES.
+
+===========================================================================
+1 - SHOW MORE OF THE BURN
+===========================================================================
+The ruined side of his face is barely readable. Open it up a little.
+- Part the fringe slightly more on that side so MORE OF THE SCAR SHOWS: a
+  deep, badly healed burn running down through the brow and across the
+  cheekbone, raised and discoloured, the skin pulled tight and shiny around
+  it, with a ragged edge where it fades into clean skin.
+- Make it clearly a BURN - mottled, uneven, with the texture of skin that
+  melted and set wrong - not a clean sword cut.
+- STILL DO NOT LIFT THE FRINGE OFF THE EYE. The eye underneath stays hidden.
+  No open wound, no blood, no socket, no anatomy. More scar, same secret.
+
+===========================================================================
+2 - HE HOLDS THE SHEATH AT ITS MIDDLE
+===========================================================================
+Right now he grips it up near the mouth. He should carry it the way the
+figure in IMAGE B carries his.
+- MOVE HIS HAND DOWN TO THE MIDDLE OF THE SCABBARD, closed around it at
+  roughly its halfway point, fingers wrapped over the top of the sheath.
+- The sword hangs nearly VERTICAL in that grip, the wrapped hilt and the
+  gold mechanism block standing ABOVE his fist, the tip hanging BELOW it,
+  close to his leg.
+- Relaxed and casual - carried, not readied. The arm stays loose at his
+  side, elbow slightly bent.
+- THE BLADE IS STILL NEVER DRAWN. The sheath is closed. No blade, no energy,
+  no light leaking from it.
+
+===========================================================================
+3 - THE AXE HAS THE WRONG COLOURS
+===========================================================================
+It has gone pale and gold-plated, like ceremonial armour. It is a heavy
+industrial tool.
+- THE HEAD IS DARK: near-black charcoal grey steel, flat and matte, with
+  panel seams and exposed bolts. NOT pale grey and NOT gold-trimmed.
+- CUT THE GOLD BACK HARD. Gold appears in only two places: the THREE NARROW
+  BANDS around the haft, and the BRASS BOOSTER housing hanging below the
+  throat. Nowhere else - no gold edging on the blade, no gold rings around
+  the cut-outs, no gold plating on the head.
+- THE OPTIC DISC at the throat is BLUE - a pale blue lens in a plain brass
+  bezel, and it is the only blue on the weapon.
+- THE HAFT is the same dark charcoal as the head.
+- Keep its shape, its size, its position and the gauntlet exactly as drawn.
+  Only the colours change.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not lift the fringe or reveal the eye beneath it.
+- Do not draw blood, an open wound, a socket or anatomy on his face.
+- Do not unsheath the sword or draw a blade.
+- Do not move his hand back up to the mouth of the sheath.
+- Do not move, resize or re-angle the axe, the gauntlet or the rail gun.
+- Do not add gold to the axe head or blade.
+- Do not change his face, hair, coat, boots, stance or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.

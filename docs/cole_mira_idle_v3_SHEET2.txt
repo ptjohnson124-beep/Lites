@@ -1,0 +1,125 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of two characters
+standing TOGETHER, pressed close. This is the SECOND HALF of a loop whose
+first half already exists.
+
+IMAGE A shows Cole and Mira and their designs. IMAGE B is Cole alone, IMAGE C
+is Mira alone, for detail. IMAGE D is the cast style reference.
+
+IMAGE E IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match it
+exactly - line weight, colours, sizes, HOW CLOSE THE TWO OF THEM STAND, and
+the ground line. Most importantly: THE TOP-LEFT CELL OF IMAGE E IS FRAME 1,
+and the last cell of this new sheet, frame 16, must be a near-copy of it. Look
+at it before you draw anything.
+
+TWO THINGS THAT MATTER THROUGHOUT:
+
+1. THEY STAND PRESSED TOGETHER, exactly as close as in IMAGE E - Mira at
+   Cole's left with her shoulder OVERLAPPING the silhouette of his arm, her
+   hair across his sleeve, her panels passing in front of and behind him.
+   Their outlines merge into ONE SHAPE. Never let a gap open between them.
+
+2. THE MOTION IS VISIBLE, NOT SUBTLE. Every movement below should read at a
+   glance. Nothing tiny or delicate.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE E
+===========================================================================
+Frame 8, the last cell of IMAGE E: their shared lean is returning toward
+centre, Cole's eyes are still violet but dimming and his head is straightening
+after tipping down toward her, Mira is starting to tuck back into her collar,
+the breath is beginning to fall, the braid is heading back from the left, and
+Cole's floating red arm is coming down from its high point.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- Their FEET stay in the same four spots. Nobody steps, turns or walks.
+- Mira is always on the VIEWER'S LEFT, Cole on the VIEWER'S RIGHT.
+- Both face DEAD-ON toward the viewer. No side views, no mirroring.
+- MIRA HAS NO NECK - hair and raised collar are ONE unbroken mass. From frame
+  10 her lower face is fully hidden in the collar.
+- Cole's RED MECHANICAL ARM IS NOT ATTACHED. It floats with a visible gap.
+- Cole's REVOLVER stays low at his hip. Mira's hands stay tucked in her coat.
+- Cole is 3 heads tall, head exactly 1/3 of his height. Mira is 90% of his
+  height; her crown reaches his eyebrows.
+- The ground line matches IMAGE E in all 8 cells. The camera never moves.
+
+===========================================================================
+WHAT MOVES - and it must all finish where frame 1 of IMAGE E started
+===========================================================================
+1. THE SHARED WEIGHT SHIFT. They swing back through centre and lean the OTHER
+   WAY - hips drifting to the VIEWER'S LEFT by about half a head width around
+   frames 11 to 13 - then return to centre by frame 16. A real, obvious lean.
+2. BREATH falls through frames 9 to 12 and is at its lowest from 14 to 16, the
+   same low position it has in frame 1 of IMAGE E.
+3. MIRA EASES OFF COLE slightly as the lean reverses, then settles back
+   against him by frame 16, as close as frame 1.
+4. MIRA'S BRAID passes centre and swings out to the viewer's RIGHT by frame
+   11, returning to centre by frame 16.
+5. MIRA'S HOLO PANELS complete the second half of their orbit around the pair
+   and are back at their frame 1 positions by frame 16.
+6. MIRA'S HALO keeps rotating the same way, turning another HALF a dash gap
+   across these 8 frames, so by frame 16 it has turned one full gap since
+   frame 1 and runs back into it seamlessly.
+7. COLE'S FLAME falls from tall to low, lowest from frames 14 to 16.
+8. COLE'S FLOATING RED ARM drifts down to its lowest around frame 12 and rises
+   back to its frame 1 mid-height by frame 16.
+
+===========================================================================
+SHEET FORMAT - identical to IMAGE E
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, left to right, top row first.
+- NO gridlines, borders, numbers, labels or text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+- Both characters in every cell, same size, same spot.
+
+===========================================================================
+FRAMES 9 TO 16
+===========================================================================
+9.  The lean swinging back through centre. Cole's eyes back to their normal
+    pale colour, head straight again. Mira nearly back inside her collar.
+    Breath falling. Braid passing centre.
+10. Through centre and starting to lean the other way. Mira fully back in her
+    collar, face hidden as in frame 1. Braid swinging to the viewer's RIGHT.
+    Flame mid. Red arm dropping.
+11. THE LEAN AT ITS FURTHEST THE OTHER WAY - hips to the viewer's left,
+    shoulders counter-leaning right. Braid out fully to the right. Flame low.
+12. Holding near that extreme. Red arm at the bottom of its drift. Breath low.
+13. MIRA GLITCHES, AND IT IS BIG. Her figure tears into HORIZONTAL SCAN BANDS
+    offset sideways from one another, AND a second flat translucent cyan copy
+    of her stands a little to the left of where she is, offset and lagging
+    behind. Her OUTLINE AND POSE DO NOT CHANGE - she does not move or go
+    anywhere, she is simply being played twice at once. Cole is completely
+    unchanged from frame 12 and has not noticed.
+14. THE GLITCH RESOLVES. The scan bands are gone and she is solid again, but
+    the second cyan copy is still there, fainter, dissolving. The lean has
+    started back toward centre. Breath at its lowest.
+15. The copy is gone. She is back to normal, settling in against Cole. The
+    lean is nearly centred, braid nearly centred, red arm rising back.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE E. The two of them pressed
+    together exactly as they are there, weight centred, breath at its lowest,
+    braid centred, flame low, red arm at its mid-height, panels back at their
+    starting positions, halo turned by one dash gap. The ONLY differences from
+    that cell are that the braid is a few pixels off dead centre and the flame
+    is a touch lower. Draw this frame by copying the top-left cell of IMAGE E
+    and changing only those two things.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not leave a gap between them. They overlap, all the way through.
+- Do not make the motion small, subtle or delicate. It must read at a glance.
+- Do not let anyone step, walk, turn or swap sides.
+- Do not have them point, aim, reach, high five, stumble or fight.
+- Do not break Mira apart or move her in frame 13 - her outline holds; the
+  scan bands and the second copy are the whole effect.
+- Do not draw the second copy as a second character. It is a flat, featureless,
+  translucent cyan duplicate.
+- Do not give Mira a neck or expose her mouth and chin.
+- Do not attach Cole's red arm to his shoulder.
+- Do not change the panel count, halo size, character sizes, camera or ground
+  line between cells.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

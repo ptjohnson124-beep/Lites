@@ -1,0 +1,4 @@
+{"clips": {
+  "idle":      {"src": "../../out/vergil_idle/vergil_idle.webp"},
+  "paranosis": {"src": "vergil_paranosis_idle.webp", "scale": 0.469}
+}}
