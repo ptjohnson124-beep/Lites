@@ -96,16 +96,27 @@ RAISED IN HARD LITTLE RIDGES and discoloured around the entry points.
     — a heavy handgun, not a rifle. Worn silver-grey, scorched near the
     muzzle.
 
-HIS RIGHT LEG IS A PROSTHETIC FROM THE KNEE DOWN (the viewer's LEFT): a
-DARK MACHINED LIMB in matte charcoal segmented plating, with a visible
-hinged KNEE JOINT and cabling behind it, a narrowed shin, and an ankle
-running down into the boot. THE FINE RED LATTICE WIRES run along its panel
-seams as thin glowing lines. Above the knee it joins him the same ugly way
-the arm does: a socket collar against the thigh, bolts around its rim, and
-old pale raised burn-and-graft scarring for a hand's width around it, long
-healed and permanent. His trouser is cut off above that knee so the whole
-prosthetic shows. HIS LEFT LEG IS ORDINARY FLESH, trousered down to the
-boot. THE TWO LEGS MUST NOT MATCH.
+HIS RIGHT LEG IS A PROSTHETIC FROM THE KNEE DOWN (the viewer's LEFT), AND
+IT IS KEVANNA'S WORK — THE BEST-MADE THING HE HAS. High-grade precision
+engineering that should look EXPENSIVE: SMOOTH SCULPTED SHELL PANELS in
+dark charcoal and gunmetal with a satin finish and HAIRLINE PANEL SEAMS, an
+ANATOMICAL shape with a properly sculpted calf tapering to a slim ankle, and
+a PRECISE KNEE JOINT fully enclosed in its own shell with a clean machined
+pivot. NO exposed pistons, NO hydraulic rods, NO visible cabling, NO loose
+wire anywhere on it. THE FINE RED LATTICE LINES run down the shell along
+its seams — the same lines as in his flesh arm, because the same person
+made both. A small flush maker's mark near the knee.
+
+WHERE IT MEETS HIM ABOVE THE KNEE THE JOIN IS FLUSH AND SEAMLESS — one
+clean line like a well-fitted cuff, with NORMAL HEALTHY SKIN right up to
+it. NO socket collar, NO bolts, NO clamps or straps, NO scarring, NO burns,
+NO bandage or wrapping. It fits him; it was measured for him.
+
+The crude look — welds, bolts, scarring — belongs ONLY to his LEFT ARM,
+which was forced on him. This leg is its opposite and the contrast is the
+point. His trouser is cut off cleanly above that knee so the whole leg
+shows. HIS LEFT LEG IS ORDINARY FLESH, trousered down to the boot. THE TWO
+LEGS MUST NOT MATCH.
 
 LEFT ARM (viewer's RIGHT) — THE PYRELITE BURNING ARM, where his other arm
 used to be. A solid, chunky, armoured, DARK SCORCHED prosthetic — not
@@ -228,8 +239,10 @@ REFUSALS
 - DO NOT draw the axe as a single flat wedge — blade AND spike.
 - DO NOT mount the Grasp above his shoulder line or near his head.
 - DO NOT draw glowing, gold or metal fingernails, or rings on his fingers.
-- DO NOT draw his right leg as bare skin with lines on it; it is a dark
-  machined prosthetic from the knee down, and the legs do not match.
+- DO NOT draw his right leg as bare skin with lines on it; it is a
+  high-grade prosthetic from the knee down, and the legs do not match.
+- DO NOT give the right leg exposed pistons, cabling, bolts, scarring or
+  bandaging. It is precision work and it is flush where it meets him.
 - DO NOT draw the eye rings as solid opaque bands, lenses or glasses.
 - DO NOT leave the pen plain or hide it.
 - DO NOT leave the axe on his hip or back; the Grasp carries it.
