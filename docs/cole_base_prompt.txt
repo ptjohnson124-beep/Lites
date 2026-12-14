@@ -41,8 +41,9 @@ gradients, no airbrush, no glow blur, no painterly rendering.
 Deep brown skin. A soft round young face. Bright AQUA-GREEN hair, choppy
 and layered, with a LOW PONYTAIL behind one ear falling past his waist,
 drawn in hard cel clumps with a darker tone beneath. One POINTED ear with a
-small notch. Two small dark marks on his face: one on his right cheekbone, one under
-his lower lip.
+small notch. TWO SCARS on his face, both old and clean-edged: a short pale one across
+his right cheekbone, and a second through his lower lip that pulls the
+edge of his mouth very slightly out of line.
 
 HIS EYES GLOW VIOLET.
 
@@ -61,8 +62,10 @@ light circling each eye like a halo drawn on the face.
 His MOUTH IS SLIGHTLY OPEN, mid-word, with A SMALL GOLD RING over his
 tongue. He speaks his orders through it.
 
-At the BACK OF HIS NECK, small VIOLET NODES sit on exposed vertebrae, just
-visible above his collar.
+At the BACK OF HIS NECK, small VIOLET NODES are set directly INTO EXPOSED
+VERTEBRAE — a narrow strip where the skin is open over the bone, its edges
+sealed, shiny and slightly drawn in where it has healed tight around the
+hardware. Just visible above his collar.
 
 Black tactical gear from IMAGE A: a high zipped collar (plain, no studs), a
 padded jacket, and a chest harness of flat webbing with squared buckles and
@@ -74,8 +77,10 @@ a D-ring. Black cargo trousers, heavy black buckled boots.
 RIGHT ARM (viewer's LEFT) — HIS OWN FLESH ARM, brown skin, and KEVANNA'S
 WORK is in it: a DENSE BRANCHING NETWORK OF FINE RED GLOWING LATTICE WIRES
 running UNDER THE SKIN from shoulder to fingertips, like lit veins. Fine
-glowing lines only — not plating, not tubes, not a wound. Careful, well
-made work.
+glowing lines only — not plating and not tubes. Careful, well made work,
+and it still had to go in through him: at the shoulder, the inside of the
+elbow and under each fingernail, where the wires surface, the skin is
+RAISED IN HARD LITTLE RIDGES and discoloured around the entry points.
   - SMALL PALE GOLD GLOWING FINGERNAILS on that hand.
   - THREE SMALL RINGS on its fingers, set with faceted diamond gems — one
     gold, one pale blue, one white.
@@ -94,9 +99,16 @@ pistons, not cylinders, not a gun barrel. On it:
     engulfing him.
   - Vent hardware along the outside, with scorch staining.
   - A round REPULSER DISC set into its PALM.
-  - A heavy MOUNTING COLLAR where it meets his shoulder: thick plating,
-    a ring of bolts, and scorch staining across the join. Hardware, not
-    injury — no wound, no raw edges, no blood.
+  - WHERE IT JOINS HIM IT IS UGLY, AND IT SHOULD BE. The prosthetic is
+    socketed straight into his shoulder: a thick steel mounting collar sunk
+    INTO him, with a ring of heavy bolts driven through the flesh around
+    its rim. For a hand's width in every direction the skin is OLD BURN
+    SCARRING — raised, shiny, taut and puckered, paler and greyer than the
+    skin around it, with darker seams radiating outward where it healed
+    badly and was never fixed. The arm has been burning on him for years
+    and the shoulder shows every one of them.
+  - Nothing here is fresh. No blood, no open wound, no exposed muscle — it
+    is all long healed and permanent, which is worse.
 
 THIRD ARM — THE DREAMER // GRASP, from IMAGE D. A BIG arm MOUNTED ON HIS
 UPPER BACK, HANGING DOWN HIS RIGHT SIDE (the viewer's LEFT), behind and
@@ -120,9 +132,10 @@ on him.
 TRUE STORY, from IMAGE G — a pair of deep GREEN pistols with pale
 scrollwork, HOLSTERED AT HIS HIPS, grips out, top half of each showing.
 THEY DO NOT MATCH: the RIGHT-hip one is WHOLE; the LEFT-hip one HAS NO
-BARREL, ending just past the cylinder in a RAGGED TORN-OFF STUMP, the metal
-peeled outward in a rough bitten curve. Draw the break so it reads at a
-glance.
+BARREL. It ends just past the cylinder in a RAGGED BITTEN-OFF STUMP, the
+metal torn and peeled outward in a crescent, with CLEAR TOOTH MARKS punched
+through it — something with a real jaw bit the barrel off this gun and took
+it away. Draw the break so it reads at a glance.
 
 AXE OMEGA, from IMAGE F — a black angular hatchet, long straight upper edge
 with a VIOLET-lit spike, swept lower beard, small red triangle on the cheek.
@@ -165,6 +178,8 @@ REFUSALS
 ===========================================================================
 - DO NOT draw him as a teenager or an adult. Five head-heights, short
   legs, large head, round soft face.
+- DO NOT clean up the shoulder socket, the spine strip or the scars.
+  They are meant to be unpleasant. Old and healed, never fresh or wet.
 - DO NOT draw glasses, spectacles, lenses, goggles or floating hoops. The
   gold rings are drawn flat on his face around each eye.
 - DO NOT remove the red lattice wires from his flesh arm or shin.
