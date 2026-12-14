@@ -103167,5 +103167,250 @@ window.__BB_ALERT_CLIPS = window.__BB_ALERT_CLIPS || {};
 </script>
 <!-- END BLACKBOX PASS 67 -->
 
+<!-- BEGIN BLACKBOX PASS 68 — THE SPRITE CUE (play any sprite on the stream) — injected block, delete to the END marker to revert -->
+<script>
+/* ==== BEGIN BLACKBOX PASS 68 ====
+ * module SpriteCue_v1 {   // play any sprite, any clip, on the stream, on demand
+ *   GM CONSOLE   a panel listing all 33 sprited characters and every clip each one has.
+ *                Pick one, pick a clip, and it plays in a preview AND on the stream.
+ *   STREAM       a full-bleed overlay that draws the cued clip large and centred.
+ *   CHANNEL      localStorage "bb_spritecue". The stream already re-syncs on any bb_* write,
+ *                and this adds its own storage listener plus a 300ms poll, because a
+ *                storage event between two file:// windows is not guaranteed.
+ *   SCALING      by atlas unit, never by cell. A cell is as wide as the widest clip packed
+ *                into it, so fitting cells makes Dahlia (unit 73 in a 324px cell) draw tiny
+ *                beside Yaviel (unit 108 in a 96px cell). unit is what makes them comparable.
+ *   NOTHING IS HOOKED. No engine function is wrapped and no unit has to be fielded: clips
+ *   are pulled straight from the already-loaded atlases via spriteFeed.clipFor.
+ * }
+ */
+(function () {
+ "use strict";
+ if (window.__bb68Build) return; window.__bb68Build = true;
+ const T = (fn, d) => { try { return fn(); } catch (e) { return d; } };
+ const STREAM = !!window.__BB_STREAM;
+ const KEY = "bb_spritecue";
+ const K = window.__bb68 = Object.assign({
+  on: true, figure: 520, streamFigure: 0.72, fade: 220, poll: 300, previewFigure: 150
+ }, window.__bb68 || {});
+
+ const standIn = (k) => (String(k).slice(0, 2) === "g:") ? { g: String(k).slice(2) } : { name: k };
+ const feed = () => window.spriteFeed || null;
+ const clipOf = (key, role) => T(() => { const f = feed(); return f ? f.clipFor(standIn(key), role) : null; }, null);
+ const castList = () => T(() => (feed() ? feed().cast.slice() : []), []);
+
+ const readCue = () => T(() => JSON.parse(localStorage.getItem(KEY) || "null"), null);
+ const writeCue = (c) => T(() => { localStorage.setItem(KEY, JSON.stringify(c)); });
+
+ /* ---------------------------------------------------------------- player
+    One player per canvas. Given a cue it resolves the clip once, then walks
+    the frame list on rAF off wall-clock time so a slow frame does not slow
+    the clip down. 'once' clamps on the last drawing; 'loop' wraps. */
+ function makePlayer(canvas, figurePx) {
+  const ctx = canvas.getContext("2d");
+  let clip = null, t0 = 0, raf = 0, cur = null, done = false;
+  function resolve(cue) {
+   cur = cue;
+   clip = (cue && cue.on && cue.key) ? clipOf(cue.key, cue.role) : null;
+   t0 = performance.now(); done = false;
+   if (!clip) { ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  }
+  function frameAt(ms) {
+   const n = clip.frames.length, dur = 1000 / (clip.fps || 24);
+   let i = Math.floor(ms / dur);
+   if (cur && cur.mode === "once") { if (i >= n) { i = n - 1; done = true; } }
+   else if (clip.hold) { if (i >= n) { i = n - 1; done = true; } }
+   else i = i % n;
+   return clip.frames[Math.max(0, i)];
+  }
+  function paint() {
+   raf = requestAnimationFrame(paint);
+   if (!clip) return;
+   const W = canvas.width, H = canvas.height;
+   const cell = frameAt(performance.now() - t0);
+   const sx = (cell % clip.cols) * clip.cw, sy = Math.floor(cell / clip.cols) * clip.ch;
+   const px = (typeof figurePx === "function") ? figurePx() : figurePx;
+   /* Scale by UNIT so two characters are comparable -- but a cell is far
+      taller than the figure in it (Vergil: 219px cell, 122.5 unit), so the
+      unit scale alone overflows the canvas and crops his head off. Clamp to
+      whichever of the three fits: comparability when there is room, the box
+      when there is not. */
+   const scale = Math.min(px / Math.max(1, clip.unit || 100),
+                          (H * 0.92) / Math.max(1, clip.ch),
+                          (W * 0.94) / Math.max(1, clip.cw));
+   const dw = clip.cw * scale, dh = clip.ch * scale;
+   ctx.clearRect(0, 0, W, H);
+   ctx.imageSmoothingEnabled = false;
+   ctx.drawImage(clip.img, sx, sy, clip.cw, clip.ch,
+                 Math.round((W - dw) / 2), Math.round(H - dh - H * 0.06), Math.round(dw), Math.round(dh));
+  }
+  raf = requestAnimationFrame(paint);
+  return { set: resolve, get clip() { return clip; }, get done() { return done; },
+           restart: () => { t0 = performance.now(); done = false; },
+           stop: () => cancelAnimationFrame(raf) };
+ }
+
+ /* ================================================================ STREAM */
+ function buildStream() {
+  const wrap = document.createElement("div");
+  wrap.id = "bbscStage";
+  wrap.style.cssText = "position:fixed;inset:0;z-index:9000;display:none;align-items:center;" +
+   "justify-content:center;pointer-events:none;opacity:0;transition:opacity " + K.fade + "ms ease;" +
+   "background:radial-gradient(ellipse at 50% 60%,rgba(8,6,12,.92) 0%,rgba(4,3,7,.97) 70%)";
+  const cv = document.createElement("canvas");
+  cv.id = "bbscStageCv";
+  cv.style.cssText = "image-rendering:pixelated;display:block";
+  const cap = document.createElement("div");
+  cap.id = "bbscStageCap";
+  cap.style.cssText = "position:absolute;left:0;right:0;bottom:4.5vh;text-align:center;" +
+   "font:600 clamp(13px,1.5vw,22px)/1.3 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.22em;" +
+   "color:#e8dff5;text-transform:uppercase;text-shadow:0 2px 14px #000";
+  wrap.appendChild(cv); wrap.appendChild(cap);
+  document.body.appendChild(wrap);
+  const size = () => { cv.width = Math.round(window.innerWidth); cv.height = Math.round(window.innerHeight); };
+  size(); window.addEventListener("resize", size);
+  const player = makePlayer(cv, () => Math.round(window.innerHeight * K.streamFigure));
+  let lastSig = "";
+  function follow() {
+   const c = readCue();
+   const sig = c ? [c.key, c.role, c.mode, c.nonce, c.on].join("|") : "";
+   if (sig === lastSig) return;
+   lastSig = sig;
+   player.set(c);
+   const live = !!(c && c.on && player.clip);
+   wrap.style.display = live ? "flex" : "none";
+   requestAnimationFrame(() => { wrap.style.opacity = live ? "1" : "0"; });
+   cap.textContent = live ? ((player.clip.label || c.key) + "  ·  " + (player.clip.role || c.role || "")) : "";
+  }
+  window.addEventListener("storage", (e) => { if (!e || !e.key || e.key === KEY) follow(); });
+  setInterval(follow, K.poll);
+  follow();
+  window.__bb68Api = { follow, player, stage: wrap };
+ }
+
+ /* ============================================================ GM CONSOLE */
+ function buildGM() {
+  const css = document.createElement("style");
+  css.textContent = [
+   "#bbscPanel{position:fixed;right:14px;bottom:14px;z-index:8500;width:330px;background:#0d0b12;",
+   "border:1px solid #3a3148;border-radius:10px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;",
+   "color:#d9d2e6;box-shadow:0 10px 40px rgba(0,0,0,.6);overflow:hidden}",
+   "#bbscPanel .hd{display:flex;align-items:center;gap:8px;padding:7px 10px;background:#17121f;",
+   "border-bottom:1px solid #2e2740;cursor:pointer;user-select:none}",
+   "#bbscPanel .hd b{font-size:11px;letter-spacing:.18em;color:#c9a6ff;font-weight:700}",
+   "#bbscPanel .hd .sp{margin-left:auto;font-size:10px;color:#6f6482}",
+   "#bbscBody{padding:9px 10px 11px;display:block}",
+   "#bbscPanel.min #bbscBody{display:none}",
+   "#bbscPanel select{width:100%;background:#120f19;color:#e4dcf2;border:1px solid #3a3148;",
+   "border-radius:5px;padding:5px 6px;font:12px ui-monospace,monospace;margin-bottom:7px}",
+   "#bbscClips{display:flex;flex-wrap:wrap;gap:4px;max-height:132px;overflow:auto;margin-bottom:8px}",
+   "#bbscClips button{background:#1b1626;color:#cfc5e2;border:1px solid #39304b;border-radius:4px;",
+   "padding:3px 7px;font:11px ui-monospace,monospace;cursor:pointer}",
+   "#bbscClips button:hover{background:#271f38;border-color:#5a4a7a}",
+   "#bbscClips button.on{background:#6d3bd4;border-color:#9a74ff;color:#fff}",
+   "#bbscPrev{width:100%;height:170px;background:#09070d;border:1px solid #2b2439;border-radius:6px;",
+   "display:block;image-rendering:pixelated}",
+   "#bbscRow{display:flex;gap:5px;margin-top:8px}",
+   "#bbscRow button{flex:1;background:#1b1626;color:#d7cde8;border:1px solid #39304b;border-radius:5px;",
+   "padding:5px 0;font:11px ui-monospace,monospace;cursor:pointer;letter-spacing:.06em}",
+   "#bbscRow button:hover{background:#271f38}",
+   "#bbscRow button.go{background:#2a7d4f;border-color:#48b97a;color:#fff}",
+   "#bbscRow button.off{background:#7d2a3a;border-color:#c0506a;color:#fff}",
+   "#bbscNote{margin-top:7px;font-size:10px;color:#6f6482;line-height:1.5}"
+  ].join("");
+  document.head.appendChild(css);
+
+  const p = document.createElement("div");
+  p.id = "bbscPanel";
+  p.innerHTML =
+   '<div class="hd"><b>SPRITE CUE</b><span class="sp" id="bbscState">off</span></div>' +
+   '<div id="bbscBody">' +
+   '<select id="bbscWho"></select>' +
+   '<div id="bbscClips"></div>' +
+   '<canvas id="bbscPrev" width="306" height="170"></canvas>' +
+   '<div id="bbscRow">' +
+   '<button id="bbscLoop" class="go">LOOP</button>' +
+   '<button id="bbscOnce">ONCE</button>' +
+   '<button id="bbscAgain">REPLAY</button>' +
+   '<button id="bbscOff" class="off">CLEAR</button>' +
+   '</div>' +
+   '<div id="bbscNote">Plays on the <b>#stream</b> window. Preview here is what they see.</div>' +
+   '</div>';
+  document.body.appendChild(p);
+
+  const $ = (id) => document.getElementById(id);
+  const who = $("bbscWho"), clips = $("bbscClips"), state = $("bbscState");
+  const prev = makePlayer($("bbscPrev"), K.previewFigure);
+  let sel = { key: null, role: null, mode: "loop" };
+
+  p.querySelector(".hd").addEventListener("click", () => p.classList.toggle("min"));
+
+  function fillCast() {
+   const list = castList().filter(c => c.ready && c.clips && c.clips.length);
+   if (!list.length) return false;
+   who.innerHTML = list.map(c => '<option value="' + c.name + '">' + c.name + '  (' + c.clips.length + ')</option>').join("");
+   return true;
+  }
+  function fillClips() {
+   const c = castList().find(x => x.name === who.value);
+   clips.innerHTML = "";
+   if (!c) return;
+   c.clips.forEach(r => {
+    const b = document.createElement("button");
+    b.textContent = r; b.dataset.role = r;
+    if (r === sel.role) b.className = "on";
+    b.addEventListener("click", () => { sel.key = who.value; sel.role = r; send(); fillClips(); });
+    clips.appendChild(b);
+   });
+  }
+  function send() {
+   if (!sel.key || !sel.role) return;
+   const cue = { key: sel.key, role: sel.role, mode: sel.mode, on: true, nonce: Date.now() };
+   writeCue(cue); prev.set(cue);
+   const got = clipOf(sel.key, sel.role), real = (got && got.role) || sel.role;
+   state.textContent = sel.key + " · " + real + (real !== sel.role ? " (no " + sel.role + ")" : "") + " · " + sel.mode;
+  }
+  function clear() {
+   const cue = { key: null, role: null, mode: sel.mode, on: false, nonce: Date.now() };
+   writeCue(cue); prev.set(cue); state.textContent = "off";
+   clips.querySelectorAll("button").forEach(b => b.classList.remove("on"));
+   sel.role = null;
+  }
+  who.addEventListener("change", () => { sel.role = null; fillClips(); });
+  $("bbscLoop").addEventListener("click", () => { sel.mode = "loop"; $("bbscLoop").className = "go"; $("bbscOnce").className = ""; send(); });
+  $("bbscOnce").addEventListener("click", () => { sel.mode = "once"; $("bbscOnce").className = "go"; $("bbscLoop").className = ""; send(); });
+  $("bbscAgain").addEventListener("click", () => send());
+  $("bbscOff").addEventListener("click", clear);
+
+  let tries = 0;
+  const boot = setInterval(() => {
+   if (fillCast()) { clearInterval(boot); fillClips(); }
+   else if (++tries > 60) clearInterval(boot);
+  }, 400);
+
+  window.__bb68Api = {
+   list: () => castList().filter(c => c.ready).map(c => c.name),
+   clips: (k) => (castList().find(c => c.name === k) || {}).clips || [],
+   cue: (k, role, mode) => { sel.key = k; sel.role = role; sel.mode = mode || "loop"; send();
+     T(() => { who.value = k; fillClips(); });
+     const got = clipOf(k, role);
+     const real = got && got.role;
+     return "cued " + k + " / " + role + ((real && real !== role) ? "  -> no '" + role + "' clip, fell back to '" + real + "'" : ""); },
+   clear: () => { clear(); return "cleared"; },
+   read: readCue, panel: p, K
+  };
+ }
+
+ function start() {
+  if (!K.on) return;
+  if (STREAM) buildStream(); else buildGM();
+ }
+ if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+ else start();
+})();
+/* ==== END BLACKBOX PASS 68 ==== */
+</script>
+<!-- END BLACKBOX PASS 68 -->
+
 </body>
 </html>
