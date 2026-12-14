@@ -114,9 +114,15 @@ NO bandage or wrapping. It fits him; it was measured for him.
 
 The crude look — welds, bolts, scarring — belongs ONLY to his LEFT ARM,
 which was forced on him. This leg is its opposite and the contrast is the
-point. His trouser is cut off cleanly above that knee so the whole leg
-shows. HIS LEFT LEG IS ORDINARY FLESH, trousered down to the boot. THE TWO
-LEGS MUST NOT MATCH.
+point.
+
+THAT TROUSER LEG IS A TAILORED SHORT, ending just above the knee with a
+CLEAN STRAIGHT HEMMED EDGE like the hem of a pair of shorts — NOT torn, NOT
+frayed, NOT ragged, no loose threads and no holes. It was made that way on
+purpose: he does not cover that leg, because Kevanna built it for him and
+he has no reason to hide it. HIS LEFT TROUSER LEG IS FULL LENGTH down to
+the boot, over an ORDINARY FLESH LEG. THE TWO LEGS MUST NOT MATCH, and the
+asymmetry is deliberate tailoring rather than damage.
 
 LEFT ARM (viewer's RIGHT) — THE PYRELITE BURNING ARM, where his other arm
 used to be. A solid, chunky, armoured, DARK SCORCHED prosthetic — not
@@ -177,11 +183,15 @@ hanging below the haft line, and opposite it a LONG STRAIGHT SPIKE sweeping
 up and back. ONLY THE TOP EDGE OF THE SPIKE IS LIT VIOLET. Straight haft
 with a ridged grip, a small red triangle, matte black with thin edge
 highlights. It must read as an axe at a glance, not as a flat wedge.
-THE GRASP HOLDS IT. The big red hand's black fingers close around the haft
-just under the head, carrying the axe HEAD-DOWN AND OUTWARD so it hangs
-below and slightly away from that hand, clear of his body and his leg and
-fully readable against the white. It is NOT on his hip and NOT across his
-back. It carries the thing he is too small to swing.
+THE GRASP HOLDS IT, THE RIGHT WAY UP. The big red hand grips the haft NEAR
+ITS LOWER END, down by the butt of the handle, the way a person actually
+carries an axe at rest — so THE HEAD IS AT THE TOP, well above the hand and
+held upright beside him. THE BLADE FACES OUTWARD, away from his body, its
+full profile readable against the white; THE SPIKE POINTS UP AND BACK. The
+haft hangs straight down from the hand and the whole weapon stands clear of
+his body and his leg. NEVER held head-down or inverted. It is NOT on his
+hip and NOT across his back. It carries the thing he is too small to
+swing.
 
 THE LAPBOOK, top of IMAGE E — a thick folding book-shaped device, dark
 panels, BRASS corner fittings, a brass hinge barrel down the spine with a
@@ -237,6 +247,8 @@ REFUSALS
 - DO NOT draw both green pistols intact; the left one is bitten off.
 - DO NOT give him pointed, tapered or elven ears.
 - DO NOT draw the axe as a single flat wedge — blade AND spike.
+- DO NOT hold the axe head-down or inverted; head up, blade outward.
+- DO NOT tear or fray the short trouser leg; it is a clean hem.
 - DO NOT mount the Grasp above his shoulder line or near his head.
 - DO NOT draw glowing, gold or metal fingernails, or rings on his fingers.
 - DO NOT draw his right leg as bare skin with lines on it; it is a
