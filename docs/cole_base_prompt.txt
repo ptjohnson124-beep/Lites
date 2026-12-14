@@ -9,18 +9,25 @@ IMAGE D is THE DREAMER // GRASP. IMAGE E is THE LAPBOOK (top) and his RING
 gems (bottom). IMAGE F is AXE OMEGA. IMAGE G is TRUE STORY. IMAGE H is LAST
 WORD.
 
-===========================================================================
-1. HE IS TEN YEARS OLD. FIVE HEAD-HEIGHTS. READ THIS TWICE.
-===========================================================================
-A REALISTIC CHILD AT FIVE HEAD-HEIGHTS — not a chibi, and not a teenager.
+He is a child, and should plainly read as one — that is carried by the
+measured proportions in section 1 rather than by stating an age.
 
-  - A GENUINE TEN-YEAR-OLD BODY: SHORTER LEGS, a LARGER HEAD, a SOFTER
-    ROUNDER FACE, narrow shoulders, small hands, no waist definition.
-  - He is drawn in the same realistic system as the rest of the cast, but
-    he is SMALL. Beside Vergil or Yaviel he would come up to about their
-    chest. If he could pass for fourteen, he is wrong.
-  - Do NOT lengthen his legs, slim his face, or give him an adolescent
-    build. The last attempt did all three.
+===========================================================================
+1. HIS BUILD — SMALL, AND DRAWN IN REALISTIC PROPORTION
+===========================================================================
+Realistic proportions, NOT chibi — but he is SHORT and slight, and that is
+measured rather than described:
+
+  - HIS HEAD IS EXACTLY ONE FIFTH OF HIS TOTAL HEIGHT. Five head-heights
+    from the top of his hair to the soles of his boots. Measure it.
+  - SHORT LEGS relative to his torso. A LARGE HEAD. A ROUND, SOFT, UNLINED
+    FACE with full cheeks. Narrow shoulders, small hands, a straight body
+    with no waist shaping.
+  - SCALE ANCHOR: stood next to the figures in IMAGES B and C he would come
+    up to about their chest.
+  - Do NOT lengthen his legs, narrow his face or his jaw, broaden his
+    shoulders, or give him an adolescent build. The last attempt did all
+    of those and the figure came out far too old.
 
 Rendering, and only rendering, from IMAGES B and C: fine line weight that
 varies along its run, two-step hard-edged cel shading, hard narrow
@@ -34,7 +41,8 @@ gradients, no airbrush, no glow blur, no painterly rendering.
 Deep brown skin. A soft round young face. Bright AQUA-GREEN hair, choppy
 and layered, with a LOW PONYTAIL behind one ear falling past his waist,
 drawn in hard cel clumps with a darker tone beneath. One POINTED ear with a
-small notch. Two small dark scars: right cheekbone, and under his lower lip.
+small notch. Two small dark marks on his face: one on his right cheekbone, one under
+his lower lip.
 
 HIS EYES GLOW VIOLET.
 
@@ -86,8 +94,9 @@ pistons, not cylinders, not a gun barrel. On it:
     engulfing him.
   - Vent hardware along the outside, with scorch staining.
   - A round REPULSER DISC set into its PALM.
-  - A thick WELD SEAM where it meets his shoulder, the skin around it
-    raised and sore.
+  - A heavy MOUNTING COLLAR where it meets his shoulder: thick plating,
+    a ring of bolts, and scorch staining across the join. Hardware, not
+    injury — no wound, no raw edges, no blood.
 
 THIRD ARM — THE DREAMER // GRASP, from IMAGE D. A BIG arm MOUNTED ON HIS
 UPPER BACK, HANGING DOWN HIS RIGHT SIDE (the viewer's LEFT), behind and
@@ -111,9 +120,9 @@ on him.
 TRUE STORY, from IMAGE G — a pair of deep GREEN pistols with pale
 scrollwork, HOLSTERED AT HIS HIPS, grips out, top half of each showing.
 THEY DO NOT MATCH: the RIGHT-hip one is WHOLE; the LEFT-hip one HAS NO
-BARREL, ending just past the cylinder in a RAGGED BITTEN-OFF STUMP with the
-metal torn outward and clear TOOTH MARKS in the break. Draw the break so it
-reads at a glance.
+BARREL, ending just past the cylinder in a RAGGED TORN-OFF STUMP, the metal
+peeled outward in a rough bitten curve. Draw the break so it reads at a
+glance.
 
 AXE OMEGA, from IMAGE F — a black angular hatchet, long straight upper edge
 with a VIOLET-lit spike, swept lower beard, small red triangle on the cheek.
@@ -154,8 +163,8 @@ NOT lunging, NOT aiming.
 ===========================================================================
 REFUSALS
 ===========================================================================
-- DO NOT draw him as a teenager or an adult. Ten years old, five heads,
-  short legs, large head, soft face.
+- DO NOT draw him as a teenager or an adult. Five head-heights, short
+  legs, large head, round soft face.
 - DO NOT draw glasses, spectacles, lenses, goggles or floating hoops. The
   gold rings are drawn flat on his face around each eye.
 - DO NOT remove the red lattice wires from his flesh arm or shin.
