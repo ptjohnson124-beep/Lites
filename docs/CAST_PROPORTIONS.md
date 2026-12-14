@@ -147,3 +147,36 @@ agreement is what makes it safe to set a new character's height from it.
 drew her at **151.0** — level with Vergil, the tallest *child*, when she is
 a schoolgirl. Overriding `unit` to 97.7 puts her at **158.4**: clear of
 Vergil by 7 px, just under Maverick, unmistakably in the teen band.
+
+## The style moved, and this table did not
+
+Everything above describes the ORIGINAL sprites. It no longer describes what
+the cast is being redrawn into.
+
+The finals built most recently — Vergil, Yaviel, Charity and the Fusion — are
+a different drawing system: slim anime proportions at roughly **five to six
+heads**, fine line weight that varies along its run, two-step cel shading with
+hard speculars on metal, and heavy hardware detail (every strap buckled, every
+plate seamed, wear and staining on worn gear). They are not chibi and they do
+not use a thick even outline.
+
+This file's "children are drawn chibi at three to four head-heights" line is
+what sent Cole's first rebuild back as a big-headed mascot. **Children in the
+new system are drawn in proportion and simply SHORT.** Vergil is a child and
+his final reads at about six heads.
+
+Colour counts have moved with it. On this file's own metric — 16-step
+quantisation normalised to 800px tall:
+
+| sprite | colours |
+|---|--:|
+| Charity final | 467 |
+| Vergil final | 539 |
+| Cole, old accepted base | 925 |
+| Yaviel final | 948 |
+| Fusion final | 1305 |
+
+The 150–647 band above holds only for the older flat sprites. Anything built
+recently runs higher, and the fusion is highest because it was given a
+deliberate high-production rendering pass. Measure against the recent finals,
+not against the table.
