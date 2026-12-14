@@ -55,8 +55,11 @@ light circling each eye like a halo drawn on the face.
     hoops floating in front of his face, NOT anything with arms, frames,
     a bridge or a nosepiece. The last attempt drew round spectacles and
     that is completely wrong.
-  - They are PALE GOLD, FAINT, THIN and SEE-THROUGH — his skin and lashes
-    read straight through them.
+  - They are PALE GOLD, FAINT, THIN and genuinely SEE-THROUGH — LOW
+    OPACITY, a ring of soft light rather than a painted band. His skin, his
+    lower lashes and the shape of the socket must read STRAIGHT THROUGH the
+    ring wherever it crosses them. Never a solid opaque circle, never
+    metal, never a lens.
   - The ring around his RIGHT eye is slightly brighter than the left.
 
 His MOUTH IS SLIGHTLY OPEN, mid-word, with A SMALL GOLD RING over his
@@ -81,9 +84,8 @@ glowing lines only — not plating and not tubes. Careful, well made work,
 and it still had to go in through him: at the shoulder, the inside of the
 elbow and under each fingernail, where the wires surface, the skin is
 RAISED IN HARD LITTLE RIDGES and discoloured around the entry points.
-  - SMALL PALE GOLD GLOWING FINGERNAILS on that hand.
-  - THREE SMALL RINGS on its fingers, set with faceted diamond gems — one
-    gold, one pale blue, one white.
+  - ORDINARY FINGERNAILS — plain, short, not gold, not glowing, not metal.
+    NO RINGS on any finger. Bare hands.
   - HE HOLDS LAST WORD in this hand, down at his side, barrel to the floor,
     loosely, as if he forgot it is there. He is NOT aiming it. Build the
     revolver from IMAGE H part by part: a LONG TOP RIB with THREE
@@ -94,8 +96,16 @@ RAISED IN HARD LITTLE RIDGES and discoloured around the entry points.
     — a heavy handgun, not a rifle. Worn silver-grey, scorched near the
     muzzle.
 
-HIS RIGHT SHIN carries the SAME fine red lattice wires, visible above the
-boot.
+HIS RIGHT LEG IS A PROSTHETIC FROM THE KNEE DOWN (the viewer's LEFT): a
+DARK MACHINED LIMB in matte charcoal segmented plating, with a visible
+hinged KNEE JOINT and cabling behind it, a narrowed shin, and an ankle
+running down into the boot. THE FINE RED LATTICE WIRES run along its panel
+seams as thin glowing lines. Above the knee it joins him the same ugly way
+the arm does: a socket collar against the thigh, bolts around its rim, and
+old pale raised burn-and-graft scarring for a hand's width around it, long
+healed and permanent. His trouser is cut off above that knee so the whole
+prosthetic shows. HIS LEFT LEG IS ORDINARY FLESH, trousered down to the
+boot. THE TWO LEGS MUST NOT MATCH.
 
 LEFT ARM (viewer's RIGHT) — THE PYRELITE BURNING ARM, where his other arm
 used to be. A solid, chunky, armoured, DARK SCORCHED prosthetic — not
@@ -132,8 +142,8 @@ beside him, its HAND OPEN.
     only a soft bend at the elbow; it does not rise, fold or double back.
     Fingers reach to about his knee. Nothing of it appears above the line
     of his shoulders.
-  - Long slim BLACK segmented fingers, open and relaxed. It is idle — it
-    lingers beside him.
+  - Long slim BLACK segmented fingers, CLOSED AROUND THE AXE HAFT (see
+    below) rather than hanging open.
 
 It is the only one of the three he chose, and it is the best made thing
 on him.
@@ -156,17 +166,25 @@ hanging below the haft line, and opposite it a LONG STRAIGHT SPIKE sweeping
 up and back. ONLY THE TOP EDGE OF THE SPIKE IS LIT VIOLET. Straight haft
 with a ridged grip, a small red triangle, matte black with thin edge
 highlights. It must read as an axe at a glance, not as a flat wedge.
-STOWED HORIZONTALLY ACROSS THE SMALL OF HIS BACK: his body hides the middle,
-only the HEAD shows past his LEFT hip and the HAFT END past his RIGHT hip.
-Nothing crosses his chest.
+THE GRASP HOLDS IT. The big red hand's black fingers close around the haft
+just under the head, carrying the axe HEAD-DOWN AND OUTWARD so it hangs
+below and slightly away from that hand, clear of his body and his leg and
+fully readable against the white. It is NOT on his hip and NOT across his
+back. It carries the thing he is too small to swing.
 
 THE LAPBOOK, top of IMAGE E — a thick folding book-shaped device, dark
 panels, BRASS corner fittings, a brass hinge barrel down the spine with a
 slim glass vial in it, and a VIOLET-lit seam. HANGS AT HIS LEFT THIGH on a
 short strap, CLOSED. No screens, no text.
 
-A PLAIN DARK PEN clipped to his chest harness on the right. The only thing
-on him that is not a weapon.
+HIS DIRECTOR'S SIGNING PEN — the tool he actually does his job with, and it
+should catch the eye. A SLIM MACHINED DARK BARREL, barely longer than his
+hand, with BRASS BANDS at tip and cap and a faceted brass finial matching
+the lapbook's brass, a fine engraved line down the barrel, and A SINGLE
+BRIGHT VIOLET POINT AT ITS TIP. Worn high on his chest harness in a
+dedicated BRASS-FITTED HOLDER, set at a slight angle, plainly visible — not
+tucked into a webbing loop. A writing tool, not a wand and not a weapon.
+The only thing on him that is not a weapon.
 
 ===========================================================================
 5. POSE — HE IS A DIRECTOR
@@ -209,6 +227,12 @@ REFUSALS
 - DO NOT give him pointed, tapered or elven ears.
 - DO NOT draw the axe as a single flat wedge — blade AND spike.
 - DO NOT mount the Grasp above his shoulder line or near his head.
+- DO NOT draw glowing, gold or metal fingernails, or rings on his fingers.
+- DO NOT draw his right leg as bare skin with lines on it; it is a dark
+  machined prosthetic from the knee down, and the legs do not match.
+- DO NOT draw the eye rings as solid opaque bands, lenses or glasses.
+- DO NOT leave the pen plain or hide it.
+- DO NOT leave the axe on his hip or back; the Grasp carries it.
 - DO NOT lay the axe across his chest.
 - DO NOT have him aim or point the revolver.
 - DO NOT open the lapbook or show screens or text.
