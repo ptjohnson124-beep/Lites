@@ -1,0 +1,166 @@
+A single full-body character sprite, standing still, facing the viewer. One
+figure only, on a pure white background.
+
+IMAGE A is COLE - copy his face, hair, skin, ponytail and black tactical
+gear from it exactly. It is a head-and-shoulders portrait; you are drawing
+the whole body from it.
+IMAGE B is THE GRASP, his right arm - copy that arm part for part.
+IMAGE C is THE LAPBOOK (top) and his RESONANCE RINGS (bottom).
+IMAGE D is AXE OMEGA.
+IMAGE E is TRUE STORY, his twin pistols.
+IMAGE F is LAST WORD, his revolver.
+
+===========================================================================
+READ THIS FIRST
+===========================================================================
+He is a CHILD and he is drawn CHIBI, like the rest of this cast: a big head
+at ABOUT A THIRD of his total height, a small compact body, short limbs.
+He is small. Do not draw him as a teenager or an adult.
+
+He carries a lot. The last sprite that tried to carry this much came back
+as a pile of gear with a boy somewhere inside it, so EVERY ITEM BELOW IS
+DESCRIBED EXACTLY ONCE AND HAS EXACTLY ONE PLACE ON HIM. He has TWO ARMS,
+not four. If you find yourself drawing a second version of something, you
+have made the mistake.
+
+FLAT CEL SHADING ONLY. Hard-edged shadows, no gradients, no airbrushing, no
+glow blur, no painterly rendering, no 3D look. IMAGES B, D, E and F are
+photoreal renders - take only the SHAPES from them and redraw every one in
+flat cel. KEEP THE WHOLE IMAGE UNDER 600 DISTINCT COLOURS. This is the
+single most important technical rule here; an earlier attempt at this
+character came back at over 1300 and did not look like it belonged.
+
+===========================================================================
+HIM
+===========================================================================
+Deep brown skin. Bright AQUA-GREEN hair, choppy and layered, with a LOW
+PONYTAIL gathered behind one ear that falls PAST HIS WAIST - very long,
+drawn in hard cel clumps, never strand by strand. One ear is POINTED with a
+small notch out of its edge. Two small dark scar marks: one on his right
+cheekbone, one just under his lower lip.
+
+HIS EYES ARE PURPLE - clear bright violet irises, open and alert, not
+glowing. Over each eye, A THIN TRANSPARENT RING floats just in front of the
+face, like a lens hoop held an inch off the skin: clear glass, drawn only
+as a fine outline with one small highlight on each. They do not touch him
+and they do not hide his eyes.
+
+HIS MOUTH IS SLIGHTLY OPEN, mid-word, and a SMALL GOLD RING sits over his
+tongue, just barely visible. Tiny. He speaks his orders through it.
+
+Black tactical gear, exactly as in IMAGE A: a high zipped collar, a padded
+jacket, and a chest harness of flat webbing straps with squared buckles and
+a D-ring. Black cargo trousers and chunky black boots.
+
+===========================================================================
+THE ARMS - ONE EACH, AND THEY ARE DIFFERENT
+===========================================================================
+HIS RIGHT ARM IS THE GRASP, from IMAGE B. BRIGHT RED armour plating over a
+black carbon underframe, a pointed shoulder cowl, a segmented forearm, and
+long SLIM BLACK CLAWED FINGERS. Sleek and clean - this arm is the good one.
+Redraw it flat cel: two reds and two blacks, no metallic gradients.
+
+HIS LEFT ARM IS THE PYRELITE ARM, and it is nothing like the other one. It
+is WELDED ON, crude where it meets him: a thick seam of lumpy weld at the
+shoulder, with the skin around it raised and angry. The limb itself is
+heavy dull iron-grey, boxy and plain, with:
+  - A HEAT BAND running the length of the forearm - a narrow recessed gauge
+    lit ORANGE, brightest near the elbow and fading toward the wrist.
+  - VENT SLOTS along the outside of the forearm, dark inside, with faint
+    heat staining above each one.
+  - THE REPULSER IN THE PALM: a round black emitter dish set into the open
+    hand, with a thin gold ring around its rim. Not firing. No blast, no
+    cone, no light coming out of it.
+DARK WIRES - six or seven, thin, bundled - run from under his collar across
+his shoulder and INTO the weld seam of this arm. They are tidy where the
+weld is not: somebody else's careful work holding on somebody's bad job.
+
+===========================================================================
+THE WEAPONS
+===========================================================================
+LAST WORD, from IMAGE F: a long heavy silver revolver with a vented rib
+along the barrel, a fluted cylinder and a dark grip. HE HOLDS IT IN HIS
+RIGHT CLAWED HAND, DOWN AT HIS SIDE, pointed at the floor, held loosely -
+as though he has forgotten he is holding it. He is NOT aiming it.
+
+TRUE STORY, from IMAGE E: a matched pair of deep GREEN pistols with pale
+scrollwork etched along them. BOTH ARE HOLSTERED AT HIS HIPS, grips out,
+one on each side - and THEY DO NOT MATCH ANY MORE:
+  - The pistol on his RIGHT hip is WHOLE.
+  - The pistol on his LEFT hip IS MISSING ITS BARREL. It ends in a short
+    ragged BITTEN-OFF STUMP, the metal torn and curled outward, with tooth
+    marks in the break. Somebody ate it.
+  - This asymmetry is deliberate and it matters. Draw the break clearly.
+
+AXE OMEGA, from IMAGE D: a black angular hatchet with a long straight upper
+edge lit THIN VIOLET, a swept lower beard, and a small red triangle marking
+on the cheek of the head. IT IS STOWED ACROSS THE SMALL OF HIS BACK,
+horizontal, and only its HEAD shows past his LEFT hip and its HAFT END past
+his RIGHT hip. His body covers the middle. Both ends must stand clear of
+his outline against the white.
+
+===========================================================================
+THE KIT
+===========================================================================
+THE LAPBOOK, from the TOP of IMAGE C: a thick folding device built like a
+book - dark panels with BRASS corner fittings and a brass hinge barrel
+down the spine, with a slim GLASS VIAL set into that spine. IT HANGS AT HIS
+LEFT THIGH on a short strap, CLOSED, so only its cover and the brass spine
+show. No screens visible.
+
+RESONANCE RINGS, from the BOTTOM of IMAGE C: small faceted DIAMOND-SHAPED
+gems in metal settings. THREE OF THEM, worn as rings on THE CLAWED FINGERS
+OF HIS RIGHT HAND - one gold, one pale blue, one white. Small. They catch
+the light and do nothing else.
+
+A PLAIN DARK PEN clipped into a loop on his chest harness, on his right
+side. Small and ordinary - the only thing on him that is not a weapon.
+
+===========================================================================
+POSE - HE IS A DIRECTOR, NOT A FIGHTER
+===========================================================================
+He stands square to the viewer, both feet planted, weight even, chin up.
+
+HIS LEFT ARM - the Pyrelite arm - IS RAISED, bent at the elbow, THE OPEN
+PALM TURNED OUT TOWARD THE VIEWER at about shoulder height. That is the
+gesture: stop, or wait, or go. It is an ORDER, not an attack.
+
+His right arm hangs down with the revolver forgotten in it.
+
+He is giving an instruction and expecting it to be followed. Calm, certain,
+a little impatient. NOT angry, NOT shouting, NOT lunging, NOT aiming.
+
+===========================================================================
+COLOUR
+===========================================================================
+Black gear and deep brown skin carry the figure. AQUA-GREEN hair is the
+largest colour note and should stay bright.
+
+Each accent sits in exactly one place and nowhere else:
+  - RED: the right arm only.
+  - ORANGE: the heat band and vent staining on the left arm only.
+  - GREEN (deep, not aqua): the two holstered pistols only.
+  - VIOLET: his eyes, and the thin lit edge of the axe.
+  - GOLD: the three rings, the tongue ring, the repulser rim, the lapbook
+    brass.
+  - SILVER: the revolver only.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw him older than a child, or taller than chibi proportions.
+- DO NOT give him more than two arms, or repeat any item.
+- DO NOT make both arms match - one is sleek red, one is welded iron.
+- DO NOT draw both True Story pistols intact. The left one is bitten off.
+- DO NOT fire the repulser, the axe or either gun - no blast, no cone, no
+  muzzle flash, no energy, no glow.
+- DO NOT have him aim, point or level the revolver.
+- DO NOT open the lapbook or show screens, text or glowing panels on it.
+- DO NOT put the transparent eye rings flat on his face or turn them into
+  goggles, a visor or glasses.
+- DO NOT draw the axe fully in front of him or hide it completely - head
+  past the left hip, haft end past the right hip.
+- DO NOT render any part photorealistically, metallically or in 3D. Flat
+  cel only, under 600 colours.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
