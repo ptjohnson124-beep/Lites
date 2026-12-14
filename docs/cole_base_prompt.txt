@@ -40,8 +40,8 @@ gradients, no airbrush, no glow blur, no painterly rendering.
 ===========================================================================
 Deep brown skin. A soft round young face. Bright AQUA-GREEN hair, choppy
 and layered, with a LOW PONYTAIL behind one ear falling past his waist,
-drawn in hard cel clumps with a darker tone beneath. One POINTED ear with a
-small notch. TWO SCARS on his face, both old and clean-edged: a short pale one across
+drawn in hard cel clumps with a darker tone beneath. ORDINARY ROUNDED HUMAN EARS — he is not an
+elf; no points, no tapering, no notch. TWO SCARS on his face, both old and clean-edged: a short pale one across
 his right cheekbone, and a second through his lower lip that pulls the
 edge of his mouth very slightly out of line.
 
@@ -85,7 +85,14 @@ RAISED IN HARD LITTLE RIDGES and discoloured around the entry points.
   - THREE SMALL RINGS on its fingers, set with faceted diamond gems — one
     gold, one pale blue, one white.
   - HE HOLDS LAST WORD in this hand, down at his side, barrel to the floor,
-    loosely, as if he forgot it is there. He is NOT aiming it.
+    loosely, as if he forgot it is there. He is NOT aiming it. Build the
+    revolver from IMAGE H part by part: a LONG TOP RIB with THREE
+    RECTANGULAR SLOTS cut through it, a slab barrel beneath, a SHORT
+    FLUTED CYLINDER standing clearly proud of the frame, an EXPOSED SPUR
+    HAMMER, a round trigger guard, and a CURVED PALE BONE-WHITE GRIP with
+    a small medallion. The barrel is about TWICE the grip length, no more
+    — a heavy handgun, not a rifle. Worn silver-grey, scorched near the
+    muzzle.
 
 HIS RIGHT SHIN carries the SAME fine red lattice wires, visible above the
 boot.
@@ -118,8 +125,13 @@ beside him, its HAND OPEN.
   - IT IS OVERSIZED: built for an adult, hanging off a ten-year-old. Its
     HAND IS ABOUT THE SIZE OF HIS TORSO and the PALM is plainly big enough
     to close around a person.
-  - Its shoulder mount sits high on his back near his own shoulder; the
-    fingers hang down to around his knees or lower.
+  - ITS SHOULDER MOUNT SITS ON HIS UPPER BACK at about the height of his
+    own shoulder blade — LEVEL WITH OR SLIGHTLY BELOW his own shoulder,
+    NEVER above it and never near his head or neck — set outboard of him
+    and behind. From there the arm HANGS STRAIGHT DOWN his right side with
+    only a soft bend at the elbow; it does not rise, fold or double back.
+    Fingers reach to about his knee. Nothing of it appears above the line
+    of his shoulders.
   - Long slim BLACK segmented fingers, open and relaxed. It is idle — it
     lingers beside him.
 
@@ -137,8 +149,13 @@ metal torn and peeled outward in a crescent, with CLEAR TOOTH MARKS punched
 through it — something with a real jaw bit the barrel off this gun and took
 it away. Draw the break so it reads at a glance.
 
-AXE OMEGA, from IMAGE F — a black angular hatchet, long straight upper edge
-with a VIOLET-lit spike, swept lower beard, small red triangle on the cheek.
+AXE OMEGA, from IMAGE F — a TACTICAL TOMAHAWK whose head has TWO DIFFERENT
+ENDS either side of the haft, and BOTH must be drawn: a BROAD TRIANGULAR AXE
+BLADE flaring out and DOWN with a CONCAVE CUTTING EDGE and a pointed BEARD
+hanging below the haft line, and opposite it a LONG STRAIGHT SPIKE sweeping
+up and back. ONLY THE TOP EDGE OF THE SPIKE IS LIT VIOLET. Straight haft
+with a ridged grip, a small red triangle, matte black with thin edge
+highlights. It must read as an axe at a glance, not as a flat wedge.
 STOWED HORIZONTALLY ACROSS THE SMALL OF HIS BACK: his body hides the middle,
 only the HEAD shows past his LEFT hip and the HAFT END past his RIGHT hip.
 Nothing crosses his chest.
@@ -189,6 +206,9 @@ REFUSALS
   back. And DO NOT make it glossy; it is matte lacquer.
 - DO NOT draw the Grasp at normal arm size — its hand is as big as his torso.
 - DO NOT draw both green pistols intact; the left one is bitten off.
+- DO NOT give him pointed, tapered or elven ears.
+- DO NOT draw the axe as a single flat wedge — blade AND spike.
+- DO NOT mount the Grasp above his shoulder line or near his head.
 - DO NOT lay the axe across his chest.
 - DO NOT have him aim or point the revolver.
 - DO NOT open the lapbook or show screens or text.
