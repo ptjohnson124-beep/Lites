@@ -162,8 +162,21 @@ not use a thick even outline.
 
 This file's "children are drawn chibi at three to four head-heights" line is
 what sent Cole's first rebuild back as a big-headed mascot. **Children in the
-new system are drawn in proportion and simply SHORT.** Vergil is a child and
-his final reads at about six heads.
+new system are drawn in proportion and simply SHORT.**
+
+But do not swing the other way, which is the second mistake made here. Height
+is PER CHARACTER and is already decided in each character's own doc — read
+that before writing a prompt. `COLE_REBUILD.md` revision 4 settles Cole at
+**five head-heights, a genuine ten-year-old: shorter legs, larger head,
+softer face**. Vergil's final reads nearer six. Taking Vergil's proportions as
+a cast-wide target produced a Cole who looked fourteen.
+
+**The per-character docs are authoritative over this file.** `COLE_PROMPTS.md`,
+`COLE_REBUILD.md`, `COLE_IDLE.md` and `COLE_IDLE_V2.md` between them already
+fix his gold eye rings, the red lattice under his flesh arm and shin, the
+burning left arm, the back-mounted Grasp, the spine nodes and his colour
+assignments. A prompt written from the tracker alone will miss every one of
+them.
 
 Colour counts have moved with it. On this file's own metric — 16-step
 quantisation normalised to 800px tall:

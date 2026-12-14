@@ -1,185 +1,173 @@
 A single full-body character sprite, standing, facing the viewer, on a pure
 white background. One figure only.
 
-IMAGE A is COLE - his face, hair, skin and black tactical gear.
-IMAGE B is VERGIL and IMAGE C is YAVIEL - THE STYLE TARGET. Match them
-exactly: proportions, line weight, shading, detail density, finish.
-IMAGE D is THE DREAMER // GRASP, the red limb.
-IMAGE E is THE LAPBOOK (top) and his RESONANCE RING gems (bottom).
-IMAGE F is AXE OMEGA. IMAGE G is TRUE STORY. IMAGE H is LAST WORD.
+IMAGE A is COLE's face, hair, skin and black gear.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY. Match their
+line quality, cel shading and detail density. DO NOT match their height or
+proportions; Cole is far younger and smaller than either.
+IMAGE D is THE DREAMER // GRASP. IMAGE E is THE LAPBOOK (top) and his RING
+gems (bottom). IMAGE F is AXE OMEGA. IMAGE G is TRUE STORY. IMAGE H is LAST
+WORD.
 
 ===========================================================================
-THE STYLE - THIS IS THE MOST IMPORTANT SECTION
+1. HE IS TEN YEARS OLD. FIVE HEAD-HEIGHTS. READ THIS TWICE.
 ===========================================================================
-Draw him exactly as VERGIL and YAVIEL are drawn in IMAGES B and C. He is
-their castmate and must look like he came from the same hand on the same
-day.
+A REALISTIC CHILD AT FIVE HEAD-HEIGHTS — not a chibi, and not a teenager.
 
-HE IS NOT CHIBI. Do not draw a big-headed mascot, do not draw him
-sticker-style, and do not give him thick uniform cartoon outlines. A
-previous attempt did all three and it looked like it came from another
-game.
+  - A GENUINE TEN-YEAR-OLD BODY: SHORTER LEGS, a LARGER HEAD, a SOFTER
+    ROUNDER FACE, narrow shoulders, small hands, no waist definition.
+  - He is drawn in the same realistic system as the rest of the cast, but
+    he is SMALL. Beside Vergil or Yaviel he would come up to about their
+    chest. If he could pass for fourteen, he is wrong.
+  - Do NOT lengthen his legs, slim his face, or give him an adolescent
+    build. The last attempt did all three.
 
-  - PROPORTIONS: slim and realistic for a young boy - ABOUT FIVE AND A
-    HALF HEADS TALL. His head is SMALL relative to his body. Narrow
-    shoulders, slight build, long legs, small hands. He is a child, so he
-    is SHORT - but he is drawn in proportion, not squashed.
-  - LINE: FINE AND THIN, with weight that VARIES along its run - heavier
-    on the outer contour, very light on interior detail. Crisp. Never a
-    thick even outline around everything.
-  - EYES: smaller detailed anime eyes with a defined iris ring, a dark
-    upper lash line and one hard highlight. NOT huge round glossy chibi
-    eyes.
-  - SHADING: flat cel, TWO shadow steps - a mid shadow on every surface
-    turned from the light and a deeper one in the creases, under the
-    collar, inside the jacket, under the hair, beneath every strap. Hard
-    edges on all of it. No gradients, no airbrush, no glow blur.
-  - METAL takes a hard narrow highlight along its lit edges and one small
-    sharp specular. Cloth takes none.
-  - DETAIL DENSITY LIKE IMAGE C: every strap has a buckle, every plate a
-    seam line and visible fasteners, every worn thing some scuffing or
-    stain. Nothing is a plain empty shape.
-  - PALETTE: a muted base - black, charcoal, brown skin, steel - with only
-    a few saturated accents, each in one place.
+Rendering, and only rendering, from IMAGES B and C: fine line weight that
+varies along its run, two-step hard-edged cel shading, hard narrow
+speculars on metal and none on cloth, and dense hardware detail — every
+strap buckled, every plate seamed, wear and scorch on worn things. No
+gradients, no airbrush, no glow blur, no painterly rendering.
 
 ===========================================================================
-HIM
+2. HIS FACE — AND HE DOES NOT WEAR GLASSES
 ===========================================================================
-Deep brown skin. Bright AQUA-GREEN hair, choppy and layered, with a LOW
-PONYTAIL gathered behind one ear falling PAST HIS WAIST, drawn in hard cel
-clumps with a second darker tone underneath. One ear is POINTED with a
-small notch out of its edge. Two small dark scars: one on his right
-cheekbone, one under his lower lip.
+Deep brown skin. A soft round young face. Bright AQUA-GREEN hair, choppy
+and layered, with a LOW PONYTAIL behind one ear falling past his waist,
+drawn in hard cel clumps with a darker tone beneath. One POINTED ear with a
+small notch. Two small dark scars: right cheekbone, and under his lower lip.
 
-HIS EYES ARE CLEAR VIOLET - bright, alert, not glowing, no light coming
-off them. Over each eye A THIN TRANSPARENT RING floats about an inch in
-front of his face: clear glass, drawn as a fine outline with one small
-highlight. They do not touch him and are NOT goggles, a visor or glasses.
+HIS EYES GLOW VIOLET.
 
-HIS MOUTH IS SLIGHTLY OPEN, mid-word, with A SMALL GOLD RING over his
-tongue, just visible. He speaks his orders through it.
+AROUND EACH EYE — drawn ON HIS FACE, flat against the skin, following the
+eye socket — IS A FAINT, THIN, SEE-THROUGH PALE GOLD RING. A thin ring of
+light circling each eye like a halo drawn on the face.
 
-Black tactical gear from IMAGE A: a high zipped collar (plain - no studs),
-a padded jacket, and a chest harness of flat webbing with squared buckles
-and a D-ring. Black cargo trousers with pocket flaps, and heavy black
-buckled boots in the same register as Vergil's and Yaviel's.
+  - THESE ARE NOT GLASSES. NOT spectacles, NOT lenses, NOT goggles, NOT
+    hoops floating in front of his face, NOT anything with arms, frames,
+    a bridge or a nosepiece. The last attempt drew round spectacles and
+    that is completely wrong.
+  - They are PALE GOLD, FAINT, THIN and SEE-THROUGH — his skin and lashes
+    read straight through them.
+  - The ring around his RIGHT eye is slightly brighter than the left.
 
-===========================================================================
-THE GRASP - A FLOATING THIRD LIMB, NOT HIS ARM
-===========================================================================
-The red limb in IMAGE D is THE DREAMER // GRASP. IT IS NOT HIS ARM AND IT
-IS NOT ATTACHED TO HIM. It is a separate limb that hovers at his side and
-follows him.
+His MOUTH IS SLIGHTLY OPEN, mid-word, with A SMALL GOLD RING over his
+tongue. He speaks his orders through it.
 
-  - IT IS FAR TOO BIG FOR HIM. The whole limb is TALLER THAN HE IS. ITS
-    HAND ALONE IS ABOUT THE SIZE OF HIS TORSO, and the PALM IS OVERSIZED -
-    plainly big enough to close around a person and hold them inside it.
-  - It floats UPRIGHT beside his RIGHT side (the viewer's LEFT), outboard
-    of his own arm and slightly behind him.
-  - THERE IS CLEAR WHITE SPACE BETWEEN IT AND HIS SHOULDER. Nothing joins
-    them - no stump, no socket, no cable, no mount, no contact. His right
-    shoulder is an ordinary shoulder under his jacket.
-  - Its red shoulder cowl sits about level with his head; its fingers hang
-    to about his boots. FINGERS DOWN AND SLIGHTLY OPEN, palm turned in
-    toward him. It is idle. It lingers.
-  - Build from IMAGE D: glossy BRIGHT RED outer plating over a BLACK
-    carbon underframe, pointed shoulder cowl, slim segmented upper arm,
-    bulky red forearm shell, long slim black segmented fingers.
+At the BACK OF HIS NECK, small VIOLET NODES sit on exposed vertebrae, just
+visible above his collar.
 
-It is better made and better finished than anything else on him.
-Everything else was done to him. This one he chose.
+Black tactical gear from IMAGE A: a high zipped collar (plain, no studs), a
+padded jacket, and a chest harness of flat webbing with squared buckles and
+a D-ring. Black cargo trousers, heavy black buckled boots.
 
 ===========================================================================
-HIS OWN TWO ARMS
+3. HIS THREE ARMS — EACH ONE DIFFERENT, EACH ONE SOMEBODY ELSE'S DOING
 ===========================================================================
-HIS RIGHT ARM IS FLESH - ordinary, the same brown skin, a normal boy's
-hand, jacket sleeve to the wrist. No plating, no veins, no wires, no red,
-no graft of any kind. HE HOLDS LAST WORD in it, down at his side, muzzle
-to the floor, loosely, as though he has forgotten it is there. He is NOT
-aiming. On its fingers, THREE SMALL RINGS set with faceted diamond-shaped
-gems - one gold, one pale blue, one white.
+RIGHT ARM (viewer's LEFT) — HIS OWN FLESH ARM, brown skin, and KEVANNA'S
+WORK is in it: a DENSE BRANCHING NETWORK OF FINE RED GLOWING LATTICE WIRES
+running UNDER THE SKIN from shoulder to fingertips, like lit veins. Fine
+glowing lines only — not plating, not tubes, not a wound. Careful, well
+made work.
+  - SMALL PALE GOLD GLOWING FINGERNAILS on that hand.
+  - THREE SMALL RINGS on its fingers, set with faceted diamond gems — one
+    gold, one pale blue, one white.
+  - HE HOLDS LAST WORD in this hand, down at his side, barrel to the floor,
+    loosely, as if he forgot it is there. He is NOT aiming it.
 
-HIS LEFT ARM IS THE PYRELITE ARM, and it is crude where the Grasp is fine.
-Heavy dull iron-grey, boxy, plain-plated, and WELDED ON: a thick lumpy
-weld seam at the shoulder with the skin around it raised and sore. On it:
-  - A NARROW RECESSED HEAT GAUGE down the forearm, a sunken channel lit
-    flat ORANGE, brightest at the elbow, fading to the wrist.
-  - VENT SLOTS along the outside, dark inside, with scorch staining above.
-  - THE REPULSER set into the open PALM: a round black emitter dish with a
-    thin gold ring at its rim. Not firing.
-  - SIX OR SEVEN THIN DARK WIRES running from under his collar, over the
-    shoulder and into the weld seam - neat, careful work holding together
-    a crude job. Somebody else did the wiring.
+HIS RIGHT SHIN carries the SAME fine red lattice wires, visible above the
+boot.
 
-THERE IS NO FIRE ANYWHERE IN THIS PICTURE. The arm runs hot; it does not
-burn. No flames, no embers, no smoke.
+LEFT ARM (viewer's RIGHT) — THE PYRELITE BURNING ARM, where his other arm
+used to be. A solid, chunky, armoured, DARK SCORCHED prosthetic — not
+pistons, not cylinders, not a gun barrel. On it:
+  - ORANGE HEAT SEAMS glowing between the plates.
+  - A SMALL ORANGE FLAME burning off the arm. It genuinely burns. Keep it
+    SMALL and contained — licking off the forearm and shoulder plating, not
+    engulfing him.
+  - Vent hardware along the outside, with scorch staining.
+  - A round REPULSER DISC set into its PALM.
+  - A thick WELD SEAM where it meets his shoulder, the skin around it
+    raised and sore.
 
-===========================================================================
-WHAT HE CARRIES
-===========================================================================
-TRUE STORY, from IMAGE G - a matched pair of deep GREEN pistols with pale
-scrollwork, HOLSTERED AT HIS HIPS, grips angled out, one each side, the
-top half of each showing above its holster. THEY NO LONGER MATCH:
-  - The RIGHT-hip pistol is WHOLE.
-  - The LEFT-hip pistol HAS NO BARREL. It ends just past the cylinder in a
-    RAGGED BITTEN-OFF STUMP, metal torn and peeled outward, with clear
-    TOOTH MARKS in the break. Somebody bit it off. Draw it so it reads at
-    a glance.
+THIRD ARM — THE DREAMER // GRASP, from IMAGE D. A BIG arm MOUNTED ON HIS
+UPPER BACK, HANGING DOWN HIS RIGHT SIDE (the viewer's LEFT), behind and
+beside him, its HAND OPEN.
+  - It is MATTE RED LACQUER over a black frame — PAINT, NOT LIGHT. It does
+    not glow and it is not glossy.
+  - IT IS OVERSIZED: built for an adult, hanging off a ten-year-old. Its
+    HAND IS ABOUT THE SIZE OF HIS TORSO and the PALM is plainly big enough
+    to close around a person.
+  - Its shoulder mount sits high on his back near his own shoulder; the
+    fingers hang down to around his knees or lower.
+  - Long slim BLACK segmented fingers, open and relaxed. It is idle — it
+    lingers beside him.
 
-AXE OMEGA, from IMAGE F - a black angular hatchet, long straight upper
-edge lit THIN VIOLET, swept lower beard, small red triangle on the cheek.
-STOWED HORIZONTALLY ACROSS THE SMALL OF HIS BACK. His body hides the
-middle; ONLY THE HEAD SHOWS PAST HIS LEFT HIP AND THE HAFT END PAST HIS
-RIGHT HIP, both clear of his outline. Nothing crosses his chest.
-
-THE LAPBOOK, top of IMAGE E - a thick folding book-shaped device, dark
-panels with BRASS corner fittings and a brass hinge barrel down the spine
-with a slim GLASS VIAL set into it. HANGS AT HIS LEFT THIGH on a short
-strap, CLOSED. No screens, no text, no glow.
-
-A PLAIN DARK PEN clipped into a loop on his chest harness, right side. The
-only thing on him that is not a weapon.
+It is the only one of the three he chose, and it is the best made thing
+on him.
 
 ===========================================================================
-POSE - HE IS A DIRECTOR
+4. WHAT HE CARRIES
 ===========================================================================
-Square to the viewer, both feet planted, weight even, chin up.
+TRUE STORY, from IMAGE G — a pair of deep GREEN pistols with pale
+scrollwork, HOLSTERED AT HIS HIPS, grips out, top half of each showing.
+THEY DO NOT MATCH: the RIGHT-hip one is WHOLE; the LEFT-hip one HAS NO
+BARREL, ending just past the cylinder in a RAGGED BITTEN-OFF STUMP with the
+metal torn outward and clear TOOTH MARKS in the break. Draw the break so it
+reads at a glance.
 
-HIS LEFT ARM - the Pyrelite arm - IS RAISED, bent at the elbow, THE OPEN
-PALM TURNED OUT TOWARD THE VIEWER at about shoulder height. That gesture
-is the point of him: stop, or wait, or go. It is an ORDER, not an attack.
-His right arm hangs with the revolver forgotten in it.
+AXE OMEGA, from IMAGE F — a black angular hatchet, long straight upper edge
+with a VIOLET-lit spike, swept lower beard, small red triangle on the cheek.
+STOWED HORIZONTALLY ACROSS THE SMALL OF HIS BACK: his body hides the middle,
+only the HEAD shows past his LEFT hip and the HAFT END past his RIGHT hip.
+Nothing crosses his chest.
 
-He is giving an instruction and expects it followed. Calm, certain, a
-little impatient. NOT angry, NOT shouting, NOT lunging, NOT aiming.
+THE LAPBOOK, top of IMAGE E — a thick folding book-shaped device, dark
+panels, BRASS corner fittings, a brass hinge barrel down the spine with a
+slim glass vial in it, and a VIOLET-lit seam. HANGS AT HIS LEFT THIGH on a
+short strap, CLOSED. No screens, no text.
+
+A PLAIN DARK PEN clipped to his chest harness on the right. The only thing
+on him that is not a weapon.
 
 ===========================================================================
-COLOUR
+5. POSE — HE IS A DIRECTOR
 ===========================================================================
-Black gear and deep brown skin carry him; AQUA-GREEN hair is the largest
-note and stays bright. Each accent sits in exactly one place:
-  RED - the Grasp only.   ORANGE - the heat gauge and scorch only.
-  DEEP GREEN - the two holstered pistols only.
-  VIOLET - his eyes and the axe's lit edge.
-  GOLD - the three rings, the tongue ring, the repulser rim, lapbook brass.
-  SILVER - the revolver only.
+Square to the viewer, both feet planted, chin up. HIS LEFT ARM — the burning
+Pyrelite arm — IS RAISED, bent at the elbow, OPEN PALM TURNED OUT toward the
+viewer at about shoulder height. That gesture is the point of him: stop, or
+wait, or go. An ORDER, not an attack. The flesh arm hangs with the revolver
+forgotten in it. Calm, certain, a little impatient. NOT angry, NOT shouting,
+NOT lunging, NOT aiming.
+
+===========================================================================
+6. COLOUR — EACH IN ONE PLACE, THEY NEVER SWAP
+===========================================================================
+  FINE RED GLOWING WIRES — the flesh right arm and right shin only.
+  MATTE RED LACQUER — the Grasp only. Paint, never light.
+  ORANGE — the left arm only. The only fire on him.
+  VIOLET — his eyes, the spine nodes, the axe spike, the lapbook seam.
+  PALE GOLD — the eye rings, fingertip halos, tongue ring. Small and faint.
+  TEAL / AQUA-GREEN — HIS HAIR ONLY. Nowhere else.
+  DEEP GREEN — the two holstered pistols only.
+  SILVER — the revolver only.
 
 ===========================================================================
 REFUSALS
 ===========================================================================
-- DO NOT draw him chibi, big-headed, squashed or sticker-style, and do not
-  outline him in a thick even line. Match IMAGES B and C.
-- DO NOT attach the Grasp to his shoulder - it floats, joined by nothing,
-  with clear white between.
-- DO NOT draw the Grasp at normal arm size - taller than him, hand the
-  size of his torso.
-- DO NOT graft, plate or redden his right arm. It is flesh.
-- DO NOT draw fire, flame, embers or smoke.
-- DO NOT fire the repulser, the axe or either gun.
-- DO NOT draw both green pistols intact - the left one is bitten off.
+- DO NOT draw him as a teenager or an adult. Ten years old, five heads,
+  short legs, large head, soft face.
+- DO NOT draw glasses, spectacles, lenses, goggles or floating hoops. The
+  gold rings are drawn flat on his face around each eye.
+- DO NOT remove the red lattice wires from his flesh arm or shin.
+- DO NOT remove the flame from the left arm — it burns, small and orange.
+- DO NOT put orange anywhere but the left arm, or teal anywhere but his hair.
+- DO NOT detach the Grasp or let it float free — it is mounted on his upper
+  back. And DO NOT make it glossy; it is matte lacquer.
+- DO NOT draw the Grasp at normal arm size — its hand is as big as his torso.
+- DO NOT draw both green pistols intact; the left one is bitten off.
 - DO NOT lay the axe across his chest.
 - DO NOT have him aim or point the revolver.
-- DO NOT open the lapbook or show screens or text on it.
+- DO NOT open the lapbook or show screens or text.
 - DO NOT use gradients, airbrushing, glow blur or painterly rendering.
 - DO NOT write readable text, letters, numbers or symbols anywhere.
 - DO NOT add a background, a shadow, a ground line or a border.
