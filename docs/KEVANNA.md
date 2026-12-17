@@ -169,3 +169,19 @@ the full prompt. Switch to narrow, single-purpose repaints for whatever
 remains wrong, one at a time, each verified before the next.** This
 applies beyond Kevanna — treat it as the default once a character's base
 is close.
+
+## Second process correction — keep edits one sentence, not one essay
+
+Even the "narrow repaint" still bundled six fixes with full paragraphs of
+reasoning per fix, and the result degraded further: a duplicated sword
+hilt with no blade, a repositioned arm, eyes that read as biological
+mutation rather than digital glitch. A repaint with six instructions and
+six pages of justification is still a full rewrite in disguise — the
+model has just as much room to reinterpret as a fresh generation.
+
+**The actual fix: one change per edit, stated in one or two plain
+sentences, with no design rationale attached.** "Make the tail longer,
+same style, nothing else changes" is a different and much safer request
+than a multi-paragraph section explaining the tail's full route and why.
+Reserve full construction specs for a genuine first build; once a
+character exists, every later change is this short.
