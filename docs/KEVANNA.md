@@ -185,3 +185,23 @@ same style, nothing else changes" is a different and much safer request
 than a multi-paragraph section explaining the tail's full route and why.
 Reserve full construction specs for a genuine first build; once a
 character exists, every later change is this short.
+
+## Third process correction — the terse isolated edit did not register at all
+
+The minimal one- or two-sentence edits ("make the tail longer, same style,
+nothing else changes") produced a result nearly identical to the clean
+base — no length change, no eye glitch, nothing visibly different. That is
+a different failure from the earlier bundled-repaint one: that time the
+model over-applied and redesigned things; this time it under-applied and
+effectively ignored the instruction.
+
+The likely cause: with an attached reference image, this pipeline leans
+heavily toward reproducing it, and a very short text diff does not carry
+enough weight to pull the output away from that anchor. The lesson is not
+"shorter is always safer" — it is **one vivid, concrete paragraph per
+element that is actually changing, and total silence about everything
+else**, rather than either a multi-page justification-laden rewrite or a
+single clipped sentence. A real pose or behaviour change (stance, what is
+held, how something moves) is not a small diff at all and should be
+treated as a full, focused generation — concise, but complete enough to
+actually move the output.
