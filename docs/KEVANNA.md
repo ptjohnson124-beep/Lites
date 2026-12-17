@@ -150,3 +150,22 @@ taken by her — and the sheer mass of hardware stowed across her back is a
 large part of why she reads as dangerous. PROUD LUV across the upper back,
 RED-LINNER diagonal, MIX N' BITCH on the rail-arm, DORMANT FEAST in her jaw,
 the tail. Draw the lot.
+
+## Generation-process lesson — stop regenerating, start repainting
+
+Five full regenerations in a row each fixed some things and broke others:
+an extra floating hand appeared, then the grip read as loose claws, the
+tail lost its visual weight, the jaw degraded. Full regeneration re-rolls
+EVERY element each time, including the ones that were already working —
+it is not a safe way to fix one remaining problem.
+
+The one clean result in this whole run was a narrow repaint: a single
+attached image, "keep everything else exactly as it is," one change
+requested. It is both cheaper and more reliable, because nothing that
+already works is put back at risk.
+
+**Once a generation has most of the design right, stop regenerating from
+the full prompt. Switch to narrow, single-purpose repaints for whatever
+remains wrong, one at a time, each verified before the next.** This
+applies beyond Kevanna — treat it as the default once a character's base
+is close.
