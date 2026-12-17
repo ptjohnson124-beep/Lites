@@ -15,6 +15,13 @@ ATTACH, IN THIS ORDER:
 A single full-body character sprite, standing, facing the viewer, on a pure
 white background. One figure only.
 
+FRONT-FACING, SQUARELY. Shoulders and hips level and parallel to the
+viewer, both feet planted, head straight on. This is the cast standard and
+it is not optional: the tracker builds a unit's card image from FRAME 0 OF
+ITS IDLE CLIP, so the base pose and the animation are the same artwork. A
+side-facing base means a side-facing card. Action clips may rotate a few
+degrees into three-quarter DURING the clip; frame 0 stays square.
+
 IMAGE A is [[NAME]] — take their face, hair, skin and clothing from it.
 IMAGE B and IMAGE C are the STYLE TARGET AND NOTHING ELSE. Match their line
 quality, cel shading and detail density. DO NOT copy their height, build,
