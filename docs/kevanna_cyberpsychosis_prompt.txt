@@ -1,6 +1,10 @@
 A single full-body character sprite, standing, facing the viewer, on a pure
 white background. One figure only.
 
+FRONT-FACING, SQUARE — shoulders and hips level and parallel to the viewer,
+both feet planted. Her posture is wrong in the ways described below, but
+she is not turned, angled or in profile. This is the cast standard.
+
 IMAGE A is KEVANNA, her baseline sprite — same woman, same face, same hair,
 same coat and clothes, same tail, same rail-arm. This is her IN A STATE,
 not a different character.
