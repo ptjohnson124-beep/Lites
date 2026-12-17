@@ -9,6 +9,12 @@ IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine line
 weight that varies along its run, two-step hard-edged cel shading, hard
 narrow speculars on metal/glass, dense detail on worn or technical items.
 Do NOT copy their build, proportions, clothing or colours.
+IMAGE D is a closer face/identity reference — her eye, her hair part and the
+collar-grip gesture. It is in a different, painterly style; take ONLY the
+identity details from it (how the hair falls, the iris's exact look, the
+hand position), NOT its rendering — B and C still govern line and shading.
+IMAGES E and F are two of COLE'S STORY-END ITEMS — see section 3B. They are
+NOT worn or held by Mira; they appear only as small HUD icons on her panels.
 
 =============================================================================
 0. BUILD — SHE IS A CHILD, DRAWN IN PROPORTION, NOT A MASCOT
@@ -34,10 +40,10 @@ COVERS ONE EYE ENTIRELY, gathered into a long braid that falls past her
 waist on that side. Keep the braid long and heavy, drawn in hard cel clumps
 with a darker tone beneath, never strand by strand.
 
-HER ONE VISIBLE EYE is TEAL-CYAN, with a machined HUD-RING IRIS — fine
-concentric rings and a small scan/loading-arc pattern inside it, like a
-sensor display rather than an organic eye. It should read as calm and
-attentive, not glowing or alarming.
+HER ONE VISIBLE EYE is TEAL-CYAN, with a machined IRIS built from several
+OVERLAPPING CURVED BLADE SHAPES ringing the pupil — like a camera aperture
+closed to a small opening — per IMAGE D, rather than a plain circuit ring.
+It should read as calm and attentive, not glowing or alarming.
 
 SHE HAS NO NECK. Her hair and the raised collar of her coat form ONE
 UNBROKEN MASS from the crown of her head to her shoulders — there is no
@@ -82,6 +88,29 @@ All of this is calm and orderly, not chaotic or glitching — that belongs to
 a different, corrupted version of her and is not part of this image.
 
 =============================================================================
+3B. TWO OF HER PANELS SHOW COLE'S STORY-END ITEMS — AS ICONS, NOT OBJECTS
+=============================================================================
+She is parasitically tied into Cole's soul engine, and that link lets her
+preview his unlocked "Story-End" items. This shows up ONLY as part of her
+HUD, never as something she physically wears, holds or carries.
+
+ONE of her floating panels contains a SMALL SCHEMATIC ICON of STORY-END:
+BLADE MODEL V.1 — CRESCENT F, built from IMAGE E: a pair of curved,
+mechanical crescent blades with an articulated grip assembly at the base
+of each curve.
+
+ANOTHER panel contains a SMALL SCHEMATIC ICON of STORY-END: LAST SIGNAL,
+built from IMAGE F: a bladed polearm with a crescent axe-head mounted on a
+long shaft.
+
+Both icons are drawn as THIN CYAN HUD-LINE SKETCHES — outline and a few
+internal construction lines only, the same weight and treatment as her
+other panel readouts, NOT full shaded illustrations and NOT drawn at a
+scale that makes them look like real weapons sitting near her. They are
+small technical thumbnails, the size of the other panel icons around her,
+easy to miss at a glance.
+
+=============================================================================
 4. POSE
 =============================================================================
 Standing square to the viewer, both feet planted, weight even. Both hands
@@ -116,6 +145,9 @@ REFUSALS
   readable text.
 - DO NOT add glitch effects, scan-line tearing, vines, flowers or damage —
   that belongs to a different, corrupted form and is not this image.
+- DO NOT give her a physical weapon, or draw either Story-End item as a
+  real object she is holding, wearing or standing near — they exist only
+  as small thin-line icons inside two of her HUD panels.
 - DO NOT use any colour besides green, brown, white and cyan as listed.
 - DO NOT use gradients, airbrushing, glow blur or painterly rendering —
   flat cel shading with hard edges throughout.
