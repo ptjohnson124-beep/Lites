@@ -1,0 +1,128 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is MIRA — her baseline proportions and art style (flat cel shading,
+hard edges, cyan accent language). This is a corrupted virtual copy of her,
+not her, so build and rendering match IMAGE A exactly; everything else
+about her differs as described below.
+IMAGE B is TRUE STORY, Cole's own twin pistols — RENDERING TARGET FOR THE
+WEAPONS ONLY in section 5. Do not copy Cole himself, his colours, or
+anything else from that image.
+
+=============================================================================
+0. BUILD — SAME PROPORTIONS AS IMAGE A, NOT CHIBI
+=============================================================================
+Identical real-child body proportions to IMAGE A — roughly FIVE
+HEAD-HEIGHTS, no visible neck, same scale and silhouette weight. This is a
+corrupted render of that same body, not a different, smaller or
+bigger-headed creature.
+
+=============================================================================
+1. HER FACE
+=============================================================================
+Same deep brown skin and calm proportions as IMAGE A. Her RIGHT EYE keeps
+her normal machined iris — several overlapping curved blade shapes ringing
+the pupil, like a camera aperture closed to a small opening.
+
+Her LEFT EYE has lost its iris entirely to a flat, solid block of pixels,
+no pupil, no shape inside it.
+
+A small patch of her face just below that left eye breaks into a faint
+grid of square pixel blocks, as if the render is failing there —
+restrained and small, not a sticker, icon or symbol of any kind.
+
+=============================================================================
+2. HAIR — LIVING PLANT GROWTH REPLACES HER BRAID
+=============================================================================
+Long GREEN vine-and-leaf hair entirely replaces her usual side-swept braid
+— uneven, overgrown, falling past her shoulders. Small five-petaled WHITE
+flowers are woven through the hair at exactly three points: one above her
+left temple, one behind her right ear, one low at the nape. No other
+flowers in the hair.
+
+=============================================================================
+3. DRESS
+=============================================================================
+A dark, tattered, high-collared dress. The collar's ruffle sits high
+enough, together with the vine hair, that NO NECK IS VISIBLE — same
+silhouette solution as IMAGE A's raised coat collar.
+
+The hem is torn into a few uneven jagged strips, ending at mid-shin.
+Bark-textured brown skin shows through where the fabric has torn away, at
+both forearms and both shins only.
+
+ONE living vine threads in and out of the torn fabric, wrapping both
+forearms and both shins. It blooms with a white flower at exactly two
+points: where it crosses her left shoulder, and where it crosses her right
+hip. No other flowers on the dress or vine.
+
+Bare feet, wrapped in overlapping vine bands instead of boots.
+
+=============================================================================
+4. THE ROOT-CROWN
+=============================================================================
+A low ring of thin woven root struts resting directly on top of her head,
+flush and crude — structural, holding her hair-mass together, not a tall
+or ornamental crown.
+
+=============================================================================
+5. WEAPONS — DISTORTED COPIES OF IMAGE B
+=============================================================================
+Twin pistols built from IMAGE B: the same green metal body, the same long
+curved blade-spur sweeping back off the top rear of each slide, the same
+pale vine-etched engraving. They are DISTORTED near the muzzle only: the
+green metal gives way to flat horizontal pixel blocks at the last third of
+each barrel, as if that part of the render is failing.
+
+She holds one pistol in each hand, both pointed down at her sides,
+resting — not aimed, not combat-ready. The same quiet stillness as IMAGE
+A's pose, despite being armed.
+
+=============================================================================
+6. GLITCH MARKS — CYAN AND GREEN ONLY, NEVER RED
+=============================================================================
+Thin horizontal glitch bars in CYAN and GREEN ONLY, at exactly four fixed
+locations: both temples, her left shoulder, her right knee. No glitch bars
+anywhere else.
+
+A faint cyan/green double-image ghost offset runs along the outer edge of
+her right arm's silhouette only — a single dropped-frame afterimage, not a
+repeated or chaotic effect.
+
+=============================================================================
+7. POSE
+=============================================================================
+Standing straight, facing the viewer dead-on, feet planted evenly, weight
+even, head level. Blank, calm expression — not snarling, not screaming.
+Both arms hang at her sides, holding the pistols loosely downward as
+described in section 5.
+
+=============================================================================
+8. COLOUR
+=============================================================================
+GREEN — the vine hair, flower stems, gun metal.
+BROWN — her skin.
+NEAR-BLACK — the dress.
+WHITE — flower petals only.
+CYAN — the glitch bars, the root-crown, her right eye's iris rings.
+Nothing in the image is RED. Nothing else carries colour.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a small body —
+  same five-head-height real-child proportions as IMAGE A.
+- DO NOT give her a visible neck.
+- DO NOT draw any literal warning-sign, emoji, or UI icon anywhere on her
+  face or body — the only facial corruption is the pixel-grid patch
+  described in section 1.
+- DO NOT use red for any glitch, damage or corruption effect anywhere.
+- DO NOT give her more than two arms or more than two eyes.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT scatter flowers, vines or glitch bars beyond the exact locations
+  named in sections 2, 3 and 6.
+- DO NOT copy Cole's build, colours or anything else from IMAGE B besides
+  the two pistols' shape and engraving.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout.
+- DO NOT add a background, a shadow, a ground line or a border.
