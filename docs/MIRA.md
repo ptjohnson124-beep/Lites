@@ -32,8 +32,10 @@ keeps her powers legible rather than her just knowing everything.
 What's grounded and belongs there:
 - **Cole's unlocked Story-End items**, as small thin-line HUD icon
   schematics, never as real objects she holds. Currently: Blade Model V.1
-  — Crescent F, and Last Signal. More can slot into the same panel
-  positions as they're established.
+  — Crescent F, Last Signal, Lab of Horrors, Mesh-Render, Hover Arcer, and
+  Storm Pusher (six panels total). Approved:
+  `sprites/mira/ref/mira_storyend_batch2_APPROVED.png`. More can slot into
+  the same panel positions as they're established.
 - **Cole's own vitals/soul-engine stability** — the waveform/heartbeat
   panel is this, explicitly, not generic flavour text.
 - **Maintenance status of grafts BUILT ONTO COLE** by someone else — e.g.
