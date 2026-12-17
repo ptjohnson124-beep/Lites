@@ -1,0 +1,40 @@
+Repaint of the attached figure. KEEP ABSOLUTELY EVERYTHING ELSE EXACTLY AS
+IT IS — her face, grin, eyes (including the glitching eye fragments), the
+steel jaw, her hair, jacket, the hand gripping PROUD LUV, RED-LINNER in her
+other hand, the seat ring she sits on, her legs, boots, and all colours.
+ONE THING CHANGES: the tail is longer.
+
+DO NOT regenerate the figure. This is a small, local edit to one part of
+the drawing.
+
+=============================================================================
+THE TAIL — ADD LENGTH, NOT A NEW PATH
+=============================================================================
+Right now the tail goes: up from the seat ring, in one simple rising arc,
+to the bladed hook at the top. Keep that same basic route — do not have it
+wrap around her waist, torso, shoulder or arm. Instead, give that SAME
+rising arc MORE LENGTH by adding ONE EXTRA LOOP INTO IT:
+
+  - BETWEEN THE SEAT RING AND THE HOOK AT THE TOP, the tail now curls into
+    ONE ADDITIONAL S-SHAPED LOOP before continuing upward — so instead of
+    a single smooth curve from seat to hook, there are now two curves: it
+    rises, loops back on itself once, then continues rising to the hook.
+  - THE HOOK AT THE TOP ENDS UP NOTICEABLY HIGHER than it is now — reaching
+    well above the top of her head, higher than her own standing height
+    would be.
+  - It is still ONE continuous, unbroken tail: one root at the seat ring,
+    the new loop, the rise, one bladed tip at the end. Do not add a second
+    tail, a branch, or a loose end.
+  - Same segments, same plating, same crimson channel lit down its centre,
+    same bladed tip shape. Only its LENGTH and the number of visible
+    curves changes.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT change her face, expression, eyes, eye fragments, jaw, hair,
+  jacket, hands, weapons, seat ring, legs, boots or colours.
+- DO NOT wrap the tail around her torso, waist, shoulder or arm.
+- DO NOT add a second tail or a branch.
+- DO NOT change the tail's thickness, plating style, or bladed tip shape.
+- DO NOT add a background, a shadow, a ground line or a border.
