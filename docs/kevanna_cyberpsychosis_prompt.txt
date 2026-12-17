@@ -10,17 +10,13 @@ redesign, transformation into a monster, or alternate outfit.
 
 IMAGES B and C are VERGIL and YAVIEL — the definitive cast rendering
 references. Match their rendering only.
-IMAGE D is the POSE DIAGRAM. Follow its construction exactly.
-IMAGE E is RED-LINNER — surface design ONLY (its shape, colour, hilt). Its
-SIZE in that render is not the size to use; see IMAGE J for that.
-IMAGE F is PROUD LUV.
-IMAGES G, H and I are the HORROR AND LIGHTING TARGET — the grin, the extra
+IMAGE D is RED-LINNER — surface design ONLY (its shape, colour, hilt). Its
+size in that render is not the size to use; the size is described in
+section 3 below.
+IMAGE E is PROUD LUV.
+IMAGES F, G and H are the HORROR AND LIGHTING TARGET — the grin, the extra
 eyes and the neon.
-IMAGE J is THE SCALE AND SEAT REFERENCE. It shows the correct size for
-RED-LINNER in her hand and the correct way she sits on the tail coil. Match
-IMAGE J for scale and seating exactly, over every other instruction below if
-they ever conflict.
-IMAGE K is DORMANT FEAST — the real object, an entire steel jaw and muscle
+IMAGE I is DORMANT FEAST — the real object, an entire steel jaw and muscle
 replacement. Build her jaw from THIS, not from memory or guesswork.
 
 Preserve Kevanna's facial identity, skin tone, equipment designs, mechanical
@@ -68,7 +64,8 @@ uncomfortable tension throughout her body.
 
 Her equipment has not transformed. Her body has not grown. She has not
 acquired new limbs or weapons. The difference is expressed through her face,
-posture, mechanical tension, lattice activity and body language.
+posture, mechanical tension, lattice activity, body language — AND THE TAIL,
+which has grown dramatically longer (see section 5).
 
 She should look unmistakably different from her normal state even if all
 electrical effects were removed.
@@ -116,8 +113,8 @@ unnaturally focused organic purple eye is essential.
 
 Do not turn both eyes red. Do not turn the purple eye white.
 
-HER VISION IS GLITCHING. This is not optional and it was missing from the
-last attempt — IMAGES G, H and I are the target for this, specifically.
+HER VISION IS GLITCHING. IMAGES F, G and H are the target for this,
+specifically.
 
   - AROUND THE AUGMENTED RED OPTIC, two or three FAINT GHOST-EYE FRAGMENTS
     flicker — partial, half-transparent eye shapes offset slightly from the
@@ -135,10 +132,9 @@ This is a lesser, unstable version of something that gets far worse later.
 Here the glitch comes and goes. It must never settle into a second full set
 of eyes — that is a different, later state.
 
-DORMANT FEAST — BUILD IT FROM IMAGE K, NOT FROM MEMORY
-This was essentially absent from the last attempt. It is not a jaw
-reinforcement or a chin-guard. HER ENTIRE LOWER JAW IS A STAINLESS STEEL
-AND MUSCLE REPLACEMENT.
+DORMANT FEAST — BUILD IT FROM IMAGE I, NOT FROM MEMORY
+It is not a jaw reinforcement or a chin-guard. HER ENTIRE LOWER JAW IS A
+STAINLESS STEEL AND MUSCLE REPLACEMENT.
 
   - HER LOWER JAW ITSELF IS POLISHED CHROME — an anatomically shaped
     mandible with the curve of the chin and the branch rising to the hinge,
@@ -160,58 +156,12 @@ AND MUSCLE REPLACEMENT.
     visible strain.
 
 =============================================================================
-3. POSTURE — SHE IS SITTING ON HER OWN TAIL. SEE IMAGE D.
+3. HER ARMS
 =============================================================================
-She is not standing any more. Standing is for people who still have to.
-
-FOLLOW THE CONSTRUCTION IN IMAGE D EXACTLY:
-
-THE TAIL IS MUCH LONGER THAN ITS BASELINE LENGTH, and this is the biggest
-miss of the previous attempt — it must read as having grown, not just
-flexed.
-
-  - HER TAIL HAS COILED INTO A CLOSED RING AT HIP HEIGHT, which you must be
-    able to TRACE ALL THE WAY AROUND as one continuous loop. It is not a
-    curve that passes nearby; it is a ring she is INSIDE of.
-  - HER HIPS AND THE BACK OF HER THIGHS REST ON TOP OF THE RING'S LOWER
-    ARC, the way they would rest on a stool seat. The ring passes UNDER her,
-    bearing her actual weight — draw it touching and slightly compressed
-    under her, not merely adjacent to her legs.
-  - HER LOWER LEGS DRAPE FORWARD OVER THE RING'S FRONT LOWER ARC, shins
-    crossing in front of it, and HER BOOTS ARE PLANTED FLAT ON THE GROUND
-    beyond the ring, at the bottom of the image on the same baseline as her
-    normal sprite.
-  - FROM THAT SEAT RING, A SECOND COIL WRAPS FURTHER UP HER BODY — around
-    her waist or across one shoulder and under the opposite arm — so SHE IS
-    VISIBLY TANGLED IN IT rather than merely sitting on it. It should look
-    like it is holding as much of her as it is supporting.
-  - FROM THERE THE TAIL CONTINUES RISING, PAST HER SHOULDER AND WELL ABOVE
-    THE TOP OF HER HEAD, reaching noticeably HIGHER than her own height
-    before curving over and bringing its single bladed tip down toward the
-    viewer. The whole silhouette — ring, second coil, rise — should span
-    taller than her standing height.
-  - She SLOUCHES BACK into the coil, spine curved, shoulders loose and
-    uneven, chest open.
-  - HER HEAD IS TILTED FAR TO ONE SIDE, at an uncomfortable but possible
-    angle, and SHE IS STARING DIRECTLY AT THE VIEWER.
-
-It is the posture of someone who has stopped bothering to hold herself up,
-being held up by the part of her that never gets tired.
-
-Still ONE continuous tail: ONE root at her lower spine, the seat ring, the
-second wrap around her body, the long rise behind her, ONE bladed tip. Every
-part of it connects to the next — the coil, the wrap and the rise are all
-the SAME tail, just much longer. The seat ring IS the tail. Do not draw a
-chair, a throne, a platform or a second tail.
-
-NO kneeling. NO crawling. NO hands on the ground. NO extreme perspective.
-She stays FRONT-FACING AND SQUARE to the viewer.
-
-RIGHT ARM — OSSIA RAIL-ARM, STILL GRIPPING PROUD LUV
-This was dropped from the last attempt and must come back: IN IMAGE A SHE
-GRIPS PROUD LUV'S STOCK WITH THIS HAND, and that grip CARRIES OVER into
-cyberpsychosis exactly as it is in the base sprite. She is not holding
-nothing. Match IMAGE A for this.
+RIGHT ARM — OSSIA RAIL-ARM, GRIPPING PROUD LUV
+IN IMAGE A SHE GRIPS PROUD LUV'S STOCK WITH THIS HAND, and that grip CARRIES
+OVER into cyberpsychosis exactly as it is in the base sprite. She is not
+holding nothing. Match IMAGE A for this.
 
   - The silver five-fingered mechanical hand is CLOSED AROUND THE GUN'S
     GRIP/STOCK, the same hold as the approved base, with visible tension in
@@ -222,11 +172,9 @@ nothing. Match IMAGE A for this.
     fingers wrapped around the grip beneath them.
   - Thin red arcs travel between the pink housing and the silver plating.
 
-LEFT ARM — SHE HAS DRAWN RED-LINNER, AND IT IS MASSIVE (SEE IMAGE J)
+LEFT ARM — SHE HAS DRAWN RED-LINNER, AND IT IS MASSIVE
 RED-LINNER IS NOT A DAGGER AND NOT A SHORTSWORD. Measured tip to guard, THE
-BLADE IS LONGER THAN THE DISTANCE FROM HER HIP TO THE TOP OF HER HEAD —
-match IMAGE J for this exactly. A previous attempt drew it as a small blade
-held at chest height; that scale is wrong.
+BLADE IS LONGER THAN THE DISTANCE FROM HER HIP TO THE TOP OF HER HEAD.
 
   - HER GRIP IS LOW, down near her own HIP OR THIGH, not raised to chest
     height.
@@ -235,10 +183,9 @@ held at chest height; that scale is wrong.
     THE TIP STANDS CLEAR ABOVE THE TOP OF HER HAIR. She is not holding it
     out in front of her or away from her body — it leans back against her,
     cradled rather than brandished.
-  - Take the BLADE'S SHAPE, colour and hilt design from IMAGE E — the long
+  - Take the BLADE'S SHAPE, colour and hilt design from IMAGE D — the long
     red and black blade with gold edging, angular plated construction, a
-    dark grip and a small ringed fitting at the guard — but take its SIZE
-    and the way she CARRIES it from IMAGE J.
+    dark grip and a small ringed fitting at the guard.
   - She is not threatening anyone with it. She is just holding it, and at
     this size that is worse.
   - Her grip is UNEVEN AND TOO TIGHT, tendons standing out, wrist cocked
@@ -248,72 +195,77 @@ held at chest height; that scale is wrong.
     arcs jumping between adjacent fingers and along the grip.
 
 NOTHING IS ON HER BACK WHERE RED-LINNER USED TO BE. No hilt, no blade, no
-sheath, no scabbard, no strap, no buckle left over from its mount. She
-pulled it free and there is nothing left there to draw. The only thing on
-her back in this state is PROUD LUV.
+sheath, no scabbard, no strap, no buckle left over from its mount. The only
+thing on her back in this state is PROUD LUV.
 
 =============================================================================
-4. REDWIRE LATTICE — SYSTEM OVERLOAD
+4. POSTURE — SHE IS STANDING
 =============================================================================
-The lattice is visibly operating beyond its normal limits. Fine branching
-crimson wires beneath her organic skin become intensely illuminated.
+She stands, weight slightly forward, feet planted, FRONT-FACING AND SQUARE
+to the viewer, at the same scale and foot baseline as her normal sprite. Not
+crouched, not kneeling, not sitting, no extreme perspective. Shoulders loose
+and uneven. Her head is tilted far to one side as described in section 2.
 
-Make the lattice visible in these specific locations:
-  - Beneath the skin around her augmented red eye.
-  - Along her temple.
-  - Down the sides of her neck.
-  - Across the exposed skin above her shirt collar.
-  - Along her organic left wrist and forearm.
-  - Beneath her fingerless glove.
-  - Across the exposed portions of her fingers.
-
-The lines follow the anatomy of her body, branching naturally beneath the
-skin. They resemble a network of dangerously overactive artificial nerves.
-They are NOT painted surface markings. They are NOT external cables. Her skin
-does not become metallic.
-
-A few sharp, irregular red electrical arcs escape from these areas. Use thin,
-hard-edged electrical shapes with bright crimson and small pale-red centres.
-The electrical activity is localized and readable.
-
-Do not surround her with an enormous red aura. Do not cover her facial
-features or clothing with electricity. Do not invent technological grafts in
-her chest.
+The tail is what carries this pose — see section 5. It is a huge presence
+BEHIND and AROUND her without her touching it, sitting on it, or being
+wrapped in it. She stands apart from it; it moves on its own.
 
 =============================================================================
-5. EXO-EXTENSION — OVERSTIMULATED TAIL
+5. EXO-EXTENSION — THE TAIL HAS GROWN DRAMATICALLY LONGER
 =============================================================================
-PRESERVE THE SINGLE CONTINUOUS TAIL FROM IMAGE A. The approved tail geometry
-must remain intact.
+THIS IS THE MAIN VISUAL FEATURE OF THIS SPRITE. It must dominate the
+silhouette by LENGTH, covering far more of the canvas than her baseline tail
+does. Read the whole section before drawing anything.
 
-Exactly ONE attachment point at her lower spine. Exactly ONE continuous
-articulated mechanical tail. Exactly ONE terminal blade.
+LONGER DOES NOT MEAN THICKER. This is the single most important rule here
+and the previous attempts broke a related rule, so be exact about it:
 
-The tail follows this physical route:
-LOWER BACK → UNDERNEATH JACKET → AROUND LEFT LEG → ALONG GROUND → RISING
-BEHIND HER → ABOVE SHOULDER → SINGLE BLADED TIP.
+  - EVERY SEGMENT OF THE TAIL IS THE SAME WIDTH, THE SAME PLATE SIZE AND THE
+    SAME CENTRAL CHANNEL THICKNESS AS IN IMAGE A. Measure a single
+    vertebra's width against IMAGE A and copy it exactly.
+  - What changes is HOW MANY SEGMENTS THERE ARE and HOW FAR IT TRAVELS — add
+    MORE of the same-size segments stacked end to end, the way you would
+    lengthen a bicycle chain by adding more identical links, not by making
+    each link bigger.
+  - It must stay a THIN, WHIP-LIKE APPENDAGE throughout its entire length.
+    NEVER let it read as a thick serpent, a dragon tail, a thick cable or
+    anything bulky. If it looks heavy or fat anywhere along its length, it
+    is wrong.
 
-The section around her leg connects directly to the section resting on the
-ground. The ground section connects directly to the rising section. No
-additional endpoint exists at ground level.
+THE PATH — ONE SINGLE SWEEPING ROUTE, NOT A COIL AND NOT A WRAP:
 
-Do not change its diameter, mechanical design or length.
+  - IT EMERGES FROM HER LOWER BACK, same root point as always.
+  - IT FIRST TRAILS LOW, ALONG THE GROUND, OUT TO ONE SIDE of her — this low
+    trailing section alone should extend sideways roughly as far as her own
+    standing height, well past the width of her body, resting its weight on
+    the ground the way a heavy rope would.
+  - FROM THERE IT RISES IN ONE LONG, UNBROKEN, SWEEPING ARC — not a tight
+    coil, not a series of small loops, a single huge curve, the way a
+    scorpion's tail or a long whip thrown upward would move — climbing up
+    past her shoulder and WELL ABOVE THE TOP OF HER HEAD, reaching a height
+    AT LEAST DOUBLE HER OWN STANDING HEIGHT measured from the ground.
+  - AT THE TOP OF THAT ARC IT CURVES BACK OVER, so the single bladed tip
+    ends up hanging or pointing back down toward her or toward the viewer
+    from high above.
+  - The tail NEVER touches her body along its length except at the root. It
+    does not wrap her waist, her shoulder, her arm or her leg, and she does
+    not sit on it, lean on it or touch it with her hands. It moves entirely
+    on its own, apart from her, which is the point — it answers to the
+    cyberpsychosis, not to her.
+
+Still exactly ONE attachment point, ONE continuous unbroken tail, ONE
+terminal blade. Trace it in your head before drawing: root, long ground
+trail, one big rising sweep, the hook at the top. No branches, no second
+tail, no loose ends.
 
 CYBERPSYCHOSIS ACTIVITY
-The tail is under considerably greater mechanical tension. Its upper arc
-bends slightly further inward, with its single blade looming threateningly
-above her shoulder. The raised terminal blade angles downward toward the
-viewer. Its vertebral joints appear tense and ready to move. The central red
-channel burns considerably brighter than normal. Individual vertebral
-segments release intermittent red electrical sparks.
+The central red channel burns considerably brighter than her baseline tail.
+Individual vertebral segments release intermittent red electrical sparks
+along its whole length, not just near the blade. The tip itself angles as
+though restless, about to move.
 
-The lower section still rests heavily against the ground, communicating the
-actual weight of the appendage. The upper section feels poised, unstable and
-extremely dangerous.
-
-The tail is not floating independently. It does not become a giant scorpion
-tail, dragon appendage or new weapon. IT IS THE SAME TAIL IN AN OVERACTIVE
-STATE. ONE ROOT. ONE CONTINUOUS CHAIN. ONE TERMINAL BLADE.
+It does not become a giant scorpion tail, dragon appendage or new weapon —
+it is still recognizably HER tail, just vastly extended and thin throughout.
 
 =============================================================================
 6. HAIR — FURTHER DISHEVELLED
@@ -352,34 +304,27 @@ Her reinforced technical combat trousers retain their original armored
 inserts, torn sections and battle damage. Her boots retain their approved
 design.
 
-The changed pose creates new natural fabric folds, but does not change the
-clothing itself. Her jacket remains relatively well maintained compared with
-the rest of her outfit.
-
-Do not shorten it. Do not add more belts or straps. Do not introduce chest
-armor. Do not tear her clothing apart to communicate Cyberpsychosis.
+Do not shorten the jacket. Do not add more belts or straps. Do not introduce
+chest armor. Do not tear her clothing apart to communicate Cyberpsychosis.
 
 =============================================================================
 8. WEAPONS — NOTHING IS LOST
 =============================================================================
-PROUD LUV remains carried across her upper back — build it from IMAGE F: a
+PROUD LUV remains carried across her upper back — build it from IMAGE E: a
 heavy weapon in BRIGHT PINK with floral and ornamental decal work printed
 across the housing, curved chromed pipes rising over the body, a row of
 small indicator lights, THREE CIRCULAR BARRELS in a cluster, and a full
-rear stock. Ornate, garish and completely out of place on her, which is the
-point. HER RAIL-ARM HAND GRIPS ITS STOCK, exactly as in IMAGE A — not hanging empty.
+rear stock. HER RAIL-ARM HAND GRIPS ITS STOCK, exactly as in IMAGE A.
 
 RED-LINNER IS IN HER LEFT HAND in this state, drawn at the massive scale
-described in section 3 — NOT its usual back-mounted size. Nothing is left
-on her back where it used to sit: no hilt, no sheath, no scabbard, no
-strap. Only PROUD LUV is back there.
+described in section 3. Nothing is left on her back where it used to sit.
 
 MIX N' BITCH remains attached to the Ossia Rail-Arm, three red blades
 deployed.
 
 DORMANT FEAST remains integrated into her lower jaw.
 
-EXO-EXTENSION remains a single continuous tail.
+EXO-EXTENSION is the single continuous tail, vastly extended per section 5.
 
 Do not remove any equipment from the approved sprite. Do not invent
 additional weapons. No weapons are firing.
@@ -391,8 +336,7 @@ Preserve Kevanna's established colours exactly.
 
 DEEP BLACK — hair.
 CRIMSON AND PURPLE — oversized jacket.
-BLACK AND WHITE FILIGREE — button-up shirt.
-CHARCOAL — technical trousers and boots.
+CHARCOAL — technical trousers, boots and top.
 SILVER — Ossia Rail-Arm and Dormant Feast.
 BRIGHT PINK — MIX N' BITCH and PROUD LUV housings only.
 RED, BLACK AND GOLD — RED-LINNER.
@@ -417,14 +361,15 @@ mechanical construction. Hard narrow metallic highlights. Matte fabric.
 Controlled anatomical proportions. Readable facial expression at reduced
 sprite resolution.
 
-FRONT-FACING, SQUARE to the viewer — her posture is tense and twisted as
-described, but she is not drawn in profile or in a side stance. The tracker
-builds her unit card from the first frame of this pose.
+FRONT-FACING, SQUARE to the viewer. The tracker builds her unit card from
+the first frame of this pose.
 
 This is a production-ready character sprite intended to stand alongside the
 established cast. Maintain the same apparent body scale and foot baseline as
-Kevanna's normal sprite. Entire character and all equipment visible within
-the frame. Pure white background.
+Kevanna's normal sprite. The ENTIRE tail must be visible within the frame
+even though it is now very long — compose the image so nothing is cropped;
+widen or heighten the canvas as needed rather than cutting the tail off.
+Pure white background.
 
 No ground shadow. No ground line. No scenery. No cinematic lighting. No text.
 No borders. No motion blur.
@@ -439,10 +384,7 @@ ABSOLUTE REFUSALS
 - DO NOT draw her in low-cut, open-chested or clinging clothing. Her shirt is
   buttoned to the collarbone.
 - DO NOT make her taller than her normal sprite.
-- DO NOT have her standing upright — she is perched on her tail coil.
-- DO NOT draw a chair, throne, platform or any seat that is not her tail.
-- DO NOT lift her boots off the ground baseline.
-- DO NOT make her crouch excessively, kneel or put hands on the ground.
+- DO NOT make her sit, crouch, kneel, or put hands on the ground. She stands.
 - DO NOT turn her into a monster.
 - DO NOT make her expression simply angry.
 - DO NOT exaggerate her jaw beyond human anatomy.
@@ -455,9 +397,8 @@ ABSOLUTE REFUSALS
 - DO NOT replace her mechanical fingers with blades.
 - DO NOT give either hand more or fewer than five digits.
 - DO NOT make her organic hand mechanical.
-- DO NOT create a second tail.
-- DO NOT disconnect the leg coil from the ground section or rising arc.
-- DO NOT add a second terminal blade. DO NOT enlarge the tail's diameter.
+- DO NOT create a second tail or a branch.
+- DO NOT add a second terminal blade.
 - DO NOT obscure the sprite with electrical effects.
 - DO NOT add flames or firing effects.
 - DO NOT put pink on her body, lattice, optic or tail.
@@ -465,13 +406,18 @@ ABSOLUTE REFUSALS
 - DO NOT draw any hilt, blade, sheath, strap or scabbard on her back near
   PROUD LUV. RED-LINNER has zero presence there — it is only in her hand.
 - DO NOT draw RED-LINNER smaller than the distance from her hip to the top
-  of her head. It is a massive blade, not a dagger. Match IMAGE J.
-- DO NOT draw the tail coil as an open curve beside her legs. It is a
-  closed ring, traceable all the way around, that she is seated inside of
-  with her hips resting on top of it.
+  of her head. It is a massive blade, not a dagger.
+- DO NOT wrap the tail around her torso, waist, shoulder, arm or leg, and
+  do not have her sit on it, lean on it or touch it with her hands. It
+  stands apart from her.
+- DO NOT thicken, fatten or enlarge the tail's diameter or plate size
+  anywhere along its length, even though it is now much longer. Same
+  segment width throughout, from root to tip, as IMAGE A.
+- DO NOT crop or cut off any part of the tail at the edge of the canvas.
 - DO NOT depart from the established cast rendering style.
 
-ONE CHARACTER. ONE CONTINUOUS TAIL. ONE CYBERPSYCHOSIS BASE IDLE SPRITE.
+ONE CHARACTER. ONE CONTINUOUS TAIL, NOW MUCH LONGER AND STILL THIN.
+ONE CYBERPSYCHOSIS BASE IDLE SPRITE.
 
 She is not preparing herself for a fight. She is barely containing how
 excited she is to begin one.
