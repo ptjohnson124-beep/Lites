@@ -1,0 +1,201 @@
+A single full-body character sprite, standing, facing the viewer, on a pure
+white background. One figure only.
+
+IMAGE A is KEVANNA, her baseline sprite — same woman, same face, same hair,
+same coat and clothes, same tail, same rail-arm. This is her IN A STATE,
+not a different character.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: line
+quality, cel shading, detail density. Do not copy their build or gear.
+IMAGE D, E and F are the LIGHTING AND HORROR TARGET: saturated neon on
+near-black, a grin far too wide, and rings of eyes. Match that FEELING.
+
+=============================================================================
+WHAT THIS IS — READ BEFORE DRAWING
+=============================================================================
+This is CYBERPSYCHOSIS. It is NOT a power-up, NOT a transformation, NOT a
+cool battle form. It is a MEDICAL CATASTROPHE happening to a woman while
+she is still inside it.
+
+THE PREVIOUS ATTEMPT FAILED BY GIVING HER MORE WEAPONS AND A BIGGER GRIN.
+That reads as "winning". Draw the opposite: her BODY IS RUNNING WITHOUT
+HER. Something else is driving, and it is not good at it.
+
+Three things must be true in the final image:
+  1. SHE IS NOT POSING. Nothing is aimed or presented. Her limbs are where
+     something else put them.
+  2. HER FACE AND HER BODY DISAGREE. The body is doing something violent;
+     the face has not caught up.
+  3. IT COSTS HER. She is visibly being damaged by being this.
+
+=============================================================================
+1. SHE GOES DARK AND HER LIGHTS GO NEON
+=============================================================================
+Her whole figure DROPS ALMOST TO SILHOUETTE — coat, hair, skin and clothes
+all crushed down to near-black and very dark desaturated plum, with only
+the faintest edge detail readable. Keep the white background.
+
+EVERY LIGHT ON HER THEN BURNS AT FULL NEON SATURATION against that dark,
+exactly like IMAGES D and E: pure, flat, unmixed colour with hard edges and
+NO soft bloom, NO blur, NO haze. The contrast between a near-black body and
+screaming neon IS the effect.
+
+She should read, at a glance, as a dark shape full of lit wiring.
+
+=============================================================================
+2. THE NERVE LATTICE BLOWS OUT
+=============================================================================
+Her soul engine has overcharged her nervous system. In this state it is at
+its limit and it shows THROUGH HER SKIN EVERYWHERE, not just her chest:
+
+  - A DENSE BRANCHING NETWORK OF GLOWING RED LINES across her face, throat,
+    chest, both arms, both legs and her hands — the way veins branch, fine
+    and forking and uneven, brighter at the trunks and fading at the tips.
+  - IT IS LIGHT UNDER MEAT. Not tubes, not cable, not plating, not wires
+    laid on top. It glows out THROUGH the skin, so the skin over the
+    brightest runs looks thin and backlit.
+  - The lines are BRIGHTEST at the brainstem behind her neck, at her right
+    shoulder where the rail-arm joins, and up the sides of her skull.
+  - WHERE IT IS WORST THE SKIN HAS SPLIT. A few short open seams along her
+    forearms and collarbone, dry and dark at the edges, with raw red light
+    pouring straight out of them. No blood running from these — just light.
+
+=============================================================================
+3. THE EYES MULTIPLY — this is the single most important feature
+=============================================================================
+Take IMAGE F literally. Her one optic has replicated.
+
+  - SHE NOW HAS SIX OR SEVEN EYES, arranged in TWO UNEVEN RINGS across her
+    face — clustered around and above her original eye sockets, overlapping
+    each other, some paired like figure-eights, different sizes.
+  - Each is a dark recessed socket with a small RING OF NEON LIGHT at its
+    rim and a tiny pinpoint at the centre. Hard-edged, machined.
+  - THEY DO NOT ALL LOOK THE SAME WAY. Two hold the viewer. The rest drift
+    — one up, one far to the side, one half-lidded, one rolled back. This
+    disagreement is what makes it frightening.
+  - Her ORIGINAL TWO EYES are still in there among them and are still
+    HERS — and they are the only ones that look tired rather than hungry.
+
+=============================================================================
+4. THE JAW UNLOCKS
+=============================================================================
+Her jaw frame is skull hardware, and in this state it has deployed past
+where a jaw should go.
+
+  - THE GRIN IS FAR TOO WIDE — it runs back past where a mouth ends, split
+    at the corners, held open by the frame rather than by muscle.
+  - Inside: a dense row of hard bright teeth, uneven, too many, lit like
+    IMAGE E.
+  - The jaw frame itself is visible as segmented plating running back along
+    her cheeks and under her ear, with the skin stretched tight over it.
+  - IT IS NOT A HAPPY GRIN. Nothing in her eyes agrees with it. It is a
+    mechanism that has opened, and her face is attached to it.
+
+=============================================================================
+5. THE TIGER IS TRYING TO GET OUT
+=============================================================================
+There is a bound DIVINE GUARDIAN CONSTRUCT inside her nerve lattice, and
+this state is the closest it comes to the surface. This is what stops her
+being a generic monster.
+
+  - BEHIND AND AROUND HER, the red lattice extends past her body into the
+    air as a HALF-FORMED ANIMAL SHAPE — the suggestion of an enormous
+    TIGER'S HEAD AND SHOULDERS built from the same branching red lines,
+    drawn ONLY as glowing linework with nothing solid inside it. Like a
+    diagram of a tiger standing where her shadow should be.
+  - IT IS INCOMPLETE AND SYMMETRY-BROKEN: one side of the skull reads, the
+    other dissolves into loose branching lines that have not found their
+    shape.
+  - IT IS CLEARLY NOT DEMONIC. Its linework is ORDERED, almost geometric,
+    with a few fine GOLD-WHITE lines among the red — something holy that
+    has been wired into a bad place. The contrast against the mess of her
+    own lattice is the point.
+  - Keep it FAINT and BEHIND her. It must never compete with the figure or
+    obscure her outline.
+
+=============================================================================
+6. THE DEMON IS WEARING HER
+=============================================================================
+Posture. This is where most of the horror lives.
+
+  - SHE STANDS SLIGHTLY WRONG. Weight too far forward over the balls of her
+    feet, knees not quite locked, shoulders hitched unevenly — one high,
+    one dropped. A body being operated, not inhabited.
+  - HER HEAD IS TILTED TOO FAR to one side, further than is comfortable,
+    and held there.
+  - HER HANDS ARE DOING SOMETHING SHE IS NOT LOOKING AT: fingers splayed
+    hard and tendons standing out on the flesh hand, the rail-arm's fist
+    clenched so tight the plating has shifted at the knuckles.
+  - NOT crouched, NOT lunging, NOT roaring, NOT mid-swing. She is STANDING
+    STILL and it is worse.
+
+=============================================================================
+7. IT IS HURTING HER
+=============================================================================
+She does not feel pain in the moment; it arrives later. Show the damage she
+has not noticed:
+
+  - A THIN LINE OF BLOOD from one nostril, and from the ear on her tilted
+    side. Dark, dried, matte, already tracked down her neck.
+  - BURST VESSELS as fine dark red threading in the white of her two human
+    eyes.
+  - SCORCH STAINING on the skin around the brightest lattice runs, as if
+    they have been cooking her slowly.
+  - Her breath is not steady: the lattice across her ribs is BRIGHTER on
+    one side than the other.
+
+All of it OLD, DRY AND MATTE. No wet blood, nothing running, nothing
+dripping, no spray, no gore.
+
+=============================================================================
+8. THE COLLAR AND THE WEAPONS
+=============================================================================
+THE UNBOUND COLLAR — a SEGMENTED OBSIDIAN COLLAR FUSED INTO HER THROAT,
+black and glassy, with the red lattice crawling up out from under its lower
+edge. It must be present. It is her soul engine and it was missing before.
+
+TAKE WEAPONS AWAY, DO NOT ADD THEM. In this state she needs almost nothing:
+  - THE REDWIRE TAIL, over one shoulder — a long segmented spine with a
+    blade tip, its whole length lit neon red from within, held high and
+    STILL, aimed at nothing.
+  - THE OSSIA RAIL-ARM, her RIGHT arm — dull bone-grey plating, rail-grafted
+    at the shoulder, fist clenched.
+  - ONE GUN HOLSTERED AND UNTOUCHED, so it is clear she is not going to use
+    it.
+  - NO second blade. NO scythe. NO cannon. NO extra tails. The previous
+    version's arsenal is the thing that made it read as a power-up.
+
+=============================================================================
+9. COLOUR
+=============================================================================
+Near-black body. Everything else is neon and each lives in one place only:
+
+  NEON RED — the nerve lattice, the split seams, the tail's spine. Hers.
+  NEON WHITE-GREEN — the ring of eyes only.
+  GOLD-WHITE — the faint Tiger linework only, and nowhere on her body.
+  OBSIDIAN BLACK — the collar.
+  DULL BONE-GREY — the rail-arm and skull plating.
+  DARK DRIED RED — the blood. Matte, never lit.
+
+NO MAGENTA AND NO HOT PINK ANYWHERE. Her colour is a coral-red. The
+previous versions were pink and that is not her.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT make this look like a power-up, a win, or a cool battle form.
+- DO NOT have her pose, aim, lunge, crouch, roar or swing. She stands still.
+- DO NOT add weapons. Tail, rail-arm, one holstered gun. Nothing else.
+- DO NOT use magenta or hot pink anywhere.
+- DO NOT draw the red as tubes, cables, plating or wires on top of the
+  skin. It is light under meat, branching like veins.
+- DO NOT give her a chrome or fully robotic body. Three machine parts only:
+  right arm, skull plate and jaw, brainstem. The rest is flesh.
+- DO NOT let all the eyes look the same direction.
+- DO NOT make the Tiger solid, opaque, demonic, or large enough to compete
+  with her. Faint glowing linework, behind her, incomplete.
+- DO NOT draw wet blood, running blood, spray, gore or exposed anatomy.
+- DO NOT use soft glow, bloom, haze, gradients or painterly rendering. Flat
+  neon with hard edges.
+- DO NOT change her face, hair, coat or clothing from IMAGE A.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
