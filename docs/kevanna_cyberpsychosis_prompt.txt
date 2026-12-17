@@ -11,9 +11,15 @@ redesign, transformation into a monster, or alternate outfit.
 IMAGES B and C are VERGIL and YAVIEL — the definitive cast rendering
 references. Match their rendering only.
 IMAGE D is the POSE DIAGRAM. Follow its construction exactly.
-IMAGE E is RED-LINNER. IMAGE F is PROUD LUV.
+IMAGE E is RED-LINNER — surface design ONLY (its shape, colour, hilt). Its
+SIZE in that render is not the size to use; see IMAGE J for that.
+IMAGE F is PROUD LUV.
 IMAGES G, H and I are the HORROR AND LIGHTING TARGET — the grin, the extra
 eyes and the neon.
+IMAGE J is THE SCALE AND SEAT REFERENCE. It shows the correct size for
+RED-LINNER in her hand and the correct way she sits on the tail coil. Match
+IMAGE J for scale and seating exactly, over every other instruction below if
+they ever conflict.
 
 Preserve Kevanna's facial identity, skin tone, equipment designs, mechanical
 grafts, clothing, colour palette and overall scale. Everything she carries in
@@ -122,12 +128,18 @@ She is not standing any more. Standing is for people who still have to.
 
 FOLLOW THE CONSTRUCTION IN IMAGE D EXACTLY:
 
-  - HER TAIL HAS COILED INTO A LARGE LOOP BEHIND AND BENEATH HER, AND SHE
-    IS PERCHED ON IT — sitting back on that coil as if it were a stool it
-    had made for her. The coil carries her weight.
-  - HER LEGS ARE OUT IN FRONT, knees bent and apart, and HER BOOTS ARE
-    STILL FLAT ON THE GROUND. Her feet must remain planted at the bottom of
-    the image on the same baseline as her normal sprite.
+  - HER TAIL HAS COILED INTO A CLOSED RING AT HIP HEIGHT, and you must be
+    able to TRACE THAT RING ALL THE WAY AROUND as one continuous loop — see
+    IMAGE J. It is not a curve that passes nearby; it is a ring she is
+    INSIDE of.
+  - HER HIPS AND THE BACK OF HER THIGHS REST ON TOP OF THE RING'S LOWER
+    ARC, the way they would rest on a stool seat. The ring passes UNDER her,
+    bearing her actual weight — draw it touching and slightly compressed
+    under her, not merely adjacent to her legs.
+  - HER LOWER LEGS DRAPE FORWARD OVER THE RING'S FRONT LOWER ARC, shins
+    crossing in front of it, and HER BOOTS ARE PLANTED FLAT ON THE GROUND
+    beyond the ring, at the bottom of the image on the same baseline as her
+    normal sprite.
   - She SLOUCHES BACK into the coil, spine curved, shoulders loose and
     uneven, chest open.
   - FROM THE COIL THE TAIL RISES BEHIND HER AND ARCS UP AND OVER HER HEAD,
@@ -153,23 +165,35 @@ DEPLOYED — three parallel elongated blades out from the pink housing,
 independent of her fingers, which remain present and correct beneath. Thin
 red arcs travel between the pink housing and the silver plating.
 
-LEFT ARM — SHE HAS DRAWN RED-LINNER (IMAGE E)
-Raised and bent, held up near her own chest and shoulder the way the
-diagram shows — not extended, not aimed.
+LEFT ARM — SHE HAS DRAWN RED-LINNER, AND IT IS MASSIVE (SEE IMAGE J)
+RED-LINNER IS NOT A DAGGER AND NOT A SHORTSWORD. Measured tip to guard, THE
+BLADE IS LONGER THAN THE DISTANCE FROM HER HIP TO THE TOP OF HER HEAD —
+match IMAGE J for this exactly. A previous attempt drew it as a small blade
+held at chest height; that scale is wrong.
 
-  - She holds RED-LINNER in that organic hand: a long red and black blade
-    with gold edging, angular plated construction, a dark grip and a small
-    ringed fitting at the guard. Copy it from IMAGE E.
-  - The blade is held UPRIGHT AND CLOSE, resting back against her own
-    shoulder, point up. She is not threatening anyone with it. She is just
-    holding it, and that is worse.
+  - HER GRIP IS LOW, down near her own HIP OR THIGH, not raised to chest
+    height.
+  - FROM THAT LOW GRIP THE BLADE RISES UP AND BACK, ITS FLAT RESTING
+    AGAINST HER OWN UPPER ARM AND SHOULDER, continuing past her head so
+    THE TIP STANDS CLEAR ABOVE THE TOP OF HER HAIR. She is not holding it
+    out in front of her or away from her body — it leans back against her,
+    cradled rather than brandished.
+  - Take the BLADE'S SHAPE, colour and hilt design from IMAGE E — the long
+    red and black blade with gold edging, angular plated construction, a
+    dark grip and a small ringed fitting at the guard — but take its SIZE
+    and the way she CARRIES it from IMAGE J.
+  - She is not threatening anyone with it. She is just holding it, and at
+    this size that is worse.
   - Her grip is UNEVEN AND TOO TIGHT, tendons standing out, wrist cocked
     slightly wrong.
   - Her hand stays COMPLETELY ORGANIC, five digits, black fingerless glove.
   - The lattice in that hand and forearm burns brightest, with small red
     arcs jumping between adjacent fingers and along the grip.
 
-Its mount on her back is now visibly EMPTY.
+NOTHING IS ON HER BACK WHERE RED-LINNER USED TO BE. No hilt, no blade, no
+sheath, no scabbard, no strap, no buckle left over from its mount. She
+pulled it free and there is nothing left there to draw. The only thing on
+her back in this state is PROUD LUV.
 
 =============================================================================
 4. REDWIRE LATTICE — SYSTEM OVERLOAD
@@ -288,8 +312,10 @@ small indicator lights, THREE CIRCULAR BARRELS in a cluster, and a full
 rear stock. Ornate, garish and completely out of place on her, which is the
 point.
 
-RED-LINNER IS IN HER LEFT HAND in this state — drawn, held low, its mount on
-her back now empty.
+RED-LINNER IS IN HER LEFT HAND in this state, drawn at the massive scale
+described in section 3 — NOT its usual back-mounted size. Nothing is left
+on her back where it used to sit: no hilt, no sheath, no scabbard, no
+strap. Only PROUD LUV is back there.
 
 MIX N' BITCH remains attached to the Ossia Rail-Arm, three red blades
 deployed.
@@ -379,6 +405,13 @@ ABSOLUTE REFUSALS
 - DO NOT add flames or firing effects.
 - DO NOT put pink on her body, lattice, optic or tail.
 - DO NOT draw a tiger, animal, beast shape or second figure.
+- DO NOT draw any hilt, blade, sheath, strap or scabbard on her back near
+  PROUD LUV. RED-LINNER has zero presence there — it is only in her hand.
+- DO NOT draw RED-LINNER smaller than the distance from her hip to the top
+  of her head. It is a massive blade, not a dagger. Match IMAGE J.
+- DO NOT draw the tail coil as an open curve beside her legs. It is a
+  closed ring, traceable all the way around, that she is seated inside of
+  with her hips resting on top of it.
 - DO NOT depart from the established cast rendering style.
 
 ONE CHARACTER. ONE CONTINUOUS TAIL. ONE CYBERPSYCHOSIS BASE IDLE SPRITE.
