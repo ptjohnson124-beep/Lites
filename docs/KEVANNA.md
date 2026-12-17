@@ -1,7 +1,11 @@
 # Kevanna — design canon
 
-**She is a young teenager** — the same age bracket, height and slight build
-as Yaviel, about five head-heights. Her `adult_state` gate is a MECHANICAL
+**She is a teenager, and she is not drawn small or soft.** Lean, wiry and
+tall for her age — long-limbed, flat and hard through the torso, with a
+SHARP face: defined jaw, high cheekbones, narrow chin. Someone who has been
+doing this far too long for her age. About five and a half head-heights, and
+fully covered: her shirt buttons to the collarbone. Her presence comes from
+her height, her arsenal, her coat and her face — never from her figure. Her `adult_state` gate is a MECHANICAL
 state in her engine (it gates TIGER_MANIFEST and the exposed lattice); it is
 not her appearance, and her sprites are not drawn as an adult.
 
@@ -102,9 +106,24 @@ Down-quote: **"Fuck.."** Pick lines are bored and hungry, never cruel.
 
 | colour | the one place it goes |
 |---|---|
-| glowing red | the nerve lattice under her skin, and the tail's spine |
-| obsidian black | the collar |
-| dull bone / steel | the rail-arm and skull plate |
-| white | the optic, and teeth |
+| crimson | the nerve lattice, the optic ring, the tail's core |
+| obsidian black | the throat collar |
+| silver | the rail-arm and the jaw graft |
+| **bright pink** | **the MIX N' BITCH and PROUD LUV housings only** |
+| red / black / gold | RED-LINNER |
+| violet-purple | her organic eye |
+| crimson and purple | the oversized jacket |
 
-Magenta and hot pink are not hers. Red is.
+Pink belongs to her manufactured weapon housings and reads brilliantly
+against the dark coat. It never goes on her body, her lattice, her optic or
+her tail — those are crimson. The two reds doing different jobs is the
+point.
+
+## She carries all of it
+
+Seven weapons is not too many for her, and stripping her back was a mistake.
+Her arsenal is one coherent system — all of it hers, all of it built or
+taken by her — and the sheer mass of hardware stowed across her back is a
+large part of why she reads as dangerous. PROUD LUV across the upper back,
+RED-LINNER diagonal, MIX N' BITCH on the rail-arm, DORMANT FEAST in her jaw,
+the tail. Draw the lot.

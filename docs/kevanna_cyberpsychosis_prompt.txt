@@ -1,204 +1,381 @@
-A single full-body character sprite, standing, facing the viewer, on a pure
-white background. One figure only.
+KEVANNA — CYBERPSYCHOSIS STATE
+DEFINITIVE BASE IDLE SPRITE
 
-FRONT-FACING, SQUARE — shoulders and hips level and parallel to the viewer,
-both feet planted. Her posture is wrong in the ways described below, but
-she is not turned, angled or in profile. This is the cast standard.
+Create a single, high-quality, full-body 2D game character sprite on a pure
+white background.
 
-IMAGE A is KEVANNA, her baseline sprite — same person, same face, same
-hair, same coat and clothes, same tail, same rail-arm. This is her IN A
-STATE, not a different character.
+IMAGE A is KEVANNA'S APPROVED BASE SPRITE. This is the EXACT SAME CHARACTER
+entering her CYBERPSYCHOSIS state. This is a state change, NOT a character
+redesign, transformation into a monster, or alternate outfit.
 
-SHE IS A YOUNG TEENAGER. Keep the slight build, the height and the young
-face from IMAGE A exactly — about five head-heights, narrow shoulders, thin
-arms, small hands, and fully covered. Cyberpsychosis does NOT make her
-older, taller or larger. A child-sized body doing this is the point.
-IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: line
-quality, cel shading, detail density. Do not copy their build or gear.
-IMAGE D, E and F are the LIGHTING AND HORROR TARGET: saturated neon on
-near-black, a grin far too wide, and rings of eyes. Match that FEELING.
+IMAGES B and C are VERGIL and YAVIEL — the definitive cast rendering
+references. Match their rendering only.
+
+Preserve Kevanna's facial identity, skin tone, equipment designs, mechanical
+grafts, clothing, colour palette and overall scale. Everything she carries in
+IMAGE A remains present and recognizable.
 
 =============================================================================
-WHAT THIS IS — READ BEFORE DRAWING
+0. BUILD — THIS OVERRIDES IMAGE A IF THEY DISAGREE
 =============================================================================
-This is CYBERPSYCHOSIS. It is NOT a power-up, NOT a transformation, NOT a
-cool battle form. It is a MEDICAL CATASTROPHE happening to a teenager while
-she is still inside it.
+Kevanna is a TEENAGER, and her body reads as one. But she is NOT a small,
+soft or childish figure, and she must not be drawn as one.
 
-THE PREVIOUS ATTEMPT FAILED BY GIVING HER MORE WEAPONS AND A BIGGER GRIN.
-That reads as "winning". Draw the opposite: her BODY IS RUNNING WITHOUT
-HER. Something else is driving, and it is not good at it.
+She is LEAN, WIRY AND TALL FOR HER AGE — long-limbed, flat and hard through
+the torso, with visible tendon and bone at the wrists and collarbones. A body
+built by work and malnutrition, not by training.
 
-Three things must be true in the final image:
-  1. SHE IS NOT POSING. Nothing is aimed or presented. Her limbs are where
-     something else put them.
-  2. HER FACE AND HER BODY DISAGREE. The body is doing something violent;
-     the face has not caught up.
-  3. IT COSTS HER. She is visibly being damaged by being this.
+Her FACE is SHARP rather than round: a defined jawline, high cheekbones, a
+narrow chin, and eyes set under a level brow. She reads as someone who has
+been doing this far too long for her age. Hard, not cute. Tired, not soft.
 
-=============================================================================
-1. SHE GOES DARK AND HER LIGHTS GO NEON
-=============================================================================
-Her whole figure DROPS ALMOST TO SILHOUETTE — coat, hair, skin and clothes
-all crushed down to near-black and very dark desaturated plum, with only
-the faintest edge detail readable. Keep the white background.
+  - Approximately FIVE AND A HALF HEAD-HEIGHTS.
+  - NARROW SHOULDERS and a STRAIGHT TORSO with no adult figure and no waist
+    shaping. The oversized jacket, not her body, provides her bulk.
+  - FULLY COVERED THROUGHOUT. Her shirt is BUTTONED TO THE COLLARBONE. No
+    low-cut shirt, no open chest, no clinging fabric, no exposed torso.
+  - Her presence comes from her HEIGHT, her ARSENAL, her COAT and her FACE.
 
-EVERY LIGHT ON HER THEN BURNS AT FULL NEON SATURATION against that dark,
-exactly like IMAGES D and E: pure, flat, unmixed colour with hard edges and
-NO soft bloom, NO blur, NO haze. The contrast between a near-black body and
-screaming neon IS the effect.
-
-She should read, at a glance, as a dark shape full of lit wiring.
+DO NOT draw an adult woman. DO NOT draw a small child. She is a hard,
+rangy teenager carrying far too much hardware.
 
 =============================================================================
-2. THE NERVE LATTICE BLOWS OUT
+1. CYBERPSYCHOSIS — WHAT HAS CHANGED
 =============================================================================
-Her soul engine has overcharged her nervous system. In this state it is at
-its limit and it shows THROUGH HER SKIN EVERYWHERE, not just her chest:
+Her restraint is gone.
 
-  - A DENSE BRANCHING NETWORK OF GLOWING RED LINES across her face, throat,
-    chest, both arms, both legs and her hands — the way veins branch, fine
-    and forking and uneven, brighter at the trunks and fading at the tips.
-  - IT IS LIGHT UNDER MEAT. Not tubes, not cable, not plating, not wires
-    laid on top. It glows out THROUGH the skin, so the skin over the
-    brightest runs looks thin and backlit.
-  - The lines are BRIGHTEST at the brainstem behind her neck, at her right
-    shoulder where the rail-arm joins, and up the sides of her skull.
-  - WHERE IT IS WORST THE SKIN HAS SPLIT. A few short open seams along her
-    forearms and collarbone, dry and dark at the edges, with raw red light
-    pouring straight out of them. No blood running from these — just light.
+The Redwire Hub at her brainstem is operating beyond its intended limits. Her
+lattice is overstimulated, her movements have become erratic, and the
+distinction between conscious intention and involuntary mechanical response
+is breaking down.
 
-=============================================================================
-3. THE EYES MULTIPLY — this is the single most important feature
-=============================================================================
-Take IMAGE F literally. Her one optic has replicated.
+She is not frightened by this. She is visibly enjoying it.
 
-  - SHE NOW HAS SIX OR SEVEN EYES, arranged in TWO UNEVEN RINGS across her
-    face — clustered around and above her original eye sockets, overlapping
-    each other, some paired like figure-eights, different sizes.
-  - Each is a dark recessed socket with a small RING OF NEON LIGHT at its
-    rim and a tiny pinpoint at the centre. Hard-edged, machined.
-  - THEY DO NOT ALL LOOK THE SAME WAY. Two hold the viewer. The rest drift
-    — one up, one far to the side, one half-lidded, one rolled back. This
-    disagreement is what makes it frightening.
-  - Her ORIGINAL TWO EYES are still in there among them and are still
-    HERS — and they are the only ones that look tired rather than hungry.
+There is an almost euphoric quality to her expression, contrasted against the
+uncomfortable tension throughout her body.
+
+Her equipment has not transformed. Her body has not grown. She has not
+acquired new limbs or weapons. The difference is expressed through her face,
+posture, mechanical tension, lattice activity and body language.
+
+She should look unmistakably different from her normal state even if all
+electrical effects were removed.
 
 =============================================================================
-4. THE JAW UNLOCKS
+2. EXPRESSION — UNRESTRAINED MANIC EUPHORIA
 =============================================================================
-Her jaw frame is skull hardware, and in this state it has deployed past
-where a jaw should go.
+THIS IS THE MOST IMPORTANT PART OF THE SPRITE.
 
-  - THE GRIN IS FAR TOO WIDE — it runs back past where a mouth ends, split
-    at the corners, held open by the frame rather than by muscle.
-  - Inside: a dense row of hard bright teeth, uneven, too many, lit like
-    IMAGE E.
-  - The jaw frame itself is visible as segmented plating running back along
-    her cheeks and under her ear, with the skin stretched tight over it.
-  - IT IS NOT A HAPPY GRIN. Nothing in her eyes agrees with it. It is a
-    mechanism that has opened, and her face is attached to it.
+Her expression is no longer her usual controlled, overconfident smirk. She
+has an enormous, unnervingly genuine, tooth-bearing grin. Not a scream. Not a
+roar. Not an exaggerated monster mouth. A human grin pushed almost to the
+limit of her facial anatomy.
 
-=============================================================================
-5. THE TIGER IS NOT HERE — DO NOT DRAW IT
-=============================================================================
-There is a bound construct asleep inside her nerve lattice. IT IS DORMANT
-AND IT DOES NOT APPEAR IN THIS IMAGE.
+  - Both corners of her mouth pulled upward.
+  - Upper and lower rows of sharp teeth clearly visible.
+  - Pronounced canine fangs.
+  - Cheeks raised by the intensity of her smile.
+  - One eyebrow raised considerably higher than the other.
+  - Slightly uneven eyelid positions.
+  - Wide, intensely focused eyes. Small pupils.
+  - Subtle tension around her temples and jaw.
+  - A faint involuntary twitch suggested by the asymmetry of her expression.
 
-Draw NO animal, NO tiger, NO beast shape, NO spirit, NO silhouette or
-second figure behind her, and nothing stripe-patterned anywhere. Her
-lattice forms veins and nothing else — it does not resolve into a creature,
-an outline or a face.
+Her head tilts slightly to one side, at an uncomfortable but anatomically
+possible angle. SHE IS STARING DIRECTLY AT THE VIEWER.
 
-Everything frightening in this picture comes from HER BODY. There is no
-second thing in the frame.
+Her expression should suggest that she is trying to contain laughter and
+failing. She looks delighted, obsessive, reckless and completely certain of
+her own superiority.
 
-=============================================================================
-6. THE DEMON IS WEARING HER
-=============================================================================
-Posture. This is where most of the horror lives.
+Do not make her merely angry. Do not make her look possessed, frightened,
+vacant or mindless. Do not distort her face beyond recognition.
 
-  - SHE STANDS SLIGHTLY WRONG. Weight too far forward over the balls of her
-    feet, knees not quite locked, shoulders hitched unevenly — one high,
-    one dropped. A body being operated, not inhabited.
-  - HER HEAD IS TILTED TOO FAR to one side, further than is comfortable,
-    and held there.
-  - HER HANDS ARE DOING SOMETHING SHE IS NOT LOOKING AT: fingers splayed
-    hard and tendons standing out on the flesh hand, the rail-arm's fist
-    clenched so tight the plating has shifted at the knuckles.
-  - NOT crouched, NOT lunging, NOT roaring, NOT mid-swing. She is STANDING
-    STILL and it is worse.
+HER EYES
+RIGHT EYE — the augmented red optic, operating at excessive intensity. Its
+central pupil is a tiny, brilliant crimson point surrounded by a saturated
+red iris. Several thin, jagged red electrical arcs escape from the corner of
+the eye and travel briefly across her temple.
 
-=============================================================================
-7. IT IS HURTING HER
-=============================================================================
-She does not feel pain in the moment; it arrives later. Show the damage she
-has not noticed:
+LEFT EYE — the organic eye. Its iris remains a distinctly saturated
+VIOLET-PURPLE. The pupil is contracted and the eye is opened slightly wider
+than normal. The contrast between the mechanical red optic and the
+unnaturally focused organic purple eye is essential.
 
-  - A THIN LINE OF BLOOD from one nostril, and from the ear on her tilted
-    side. Dark, dried, matte, already tracked down her neck.
-  - BURST VESSELS as fine dark red threading in the white of her two human
-    eyes.
-  - SCORCH STAINING on the skin around the brightest lattice runs, as if
-    they have been cooking her slowly.
-  - Her breath is not steady: the lattice across her ribs is BRIGHTER on
-    one side than the other.
+Do not turn both eyes red. Do not turn the purple eye white.
 
-All of it OLD, DRY AND MATTE. No wet blood, nothing running, nothing
-dripping, no spray, no gore.
+DORMANT FEAST
+Preserve her established stainless-steel mandibular graft. The jaw mechanism
+is under visible mechanical tension as she grins. Small mechanical
+connections at the cheeks appear strained. Her fangs remain clearly visible
+above the silver jaw reinforcement. The jaw does not grow, expand into a
+skull or become an enormous monster mouth.
 
 =============================================================================
-8. THE COLLAR AND THE WEAPONS
+3. POSTURE — AN UNSTABLE, PREDATORY IDLE
 =============================================================================
-THE UNBOUND COLLAR — a SEGMENTED OBSIDIAN COLLAR FUSED INTO HER THROAT,
-black and glassy, with the red lattice crawling up out from under its lower
-edge. It must be present. It is her soul engine and it was missing before.
+This is a BASE IDLE PNG for a game sprite, not an attack animation or
+cinematic illustration. Her posture must be suitable for later conversion
+into an animated idle loop.
 
-TAKE WEAPONS AWAY, DO NOT ADD THEM. In this state she needs almost nothing:
-  - THE REDWIRE TAIL, over one shoulder — a long segmented spine with a
-    blade tip, its whole length lit neon red from within, held high and
-    STILL, aimed at nothing.
-  - THE OSSIA RAIL-ARM, her RIGHT arm — dull bone-grey plating, rail-grafted
-    at the shoulder, fist clenched.
-  - ONE GUN HOLSTERED AND UNTOUCHED, so it is clear she is not going to use
-    it.
-  - NO second blade. NO scythe. NO cannon. NO extra tails. The previous
-    version's arsenal is the thing that made it read as a power-up.
+Both feet remain planted firmly on the ground. Her stance is slightly wider
+than in IMAGE A.
+
+  - Knees moderately bent.
+  - Upper body leaning forward.
+  - Shoulders raised unevenly, one slightly ahead of the other.
+  - Torso twisted subtly at the waist.
+  - Head tilted sideways while her eyes remain locked on the viewer.
+
+Her spine is slightly curved forward, but she is still standing. She looks as
+though she is struggling to remain stationary because of the sheer amount of
+energy running through her body. Her posture should feel tense and
+spring-loaded. She is physically capable of suddenly launching herself
+forward.
+
+NO deep crouching. NO kneeling. NO crawling. NO hands touching the ground.
+NO extreme perspective.
+
+RIGHT ARM — OSSIA RAIL-ARM
+Her mechanical right arm hangs slightly away from her side, elbow bent a
+little, wrist rotated naturally outward. Her five-fingered silver mechanical
+hand is partially clenched, with tension visible in its articulated joints.
+Preserve the smooth, anatomical silver plating of the Ossia Rail-Arm. The
+mechanical hand remains a HAND.
+
+MIX N' BITCH remains mounted over the forearm and back of the hand. In this
+state its three long RED blades are FULLY DEPLOYED — three parallel elongated
+blades extending from the pink mechanical weapon housing above her knuckles.
+They are independent of her fingers. The original five mechanical digits
+remain present and anatomically correct beneath the weapon. Thin red
+electrical arcs travel between the pink housing and the silver prosthetic.
+
+Do not replace the hand with claws. Do not redesign the arm.
+
+LEFT ARM — SHE HAS DRAWN RED-LINNER
+In this state she has pulled RED-LINNER off her back and is HOLDING IT in her
+organic left hand. She is dual-wielding: blades deployed on the right,
+RED-LINNER in the left.
+
+  - She holds it LOOSELY, low and slightly out from her body, point angled
+    down toward the ground and away from her leg. NOT raised, NOT aimed, NOT
+    mid-swing — she is not using it yet, she is just holding it, and that is
+    worse.
+  - Her grip is UNEVEN and too tight, with the tendons standing out on the
+    back of her hand and her wrist cocked at a slightly wrong angle.
+  - Her hand remains COMPLETELY ORGANIC with all five digits. Preserve the
+    black fingerless glove.
+  - The red lattice beneath the skin of that hand and wrist becomes
+    considerably brighter, with small red electrical arcs jumping between
+    adjacent fingers and along the weapon's grip.
+
+The empty scabbard or mount on her back is now visibly EMPTY.
 
 =============================================================================
-9. COLOUR
+4. REDWIRE LATTICE — SYSTEM OVERLOAD
 =============================================================================
-Near-black body. Everything else is neon and each lives in one place only:
+The lattice is visibly operating beyond its normal limits. Fine branching
+crimson wires beneath her organic skin become intensely illuminated.
 
-  NEON RED — the nerve lattice, the split seams, the tail's spine. Hers.
-  NEON WHITE-GREEN — the ring of eyes only.
-  OBSIDIAN BLACK — the collar.
-  DULL BONE-GREY — the rail-arm and skull plating.
-  DARK DRIED RED — the blood. Matte, never lit.
+Make the lattice visible in these specific locations:
+  - Beneath the skin around her augmented red eye.
+  - Along her temple.
+  - Down the sides of her neck.
+  - Across the exposed skin above her shirt collar.
+  - Along her organic left wrist and forearm.
+  - Beneath her fingerless glove.
+  - Across the exposed portions of her fingers.
 
-NO MAGENTA AND NO HOT PINK ANYWHERE. Her colour is a coral-red. The
-previous versions were pink and that is not her.
+The lines follow the anatomy of her body, branching naturally beneath the
+skin. They resemble a network of dangerously overactive artificial nerves.
+They are NOT painted surface markings. They are NOT external cables. Her skin
+does not become metallic.
+
+A few sharp, irregular red electrical arcs escape from these areas. Use thin,
+hard-edged electrical shapes with bright crimson and small pale-red centres.
+The electrical activity is localized and readable.
+
+Do not surround her with an enormous red aura. Do not cover her facial
+features or clothing with electricity. Do not invent technological grafts in
+her chest.
 
 =============================================================================
-REFUSALS
+5. EXO-EXTENSION — OVERSTIMULATED TAIL
 =============================================================================
-- DO NOT age her up, enlarge her, or give her an adult build. Same slight
-  young body as IMAGE A.
-- DO NOT draw her in revealing, low-cut or clinging clothing.
-- DO NOT make this look like a power-up, a win, or a cool battle form.
-- DO NOT have her pose, aim, lunge, crouch, roar or swing. She stands still.
-- DO NOT add weapons. Tail, rail-arm, one holstered gun. Nothing else.
-- DO NOT use magenta or hot pink anywhere.
-- DO NOT draw the red as tubes, cables, plating or wires on top of the
-  skin. It is light under meat, branching like veins.
-- DO NOT give her a chrome or fully robotic body. Three machine parts only:
-  right arm, skull plate and jaw, brainstem. The rest is flesh.
-- DO NOT let all the eyes look the same direction.
-- DO NOT draw a tiger, any animal, beast shape, spirit or second figure.
-  The construct is dormant and absent. Nothing stripe-patterned.
-- DO NOT draw wet blood, running blood, spray, gore or exposed anatomy.
-- DO NOT use soft glow, bloom, haze, gradients or painterly rendering. Flat
-  neon with hard edges.
-- DO NOT change her face, hair, coat or clothing from IMAGE A.
-- DO NOT write readable text, letters, numbers or symbols anywhere.
-- DO NOT add a background, a shadow, a ground line or a border.
+PRESERVE THE SINGLE CONTINUOUS TAIL FROM IMAGE A. The approved tail geometry
+must remain intact.
+
+Exactly ONE attachment point at her lower spine. Exactly ONE continuous
+articulated mechanical tail. Exactly ONE terminal blade.
+
+The tail follows this physical route:
+LOWER BACK → UNDERNEATH JACKET → AROUND LEFT LEG → ALONG GROUND → RISING
+BEHIND HER → ABOVE SHOULDER → SINGLE BLADED TIP.
+
+The section around her leg connects directly to the section resting on the
+ground. The ground section connects directly to the rising section. No
+additional endpoint exists at ground level.
+
+Do not change its diameter, mechanical design or length.
+
+CYBERPSYCHOSIS ACTIVITY
+The tail is under considerably greater mechanical tension. Its upper arc
+bends slightly further inward, with its single blade looming threateningly
+above her shoulder. The raised terminal blade angles downward toward the
+viewer. Its vertebral joints appear tense and ready to move. The central red
+channel burns considerably brighter than normal. Individual vertebral
+segments release intermittent red electrical sparks.
+
+The lower section still rests heavily against the ground, communicating the
+actual weight of the appendage. The upper section feels poised, unstable and
+extremely dangerous.
+
+The tail is not floating independently. It does not become a giant scorpion
+tail, dragon appendage or new weapon. IT IS THE SAME TAIL IN AN OVERACTIVE
+STATE. ONE ROOT. ONE CONTINUOUS CHAIN. ONE TERMINAL BLADE.
+
+=============================================================================
+6. HAIR — FURTHER DISHEVELLED
+=============================================================================
+Preserve her extremely long, deep-black hair. Her hair is genuinely
+neglected, tangled and uneven. In Cyberpsychosis some sections are lifted
+slightly by static electricity from the overloaded lattice.
+
+  - Irregular loose clumps. Tangled strands. Messy uneven fringe.
+  - Stray locks across her face.
+  - Several smaller strands raised around the augmented eye.
+  - Heavy sections still hanging naturally down her back.
+
+The majority of her hair remains subject to gravity. Do not make every strand
+float. Do not turn her hair into tentacles. Do not make it purple or red. Do
+not give her professionally styled curls. Both eyes remain clearly visible.
+
+=============================================================================
+7. CLOTHING — PRESERVE THE APPROVED DESIGN
+=============================================================================
+Keep the exact clothing from IMAGE A. Her oversized crimson-and-purple
+science-fiction jacket remains long, substantial and deliberately too large
+for her. Its coat tails extend below her knees.
+
+Preserve: broad angular purple lapels · heavy crimson technical fabric ·
+large padded sleeves · both oversized purple cuffs · rolled mechanical-arm
+sleeve · long purple lining · existing technical hardware and reinforced
+construction.
+
+Her black button-up shirt retains its faded white filigree embroidery,
+moderate damage and blood stains, and IS BUTTONED TO THE COLLARBONE — a high
+closed collar, no open chest, nothing low-cut. Only her throat shows above
+it, which is where the lattice reads.
+
+Her reinforced technical combat trousers retain their original armored
+inserts, torn sections and battle damage. Her boots retain their approved
+design.
+
+The changed pose creates new natural fabric folds, but does not change the
+clothing itself. Her jacket remains relatively well maintained compared with
+the rest of her outfit.
+
+Do not shorten it. Do not add more belts or straps. Do not introduce chest
+armor. Do not tear her clothing apart to communicate Cyberpsychosis.
+
+=============================================================================
+8. WEAPONS — NOTHING IS LOST
+=============================================================================
+PROUD LUV remains carried across her upper back. Preserve its complete pink
+weapon housing, decorative detailing, curved silver pipes, three circular
+barrels and full rear stock.
+
+RED-LINNER IS IN HER LEFT HAND in this state — drawn, held low, its mount on
+her back now empty.
+
+MIX N' BITCH remains attached to the Ossia Rail-Arm, three red blades
+deployed.
+
+DORMANT FEAST remains integrated into her lower jaw.
+
+EXO-EXTENSION remains a single continuous tail.
+
+Do not remove any equipment from the approved sprite. Do not invent
+additional weapons. No weapons are firing.
+
+=============================================================================
+9. COLOUR AND EFFECTS
+=============================================================================
+Preserve Kevanna's established colours exactly.
+
+DEEP BLACK — hair.
+CRIMSON AND PURPLE — oversized jacket.
+BLACK AND WHITE FILIGREE — button-up shirt.
+CHARCOAL — technical trousers and boots.
+SILVER — Ossia Rail-Arm and Dormant Feast.
+BRIGHT PINK — MIX N' BITCH and PROUD LUV housings only.
+RED, BLACK AND GOLD — RED-LINNER.
+SATURATED PURPLE — organic eye.
+INTENSE CRIMSON — augmented optic, Redwire Lattice, EXO-EXTENSION core and
+electrical arcs.
+
+Pink belongs to the manufactured weapon housings. It never appears on her
+body, her lattice, her optic or her tail — those are crimson.
+
+The red illumination is stronger than in her normal state, but its placement
+remains controlled. Do not wash the entire sprite in red. Do not use an aura,
+bloom, blurred lighting or environmental colour effects.
+
+=============================================================================
+10. RENDERING AND SPRITE PRESENTATION
+=============================================================================
+Match VERGIL and YAVIEL exactly in rendering approach.
+
+Fine variable-weight outlines. Two-step, hard-edged cel shading. Crisp
+mechanical construction. Hard narrow metallic highlights. Matte fabric.
+Controlled anatomical proportions. Readable facial expression at reduced
+sprite resolution.
+
+FRONT-FACING, SQUARE to the viewer — her posture is tense and twisted as
+described, but she is not drawn in profile or in a side stance. The tracker
+builds her unit card from the first frame of this pose.
+
+This is a production-ready character sprite intended to stand alongside the
+established cast. Maintain the same apparent body scale and foot baseline as
+Kevanna's normal sprite. Entire character and all equipment visible within
+the frame. Pure white background.
+
+No ground shadow. No ground line. No scenery. No cinematic lighting. No text.
+No borders. No motion blur.
+
+=============================================================================
+ABSOLUTE REFUSALS
+=============================================================================
+- DO NOT redesign Kevanna.
+- DO NOT draw her as an adult woman, or give her an adult figure.
+- DO NOT draw her as a small, soft or childish figure either. Lean, wiry,
+  tall for her age, sharp-faced.
+- DO NOT draw her in low-cut, open-chested or clinging clothing. Her shirt is
+  buttoned to the collarbone.
+- DO NOT make her taller than her normal sprite.
+- DO NOT make her crouch excessively.
+- DO NOT turn her into a monster.
+- DO NOT make her expression simply angry.
+- DO NOT exaggerate her jaw beyond human anatomy.
+- DO NOT obscure her fangs.
+- DO NOT make her look away from the viewer.
+- DO NOT change her purple eye to red or white.
+- DO NOT add earrings. DO NOT add chest technology.
+- DO NOT shorten her jacket. DO NOT add excessive straps.
+- DO NOT remove or simplify her weapons.
+- DO NOT replace her mechanical fingers with blades.
+- DO NOT give either hand more or fewer than five digits.
+- DO NOT make her organic hand mechanical.
+- DO NOT create a second tail.
+- DO NOT disconnect the leg coil from the ground section or rising arc.
+- DO NOT add a second terminal blade. DO NOT enlarge the tail's diameter.
+- DO NOT obscure the sprite with electrical effects.
+- DO NOT add flames or firing effects.
+- DO NOT put pink on her body, lattice, optic or tail.
+- DO NOT draw a tiger, animal, beast shape or second figure.
+- DO NOT depart from the established cast rendering style.
+
+ONE CHARACTER. ONE CONTINUOUS TAIL. ONE CYBERPSYCHOSIS BASE IDLE SPRITE.
+
+She is not preparing herself for a fight. She is barely containing how
+excited she is to begin one.
