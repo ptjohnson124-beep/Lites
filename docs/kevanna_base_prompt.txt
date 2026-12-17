@@ -6,12 +6,33 @@ both feet planted, head straight on. Not turned, not angled, not in a side
 stance. This is the cast standard: the tracker builds her unit card from
 the first frame of this pose.
 
-IMAGE A is KEVANNA — her face, hair, build and clothes. This is her ADULT
-STATE.
+IMAGE A is KEVANNA — her face, hair and clothes ONLY. Its proportions are
+wrong and are corrected in section 0.
 IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine line
 weight that varies along its run, two-step hard-edged cel shading, hard
 narrow speculars on metal and none on cloth, dense hardware detail. Do NOT
 copy their build, clothing, weapons or colours.
+
+=============================================================================
+0. HER BUILD — SHE IS A YOUNG TEENAGER
+=============================================================================
+SHE IS A YOUNG TEENAGER AND HER BODY MUST READ AS ONE. Use the figure in
+IMAGE C as the direct anchor: Kevanna is the SAME AGE BRACKET, the SAME
+HEIGHT and the SAME SLIGHT BUILD as that character.
+
+  - ABOUT FIVE HEAD-HEIGHTS. Slight and narrow throughout — narrow
+    shoulders, a straight torso with no waist shaping, thin arms, small
+    hands. Still a bit gangly.
+  - A YOUNG FACE: rounder cheeks, a soft jawline, large eyes set low.
+  - DO NOT draw an adult woman. No adult figure, no adult proportions, no
+    adult face. The reference image in IMAGE A is drawn too old and must be
+    corrected DOWN to match IMAGE C.
+  - She is FULLY COVERED throughout — coat, top, trousers, boots. Nothing
+    low-cut, nothing clinging, no exposed chest or torso. She dresses like
+    a working merc.
+
+The horror in this sprite comes from the hardware and the lattice, never
+from how she is posed or dressed.
 
 =============================================================================
 1. THE ONE RULE THAT DECIDES HER LOOK
@@ -36,7 +57,7 @@ A BRANCHING NETWORK OF FINE GLOWING RED LINES runs UNDER HER SKIN:
 
   - Across her throat and collarbones, up the sides of her neck, over her
     temples and cheekbones, down both arms to the fingers, and across her
-    midriff where skin shows.
+    hands.
   - IT BRANCHES LIKE VEINS — fine, forking, uneven, thicker at the trunks
     and fading to hairlines at the tips. Never parallel, never a grid,
     never tubes or cables laid on top.
@@ -115,8 +136,8 @@ NO second blade. NO rifle. NO cannon. NO warhead. NO extra tails.
 =============================================================================
 6. HER FACE AND WHAT SHE IS DOING
 =============================================================================
-Her face from IMAGE A, in her ADULT STATE: long dark hair, loose and heavy
-and uncombed, falling past her shoulders.
+Her face from IMAGE A but YOUNGER, per section 0: long dark hair, loose and
+heavy and uncombed, falling past her shoulders.
 
 HER EXPRESSION IS BORED. Not manic, not snarling, not grinning, not
 hungry-looking. Her own lines are "Finally. I was getting bored." and
@@ -134,12 +155,15 @@ dangerous.
 =============================================================================
 7. CLOTHES
 =============================================================================
-From IMAGE A: a long dark coat worn open, a dark top beneath it, dark
-trousers worn through and torn at the knees, and heavy buckled boots.
-Practical, scuffed, lived in. The coat is DARK — charcoal and deep
+A long dark coat worn open over a PLAIN HIGH-NECKED DARK TOP, dark trousers
+worn through and torn at the knees, and heavy buckled boots. Practical,
+scuffed, lived in, and FULLY COVERING — nothing low-cut, nothing clinging,
+no exposed chest or torso. The coat is DARK — charcoal and deep
 oxblood, NOT pink and NOT magenta.
 
-Her midriff and forearms are bare enough for the lattice to read.
+Her SLEEVES ARE PUSHED UP to the elbow and her collar sits open at the
+throat, which is where the lattice and the collar read. Nothing else is
+uncovered.
 
 =============================================================================
 8. POSE
@@ -172,6 +196,10 @@ Nothing else on her glows.
 =============================================================================
 REFUSALS
 =============================================================================
+- DO NOT draw her as an adult, or with an adult figure, face or build. She
+  is a young teenager, the same age and height as the figure in IMAGE C.
+- DO NOT draw her in revealing, low-cut or clinging clothing. She is
+  covered.
 - DO NOT draw her in a side stance, turned, angled or in profile. Square to
   the viewer.
 - DO NOT use magenta or hot pink anywhere.

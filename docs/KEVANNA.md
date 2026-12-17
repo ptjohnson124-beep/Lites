@@ -1,5 +1,10 @@
 # Kevanna — design canon
 
+**She is a young teenager** — the same age bracket, height and slight build
+as Yaviel, about five head-heights. Her `adult_state` gate is a MECHANICAL
+state in her engine (it gates TIGER_MANIFEST and the exposed lattice); it is
+not her appearance, and her sprites are not drawn as an adult.
+
 She had no design doc, which is why her sprites have been drawn from the
 art alone. Everything here is from her tracker record.
 

@@ -5,9 +5,14 @@ FRONT-FACING, SQUARE — shoulders and hips level and parallel to the viewer,
 both feet planted. Her posture is wrong in the ways described below, but
 she is not turned, angled or in profile. This is the cast standard.
 
-IMAGE A is KEVANNA, her baseline sprite — same woman, same face, same hair,
-same coat and clothes, same tail, same rail-arm. This is her IN A STATE,
-not a different character.
+IMAGE A is KEVANNA, her baseline sprite — same person, same face, same
+hair, same coat and clothes, same tail, same rail-arm. This is her IN A
+STATE, not a different character.
+
+SHE IS A YOUNG TEENAGER. Keep the slight build, the height and the young
+face from IMAGE A exactly — about five head-heights, narrow shoulders, thin
+arms, small hands, and fully covered. Cyberpsychosis does NOT make her
+older, taller or larger. A child-sized body doing this is the point.
 IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: line
 quality, cel shading, detail density. Do not copy their build or gear.
 IMAGE D, E and F are the LIGHTING AND HORROR TARGET: saturated neon on
@@ -17,7 +22,7 @@ near-black, a grin far too wide, and rings of eyes. Match that FEELING.
 WHAT THIS IS — READ BEFORE DRAWING
 =============================================================================
 This is CYBERPSYCHOSIS. It is NOT a power-up, NOT a transformation, NOT a
-cool battle form. It is a MEDICAL CATASTROPHE happening to a woman while
+cool battle form. It is a MEDICAL CATASTROPHE happening to a teenager while
 she is still inside it.
 
 THE PREVIOUS ATTEMPT FAILED BY GIVING HER MORE WEAPONS AND A BIGGER GRIN.
@@ -177,6 +182,9 @@ previous versions were pink and that is not her.
 =============================================================================
 REFUSALS
 =============================================================================
+- DO NOT age her up, enlarge her, or give her an adult build. Same slight
+  young body as IMAGE A.
+- DO NOT draw her in revealing, low-cut or clinging clothing.
 - DO NOT make this look like a power-up, a win, or a cool battle form.
 - DO NOT have her pose, aim, lunge, crouch, roar or swing. She stands still.
 - DO NOT add weapons. Tail, rail-arm, one holstered gun. Nothing else.

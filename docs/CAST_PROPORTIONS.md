@@ -14,7 +14,7 @@ sprite is made.
 | Mira | child | 1.56 | ~3 | 647 |
 | Evie | child | 1.62 | ~3 | **150** |
 | **Cole** | child | **1.70** target | **3.5** target | target < 650 |
-| Kevanna | child | 1.83 | ~3 | 424 |
+| Kevanna | young teen | 1.83 | ~3 | 424 |
 | Vergil | child | 2.17 | ~4 | 443 |
 | Mrs Namesin | adult | 2.15 | ~6 | 362 |
 | Neven | adult | 2.25 | ~6.5 | 185 |
