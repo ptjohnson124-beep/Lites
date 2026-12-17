@@ -116,17 +116,23 @@ Do not turn both eyes red. Do not turn the purple eye white.
 HER VISION IS GLITCHING. IMAGES F, G and H are the target for this,
 specifically.
 
-  - AROUND THE AUGMENTED RED OPTIC, two or three FAINT GHOST-EYE FRAGMENTS
-    flicker — partial, half-transparent eye shapes offset slightly from the
-    real socket, as if the signal is breaking up. They are NOT fully formed
-    matching eyes and they do NOT all look the same way — a sliver near her
-    temple, a fragment low on her cheekbone, each a different size. This is
-    a GLITCH, not a transformation: it should read as broken, not grown.
+  - THIS MUST BE UNMISTAKABLE AT A GLANCE, not a subtle detail you have to
+    look for. A previous attempt made it so faint it barely registered — go
+    stronger. A viewer should immediately clock that she appears to have
+    more than two eyes.
+  - AROUND THE AUGMENTED RED OPTIC, THREE OR FOUR GHOST-EYE FRAGMENTS are
+    clearly visible — partial eye shapes, each with a readable iris and
+    socket edge, offset from the real socket as if the signal is breaking
+    up. Mostly opaque, not washed-out faint — they should read as real
+    eye-shapes on her face, just incomplete or misaligned ones. They do NOT
+    all match or look the same way: different sizes, a couple noticeably
+    larger and closer to the real eye, a couple smaller further out toward
+    her temple and cheekbone.
   - A FEW SHORT GLITCH SLICES near the eye and jaw: a thin horizontal strip
-    of her own face appears duplicated and shifted a few pixels sideways,
-    with a hairline CYAN OR MAGENTA FRINGE along the offset edge, like a
-    digital image breaking apart. Keep these SMALL and LOCALIZED to the
-    face — two or three slices, not a filter over the whole image.
+    of her own face appears duplicated and shifted sideways, with a visible
+    CYAN OR MAGENTA FRINGE along the offset edge, like a digital image
+    breaking apart. Keep these localized to the face, but make them clearly
+    readable rather than a hairline detail.
 
 This is a lesser, unstable version of something that gets far worse later.
 Here the glitch comes and goes. It must never settle into a second full set
@@ -158,24 +164,40 @@ STAINLESS STEEL AND MUSCLE REPLACEMENT.
 =============================================================================
 3. HER ARMS
 =============================================================================
-RIGHT ARM — OSSIA RAIL-ARM, GRIPPING PROUD LUV
-IN IMAGE A SHE GRIPS PROUD LUV'S STOCK WITH THIS HAND, and that grip CARRIES
-OVER into cyberpsychosis exactly as it is in the base sprite. She is not
-holding nothing. Match IMAGE A for this.
+SHE HAS EXACTLY TWO ARMS. READ THIS BEFORE DRAWING EITHER ONE.
+A previous attempt drew a THIRD, STRAY HAND — floating low near her hip,
+separate from both real arms, trailing claws and red arcs with no clear
+connection to her shoulder. That is a severe error. Count arms before you
+finish: one mechanical arm ending in one hand, one organic arm ending in
+one hand. Nothing else on her body has fingers, claws or a hand shape,
+anywhere, at any height. If you have drawn anything claw-like near her hip,
+waist or thigh that is not the end of one of these two arms, delete it.
 
-  - The silver five-fingered mechanical hand is CLOSED AROUND THE GUN'S
-    GRIP/STOCK, the same hold as the approved base, with visible tension in
-    the articulated joints — gripping harder than in the base, not looser.
-  - MIX N' BITCH is still mounted over that forearm and across the back of
-    the hand, and ITS THREE RED BLADES ARE FULLY DEPLOYED — three parallel
-    elongated blades projecting from the pink housing, independent of the
-    fingers wrapped around the grip beneath them.
-  - Thin red arcs travel between the pink housing and the silver plating.
+RIGHT ARM — OSSIA RAIL-ARM, ONE HAND, GRIPPING PROUD LUV
+This single hand does two things AT ONCE, AT THE SAME HEIGHT, near her
+shoulder where the gun sits — it is not two hands and not two locations.
 
-LEFT ARM — SHE HAS DRAWN RED-LINNER, AND IT IS MASSIVE
+  - ITS FIVE MECHANICAL FINGERS ARE FULLY CLOSED AROUND PROUD LUV'S
+    GRIP/STOCK. No gap between palm and stock anywhere — draw the grip
+    first, then wrap the fingers over it, the same hold as IMAGE A, tighter
+    now with visible tension in the joints.
+  - MIX N' BITCH'S HOUSING SITS ON TOP OF THIS SAME HAND, over the back of
+    the knuckles — not lower on her arm, not a separate hand, not anywhere
+    else on her body. Its THREE RED BLADES project forward from that
+    housing, past the same fingers that are wrapped around the grip
+    beneath them. One hand, one housing, one set of blades, all at the
+    same point in space.
+  - Thin red arcs travel between the pink housing and the silver plating,
+    staying local to this one hand and forearm — they do not reach her hip
+    or her waist.
+
+LEFT ARM — ORGANIC, ONE HAND, ACTUALLY GRIPPING RED-LINNER
 RED-LINNER IS NOT A DAGGER AND NOT A SHORTSWORD. Measured tip to guard, THE
 BLADE IS LONGER THAN THE DISTANCE FROM HER HIP TO THE TOP OF HER HEAD.
 
+  - ALL FIVE ORGANIC FINGERS ARE FULLY CLOSED AROUND THE HILT, wrapped tight
+    with no gap between palm and grip. She is GRIPPING it, not resting her
+    hand near it or hovering beside it.
   - HER GRIP IS LOW, down near her own HIP OR THIGH, not raised to chest
     height.
   - FROM THAT LOW GRIP THE BLADE RISES UP AND BACK, ITS FLAT RESTING
@@ -206,9 +228,10 @@ to the viewer, at the same scale and foot baseline as her normal sprite. Not
 crouched, not kneeling, not sitting, no extreme perspective. Shoulders loose
 and uneven. Her head is tilted far to one side as described in section 2.
 
-The tail is what carries this pose — see section 5. It is a huge presence
-BEHIND and AROUND her without her touching it, sitting on it, or being
-wrapped in it. She stands apart from it; it moves on its own.
+The tail is what carries this pose — see section 5. It climbs part of her
+own body on its way out, then extends into a huge presence behind her. She
+does not sit on it or hold it with her hands, but it DOES touch and wrap
+part of her, as described below.
 
 =============================================================================
 5. EXO-EXTENSION — THE TAIL HAS GROWN DRAMATICALLY LONGER
@@ -232,31 +255,37 @@ and the previous attempts broke a related rule, so be exact about it:
     anything bulky. If it looks heavy or fat anywhere along its length, it
     is wrong.
 
-THE PATH — ONE SINGLE SWEEPING ROUTE, NOT A COIL AND NOT A WRAP:
+THE PATH — FOLLOW THESE POINTS IN ORDER. It touches and climbs part of her
+body first, THEN breaks free into the long sweep that gives it its length.
 
-  - IT EMERGES FROM HER LOWER BACK, same root point as always.
-  - IT FIRST TRAILS LOW, ALONG THE GROUND, OUT TO ONE SIDE of her — this low
-    trailing section alone should extend sideways roughly as far as her own
-    standing height, well past the width of her body, resting its weight on
-    the ground the way a heavy rope would.
+  - IT EMERGES FROM HER LOWER BACK, passing UNDER THE JACKET, same root as
+    always.
+  - IT WRAPS ONCE AROUND HER LEFT LEG. This is her normal, established
+    baseline geometry from IMAGE A — keep it. This is not new.
+  - FROM THE LEG IT CLIMBS FURTHER UP HER BODY AND WRAPS A SECOND TIME,
+    THIS TIME ACROSS HER WAIST, passing under the jacket at her hip before
+    emerging again — so it visibly climbs from leg to waist, pressing
+    against her. EXTRA ELECTRICAL ARCS AND BRIGHTER LATTICE GLOW CONCENTRATE
+    right at this waist wrap, more than anywhere else on her body — this is
+    where it is gripping hardest.
+  - FROM THE WAIST IT RELEASES AND DROPS BACK DOWN, THEN TRAILS LOW ALONG
+    THE GROUND out to one side — this ground section extending sideways
+    roughly her own standing height, well past the width of her body.
   - FROM THERE IT RISES IN ONE LONG, UNBROKEN, SWEEPING ARC — not a tight
-    coil, not a series of small loops, a single huge curve, the way a
-    scorpion's tail or a long whip thrown upward would move — climbing up
-    past her shoulder and WELL ABOVE THE TOP OF HER HEAD, reaching a height
-    AT LEAST DOUBLE HER OWN STANDING HEIGHT measured from the ground.
+    coil, not more small loops, one single huge curve, the way a scorpion's
+    tail or a long whip thrown upward would move — climbing past her
+    shoulder and WELL ABOVE THE TOP OF HER HEAD, reaching a height AT LEAST
+    DOUBLE HER OWN STANDING HEIGHT measured from the ground.
   - AT THE TOP OF THAT ARC IT CURVES BACK OVER, so the single bladed tip
     ends up hanging or pointing back down toward her or toward the viewer
     from high above.
-  - The tail NEVER touches her body along its length except at the root. It
-    does not wrap her waist, her shoulder, her arm or her leg, and she does
-    not sit on it, lean on it or touch it with her hands. It moves entirely
-    on its own, apart from her, which is the point — it answers to the
-    cyberpsychosis, not to her.
 
 Still exactly ONE attachment point, ONE continuous unbroken tail, ONE
-terminal blade. Trace it in your head before drawing: root, long ground
-trail, one big rising sweep, the hook at the top. No branches, no second
-tail, no loose ends.
+terminal blade. Trace it in your head before drawing: root, under the
+jacket, around the leg, up and around the waist, back down, long ground
+trail, one big rising sweep, the hook at the top. Every part connects to
+the next — it is all the SAME tail. No branches, no second tail, no loose
+ends.
 
 CYBERPSYCHOSIS ACTIVITY
 The central red channel burns considerably brighter than her baseline tail.
@@ -303,6 +332,12 @@ lattice read.
 Her reinforced technical combat trousers retain their original armored
 inserts, torn sections and battle damage. Her boots retain their approved
 design.
+
+THE DIAGONAL GOLD-AND-RED STRIPED PANEL AT THE LOWER-LEFT HEM OF THE JACKET,
+visible in IMAGE A, MUST BE PRESERVED EXACTLY — same shape, size, position
+and colours. It is a fixed part of the jacket itself. Do not resize it,
+duplicate it, move it, or let it merge with or get mistaken for RED-LINNER,
+which is a separate object held in her hand, not part of the coat.
 
 Do not shorten the jacket. Do not add more belts or straps. Do not introduce
 chest armor. Do not tear her clothing apart to communicate Cyberpsychosis.
@@ -407,9 +442,15 @@ ABSOLUTE REFUSALS
   PROUD LUV. RED-LINNER has zero presence there — it is only in her hand.
 - DO NOT draw RED-LINNER smaller than the distance from her hip to the top
   of her head. It is a massive blade, not a dagger.
-- DO NOT wrap the tail around her torso, waist, shoulder, arm or leg, and
-  do not have her sit on it, lean on it or touch it with her hands. It
-  stands apart from her.
+- DO NOT have her sit on the tail, lean on it, or touch it with her hands —
+  it moves on its own. It DOES wrap her leg and her waist as described in
+  section 5; that contact is wanted. It does not touch her shoulder or arm.
+- DO NOT draw a third arm, a floating hand, or claws anywhere on her body
+  except mounted on the back of the one right hand gripping PROUD LUV. If a
+  clawed or mechanical shape appears near her hip, waist or thigh that is
+  not part of the tail, it is wrong — delete it.
+- DO NOT draw either hand merely resting near its weapon. Fingers must be
+  visibly closed around the grip with no gap between palm and object.
 - DO NOT thicken, fatten or enlarge the tail's diameter or plate size
   anywhere along its length, even though it is now much longer. Same
   segment width throughout, from root to tip, as IMAGE A.
