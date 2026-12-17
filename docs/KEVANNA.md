@@ -92,6 +92,29 @@ BOMBTASTIC END (warhead) · PROUD LUV (MF shotgun, Pyrelite) ·
 Draw three or four, not seven. The tail, the jaw, the rail-arm and one gun
 is already a full silhouette.
 
+## Her three states
+
+Her sprite system already names them: the feed's AFTER map hands
+`cyberpsychosis` on to `unchained`, and her engine is the "Junkyard Demon,
+**Unbound** variant" wearing the **Unbound** Collar.
+
+| state | she is | the tell |
+|---|---|---|
+| **baseline** | bored, contained | flat face, collar sealed, blades retracted |
+| **cyberpsychosis** | delighted, manic | enormous grin, slouched on her tail coil, blades out, RED-LINNER drawn |
+| **unchained** | **empty — nobody home** | collar split open and pouring light, maw deployed, standing too straight |
+
+The arc is **bored → delighted → empty**, and the third beat works by
+inverting the second rather than escalating it. More grin and more energy
+would read as "winning"; a slack face on a body standing perfectly to
+attention reads as someone else driving. `THE_TITLE__JUNKYARD_DEMON()`
+auto-fires at DELUSION 80 with a fear aura, and "the Demon has no body of
+its own — it IS Kevanna's", so there is never a second creature to draw.
+
+**Not hers:** `TERMINAL_CYBER_MANIA` and `QuietMania` belong to YAVIEL's
+FatalFetalChromism module, not to Kevanna. They are easy to misattribute
+when searching the tracker for deeper psychosis states.
+
 ## Her other side
 
 She built **Cole's lattice arm and his right leg**, and those docs call

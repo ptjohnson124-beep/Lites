@@ -10,6 +10,10 @@ redesign, transformation into a monster, or alternate outfit.
 
 IMAGES B and C are VERGIL and YAVIEL — the definitive cast rendering
 references. Match their rendering only.
+IMAGE D is the POSE DIAGRAM. Follow its construction exactly.
+IMAGE E is RED-LINNER. IMAGE F is PROUD LUV.
+IMAGES G, H and I are the HORROR AND LIGHTING TARGET — the grin, the extra
+eyes and the neon.
 
 Preserve Kevanna's facial identity, skin tone, equipment designs, mechanical
 grafts, clothing, colour palette and overall scale. Everything she carries in
@@ -112,64 +116,60 @@ above the silver jaw reinforcement. The jaw does not grow, expand into a
 skull or become an enormous monster mouth.
 
 =============================================================================
-3. POSTURE — AN UNSTABLE, PREDATORY IDLE
+3. POSTURE — SHE IS SITTING ON HER OWN TAIL. SEE IMAGE D.
 =============================================================================
-This is a BASE IDLE PNG for a game sprite, not an attack animation or
-cinematic illustration. Her posture must be suitable for later conversion
-into an animated idle loop.
+She is not standing any more. Standing is for people who still have to.
 
-Both feet remain planted firmly on the ground. Her stance is slightly wider
-than in IMAGE A.
+FOLLOW THE CONSTRUCTION IN IMAGE D EXACTLY:
 
-  - Knees moderately bent.
-  - Upper body leaning forward.
-  - Shoulders raised unevenly, one slightly ahead of the other.
-  - Torso twisted subtly at the waist.
-  - Head tilted sideways while her eyes remain locked on the viewer.
+  - HER TAIL HAS COILED INTO A LARGE LOOP BEHIND AND BENEATH HER, AND SHE
+    IS PERCHED ON IT — sitting back on that coil as if it were a stool it
+    had made for her. The coil carries her weight.
+  - HER LEGS ARE OUT IN FRONT, knees bent and apart, and HER BOOTS ARE
+    STILL FLAT ON THE GROUND. Her feet must remain planted at the bottom of
+    the image on the same baseline as her normal sprite.
+  - She SLOUCHES BACK into the coil, spine curved, shoulders loose and
+    uneven, chest open.
+  - FROM THE COIL THE TAIL RISES BEHIND HER AND ARCS UP AND OVER HER HEAD,
+    its single bladed tip hanging above her, angled down toward the viewer.
+  - HER HEAD IS TILTED FAR TO ONE SIDE, at an uncomfortable but possible
+    angle, and SHE IS STARING DIRECTLY AT THE VIEWER.
 
-Her spine is slightly curved forward, but she is still standing. She looks as
-though she is struggling to remain stationary because of the sheer amount of
-energy running through her body. Her posture should feel tense and
-spring-loaded. She is physically capable of suddenly launching herself
-forward.
+It is the posture of someone who has stopped bothering to hold herself up,
+being held up by the part of her that never gets tired.
 
-NO deep crouching. NO kneeling. NO crawling. NO hands touching the ground.
-NO extreme perspective.
+Still ONE continuous tail: ONE root at her lower spine, the coil she sits
+on, the rise behind her, ONE bladed tip. The coil IS the tail. Do not draw
+a chair, a throne, a platform or a second tail.
+
+NO kneeling. NO crawling. NO hands on the ground. NO extreme perspective.
+She stays FRONT-FACING AND SQUARE to the viewer.
 
 RIGHT ARM — OSSIA RAIL-ARM
-Her mechanical right arm hangs slightly away from her side, elbow bent a
-little, wrist rotated naturally outward. Her five-fingered silver mechanical
-hand is partially clenched, with tension visible in its articulated joints.
-Preserve the smooth, anatomical silver plating of the Ossia Rail-Arm. The
-mechanical hand remains a HAND.
+Hangs loose off the side of the coil, elbow slack, the silver five-fingered
+mechanical hand half-open with tension in the joints. MIX N' BITCH is
+mounted over its forearm and knuckles and ITS THREE RED BLADES ARE FULLY
+DEPLOYED — three parallel elongated blades out from the pink housing,
+independent of her fingers, which remain present and correct beneath. Thin
+red arcs travel between the pink housing and the silver plating.
 
-MIX N' BITCH remains mounted over the forearm and back of the hand. In this
-state its three long RED blades are FULLY DEPLOYED — three parallel elongated
-blades extending from the pink mechanical weapon housing above her knuckles.
-They are independent of her fingers. The original five mechanical digits
-remain present and anatomically correct beneath the weapon. Thin red
-electrical arcs travel between the pink housing and the silver prosthetic.
+LEFT ARM — SHE HAS DRAWN RED-LINNER (IMAGE E)
+Raised and bent, held up near her own chest and shoulder the way the
+diagram shows — not extended, not aimed.
 
-Do not replace the hand with claws. Do not redesign the arm.
+  - She holds RED-LINNER in that organic hand: a long red and black blade
+    with gold edging, angular plated construction, a dark grip and a small
+    ringed fitting at the guard. Copy it from IMAGE E.
+  - The blade is held UPRIGHT AND CLOSE, resting back against her own
+    shoulder, point up. She is not threatening anyone with it. She is just
+    holding it, and that is worse.
+  - Her grip is UNEVEN AND TOO TIGHT, tendons standing out, wrist cocked
+    slightly wrong.
+  - Her hand stays COMPLETELY ORGANIC, five digits, black fingerless glove.
+  - The lattice in that hand and forearm burns brightest, with small red
+    arcs jumping between adjacent fingers and along the grip.
 
-LEFT ARM — SHE HAS DRAWN RED-LINNER
-In this state she has pulled RED-LINNER off her back and is HOLDING IT in her
-organic left hand. She is dual-wielding: blades deployed on the right,
-RED-LINNER in the left.
-
-  - She holds it LOOSELY, low and slightly out from her body, point angled
-    down toward the ground and away from her leg. NOT raised, NOT aimed, NOT
-    mid-swing — she is not using it yet, she is just holding it, and that is
-    worse.
-  - Her grip is UNEVEN and too tight, with the tendons standing out on the
-    back of her hand and her wrist cocked at a slightly wrong angle.
-  - Her hand remains COMPLETELY ORGANIC with all five digits. Preserve the
-    black fingerless glove.
-  - The red lattice beneath the skin of that hand and wrist becomes
-    considerably brighter, with small red electrical arcs jumping between
-    adjacent fingers and along the weapon's grip.
-
-The empty scabbard or mount on her back is now visibly EMPTY.
+Its mount on her back is now visibly EMPTY.
 
 =============================================================================
 4. REDWIRE LATTICE — SYSTEM OVERLOAD
@@ -262,10 +262,10 @@ large padded sleeves · both oversized purple cuffs · rolled mechanical-arm
 sleeve · long purple lining · existing technical hardware and reinforced
 construction.
 
-Her black button-up shirt retains its faded white filigree embroidery,
-moderate damage and blood stains, and IS BUTTONED TO THE COLLARBONE — a high
-closed collar, no open chest, nothing low-cut. Only her throat shows above
-it, which is where the lattice reads.
+Her top is the PLAIN BLACK HIGH-NECKED TECHNICAL TOP from IMAGE A —
+close-fitting, matte, no buttons, no embroidery, no pattern, no open chest.
+Only her throat shows above it, which is where the obsidian collar and the
+lattice read.
 
 Her reinforced technical combat trousers retain their original armored
 inserts, torn sections and battle damage. Her boots retain their approved
@@ -281,9 +281,12 @@ armor. Do not tear her clothing apart to communicate Cyberpsychosis.
 =============================================================================
 8. WEAPONS — NOTHING IS LOST
 =============================================================================
-PROUD LUV remains carried across her upper back. Preserve its complete pink
-weapon housing, decorative detailing, curved silver pipes, three circular
-barrels and full rear stock.
+PROUD LUV remains carried across her upper back — build it from IMAGE F: a
+heavy weapon in BRIGHT PINK with floral and ornamental decal work printed
+across the housing, curved chromed pipes rising over the body, a row of
+small indicator lights, THREE CIRCULAR BARRELS in a cluster, and a full
+rear stock. Ornate, garish and completely out of place on her, which is the
+point.
 
 RED-LINNER IS IN HER LEFT HAND in this state — drawn, held low, its mount on
 her back now empty.
@@ -353,7 +356,10 @@ ABSOLUTE REFUSALS
 - DO NOT draw her in low-cut, open-chested or clinging clothing. Her shirt is
   buttoned to the collarbone.
 - DO NOT make her taller than her normal sprite.
-- DO NOT make her crouch excessively.
+- DO NOT have her standing upright — she is perched on her tail coil.
+- DO NOT draw a chair, throne, platform or any seat that is not her tail.
+- DO NOT lift her boots off the ground baseline.
+- DO NOT make her crouch excessively, kneel or put hands on the ground.
 - DO NOT turn her into a monster.
 - DO NOT make her expression simply angry.
 - DO NOT exaggerate her jaw beyond human anatomy.
