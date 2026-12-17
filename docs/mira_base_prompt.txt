@@ -1,0 +1,123 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is MIRA — her face, hair, eye, skin tone and clothing. Her current
+art is drawn in an old chibi-mascot convention the rest of the cast has
+moved past; this prompt corrects that while keeping everything that makes
+her identifiably her.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine line
+weight that varies along its run, two-step hard-edged cel shading, hard
+narrow speculars on metal/glass, dense detail on worn or technical items.
+Do NOT copy their build, proportions, clothing or colours.
+
+=============================================================================
+0. BUILD — SHE IS A CHILD, DRAWN IN PROPORTION, NOT A MASCOT
+=============================================================================
+She is established as roughly Cole's age and NINETY PERCENT OF HIS HEIGHT —
+her crown reaches his eyebrows. Cole's corrected build is five and a half
+head-heights, realistic child proportions, not chibi. Scale her the same
+way: a real child's proportions, just shorter, NOT a bigger head or a
+squashed body to make up the difference.
+
+  - Roughly FIVE HEAD-HEIGHTS. Soft, round, young face — full cheeks,
+    unlined skin.
+  - Short-ish limbs for her height, narrow shoulders, no waist shaping, a
+    straight child's torso.
+  - DO NOT draw her as a mascot, a plush toy, or with chibi proportions
+    (a big head on a tiny body). She is a real child, just small.
+
+=============================================================================
+1. HER FACE — KEEP BOTH SIGNATURE TRAITS EXACTLY
+=============================================================================
+Deep brown skin. Long GREEN hair, swept forward in a heavy side sweep that
+COVERS ONE EYE ENTIRELY, gathered into a long braid that falls past her
+waist on that side. Keep the braid long and heavy, drawn in hard cel clumps
+with a darker tone beneath, never strand by strand.
+
+HER ONE VISIBLE EYE is TEAL-CYAN, with a machined HUD-RING IRIS — fine
+concentric rings and a small scan/loading-arc pattern inside it, like a
+sensor display rather than an organic eye. It should read as calm and
+attentive, not glowing or alarming.
+
+SHE HAS NO NECK. Her hair and the raised collar of her coat form ONE
+UNBROKEN MASS from the crown of her head to her shoulders — there is no
+visible neck or neckline gap. Her lower face sits inside that raised
+collar; keep this silhouette exactly as established.
+
+HER HANDS ARE RAISED, gripping the edges of her own upturned collar and
+holding it up over her mouth and chin — the same shy, guarded gesture as
+her current art. Only her visible eye, her brow and the bridge of her nose
+show above the collar line.
+
+=============================================================================
+2. HER COAT AND CLOTHING
+=============================================================================
+A WHITE DOUBLE-BREASTED COAT, long, with two columns of round CYAN BUTTONS
+down the front, a tall stand collar (raised, per section 1), angled front
+pockets edged in cyan, and a thin cyan line piping the hem and cuffs. The
+coat is clean and clinical, not battle-worn — she is not a fighter.
+
+Beneath it, DARK LEGGINGS with a thin glowing CYAN CIRCUIT-LINE tracing
+down the front of each leg, and WHITE BOOTS with cyan trim and soles,
+sized to her — not heavy combat boots, practical and clean.
+
+=============================================================================
+3. HER SIGNAL EFFECTS — ALL CYAN, ALL FLAT
+=============================================================================
+Above her head, a HALO made of a RING OF SEPARATE CYAN DASHES, evenly
+spaced with a gap between each one — never a solid ring, never a filled
+circle.
+
+Floating around her at a short distance, THREE OR FOUR FLAT CYAN HOLO
+PANELS of different small shapes (a rectangle, a narrow strip, a small
+square) — each showing an abstract readout (a waveform line, a scan/radar
+ring, a short line of illegible glyphs) and NO READABLE TEXT OR NUMBERS.
+Flat, thin-outlined, slightly transparent where they overlap her hair or
+coat.
+
+A small bright CYAN SPARK/CHEVRON shape floats near her visible eye, like
+a lightning-bolt glyph — a HUD marker, not a weapon or a wound.
+
+All of this is calm and orderly, not chaotic or glitching — that belongs to
+a different, corrupted version of her and is not part of this image.
+
+=============================================================================
+4. POSE
+=============================================================================
+Standing square to the viewer, both feet planted, weight even. Both hands
+raised to her collar as described in section 1. Her visible eye looks
+straight out at the viewer, calm and steady — not startled, not sad, not
+smiling broadly. A quiet, watchful presence. She carries NO weapon of any
+kind, and nothing about her reads as combat-ready — she stabilizes, she
+does not fight.
+
+=============================================================================
+5. COLOUR
+=============================================================================
+GREEN — her hair only.
+BROWN — her skin.
+WHITE — her coat and boots.
+CYAN — the coat's buttons/trim/pockets, the leggings' circuit-line, the
+boot trim, her eye's HUD rings, the halo dashes, the holo panels, and the
+spark glyph. Cyan is her signature accent and appears nowhere else.
+Nothing else in the image carries colour.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
+  Real child proportions, five head-heights, just shorter than Cole.
+- DO NOT give her a visible neck. Hair and collar are one unbroken mass.
+- DO NOT uncover her second eye or lower her collar below her nose.
+- DO NOT make her visible eye a normal organic eye — it has the HUD-ring
+  iris.
+- DO NOT give her a weapon, armour, or any combat-ready detail.
+- DO NOT make the halo a solid ring, or the holo panels solid/opaque with
+  readable text.
+- DO NOT add glitch effects, scan-line tearing, vines, flowers or damage —
+  that belongs to a different, corrupted form and is not this image.
+- DO NOT use any colour besides green, brown, white and cyan as listed.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

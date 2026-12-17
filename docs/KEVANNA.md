@@ -205,3 +205,23 @@ single clipped sentence. A real pose or behaviour change (stance, what is
 held, how something moves) is not a small diff at all and should be
 treated as a full, focused generation — concise, but complete enough to
 actually move the output.
+
+## Canon — she is the FIRST demon, and the word is a misnomer
+
+Dropped mid-session and worth preserving precisely: no utterance of a
+"demon" existed before her. She coined the term — the Junkyard Demon title
+is not a reused myth, it is the origin of one. And it is a misnomer on
+purpose: **DELUSION is the correct word for what she has, not possession.**
+ASTERION-W, the thing bound into her Redwire lattice, is a captured DIVINE
+guardian construct, not an infernal one. People call it a demon because
+that is the only word they have for something that frightening living
+inside a person — they are wrong, and she has never corrected them.
+
+**Her true demonic Delusion state is tied to gaining the WINGS VIRUS**, and
+the in-progress STORM mechanic is partly modelled on her. This connects
+UNCHAINED to something more specific than "DELUSION hits 80": it may be the
+moment she is infected with Wings and the mislabeled "demon" finally has
+something to point at that looks the part. Revisit this before designing
+Unchained — it is no longer just a numeric threshold, it has an infection
+event behind it, and it ties her into the Storm/Wings-virus arc rather than
+sitting alone.
