@@ -1,0 +1,46 @@
+=== Attach TWO images: ATTACHMENT 1 is the sprite to edit, ATTACHMENT 2 ===
+=== is a concept reference for scale/drama only. ===
+
+Keep ATTACHMENT 1 exactly as it is — his stance, the halo and its broken
+pieces, both arms with their seams/wires/blood, the checkerboard glitch
+patch, the blood marks on his clothes, the vertical glitch line down his
+left side. Change ONLY his face, as described below.
+
+ATTACHMENT 2 is a concept reference for SCALE AND DRAMA ONLY — a huge
+eruption of colour pouring off the side of a head. Do NOT copy its
+painterly, soft-edged, blended rendering, or its eye motifs. Translate
+just the IDEA (a massive burst, bigger than his own head, pouring off one
+side of it) into ATTACHMENT 1's own flat, hard-edged cel-shaded style —
+the same rendering already used for the halo's broken fragments in that
+image.
+
+THE CHANGE — HIS FACE
+
+The colour under the lifted half of his face is currently a single flat
+pink tint. Replace it with clearly distinct, hard-edged vertical BANDS —
+magenta, then cyan, then white, then sick yellow-green, each band a flat
+solid colour with a crisp hard edge against its neighbour, no blending,
+no gradient. This must read as obvious striping, not a flat tint. Keep
+the eye on that side sitting in the colour, still aimed dead-on at the
+viewer.
+
+Out of that same seam, add a MASSIVE burst pouring off the side of his
+head and shoulder — per ATTACHMENT 2's scale and drama, but built from
+flat, hard-edged, angular shard and ray shapes in the same four colours,
+crystalline and faceted rather than soft or painterly, matching exactly
+how the halo's broken pieces are already rendered in ATTACHMENT 1. It is
+considerably larger than his own head, extending up and out past his
+silhouette on that side, dense and overlapping near the seam and
+breaking into smaller separate shard-pieces further out.
+
+Add fine hairline cracks spreading from the seam a short way across the
+INTACT half of his face too — thin, dark, barely visible. That half
+otherwise stays exactly as it is now.
+
+DO NOT:
+- Render the burst as soft, painterly, blended, round-dotted or
+  confetti-like.
+- Leave the colour under the mask as a single flat tint.
+- Change his stance, the halo, the arms, the blood, the checkerboard
+  patch, the glitch line, or anything below the neck.
+- Add a background, shadow, ground line or border.
