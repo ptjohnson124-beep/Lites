@@ -1,0 +1,117 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is ZALIR — copy his face, hair, skin tone and eyes from it exactly.
+He is a KID, about FIVE HEAD-HEIGHTS, and he stays a kid — the old chibi
+convention (big head, tiny body) is what this prompt corrects.
+IMAGE B is VERGIL — RENDERING TARGET ONLY: fine line weight that varies
+along its run, two-step hard-edged cel shading, hard narrow speculars on
+metal. Do NOT copy his build, proportions, clothing or colours.
+
+=============================================================================
+READ THIS FIRST — HE IS NOT WEARING ARMOUR
+=============================================================================
+HE IS A CYBORG. The machine is not ON him, it IS him — rebuilt out of WINGS
+components, and his prosthetic limbs are his own as far as he's concerned.
+At a glance he should read as AN ORDINARY KID IN TRAVELLING CLOTHES. The
+only things that give him away are his limbs and his eyes.
+
+=============================================================================
+0. BUILD
+=============================================================================
+A child, about FIVE HEAD-HEIGHTS, slight and narrow-shouldered. Nothing
+about his build is heavy. Real child proportions, not chibi.
+
+=============================================================================
+1. HIS EYES
+=============================================================================
+Copy them from IMAGE A and push them one step further. Unnaturally pale —
+near-white irises, far too little contrast against the whites, no warmth.
+They look straight at the viewer and read as neither friendly nor
+unfriendly — the one thing about him that was already a little wrong.
+
+=============================================================================
+2. HIS LIMBS — PROSTHETIC, SLIM, NOT ARMOUR
+=============================================================================
+Both arms, shoulder down, and both legs, hip down, are machine: matte
+desert-pale casing over a dull gunmetal frame, SLIM and limb-shaped — not
+bulky, not plated, not armour-shaped. Real joint structure shows at each
+elbow, wrist, knee and ankle, the way an actual joint would look. One deep
+earth-green hairline traces the seams of the casing on every limb. His
+right leg is a slightly different build from his left, with a row of small
+ports down the outside of that calf only.
+
+His LEFT FOREARM carries a narrow plate folded flat along it — a stowed
+shield, no wider than his arm, barely noticeable and not held out or
+deployed.
+
+His shoulders and hips read as a boy's silhouette — the clothes in section
+3 fit him properly and sit over the limbs, not under them.
+
+=============================================================================
+3. HIS CLOTHES — A DUSTWALKER'S TRAVELLING GEAR
+=============================================================================
+He is Masadi, a Dustwalker — one of the desert nomads who guide people dune
+to dune. Nothing here is neat, military or branded; it is travelling
+clothes somebody has actually lived in.
+
+An open, dark hooded jacket, dust-worn pale at the seams and hem, over a
+plain white tee. A SAND-SCARF, loose at the collar and over one shoulder,
+long enough that one end hangs to his chest, soft and fraying at the edge.
+Along the outside of one sleeve, shoulder to cuff, a single line of small
+hand-stitched marks — short bars and dots at irregular spacing, like a
+tally of safe dunes, uneven and clearly hand-done. A sun-bleached patch on
+the chest where a sect badge used to be — the fabric around it faded, the
+badge itself long gone.
+
+FULL-LENGTH TROUSERS, cut for a kid and cut for the desert: loose through
+the thigh, gathered and tucked into heavy black boots. They sit OVER his
+prosthetic legs, so the machine is hidden from the knee up — only the
+lower shin and ankle show above the boot line.
+
+=============================================================================
+4. THE HALO
+=============================================================================
+ONE THIN RING standing upright behind his head — a flat, hairline outline
+in dull gunmetal. No glow, no thickness, no light. Nothing else: no wings,
+no second ring, no markings.
+
+=============================================================================
+5. POSE
+=============================================================================
+Standing square, at ease, both arms hanging naturally at his sides, both
+hands empty and relaxed. Calm, settled expression — not smiling broadly,
+not sad, not alarmed. Facing dead-on, whole figure visible, clear margin
+all round.
+
+=============================================================================
+6. COLOUR
+=============================================================================
+Desert pale and dull gunmetal for the limbs. Black for the jacket and
+boots, white for the tee. Sun-bleached sand and ochre for the scarf and
+stitching. One deep earth-green hairline in every limb seam — his only
+accent colour, and it appears nowhere else.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw him chibi, as a mascot, or with a big head and a tiny body —
+  real child proportions, five head-heights.
+- DO NOT put armour on him anywhere — no shoulder pauldrons, no chest
+  plate, no thigh or hip guards, no gorget, no bolted-on slabs, no large
+  shield held out. His silhouette at the shoulders and hips is a boy's.
+- DO NOT make the limbs bulky or oversized — slim, limb-shaped, the size
+  real arms and legs would be.
+- DO NOT show his prosthetic legs above the knee — the trousers cover
+  that; only shin and ankle show.
+- DO NOT add blood, a wound, static, glitching, scanlines, colour-band
+  splitting, or any kind of corruption anywhere on him — that belongs to a
+  different, hostile render of him and is not this image.
+- DO NOT glow, thicken or add light to the halo.
+- DO NOT write any text, symbol, letter or number on the jacket — the
+  route stitching is marks, not writing.
+- DO NOT add green growth, moss, shoots or leaves anywhere — the earth
+  accent is the seam hairline colour only.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout, per IMAGE B.
+- DO NOT add a background, a shadow, a ground line or a border.
