@@ -1,0 +1,128 @@
+A single full-body character sprite, FACING THE VIEWER SQUARELY, on a pure
+white background. One figure only.
+
+IMAGE A is ZALIR's approved base — copy his face, hair, clothes and limbs
+from it exactly. This is a HOSTILE RENDER wearing his shape, not him, so
+the additions below go on top of IMAGE A. Nothing else about IMAGE A
+changes.
+IMAGE B is an ERROR-render colour reference — use it ONLY for the exact
+flat colour palette (hot magenta, cyan, white, sick yellow-green). Do NOT
+copy its body shape, its halo, its hand, or anything else about it.
+IMAGE C and IMAGE D are COLE and MIRA — RENDERING STYLE PEERS ONLY: match
+their exact line weight, flat cel shading and level of finish. Do NOT
+copy their build, colours, or anything else about either of them.
+
+He does NOT carry the staff in this version.
+
+=============================================================================
+0. STANCE — STILL AND DOLL-LIKE, NOT AGGRESSIVE
+=============================================================================
+He stands dead straight and almost too still: feet together or nearly
+together, weight even, no lean in any direction. Both arms hang straight
+down at his sides, symmetrically, not braced, not clawed open, not
+reaching. Head level and centred, perfectly upright. Nothing about the
+body language suggests a threat or a fight — it is the stillness of
+something that has not registered what has happened to it. The
+uncanniness comes from this calm, doll-like posture next to the visible
+damage, not from aggression.
+
+=============================================================================
+1. HALF HIS FACE IS WRONG — UNCANNY, NOT CARTOONISH
+=============================================================================
+Split his face down the centre line, forehead to chin. The whole of ONE
+SIDE — hairline to jaw, nose to ear — has separated and lifted forward
+off the skull by a small, uniform distance, like a mask coming loose, and
+hangs there, limp and still.
+
+Underneath, visible in the gap, is flat RAW COLOUR per IMAGE B: hard-edged
+vertical bands of hot magenta, cyan, white and sick yellow-green, no
+blending. The eye on that side still sits in the colour, still aimed
+dead-on at the viewer, unblinking.
+
+Thin, fine digital noise — small square pixel blocks in the same colours
+— clings tightly along the seam where the mask has lifted, dense right at
+the edge and gone within a short distance. It does not fly outward or
+scatter into open air.
+
+Fine hairline cracks spread from that seam a short way across the INTACT
+half of his face too — thin, dark, barely visible. The intact half
+otherwise keeps its exact proportions and expression from IMAGE A.
+
+=============================================================================
+2. BOTH ARMS — SEAMS, WIRES, AND BLOOD ON BOTH
+=============================================================================
+Both forearms keep the fine serration-like seam-lines from IMAGE A,
+clearly visible on BOTH arms.
+
+Both hands and forearms carry blood, dark red with a faint wet sheen, not
+dried or dark-matte. A small gap shows low on each forearm, in the same
+relative position on both sides, with a loose, dense, tangled mass of
+thin mechanical wires and jointed tendril-appendages hanging out of each
+— long enough that a few loose strands dangle past his fingertips into
+open air, hanging straight down under their own weight. Nothing reaches,
+grasps, or gestures toward the viewer.
+
+=============================================================================
+3. A FEW SMALL BLOOD MARKS ON HIS BODY AND CLOTHES
+=============================================================================
+A few small, separate blood flecks — the same dark red, small and
+specific, not a smear or spray — mark the front of his shirt and jacket
+at roughly chest-to-stomach height, and one or two tiny flecks on his
+jaw and cheek on the bloody side of his face. Placed as if something
+close in front of him left these marks, not as general mess. Small and
+sparse — most of his clothing stays clean.
+
+=============================================================================
+4. THE HALO — VISIBLY CORRUPTED
+=============================================================================
+His one thin gunmetal ring has broken into two or three curved, jagged-
+edged fragments that no longer line up — offset from each other, tilted
+slightly out of their original plane, with a couple of small loose
+splinter-pieces drifting further away than the others. At one or two of
+the break points, a short flicker of the same flat magenta/cyan colour
+from section 1 shows through the gap. A light scatter of tiny square
+pixel-noise specks drifts close around the broken fragments, thinning
+quickly with distance. Still thin and flat overall — corrupted and
+broken, not thickened, not glowing.
+
+=============================================================================
+5. GLITCH DETAIL ON THE SILHOUETTE
+=============================================================================
+A thin vertical glitch/scan-tear line runs down one whole side of his
+silhouette (his right, from the viewer's left), in the same magenta/cyan/
+yellow-green palette — small hard-edged horizontal displacement ticks
+along that one edge, not covering him, just tracing that one outline.
+Along the outer edge of that same arm, a faint, thin double-image
+afterimage offset in cyan and magenta — like a single dropped video
+frame left slightly behind the real edge.
+
+=============================================================================
+6. TWO SMALL "FAILED RENDER" DETAILS
+=============================================================================
+Somewhere inconspicuous on his clothing (jacket hem or one boot), a
+small, hard-edged checkerboard patch in magenta and black — the classic
+"missing texture" look, a few centimetres across. Separately, a single
+thin, hard seam-line crosses part of his jacket or trousers where the
+pattern or shading doesn't quite line up across it, and in one small
+spot a sliver of one clothing layer pokes cleanly through another it
+should be behind — a geometric overlap error, not a fabric fold.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw him in a braced, lunging, or aggressive stance — section 0
+  is exact: still, straight, symmetrical, doll-like.
+- DO NOT make the face-reveal effect a burst, explosion, splatter or
+  confetti — still and limp, per section 1.
+- DO NOT omit the seam-lines on either arm.
+- DO NOT make either wire cluster reach, grasp or gesture.
+- DO NOT add blood or a wire-gap anywhere except the two forearms
+  (section 2) and the few small flecks named in section 3 — no heavy
+  smearing or splatter on the clothes.
+- DO NOT make the blood old, dried-out, or tacky — a faint wet sheen.
+- DO NOT replace the halo with a different shape, or make it glow
+  brightly or thicken.
+- DO NOT render him in a different line weight or shading style than
+  IMAGES C and D.
+- DO NOT use gradients, airbrushing, glow bloom or painterly texture.
+- DO NOT add a background, a shadow, a ground line or a border.
