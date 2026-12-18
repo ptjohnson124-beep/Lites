@@ -1,22 +1,14 @@
-Keep this image exactly as it is. Add the three things below only.
+Keep this image exactly as it is. Add the two things below only — the
+blood-on-clothes idea is dropped for this pass.
 
-ADD 1 — BLOOD ON HIS CLOTHES
-Smears and a few small drips of the same blood now mark his clothes
-where the bloody arms would actually touch them: both jacket sleeves
-near the cuffs, a couple of smears on the front of his white tee and
-jacket near where his hands would brush past, and a few small drops on
-one trouser leg. Same colour and wetness as the blood already on his
-arms. Not heavy or splattered everywhere — placed only where contact
-with his hands and arms would actually leave a mark.
-
-ADD 2 — ONE SMALL "MISSING TEXTURE" PATCH
+ADD 1 — ONE SMALL "MISSING TEXTURE" PATCH
 Somewhere inconspicuous on his clothing — a small patch on his jacket
 hem or one boot — a small, hard-edged checkerboard patch in magenta and
 black, the classic "missing texture" look, like a piece of him failed to
 render correctly. Small, a few centimetres across, not covering anything
 important.
 
-ADD 3 — A VISIBLE TEXTURE SEAM AND A SMALL CLIPPING ERROR
+ADD 2 — A VISIBLE TEXTURE SEAM AND A SMALL CLIPPING ERROR
 A single thin, hard seam-line crosses part of his jacket or trousers
 where the pattern or shading doesn't quite line up across it, like a
 texture wrapped wrong. Separately, in one small spot, a sliver of one
