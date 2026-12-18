@@ -11,6 +11,12 @@ copy its body shape, its halo, its hand, or anything else about it.
 IMAGE C and IMAGE D are COLE and MIRA — RENDERING STYLE PEERS ONLY: match
 their exact line weight, flat cel shading and level of finish. Do NOT
 copy their build, colours, or anything else about either of them.
+IMAGE E is a CONCEPT reference for scale and drama ONLY, for the burst in
+section 1 — a huge eruption of colour pouring off the side of a head. Do
+NOT copy its painterly, blended, soft-edged rendering, its eye motifs, or
+anything else about it. Translate the IDEA (a massive burst, bigger than
+his own head, pouring off one side of it) into IMAGE C/D's flat, hard-
+edged cel-shaded style instead.
 
 He does NOT carry the staff in this version.
 
@@ -27,24 +33,31 @@ uncanniness comes from this calm, doll-like posture next to the visible
 damage, not from aggression.
 
 =============================================================================
-1. HALF HIS FACE IS WRONG — UNCANNY, NOT CARTOONISH
+1. HALF HIS FACE IS WRONG, AND IT IS ERUPTING — PER IMAGE E, IN OUR STYLE
 =============================================================================
 Split his face down the centre line, forehead to chin. The whole of ONE
 SIDE — hairline to jaw, nose to ear — has separated and lifted forward
 off the skull by a small, uniform distance, like a mask coming loose, and
 hangs there, limp and still.
 
-Underneath, visible in the gap, is flat RAW COLOUR per IMAGE B: hard-edged
-vertical bands of hot magenta, cyan, white and sick yellow-green, no
-blending. The eye on that side still sits in the colour, still aimed
-dead-on at the viewer, unblinking.
+Underneath, visible in the gap, is RAW COLOUR in clearly distinct, hard-
+edged vertical BANDS — magenta, then cyan, then white, then sick
+yellow-green, each band a flat solid colour with a crisp hard edge against
+its neighbour, no blending, no gradient. This must read as obvious
+striping, not a single flat tint. The eye on that side still sits in the
+colour, still aimed dead-on at the viewer, unblinking.
 
-Thin, fine digital noise — small square pixel blocks in the same colours
-— clings tightly along the seam where the mask has lifted, dense right at
-the edge and gone within a short distance. It does not fly outward or
-scatter into open air.
+Out of that same seam, a MASSIVE burst pours off the side of his head and
+shoulder — per IMAGE E's scale and drama, but built from flat, hard-edged,
+angular shard and ray shapes in the same four colours (magenta, cyan,
+white, yellow-green), crystalline and faceted rather than soft or
+painterly. It is considerably larger than his own head, extending up and
+out past his silhouette on that side, dense and overlapping near the seam
+and breaking into smaller separate shard-pieces further out, the same
+way the halo's broken fragments already work in section 4 — this is that
+same visual language, scaled up and anchored to his head instead.
 
-Fine hairline cracks spread from that seam a short way across the INTACT
+Fine hairline cracks spread from the seam a short way across the INTACT
 half of his face too — thin, dark, barely visible. The intact half
 otherwise keeps its exact proportions and expression from IMAGE A.
 
@@ -112,8 +125,11 @@ REFUSALS
 =============================================================================
 - DO NOT draw him in a braced, lunging, or aggressive stance — section 0
   is exact: still, straight, symmetrical, doll-like.
-- DO NOT make the face-reveal effect a burst, explosion, splatter or
-  confetti — still and limp, per section 1.
+- DO NOT render the section 1 burst as soft, painterly, blended, round-
+  dotted or confetti-like — it is made of flat, hard-edged, angular
+  shard/ray shapes, same rendering as the halo's broken pieces.
+- DO NOT make the colour bands under the lifted mask a single flat tint —
+  they must read as distinct striped bands per section 1.
 - DO NOT omit the seam-lines on either arm.
 - DO NOT make either wire cluster reach, grasp or gesture.
 - DO NOT add blood or a wire-gap anywhere except the two forearms
