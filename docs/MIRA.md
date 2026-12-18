@@ -16,8 +16,9 @@ baseline Mira (tracker's own measured ratio: 1.560 vs her 1.561 — same
 character). Full writeup in `docs/MIRA_PRIME_DISTORTION.md`.
 
 **Verdant Echo** — the six-at-a-time lesser copy (`Choir Husk — Mira,
-Verdant Echo`), distinct from the one-off Prime Distortion boss. Queued
-next; see `docs/MIRA_PRIME_DISTORTION.md` for how the two differ.
+Verdant Echo`), distinct from the one-off Prime Distortion boss. Corrected
+and approved: `sprites/mira/ref/mira_verdant_echo_APPROVED.png`. See
+`docs/MIRA_PRIME_DISTORTION.md` for how the two differ.
 
 ## Identity-critical, keep in every version
 - No visible neck — hair and raised collar read as one mass.

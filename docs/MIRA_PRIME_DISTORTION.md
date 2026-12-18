@@ -45,7 +45,12 @@ are cyan + green only, never red — the old pre-redo art used red, which is
 off-canon; the tracker's own CSS (`miraSplit` keyframe) uses cyan
 `#39d3e8` and green `#6fce88`.
 
-## Verdant Echo — queued, not yet generated
+## Verdant Echo — approved
+
+`sprites/mira/ref/mira_verdant_echo_APPROVED.png`. Full prompt:
+`docs/mira_verdant_echo_prompt.txt`. Nailed the brief in one pass — kept
+her real cyan coat intact, green glow only, no pixelation, one plain
+mass-issued pistol plus the Verdant Sapling Lance, one in each hand.
 
 Reuses IMAGE A (Mira base) for proportions/coat/style, and the approved
 Prime Distortion image for the shared vine-hair/flower family
