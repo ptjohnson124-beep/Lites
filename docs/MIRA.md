@@ -10,8 +10,14 @@ doc literally says *"Cole is 3 heads tall"* — the rule later thrown out
 for Cole's own redo) to real child proportions at ~90% of Cole's height,
 crown at his eyebrows. Approved: `sprites/mira/ref/mira_base_APPROVED.png`.
 
-**Prime Distortion**, her corrupted boss form, reads chibi for the same
-reason and is queued for the same correction — not yet started.
+**Prime Distortion**, her corrupted boss form, is corrected and approved:
+`sprites/mira/ref/mira_prime_distortion_APPROVED.png`. Same body as
+baseline Mira (tracker's own measured ratio: 1.560 vs her 1.561 — same
+character). Full writeup in `docs/MIRA_PRIME_DISTORTION.md`.
+
+**Verdant Echo** — the six-at-a-time lesser copy (`Choir Husk — Mira,
+Verdant Echo`), distinct from the one-off Prime Distortion boss. Queued
+next; see `docs/MIRA_PRIME_DISTORTION.md` for how the two differ.
 
 ## Identity-critical, keep in every version
 - No visible neck — hair and raised collar read as one mass.
