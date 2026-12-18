@@ -11,12 +11,18 @@ shading approach so the two match as one piece of art, without changing
 anything about her design.
 
 =============================================================================
-0. SCALE AND POSITION
+0. SCALE AND POSITION — CLOSE, LIKE SIBLINGS, PHYSICALLY OVERLAPPING
 =============================================================================
 Cole is the taller figure. Mira stands at roughly NINETY PERCENT of his
-height — the crown of her head reaches about his eyebrows. She stands at
-his side, slightly in front of him, both feet planted on the same ground
-line as his.
+height — the crown of her head reaches about his eyebrows.
+
+They stand close enough to actually overlap, the way real siblings stand
+together, NOT at a polite distance apart. Mira stands directly against
+Cole's side, slightly in front of him on his screen-left side, her
+shoulder and upper arm pressed against his ribs/side. The right edge of
+her coat overlaps the left edge of his jacket at torso height — there is
+NO gap of white background visible between their two silhouettes at that
+point of contact. Both feet planted on the same ground line as his.
 
 =============================================================================
 1. COLE
@@ -44,7 +50,9 @@ expression as her own reference.
 =============================================================================
 Both of them calm, still, and at ease together — not mid-action, not
 reacting to anything. A quiet standing-together moment, not a scene from
-the fight.
+the fight. Close and overlapping as described in section 0 — this should
+read as two people who stand close by habit, not two separate portraits
+placed side by side.
 
 =============================================================================
 REFUSALS
@@ -54,8 +62,11 @@ REFUSALS
 - DO NOT draw Cole chibi or shrink him to Mira's proportions, and DO NOT
   draw Mira oversized relative to him — the 90%-height rule in section 0
   is exact.
-- DO NOT merge, overlap or combine the two figures' bodies — two distinct,
-  separate figures standing side by side.
+- DO NOT place them at a polite distance apart with a gap of background
+  visible between them — they overlap as described in section 0. But DO
+  NOT merge their bodies into one shape or blend their faces/limbs
+  together — two distinct figures, standing close enough to overlap at
+  the torso only, each fully recognizable on their own.
 - DO NOT put Cole's revolver in a firing or aimed pose, or his grafted
   hand in an active/flaring pose.
 - DO NOT give Mira a weapon, or break her established "carries no weapon"
