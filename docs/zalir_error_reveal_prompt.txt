@@ -38,17 +38,17 @@ The OTHER half of his face is completely untouched and calm, exactly as
 IMAGE A. The contrast between the two halves is the whole effect.
 
 =============================================================================
-2. HIS RIGHT ARM — BLOOD, AND SOMETHING SPILLING OUT OF IT
+2. HIS RIGHT ARM — MARKED, AND SOMETHING SHOWING THROUGH IT
 =============================================================================
-His right hand and forearm carry blood — dark red, with a faint wet sheen
-in a few spots, not old or fully dried.
+His right hand and forearm are marked with blood, dark red with a faint
+wet sheen in a few spots.
 
-Low on that same forearm, a tear has opened in the skin-like surface.
-Out of it spill a loose cluster of thin mechanical wires and two or three
-short jointed tendril-appendages — tangled, uneven lengths, nothing clean
-or cabled, like machinery that was never meant to fit inside the shape of
-an arm. They hang down and still, loose and heavy, not reaching or
-grasping toward anything.
+Separately, low on that same forearm, a small gap shows in the skin-like
+surface. A loose cluster of thin mechanical wires and two or three short
+jointed tendril-appendages hangs out through that gap — tangled, uneven
+lengths, nothing clean or cabled, like machinery that was never meant to
+fit inside the shape of an arm. They hang down and still, loose and
+heavy, not reaching or gesturing toward anything.
 
 Everywhere else on both arms and both legs, the skin-like limb surface
 from IMAGE A is unchanged.
@@ -75,8 +75,8 @@ REFUSALS
   faint wet sheen as described above.
 - DO NOT make the wires/appendages reach, grasp or gesture toward the
   viewer or anything else — they hang loose and still.
-- DO NOT add a second tear, wound or wire cluster anywhere else on his
-  body — this one spot on the right forearm only.
+- DO NOT add a second gap or wire cluster anywhere else on his body —
+  this one spot on the right forearm only.
 - DO NOT replace the halo with IMAGE B's star/spike shape, or with
   anything other than his own thin ring, broken.
 - DO NOT add scanlines, RGB split, pixel-sorting or chromatic aberration
