@@ -40,10 +40,8 @@ IMAGE A. The contrast between the two halves is the whole effect.
 =============================================================================
 2. HIS RIGHT ARM — BLOOD, AND SOMETHING SPILLING OUT OF IT
 =============================================================================
-His right hand and forearm carry fresh blood — dark red, wet and still
-faintly glistening, a few drops actively falling from his fingertips, not
-old or dried. This is right after he drove that hand through Felana;
-Felana is NOT in the frame, only the aftermath on his arm and hand.
+His right hand and forearm carry blood — dark red, with a faint wet sheen
+in a few spots, not old or fully dried.
 
 Low on that same forearm, a tear has opened in the skin-like surface.
 Out of it spill a loose cluster of thin mechanical wires and two or three
@@ -73,8 +71,8 @@ REFUSALS
   visible.
 - DO NOT peel less than half the face — it is a full vertical half,
   hairline to jaw.
-- DO NOT make the blood old, dried, dark-matte or tacky — it is fresh, wet
-  and still dripping.
+- DO NOT make the blood old, dried-out, dark-matte or tacky — give it a
+  faint wet sheen as described above.
 - DO NOT make the wires/appendages reach, grasp or gesture toward the
   viewer or anything else — they hang loose and still.
 - DO NOT add a second tear, wound or wire cluster anywhere else on his
@@ -83,7 +81,5 @@ REFUSALS
   anything other than his own thin ring, broken.
 - DO NOT add scanlines, RGB split, pixel-sorting or chromatic aberration
   anywhere except the static eruption described in section 1.
-- DO NOT draw Felana, a weapon, or the act of impaling itself — only the
-  aftermath on his own arm and hand.
 - DO NOT use gradients, airbrushing, glow or painterly texture.
 - DO NOT add a background, a shadow, a ground line or a border.
