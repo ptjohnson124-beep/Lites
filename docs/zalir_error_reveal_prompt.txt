@@ -1,0 +1,89 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is ZALIR's approved base — copy his face, hair, clothes, pose and
+limbs from it exactly. This is a HOSTILE RENDER wearing his shape, not him,
+so three things are added on top of IMAGE A as described below. Nothing
+else about IMAGE A changes.
+IMAGE B is an ERROR-render colour/static reference — use it ONLY for the
+exact flat colour palette (hot magenta, cyan, white, sick yellow-green)
+and the hard-edged static-eruption technique in section 1. Do NOT copy its
+body shape, its halo, its hand, or anything else about it — none of that
+belongs to this character.
+
+He does NOT carry the staff in this version. Both hands are empty and
+visible.
+
+=============================================================================
+1. HALF HIS FACE IS COMING OFF
+=============================================================================
+Split his face down the centre line, forehead to chin. The whole of ONE
+SIDE — hairline to jaw, nose to ear — has separated and PEELED FORWARD
+like a decal lifting, still attached along the jaw, curling away from the
+head and holding its own shape. His skin tone, eyebrow and the corner of
+his mouth are still printed on the lifted piece.
+
+Underneath is RAW COLOUR, per IMAGE B: hard-edged vertical bands of hot
+magenta, cyan, white and sick yellow-green, flat and saturated, no
+blending, bands of differing widths. The eye on that side still sits in
+the colour, still works, still aimed at the viewer.
+
+Fine, broken static erupts OUTWARD from the peeled seam into the air past
+the outline of his head — tiny hard specks and short broken dashes in the
+same colours, dense at the seam and thinning further out. The static
+appears NOWHERE ELSE in the drawing — not over his body, not over the
+background, not over the intact half of his face.
+
+The OTHER half of his face is completely untouched and calm, exactly as
+IMAGE A. The contrast between the two halves is the whole effect.
+
+=============================================================================
+2. HIS RIGHT ARM — BLOOD, AND SOMETHING SPILLING OUT OF IT
+=============================================================================
+His right hand and forearm carry fresh blood — dark red, wet and still
+faintly glistening, a few drops actively falling from his fingertips, not
+old or dried. This is right after he drove that hand through Felana;
+Felana is NOT in the frame, only the aftermath on his arm and hand.
+
+Low on that same forearm, a tear has opened in the skin-like surface.
+Out of it spill a loose cluster of thin mechanical wires and two or three
+short jointed tendril-appendages — tangled, uneven lengths, nothing clean
+or cabled, like machinery that was never meant to fit inside the shape of
+an arm. They hang down and still, loose and heavy, not reaching or
+grasping toward anything.
+
+Everywhere else on both arms and both legs, the skin-like limb surface
+from IMAGE A is unchanged.
+
+=============================================================================
+3. THE HALO IS BROKEN
+=============================================================================
+His one thin gunmetal ring is no longer a closed circle. It has fractured
+into two or three curved arcing pieces, each holding roughly its original
+position and curve but separated by a visible gap at the break points, as
+if it cracked and the pieces drifted slightly apart. Still thin, still
+flat, still no glow — broken, not replaced with a different shape.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT change his face, hair, clothes, limbs, pose or proportions from
+  IMAGE A except for the three additions above.
+- DO NOT give him the staff in this version — both hands empty and
+  visible.
+- DO NOT peel less than half the face — it is a full vertical half,
+  hairline to jaw.
+- DO NOT make the blood old, dried, dark-matte or tacky — it is fresh, wet
+  and still dripping.
+- DO NOT make the wires/appendages reach, grasp or gesture toward the
+  viewer or anything else — they hang loose and still.
+- DO NOT add a second tear, wound or wire cluster anywhere else on his
+  body — this one spot on the right forearm only.
+- DO NOT replace the halo with IMAGE B's star/spike shape, or with
+  anything other than his own thin ring, broken.
+- DO NOT add scanlines, RGB split, pixel-sorting or chromatic aberration
+  anywhere except the static eruption described in section 1.
+- DO NOT draw Felana, a weapon, or the act of impaling itself — only the
+  aftermath on his own arm and hand.
+- DO NOT use gradients, airbrushing, glow or painterly texture.
+- DO NOT add a background, a shadow, a ground line or a border.
