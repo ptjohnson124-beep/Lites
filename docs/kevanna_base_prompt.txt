@@ -1,0 +1,258 @@
+KEVANNA — BASE IDLE SPRITE
+
+A single, high-quality, full-body 2D game character sprite on a pure white
+background. One figure only.
+
+FRONT-FACING, SQUARE. Shoulders and hips level and parallel to the viewer,
+both feet planted, head straight on. The tracker builds her unit card from
+the first frame of this pose.
+
+IMAGE A is KEVANNA — her face, hair, clothing, weapons and colour palette.
+IMAGES B and C are VERGIL and YAVIEL — RENDERING REFERENCE ONLY: fine
+variable-weight outlines, two-step hard-edged cel shading, hard narrow
+metallic highlights, matte fabric, dense hardware detail. Do not copy their
+build, clothing or weapons.
+
+=============================================================================
+0. BUILD — THIS OVERRIDES IMAGE A IF THEY DISAGREE
+=============================================================================
+Kevanna is a TEENAGER, and her body reads as one. But she is NOT a small,
+soft or childish figure and must not be drawn as one.
+
+She is LEAN, WIRY AND TALL FOR HER AGE — long-limbed, flat and hard through
+the torso, with visible tendon and bone at the wrists and collarbones. A body
+built by work and malnutrition, not by training.
+
+Her FACE is SHARP rather than round: a defined jawline, high cheekbones, a
+narrow chin, eyes set under a level brow. She reads as someone who has been
+doing this far too long for her age. Hard, not cute. Tired, not soft.
+
+  - Approximately FIVE AND A HALF HEAD-HEIGHTS.
+  - NARROW SHOULDERS and a STRAIGHT TORSO, no adult figure, no waist
+    shaping. The oversized jacket, not her body, gives her bulk.
+  - FULLY COVERED. Her shirt is BUTTONED TO THE COLLARBONE — high closed
+    collar, no open chest, nothing low-cut, nothing clinging. Only her
+    throat shows above it, which is where the lattice and collar read.
+  - Her presence comes from her HEIGHT, her ARSENAL, her COAT and her FACE.
+
+DO NOT draw an adult woman. DO NOT draw a small child. She is a hard, rangy
+teenager carrying far too much hardware.
+
+=============================================================================
+1. THE RULE THAT DECIDES HER LOOK
+=============================================================================
+SHE IS NOT A CHROME BODY. Only THREE places on her are machine:
+
+  - her RIGHT ARM — the Ossia Rail-Arm
+  - her SKULL — a plate, the jaw frame, and one optic
+  - the back of her NECK — the Redwire Hub at her brainstem
+
+EVERYTHING ELSE IS FLESH. Her soul engine has overcharged her nervous
+system, so the red on her is HER OWN NERVES GLOWING THROUGH SKIN — not
+implants, not plating, not cable.
+
+=============================================================================
+2. THE REDWIRE LATTICE
+=============================================================================
+A BRANCHING NETWORK OF FINE GLOWING CRIMSON LINES runs UNDER HER SKIN:
+
+  - Around her augmented eye, along her temple, down the sides of her neck,
+    across the throat above her collar, along her left wrist and forearm,
+    beneath her glove and across her exposed fingers.
+  - IT BRANCHES LIKE VEINS, THREE OR FOUR LEVELS DEEP — a few thick trunks
+    fork into thinner branches, those fork again, and again, until the tips
+    are hairlines that fade out. NEARBY BRANCHES INTERCONNECT so the whole
+    forms a connected WEB rather than separate lines; that cross-linking is
+    what makes it a spiderweb of veins instead of a crack. Never parallel,
+    never a grid, never tubes or cable laid on top, and never cracks,
+    scars or tattoos.
+  - IT IS LIGHT UNDER MEAT. The skin over the brightest runs looks thin and
+    backlit.
+
+In this baseline state the lattice is CALM — steady and even, not flaring,
+with no electrical arcs. The arcs belong to her cyberpsychosis state.
+
+=============================================================================
+3. THE UNBOUND COLLAR
+=============================================================================
+Her soul engine has a physical form and she wears it at her throat:
+
+A SEGMENTED COLLAR OF BLACK OBSIDIAN, FUSED INTO HER THROAT. Several hard
+glassy plates in a band around her neck, thicker at the front, with a faint
+oily sheen. It is not jewellery and it does not fasten — the skin at its
+upper and lower edges runs INTO it, with the lattice crawling out from
+underneath.
+
+It is her most identifying feature. Do not omit it, and do not turn it into
+a choker, a necklace or a strap.
+
+=============================================================================
+4. HER THREE MACHINE PARTS
+=============================================================================
+THE OSSIA RAIL-ARM — HER RIGHT ARM (the viewer's LEFT). Her strike arm.
+Smooth anatomical SILVER plating in segmented sections, with a visible rail
+running the length of the forearm, rail-grafted STRAIGHT TO THE SHOULDER — a
+hard mechanical join sunk into the muscle, with the lattice bright in the
+flesh all around it. It ends in a FIVE-FINGERED SILVER MECHANICAL HAND. It
+is workmanlike and scuffed, repaired more than once.
+
+HER LEFT ARM IS FLESH — ordinary, lattice glowing beneath the skin, a BLACK
+FINGERLESS GLOVE on the hand, five digits.
+
+THE SKULL PLATE, JAW FRAME AND OPTIC:
+  - A fitted metal PLATE over one temple and cheekbone, flush with the skin.
+  - DORMANT FEAST — A STAINLESS STEEL JAW AND MUSCLE REPLACEMENT. Her
+    ENTIRE LOWER JAW is polished chrome and is the outer surface of her face
+    along that line — an anatomically shaped mandible with the curve of the
+    chin, the angle at the back and the branch rising to the hinge, with
+    small slots and fine seams along it. A FULL SET OF HARD WHITE MACHINE
+    TEETH is set into it, showing as a row at her lip line even with her
+    mouth closed, with pronounced canine fangs. BUNDLES OF RED SYNTHETIC
+    MUSCLE — woven, fibrous, like braided red mesh cord — run from the back
+    of the jaw UP HER CHEEKS to her temples, anchored by small steel
+    fittings and VISIBLE ON THE SURFACE, the same red as her lattice. Where
+    skin meets steel the edge is a clean healed surgical line. It is a
+    chrome jawbone, NOT a chin-guard, strap, muzzle or plate over skin. In
+    this sprite it is SEATED AND CLOSED — deploying is a separate state.
+  - ONE OPTIC in place of her RIGHT eye — a machined lens in a dark recessed
+    socket, a thin bright CRIMSON RING at the rim, a pinpoint centre.
+  - HER LEFT EYE IS HER OWN — organic, SATURATED VIOLET-PURPLE.
+
+THE REDWIRE HUB at the base of her skull shows here only as the heaviest
+trunks of the lattice gathering at her nape.
+
+=============================================================================
+5. HER ARSENAL — ALL OF IT, STOWED
+=============================================================================
+She carries everything, and the mass of hardware is part of who she is.
+Nothing is drawn, nothing is firing, nothing is deployed.
+
+PROUD LUV — carried ACROSS HER UPPER BACK: a heavy weapon with a BRIGHT PINK
+housing, decorative panel etching, curved silver pipes, THREE CIRCULAR
+BARRELS and a full rear stock. Its barrels show past one shoulder and its
+stock past the other, both clear of her outline.
+
+RED-LINNER — carried DIAGONALLY ACROSS HER BACK, its wrapped handle
+projecting above the opposite shoulder and the tip of its sheathed blade
+visible past her coat on the far side. RED, BLACK AND GOLD.
+
+MIX N' BITCH — mounted over the forearm and back of the RAIL-ARM's hand: a
+BRIGHT PINK mechanical housing sitting above the knuckles. ITS THREE RED
+BLADES ARE RETRACTED in this state — the housing is closed and the five
+mechanical fingers below it are fully visible. The blades are independent of
+her fingers and never replace them.
+
+EXO-EXTENSION — her tail. ONE attachment point at her lower spine, ONE
+continuous articulated mechanical tail of dark plated vertebral segments with
+a continuous CRIMSON CHANNEL lit along its length, and ONE bladed terminal
+tip. It emerges from her lower back, passes under the jacket, coils around
+one leg, runs along the ground, then rises BEHIND her and arcs ABOVE HER
+SHOULDER, ending in its single blade. The ground section carries its real
+weight. It is a REAL LIMB and it moves on its own.
+
+DORMANT FEAST — her jaw, described above.
+
+Do not remove any of it. Do not invent additional weapons. Do not draw a
+second tail or a second terminal blade.
+
+=============================================================================
+6. HER FACE AND WHAT SHE IS DOING
+=============================================================================
+Long, deep-black hair — extremely long, genuinely neglected, tangled and
+uneven, with a messy fringe and stray locks across her face. Both eyes
+remain clearly visible. Not styled, not curled, not purple or red.
+
+HER EXPRESSION IS BORED. Not manic, not snarling, not grinning. Her own
+lines are "Finally. I was getting bored." and "Something's about to get
+bitten. Might be you, if you're slow." She is waiting for something to
+happen and mildly annoyed that it hasn't.
+
+  - Eyelids LOW and heavy. Brows level, slightly drawn.
+  - Mouth CLOSED or barely open, flat, one corner very slightly up.
+  - Head straight, chin level, eyes on the viewer.
+
+The manic grin belongs to her cyberpsychosis state and is NOT here. Her
+being this unbothered while looking like this is what makes her read as
+dangerous.
+
+=============================================================================
+7. CLOTHING
+=============================================================================
+Her oversized crimson-and-purple technical jacket: long and substantial and
+deliberately too large for her, coat tails below the knee, broad angular
+purple lapels, heavy crimson fabric, large padded sleeves, oversized purple
+cuffs, the mechanical-arm sleeve rolled back, long purple lining.
+
+Beneath it a PLAIN BLACK HIGH-NECKED TECHNICAL TOP: close-fitting, matte,
+with a high collar up the throat, no buttons, no embroidery, no pattern and
+no open chest — flatlock shoulder seams and a narrow ribbed collar band.
+Functional kit. Its collar sits JUST BELOW the obsidian throat collar, so
+the obsidian band and the lattice are the only things visible between the
+top and her jaw.
+
+Reinforced technical combat trousers with armored inserts and torn sections.
+Heavy buckled boots. Practical, scuffed, lived in.
+
+=============================================================================
+8. POSE
+=============================================================================
+Square to the viewer with both feet planted, but BORED, NOT SWITCHED OFF:
+weight shifted onto one leg with the hip pushed out, the other knee slightly
+bent and that foot a little forward; shoulders uneven, one dropped lower
+than the other; a slight forward lean through the upper body; and her CHIN
+DOWN so she looks UP AT THE VIEWER FROM UNDER HER BROW through the stray
+hair across her face. The organic hand hangs loose and slightly open; the
+rail-arm's hand is half-closed, not limp. The tail is the only thing held
+high.
+
+The read is: she is bored of standing here, she is not bored of you, and she
+has already decided how this goes.
+
+She has the highest attack in her party and almost the lowest defence: she
+closes and she bites, she does not guard. Her stance reads as READY RATHER
+THAN BRACED — loose, forward-weighted, nothing protecting anything.
+
+NOT crouched, NOT lunging, NOT aiming, NOT posed for a fight.
+
+=============================================================================
+9. COLOUR
+=============================================================================
+DEEP BLACK — hair.
+CRIMSON AND PURPLE — the oversized jacket.
+BLACK AND WHITE FILIGREE — the shirt.
+CHARCOAL — trousers and boots.
+SILVER — the Ossia Rail-Arm and Dormant Feast.
+BRIGHT PINK — the MIX N' BITCH and PROUD LUV housings ONLY.
+RED, BLACK AND GOLD — RED-LINNER.
+SATURATED VIOLET-PURPLE — her organic eye.
+CRIMSON — the optic ring, the Redwire Lattice, the tail's core.
+OBSIDIAN BLACK — the throat collar.
+
+Pink belongs to the manufactured weapon housings. It NEVER appears on her
+body, her lattice, her optic or her tail — those are crimson.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her as an adult woman or give her an adult figure.
+- DO NOT draw her as a small, soft or childish figure. Lean, wiry, tall for
+  her age, sharp-faced.
+- DO NOT draw her in low-cut, open-chested or clinging clothing.
+- DO NOT draw her in a side stance, turned, angled or in profile.
+- DO NOT give her a chrome or fully robotic body. Three machine parts only.
+- DO NOT draw the lattice as tubes, cable, plating, a grid or parallel lines
+  on top of the skin. Fine branching light beneath it.
+- DO NOT omit the obsidian throat collar.
+- DO NOT put the rail-arm on her left. It is her RIGHT.
+- DO NOT change her purple eye to red or white, or both eyes to red.
+- DO NOT give her a manic grin or a snarl. She is bored.
+- DO NOT deploy the MIX N' BITCH blades in this state.
+- DO NOT remove or simplify any of her weapons.
+- DO NOT draw a second tail, a second terminal blade, or change the tail's
+  diameter.
+- DO NOT put pink on her body, lattice, optic or tail.
+- DO NOT draw a tiger, animal, beast shape, spirit or second figure.
+- DO NOT use gradients, airbrushing, glow blur, bloom or painterly
+  rendering.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

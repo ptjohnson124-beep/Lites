@@ -1,0 +1,28 @@
+Keep this image exactly as it is. Add the three things below only.
+
+ADD 1 — GLITCH-TEAR BARS ON THE SILHOUETTE
+At exactly three fixed points — his left shoulder, his right knee, and the
+top of his left boot — a short, thin horizontal glitch/scan-tear bar in
+the same magenta/cyan/yellow-green palette as his face and halo. Each is a
+small, flat, hard-edged stripe sitting right on his outline, like a frame
+of him briefly displaced sideways. No bars anywhere else on his body.
+
+ADD 2 — A FAINT GHOST AFTERIMAGE ON ONE ARM
+Along the outer edge of his right arm's silhouette only, a faint, thin
+double-image offset in cyan and magenta — like a single dropped video
+frame left slightly behind the real edge. Subtle, not a repeated or
+chaotic effect, and not present on the left arm or anywhere else.
+
+ADD 3 — DIGITAL NOISE NEAR THE BROKEN HALO
+A light scatter of tiny square pixel-noise specks, in the same palette,
+drifting near the halo's already-broken fragments and shards — close
+around them only, thinning quickly with distance, reinforcing that this
+is corrupted data rather than shattered glass.
+
+DO NOT CHANGE — everything else stays pixel-identical
+- His stance, pose, and proportions.
+- The face crack, the eye colours, the intact half of his face.
+- The wires, the blood, and the seam-lines on both arms.
+- The jacket, scarf, trousers, boots and their colours.
+- The halo's existing broken shape and shard pieces.
+- The background.

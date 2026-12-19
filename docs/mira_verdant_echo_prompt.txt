@@ -1,0 +1,125 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is MIRA — her baseline proportions, coat, and art style (flat cel
+shading, hard edges, cyan accent language). This is a shallow, coherent
+virus-render of her, not her, and not as deeply corrupted as a different,
+separate render of her. It keeps almost everything from IMAGE A; only the
+additions below apply.
+IMAGE B is her PRIME DISTORTION render — a separate, more deeply corrupted
+copy. Use IMAGE B ONLY for the general look of living vine-and-leaf hair
+and where small white flowers sit in it. Do NOT copy its dark torn dress,
+its root-crown, its pixel/glitch corruption, or its cyan colouring — none
+of that belongs to this character.
+IMAGE C is TRUE STORY, Cole's own twin pistols — RENDERING TARGET FOR ONE
+WEAPON ONLY in section 4, simplified as described there. Do not copy Cole
+himself or anything else from that image.
+
+=============================================================================
+0. BUILD — SAME PROPORTIONS AS IMAGE A
+=============================================================================
+Identical real-child body proportions to IMAGE A — roughly FIVE
+HEAD-HEIGHTS, no visible neck, same scale and silhouette weight.
+
+=============================================================================
+1. HAIR AND FACE
+=============================================================================
+Living GREEN vine-and-leaf hair replaces her usual braid, same general
+device as IMAGE B, but NEAT and FULL rather than uneven or overgrown —
+this copy is coherent, not falling apart. Small five-petaled WHITE flowers
+sit in the hair at two points only: one above her visible eye's temple,
+one low at the nape.
+
+Same hair-sweep as IMAGE A covers one eye entirely. Her ONE VISIBLE EYE
+keeps her normal machined iris exactly as in IMAGE A — overlapping curved
+blade shapes ringing the pupil — with NO corruption to it at all.
+
+Her expression is calm, same soft proportions and brown skin as IMAGE A,
+but with the faintest closed-mouth half-smile — a shade warmer and too
+agreeable, pleasant rather than blank.
+
+=============================================================================
+2. COAT — HER OWN, NOT REPLACED
+=============================================================================
+The same white double-breasted coat, cyan buttons, raised collar, cyan-
+piped pockets and hem, dark leggings with the cyan circuit-line, and white
+boots with cyan trim, exactly as IMAGE A. Nothing about the coat is torn,
+darkened or replaced.
+
+A living green vine, with two or three small leaves, grows OUT of the
+coat at exactly two points: bursting through the top of her right
+shoulder seam, and emerging from her left cuff and winding once around
+that forearm. No vines anywhere else on the coat.
+
+=============================================================================
+3. HANDS AND GRIP — SHE CARRIES TWO WEAPONS, NOT THE COLLAR GESTURE
+=============================================================================
+Because both hands are occupied holding weapons (section 4), she does NOT
+make IMAGE A's collar-grip gesture here. Her lower face is still inside
+the raised collar as in IMAGE A, just without her hands at it.
+
+=============================================================================
+4. WEAPONS — ONE IN EACH HAND
+=============================================================================
+RIGHT HAND: a single pistol built from IMAGE C — the same green metal body
+and the same curved blade-spur off the top rear of the slide — but
+simplified and plainer, with none of IMAGE C's carved vine-etched
+engraving, since this is a cheap, mass-issued copy, not the original. Held
+low at her side, pointed down, resting.
+
+LEFT HAND: the VERDANT SAPLING LANCE — a living, grown (not forged) green
+wooden shaft with a rough bark texture, a few small leaves sprouting along
+its length, ending in a single sharp woody point. Held upright, its
+butt-end resting against the ground beside her left foot, the shaft
+leaning back against her left shoulder.
+
+=============================================================================
+5. GLOW — GREEN ONLY, NO PIXELATION, NO CYAN-AS-CORRUPTION
+=============================================================================
+A soft, faint GREEN glow traces her entire outer silhouette, like a thin
+backlight. Colours throughout are slightly more vivid and saturated than
+IMAGE A's flat palette, but otherwise rendered exactly the same way — flat
+cel shading, hard edges. NO pixel blocks, NO scan-line glitch bars, NO
+colour-split or ghosting anywhere. This character is intact, not breaking
+apart.
+
+=============================================================================
+6. POSE
+=============================================================================
+Standing straight, facing the viewer dead-on, feet planted evenly, weight
+even, head level, as IMAGE A. Right hand holding the pistol low at her
+side; left hand gripping the lance as described in section 4.
+
+=============================================================================
+7. COLOUR
+=============================================================================
+GREEN — the vine hair, the two coat-vines, the sapling lance, the pistol
+metal, the silhouette glow, flower stems.
+BROWN — her skin.
+WHITE — the coat, boots, flower petals.
+CYAN — the coat's buttons/trim/pockets, the leggings' circuit-line, the
+boot trim, her visible eye's iris rings. Cyan belongs to HER, not to the
+corruption — it is never used for glitch or glow effects here.
+Nothing else carries colour.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a small body —
+  same five-head-height real-child proportions as IMAGE A.
+- DO NOT give her a visible neck, or uncover her second eye.
+- DO NOT replace, darken or tear the coat — it stays her normal white coat
+  with only the two small vine growths named in section 2.
+- DO NOT add a root-crown, pixel blocks, scan-line glitch bars, colour
+  splitting, or any cyan used as a corruption/glitch colour — all of that
+  belongs to a different, more deeply corrupted render and is not this
+  character.
+- DO NOT give her the collar-grip hand gesture — her hands hold the two
+  weapons instead.
+- DO NOT give her twin pistols or an ornately engraved pistol — one plain
+  pistol in the right hand only, per section 4.
+- DO NOT give her more than two arms, two eyes, or two weapons.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT use gradients, airbrushing, glow blur (beyond the one soft
+  silhouette backlight in section 5) or painterly rendering.
+- DO NOT add a background, a shadow, a ground line or a border.

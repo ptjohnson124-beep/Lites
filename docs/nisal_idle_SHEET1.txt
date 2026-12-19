@@ -1,0 +1,96 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, standing still.
+
+IMAGE A is Nisal, already drawn and approved. This exact drawing - the stance,
+the sack, the blade, the phone - is the home pose. Copy him from it.
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour.
+
+He is a scavenger reading old messages from someone who is gone. He is tired
+and he has been standing here a while. Almost nothing about him moves.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- HIS FEET stay in the same two spots on the ground. He never steps, shifts
+  his weight, leans or turns. His body stays square to the camera.
+- He faces DEAD-ON toward the viewer. No side view, no three-quarter view, no
+  mirroring.
+- THE SACK NEVER MOVES AT ALL. Not a fold, not a wrinkle, not a shift. It is
+  far too heavy to stir on its own and it is simply sitting there. Draw it
+  identically in every cell.
+- THE BLADE'S HAFT stays planted in exactly the same spot on the ground, at
+  the same angle, held in the same hand at the same height. The weapon does
+  not lift, tilt, turn or swing.
+- The rope over his shoulder, his shirt, his trousers, his boots and the dark
+  PORTS below his collarbone are identical in every frame.
+- His hair does not blow around. It sits as it does in IMAGE A.
+- The ground line is identical in all 8 cells. The camera never moves.
+
+===========================================================================
+WHAT MOVES
+===========================================================================
+1. HIS BREATHING, and it is WRONG ON PURPOSE. His lungs are machine, so his
+   breath is PERFECTLY EVEN - metronomic, mechanical, slightly too regular to
+   be human. Exactly TWO identical, evenly spaced breaths across the full 16
+   frames, each one the same size as the other, shoulders rising only a
+   little. On this sheet: the first breath rises to its peak around frame 3
+   and falls, and the second begins rising around frame 7.
+2. THE BLADE IS STILL MANIFESTING, and it breathes too - independently of him.
+   The boundary between the solid lower blade and the translucent upper blade
+   CREEPS UP AND BACK DOWN once across the full 16 frames. Loose MOTES OF
+   LIGHT drift inward toward the unfinished edge the whole time, and the cold
+   pale GLOW brightens and dims with the boundary. On this sheet the boundary
+   is creeping UPWARD and the glow is getting brighter.
+3. THE PALE RIBBON on the haft drifts and curls slowly, as if in still air.
+   It must return to where it started by frame 16.
+4. HIS THUMB AND THE PHONE - described per frame below.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. No part of the sack, the blade or the ribbon
+  may touch or cross a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 1 TO 8
+===========================================================================
+1. HOME. Exactly IMAGE A. Head tipped down to the phone, eyes on the cracked
+   screen, thumb resting on the glass. Breath at its lowest.
+2. He SCROLLS. His thumb drags up the screen. The column of blank message
+   bubbles behind the cracks has shifted down a little. Breath rising.
+3. Still scrolling, thumb further up the glass, more bubbles passing. Breath
+   at the top of the first one.
+4. The scroll STOPS. His thumb lifts off the glass. He has reached the top of
+   the thread - there is nothing above it. Breath falling.
+5. He holds still, looking at it. Nothing moves but the blade and the ribbon.
+   This is the frame where you understand he has read all of this before.
+6. HE STARTS TO PUT IT AWAY. His phone hand lowers a little, elbow dropping,
+   and his head begins to lift from the screen for the first time.
+7. The phone is lower, down near his chest now, and HE IS LOOKING OUT PAST IT
+   at nothing - head up, eyes forward, flat and unreadable. The second breath
+   begins rising.
+8. The phone is down at his waist. He is still looking out at nothing. His
+   face has not changed at all - he is not sad, not wistful, just blank.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let him step, lean, shift his weight or turn his body.
+- Do not move the sack. Not at all, in any frame.
+- Do not move, lift, tilt or swing the blade. Only its manifestation changes.
+- Do not make the blade fully solid or fully transparent. It is solid at the
+  bottom, unfinished at the top, all the way through.
+- Do not give him an expression. He is flat and tired in every frame - no
+  smiling, no crying, no grimacing, no eyebrows raised.
+- Do not make his breathing irregular, deep or heavy. It is small, even and
+  mechanical.
+- Do not show readable text, letters or numbers on the phone screen. The
+  message bubbles are blank shapes.
+- Do not put the phone away, pocket it, or drop it.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

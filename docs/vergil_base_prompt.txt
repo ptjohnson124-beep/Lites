@@ -1,0 +1,180 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is VERGIL'S PORTRAIT. Take his FACE, HAIR, EYE COLOUR and EARRING
+from it exactly.
+IMAGE B is the CURRENT Vergil sprite. Take his COAT, his PALETTE and his GEAR
+from it. Do NOT take his pose, his proportions or his framing from it - those
+are what this version fixes.
+IMAGE C is the cast style sheet - match its line weight, flat cel shading and
+outline colour exactly.
+IMAGE D is his ENGINE AXE and the FLOATING GAUNTLET that carries it. Take ONLY
+those two objects from it. The girl in that picture is NOT him and nothing
+about her - her hair, her dress, her pose, her colours, the banner behind her
+- goes into this drawing.
+IMAGE E is his RAIL GUN. Take the weapon only; ignore the handwriting, the
+arrows and the smaller inset drawings around it.
+
+===========================================================================
+TWO THINGS THE CURRENT SPRITE GETS WRONG
+===========================================================================
+1. HE IS TURNED. The current sprite is a three-quarter view with his body
+   angled and his head turned away. Every other character in this cast
+   stands SQUARE TO THE VIEWER and he has to match them - they stand in a
+   row together on screen and he is the only one looking off.
+2. HE IS FLAT. The current drawing is a generation behind the rest of the
+   cast - plain shading, an axe that is a bare grey slab. Everything on him
+   should be built out to the same density as the newer sprites.
+
+===========================================================================
+PROPORTIONS - count these, do not eyeball them
+===========================================================================
+Total height, crown of hair to sole of boot = 100 UNITS.
+
+  crown 0 | chin 31 | shoulder line 38 | elbow 55 | wrist 68
+  fingertips 73 | crotch 56 | coat hem 70 | knee 78 | sole 100
+
+THREE AND A SMALL BIT HEADS TALL - his head is just under A THIRD of his
+total height. This is the cast's convention and he already matches it; do
+not make him more realistic or longer-limbed. Big head, compact body.
+
+Call his head height ONE HEAD:
+  shoulder width 1.05 heads | upper arm 0.22 | thigh 0.30 | calf 0.26
+  boot width 0.42 | neck short, mostly inside the collar
+
+He is the TALLEST of the children in this cast, but only just - taller than
+the others by a head's width, not by a head.
+
+===========================================================================
+HIS HEAD - copy IMAGE A exactly
+===========================================================================
+- Dark charcoal-black hair, chin length, falling in heavy straight points.
+  A single WHITE-SILVER STREAK runs down the right side of his fringe, and
+  the lower tips of his hair fade to a pale silver-grey.
+- His fringe COVERS ONE EYE completely. The visible eye is a clear PALE
+  VIOLET, large and flat, with a small highlight. Calm, unbothered, not
+  friendly and not hostile.
+- A CYAN CRYSTAL EARRING hangs from the visible ear: a long faceted
+  teardrop of pale ice-blue, the only cool bright colour on his head.
+- Pale skin. Mouth small and closed, set in a flat line.
+- UNDER THE FRINGE, THAT SIDE OF HIS FACE IS RUINED. The hair hides most of
+  it, but not all: where the fringe parts or lifts, you see a deep, badly
+  healed SCAR running down through the brow and the cheekbone on the covered
+  side - raised, discoloured, the skin pulled tight and wrong around it,
+  still angry-looking after a long time. Show only glimpses of it at the
+  edges of the hair. Do not lift the fringe, do not show the eye socket
+  beneath, and do not draw wounds, blood or anatomy. The scarring where the
+  hair parts is all, and it is enough.
+- He looks at the viewer directly. Not a glare, not a smile - level.
+
+===========================================================================
+HIS CLOTHES - copy IMAGE B, but built out
+===========================================================================
+- A long TAN-GREY COAT, open down the front, hanging to his upper thigh,
+  with a wide collar and deep cuffs. It is heavy cloth: real folds, a hem
+  that hangs unevenly, weight in the way it falls.
+- Underneath, a DARK MAROON HIGH-NECKED TOP that comes up under his chin.
+- HIS GLOVES ARE NOT GLOVES. They are POWER GAUNTLETS integrated into his
+  hands, meant to be easy to miss and impossible to unsee once noticed. Keep
+  the slim dark-grey silhouette of an ordinary fitted glove, then build
+  machinery into it: fine segmented plating over each finger, small ACTUATOR
+  BLOCKS across the knuckles, a hairline seam up the back of each hand, and
+  a narrow port or collar at the wrist where the gauntlet meets his sleeve.
+  No bulk, no claws, no plates standing off the hand. At a glance, gloves.
+  Looked at, machines.
+- Dark trousers tucked into heavy BLACK BOOTS with thick soles and buckles.
+- A narrow belt with a plain square buckle, and a second strap crossing his
+  hip for the blade.
+- GIVE THE COAT DETAIL IT DOES NOT HAVE NOW: stitched panel seams, a lining
+  that shows where it falls open, a worn edge on the cuffs and hem, two or
+  three small fastenings. It should read as a real garment with history,
+  not a flat shape.
+
+===========================================================================
+HIS LEFT LEG - the only graft on him, and it is not his
+===========================================================================
+Abel grew it back. It is not the leg that left.
+- His LEFT leg below the knee is VISIBLY NOT THE SAME as his right. Where
+  the trouser falls open over the boot, the limb beneath shows a faint
+  VERDANT GREEN THREADING running through it in fine branching lines, like
+  grain or veining under the surface - growth, not machinery. No plating,
+  no bolts, no seams.
+- The green is soft and low, not a glow: it looks like something living was
+  used to make a leg, because it was.
+- Keep it subtle. One or two places where it shows is enough.
+
+===========================================================================
+HIS WEAPONS - and the axe has a hard rule
+===========================================================================
+THE ENGINE AXE - IT FLOATS, AND HE DOES NOT HOLD IT (see IMAGE D):
+- A huge mechanical axe: a broad squared head with large circular cut-outs
+  through the blade, a long reinforced haft, brass-gold fittings, exposed
+  bolts, panel seams, a cylindrical optic housing at the throat and a vented
+  mechanism where the head meets the shaft. Build it out properly - the
+  current sprite draws it as a bare grey slab and it is the most complicated
+  object he owns.
+- IT IS CARRIED BY A SEPARATE FLOATING GAUNTLET: a large detached black
+  mechanical hand and forearm, spiked at the knuckles, hovering in the air
+  with NO ARM CONNECTING IT TO HIM, gripping the haft. There is clear empty
+  space between that gauntlet and his body. Nothing joins them.
+- WHERE IT SITS: floating BESIDE HIM at about shoulder height, off to one
+  side, haft roughly horizontal, its topmost point at or below the top of
+  his hair. Do NOT stack it above his head - not for style but for framing:
+  at sprite size the figure is small, and an axe standing over his crown
+  costs the drawing half its height and makes HIM the small part of his own
+  picture. Beside him it reads bigger, not smaller.
+
+TWINRETURN, AT HIS HIP:
+- A slim mechanical hilt on his belt - segmented grey housing, a trigger
+  guard, small vents. The blade is NOT drawn: it is sheathed or retracted,
+  and only the hilt shows.
+- One short PALE CYAN CRYSTAL SHARD sits in the housing, the same ice-blue
+  as his earring.
+
+THE RAIL GUN, IN HIS RIGHT HAND (see IMAGE E):
+- A long angular hand rail gun, carbon-black, built more like a blade than a
+  pistol: a faceted body, a squared grip with a trigger guard, and a long
+  thin spear-like barrel assembly extending well past his hand.
+- VIOLET-MAGENTA ENERGY runs INSIDE it - a bright seam along the length of
+  the barrel and two or three small circular magenta ports set into the
+  body. That violet is his colour and should be the strongest accent on him.
+- Held LOOSELY AT HIS SIDE, MUZZLE DOWN toward the floor, arm relaxed and
+  straight. Never aimed, never raised, never pointing at him, at the viewer,
+  or upward.
+- His LEFT hand hangs empty, fingers relaxed and slightly curled.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, body SQUARE AND DEAD-ON to the viewer, both shoulders level and
+  equally visible, both feet flat and planted the same. Not a side view, not
+  a three-quarter view, not turned, not mirrored, not an action pose.
+- Weight even, a slight ease in one knee. Relaxed, light on his feet - he is
+  the fastest thing in the cast and should look unhurried rather than braced.
+- Whole figure from the crown of his hair to the soles of his boots, with
+  clear margin all round. Nothing touching or crossing the edge.
+- Pure white background #FFFFFF. No floor, no shadow, no ground line, no
+  prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT turn him. Square to the viewer, both shoulders equal.
+- DO NOT connect the floating gauntlet to his body. No arm, no cable, no
+  contact - it hovers free.
+- DO NOT stack the axe above his head, and DO NOT take anything from IMAGE D
+  except the axe and the gauntlet. The character in it is not him.
+- DO NOT draw TWINRETURN's blade. Hilt only.
+- DO NOT make the gauntlets bulky, clawed or armoured. Glove silhouette with
+  machinery inside it.
+- DO NOT lift the fringe off the scarred side, and do not draw the eye,
+  wounds, blood or anatomy under it. Scarring glimpsed through hair only.
+- DO NOT make him taller or longer-limbed. Head just under a third of his
+  height, compact body.
+- DO NOT uncover his hidden eye or change the visible eye from pale violet.
+- DO NOT lose the white streak in his fringe or the cyan teardrop earring.
+- DO NOT put plating, bolts or machinery on his left leg. It was grown.
+- DO NOT give him a smirk, a scowl or a determined glare. Level and calm.
+- DO NOT add wings, an aura, a glow, effects, a second figure or a pet.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

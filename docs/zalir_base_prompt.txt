@@ -1,0 +1,165 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is ZALIR — copy his face, hair, skin tone and eyes from it exactly.
+He is a KID, about FIVE HEAD-HEIGHTS, and he stays a kid — the old chibi
+convention (big head, tiny body) is what this prompt corrects.
+IMAGE B is VERGIL — RENDERING TARGET ONLY: fine line weight that varies
+along its run, two-step hard-edged cel shading, hard narrow speculars on
+metal. Do NOT copy his build, proportions, clothing or colours.
+
+=============================================================================
+READ THIS FIRST — HE IS NOT WEARING ARMOUR
+=============================================================================
+HE IS A CYBORG. The machine is not ON him, it IS him — rebuilt out of WINGS
+components, and his prosthetic limbs are his own as far as he's concerned.
+At a glance he should read as AN ORDINARY KID IN TRAVELLING CLOTHES. The
+only things that give him away are his limbs and his eyes.
+
+=============================================================================
+0. BUILD
+=============================================================================
+A child, about FIVE HEAD-HEIGHTS, slight and narrow-shouldered. Nothing
+about his build is heavy. Real child proportions, not chibi.
+
+=============================================================================
+1. HIS EYES — ONE NATURAL, ONE A TRACKING OPTIC
+=============================================================================
+His LEFT eye: copy it from IMAGE A and push it one step further.
+Unnaturally pale — a near-white iris, far too little contrast against the
+white, no warmth. It looks straight at the viewer and reads as neither
+friendly nor unfriendly — the one thing about him that was already a
+little wrong.
+
+His RIGHT eye is built, not grown — a high-tech tracking optic. Its iris
+is replaced by a small targeting-reticle pattern: a tiny center dot
+surrounded by two thin concentric rings, in a cool pale blue-grey rather
+than any organic colour. It reads clearly as a built-in scanner device,
+not a wound or a mutation — clean, precise, deliberate engineering, aimed
+steadily at the viewer like the left eye.
+
+=============================================================================
+2. HIS LIMBS — SO HIGH-TIER THEY READ AS SKIN, NOT MACHINE
+=============================================================================
+His tech is advanced enough that both arms, shoulder down, and both legs,
+hip down, look almost like real flesh and skin — the same warm skin tone
+as his face and neck, smooth and soft-looking. NOT metal, NOT plated, NOT
+visibly jointed machinery, and NOT the gunmetal-and-casing look of an
+ordinary prosthetic.
+
+The only sign they are not organic is a network of extremely fine
+serration-like seam lines just beneath the surface — faint pale creases
+tracing where panels would be, visible only up close, like scars so fine
+they are almost invisible, never grooves, gaps or exposed machinery. One
+deep earth-green hairline still traces faintly along a couple of these
+seams per limb — barely visible, a whisper of colour, not a bold accent
+line. His hands look like real hands, skin-toned, with fingernails, not
+metal fingers — the same faint seam-lines at the knuckles and wrist are
+the only tell. His right leg carries the same faint seam pattern as his
+left, just arranged slightly differently, with a short line of tiny
+almost-invisible seam-marks down the outside of that calf only.
+
+His LEFT FOREARM carries a narrow panel of the same skin-toned material,
+seamed flat along it — a stowed shield, no wider than his arm, barely
+noticeable and not held out or deployed.
+
+His shoulders and hips read as a boy's silhouette — the clothes in section
+3 fit him properly and sit over the limbs, not under them.
+
+=============================================================================
+3. HIS CLOTHES — A DUSTWALKER'S TRAVELLING GEAR
+=============================================================================
+He is Masadi, a Dustwalker — one of the desert nomads who guide people dune
+to dune. Nothing here is neat, military or branded; it is travelling
+clothes somebody has actually lived in.
+
+An open, dark hooded jacket, dust-worn pale at the seams and hem, over a
+plain white tee. Give the jacket more visible travel-worn detail than a
+plain hoodie: a worn strap crossing diagonally across his chest, holding a
+small rolled bundle at his hip; an extra layer of frayed fabric at the
+shoulders, like a short built-in cape-flap; a second, shorter line of
+hand-stitched marks on the hem opposite the one described below; a few
+scattered dark stains and frayed threads at the cuffs. Still soft travel
+fabric throughout — nothing here becomes a plate, a strap buckle meant as
+armour, or anything rigid.
+
+A SAND-SCARF worn like a wandering ronin's — much longer than an ordinary
+neck wrap. Looped once at the collar, its two loose ends hang well past
+his waist, down to around knee height, one trailing slightly further than
+the other, with a gentle windswept flutter at the trailing tips even
+though he stands still. Soft, worn, fraying at the edges.
+
+Along the outside of one sleeve, shoulder to cuff, a single line of small
+hand-stitched marks — short bars and dots at irregular spacing, like a
+tally of safe dunes, uneven and clearly hand-done. A sun-bleached patch on
+the chest where a sect badge used to be — the fabric around it faded, the
+badge itself long gone.
+
+FULL-LENGTH TROUSERS, cut for a kid and cut for the desert: loose through
+the thigh, running all the way down over both legs to the top of his
+boots. The trouser hems sit directly on the boot collar with NO GAP — no
+part of either leg shows bare between trouser and boot.
+
+=============================================================================
+4. THE HALO
+=============================================================================
+ONE THIN RING standing upright behind his head — a flat, hairline outline
+in dull gunmetal. No glow, no thickness, no light. Nothing else: no wings,
+no second ring, no markings.
+
+=============================================================================
+5. HIS STAFF — FOR WALKING, NOT FOR FIGHTING
+=============================================================================
+A plain, worn wooden wanderer's staff, held upright in one hand, its base
+planted on the ground beside that foot, reaching to about his shoulder
+height. A strip of worn cloth or leather is wrapped near the grip. It is
+a walking and balance aid for the road, not a weapon — no blade, spike,
+head or ornamentation that would read as combat-ready.
+
+=============================================================================
+6. POSE
+=============================================================================
+Standing square, at ease, weight even. One hand holds the staff as
+described in section 5; his other hand hangs naturally at his side, empty
+and relaxed. Calm, settled expression — not smiling broadly, not sad, not
+alarmed. Facing dead-on, whole figure visible, clear margin all round.
+
+=============================================================================
+7. COLOUR
+=============================================================================
+Skin-tone for the limbs, matching his face and neck exactly. Black for the
+jacket and boots, white for the tee. Sun-bleached sand and ochre for the
+scarf and stitching. A plain worn wood tone for the staff. A faint deep
+earth-green along a few limb seams, and the same cool pale blue-grey in
+the tracking eye — these are the only non-natural colours in the image.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw him chibi, as a mascot, or with a big head and a tiny body —
+  real child proportions, five head-heights.
+- DO NOT put armour on him anywhere — no shoulder pauldrons, no chest
+  plate, no thigh or hip guards, no gorget, no bolted-on slabs, no large
+  shield held out. His silhouette at the shoulders and hips is a boy's.
+- DO NOT make the limbs bulky or oversized, and DO NOT render them as
+  visible metal, plating or jointed machinery — they read as skin, per
+  section 2, with only faint seam-lines as the tell.
+- DO NOT show any bare leg between trouser and boot — the trousers now
+  run all the way to the boot collar, no gap, no exposed shin or ankle.
+- DO NOT add blood, a wound, static, glitching, scanlines, colour-band
+  splitting, or any kind of corruption anywhere on him — that belongs to a
+  different, hostile render of him and is not this image.
+- DO NOT glow, thicken or add light to the halo.
+- DO NOT write any text, symbol, letter or number on the jacket — the
+  route stitching is marks, not writing.
+- DO NOT add green growth, moss, shoots or leaves anywhere — the earth
+  accent is the faint seam colour only.
+- DO NOT make his right eye look organic, wounded or mutated — it is a
+  clean, deliberate tracking optic, not damage.
+- DO NOT make the staff a weapon — no blade, spike, head or combat
+  ornamentation anywhere on it.
+- DO NOT shorten the scarf back to a plain neck wrap — it trails to
+  knee height, per section 3.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout, per IMAGE B.
+- DO NOT add a background, a shadow, a ground line or a border.

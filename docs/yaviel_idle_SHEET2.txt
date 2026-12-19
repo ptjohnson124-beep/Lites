@@ -1,0 +1,133 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of a single
+character standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+THIS IS THE SECOND HALF OF A LOOP. Frames 1 to 8 are already drawn.
+
+IMAGE A is YAVIEL, already drawn and approved. That exact drawing is the HOME
+POSE and it is also FRAME 1 of this loop. Copy it - the build, the palette,
+the proportions, every piece of gear - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+WHERE FRAME 8 LEFT HER, because cell 9 continues straight out of it:
+Her left arm is raised and her fist is pressed against the top of the big
+rusted scrap shoulder, having just struck it back into place. Her right arm
+hangs at her side holding the pistol muzzle-down. Her face has not moved
+through any of it.
+
+THE IDEA: her body is full of salvage that fails on its own, and she fixes it
+without reacting to it. SHE NEVER FLINCHES AND SHE NEVER LOOKS AT IT. The junk
+glitches. Her face does not.
+
+===========================================================================
+THREE THINGS THAT MOVE IN EVERY SINGLE CELL - new, and easy to forget
+===========================================================================
+These three are ALIVE across the whole sheet. They must be drawn DIFFERENTLY
+in every cell. If any of them is identical in two neighbouring cells, that
+cell is wrong.
+
+A. THE GOLD SHARDS ORBIT HER. The small gold glyph-shards are no longer a
+   fixed cluster beside the blade. They DRIFT SLOWLY AROUND HER UPPER BODY on
+   a wide lazy path - out past her shoulder, in front of her chest, behind her
+   hair, back out again. Six to nine of them, at different distances and
+   different sizes, each one a little further along its path in each cell.
+   Some pass IN FRONT of her and overlap her jacket; some pass BEHIND her and
+   are hidden by her hair and shoulders. They never touch her and never
+   bunch up into a clump. Each keeps its violet core.
+
+B. THE RED NODES ON HER RIGHT ARM ARE EYES AND THEY BEHAVE LIKE EYES. The
+   round red lens-nodes in her right shoulder, forearm and the back of her
+   hand PULSE - brighter and dimmer on a slow cycle, and NOT all at the same
+   time: when the shoulder node is at its brightest the hand node is at its
+   dimmest. Twice per sheet, one node BLINKS: it contracts to a narrow
+   horizontal red slit for a single cell and is round again in the next.
+   The arm itself still does not twitch or stutter - only the light in it.
+
+C. ONE NODE EMITS. On the cell named below, THIN CONCENTRIC RED RINGS expand
+   outward from the forearm node, two or three rings, each fainter further
+   out, like a frequency going off. They pass over her sleeve and fade. This
+   happens on that one cell only.
+
+   SHEET 2: the emission happens on CELL 5, where the blade rewrites itself.
+
+===========================================================================
+WHAT NEVER CHANGES - true in all eight cells
+===========================================================================
+- HER FACE AND HER STARE ARE FROZEN. Head tipped slightly down, eyes up and
+  locked on the viewer, half-lidded, flat, brows level with the outer ends
+  low. The head does not turn, tilt, nod, lift or lower. The eyes do not
+  blink, widen, narrow or glance aside. TRACE THE FACE IDENTICALLY IN EVERY
+  CELL. This is the single most important rule on the page.
+- SHE DOES NOT STEP AND DOES NOT TRAVEL. Her centre line stays in exactly the
+  same place in every cell and the soles of her boots stay at exactly the same
+  height. Her overall height never changes. Both boots stay flat and still.
+- THE TWO LONG WEAPONS CROSSED ON HER BACK DO NOT MOVE. The coil rifle and the
+  sword are drawn IDENTICALLY in all eight cells - same angle, same length,
+  same place, all four ends clear of her body. Only the light on them changes.
+- HER RIGHT ARM - the black-and-red machine arm with the claw fingers - NEVER
+  JITTERS, NEVER STUTTERS, NEVER TWITCHES. It is the one part of her that was
+  built properly. It holds the pistol muzzle-down at her side, fingers closed
+  over the grip, steady as a post.
+- Her jacket, belt, cuffs, shorts, injector, legs and boots stay exactly as
+  drawn in IMAGE A.
+- She faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, zooms or tilts. Every cell is framed identically
+  with the figure at the same size in the same place.
+- Pure white background #FFFFFF in every cell. No floor, no shadow, no ground
+  line, no text, no frame, no border, no gutters and no dividing lines
+  between cells.
+
+===========================================================================
+THE EIGHT FRAMES - THE CORRECTION, AND THE WAITING
+===========================================================================
+9.  IT SEATS, AND THE LAST SPARKS DIE. The scrap shoulder drops the rest of
+    the way into its mount - back to the height and angle it has in IMAGE A,
+    or a hair lower - and the raw seam gap closes to its normal width. Her
+    fist is still resting on top of it, not yet lifted. The wiring loom hangs
+    slack.
+    THE SPARKS ARE ENDING: four or five last orange specks, dimmer and
+    further out than in the previous cell, falling rather than flying, with
+    no trails left on them. By cell 10 there are none at all.
+
+10. THE HAND COMES DOWN. Her left arm is halfway back to her side, the fist
+    opening as it falls. The shoulder stays seated and does not move again.
+
+11. HOME. Her left arm is back at her side, bare brown hand hanging loose with
+    the fingers half-curled and correct. From here she is IDENTICAL TO IMAGE A
+    again. Trace it.
+
+12. SETTLE. Chest drops a few pixels on a breath out, the outermost strands of
+    her hair shift very slightly. Nothing else changes.
+
+13. THE SWORD DOES SOMETHING AND SHE DOES NOT. Her body is completely
+    unchanged from cell 12 - trace it. On the blade, the GOLD CANTICLE ARCS
+    RE-FORM into a different arrangement of script along the fuller and burn
+    brighter for this cell, with the violet filaments inside them more
+    visible here than anywhere else. The blade's metal does not move at all -
+    only the light written on it.
+    THE ORBITING SHARDS ANSWER IT: for this cell they all flare brighter
+    together and are drawn slightly larger, as though the blade called them.
+    They keep moving along their paths - they do not stop or gather.
+    THE EMISSION FROM FIX C HAPPENS ON THIS CELL: concentric red rings
+    expanding from the forearm node of her right arm.
+
+14. A SMALL MACHINE ADJUSTMENT. On her RIGHT hand, ONE black claw finger lifts
+    off the pistol grip and re-seats a few pixels along it. Precise,
+    deliberate, controlled - this is not a twitch and it must not read as one.
+    Everything else is identical to cell 12.
+
+15. THE SECOND FLICKER. Her GLOWING YELLOW-GREEN LEFT OPTIC DIMS for this one
+    frame, the light on her cheekbone fading with it, and at the same time a
+    few FAINT VIOLET FILAMENTS crawl between the loops of the coil rifle's
+    muzzle. The eye does not move or close. Nothing else on her changes.
+
+16. HOME, AND IT MUST MATCH. Her FIGURE has to be IDENTICAL TO IMAGE A and to
+    frame 1, because the loop runs straight from here back to the start.
+    Trace IMAGE A exactly: same pose, same shoulder height, same hand, same
+    optic at full brightness, same arcs on the blade. No leftover motion, no
+    half-raised arm, no residual glow, no sparks.
+    THE SHARDS AND THE ARM NODES ARE THE EXCEPTION: they are mid-orbit and
+    mid-pulse and should be drawn one step further along, NOT reset to match
+    frame 1. They are the only things in this cell that differ from IMAGE A.

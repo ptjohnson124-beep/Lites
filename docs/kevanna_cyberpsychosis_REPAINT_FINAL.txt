@@ -1,0 +1,107 @@
+Repaint of the attached figure. This is a REPAINT, NOT a new generation —
+keep the pose, the composition, the tail's current shape and length, her
+proportions, her face shape, her hair, her jacket, her boots, and all
+colours EXACTLY as they are. FIVE specific things change. Nothing else.
+
+=============================================================================
+1. HER RIGHT HAND — RETRACT THE CLAWS, SHOW A NORMAL CONFIDENT GRIP
+=============================================================================
+Right now that hand reads as a loose claw barely touching the gun, not as
+a hand actually holding it. Fix this:
+
+  - RETRACT MIX N' BITCH'S THREE BLADES for this pose. The pink housing is
+    still there on the back of the hand/forearm, closed and flush, no
+    blades extended.
+  - WITH THE BLADES GONE, HER FIVE MECHANICAL FINGERS ARE CLEARLY VISIBLE,
+    FULLY CLOSED AROUND PROUD LUV'S GRIP/STOCK — no gap between palm and
+    stock, knuckles bent, a firm, confident, functional grip. It should
+    look like she could fire this weapon right now, not like she is
+    loosely draping her hand near it.
+
+=============================================================================
+2. HER LEFT HAND ON RED-LINNER — SAME FIX, FIRM GRIP
+=============================================================================
+Her organic hand's fingers are FULLY CLOSED around RED-LINNER'S hilt, all
+five visible, wrapped tight, no gap between palm and grip. Held low near
+her hip, blade resting back against her shoulder as it already is in this
+image — only the GRIP itself needs to read as firm and deliberate rather
+than loose.
+
+=============================================================================
+3. DORMANT FEAST — CLEAN UP THE JAW, DO NOT REDESIGN IT
+=============================================================================
+The jaw is reading as muddled rather than as a clean mechanism. Sharpen it:
+
+  - A SOLID, CLEARLY METALLIC CHROME STRIP covers her lower jaw and the
+    corners of her mouth, with crisp, hard, well-defined edges — no
+    smudging, no unclear transitions between metal and skin.
+  - BOTH ROWS of hard white teeth are crisp and evenly lit, with the
+    canine fangs clearly pointed and prominent.
+  - Small rivets or screw-heads along the edge of the chrome are crisp and
+    readable, not blurred.
+  - Keep its current size and position exactly as it is in this image —
+    only clean up the linework and the metal-vs-skin edges so it reads
+    clearly instead of looking muddled.
+
+=============================================================================
+4. THE TAIL — RESTORE ITS BOLDNESS, DO NOT CHANGE ITS SHAPE
+=============================================================================
+Its current length and loop shape are fine — do not change the path, the
+route or how far it extends. What is missing is visual WEIGHT and PRESENCE:
+
+  - THICKER, BOLDER OUTLINE LINES along its entire length — a heavier,
+    more confident contour line than currently, the same way a weapon or a
+    piece of armor gets a stronger outline than cloth.
+  - THE SERRATED PLATES ALONG ITS LENGTH ARE MORE PRONOUNCED — sharper,
+    deeper notches, higher contrast between each plate and the gap behind
+    it, so the segmented, bladed structure reads clearly from a distance.
+  - THE CENTRAL RED CHANNEL IS BRIGHTER AND MORE SATURATED, with harder,
+    more defined edges where it meets the dark plating.
+  - DO NOT change its actual diameter or make the plates physically
+    larger — the fix is bolder LINE WEIGHT AND CONTRAST, not a fatter
+    shape. It should look more confident and dangerous, not fatter.
+
+=============================================================================
+5. THE GLITCHING EYE FRAGMENTS — MORE OF THEM, MORE VISIBLE
+=============================================================================
+Still not enough. Increase to FOUR OR FIVE ghost-eye fragments clustered
+around the augmented optic and spreading further across her temple and
+upper cheekbone than currently — larger, more opaque, each with a clearly
+readable iris and socket edge. They still do not all match each other in
+size or exact position, and they still do not form a tidy symmetrical
+second pair — but there should be unmistakably MORE of them, visually
+competing for attention with her real eyes, not a small cluster tucked in
+one corner.
+
+=============================================================================
+6. THE LATTICE UNDER HER SKIN — MAKE IT IRREGULAR, NOT A REPEATED PATTERN
+=============================================================================
+It currently reads as too uniform — evenly spaced lines that look like a
+repeating pattern rather than a nervous system. Fix:
+
+  - VARY THE THICKNESS of every run — some thick and short, some thin and
+    trailing far longer, never the same width twice in a row.
+  - VARY THE BRANCHING ANGLES irregularly — no two branches leaving a
+    trunk at the same angle, no symmetry between the left and right sides
+    of her face or body.
+  - CLUSTER UNEVENLY — dense tangles in some spots (brainstem, temple,
+    wrist), then long bare stretches of skin with nothing on them before
+    the next cluster. Avoid any sense of a tiled or repeated motif.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT change the pose, the composition, the tail's path or length, her
+  proportions, her face shape, her hair, her jacket, her boots or any
+  colour not named above.
+- DO NOT deploy MIX N' BITCH'S blades in this image — they are retracted.
+- DO NOT leave either hand looking like it is merely resting near its
+  weapon. Both grips are firm and fully closed.
+- DO NOT enlarge the jaw, change its shape, or turn it into a full
+  separate mandible — clean up the existing one only.
+- DO NOT thicken the tail's actual diameter or enlarge its plates — bolder
+  line weight and contrast only.
+- DO NOT let the eye fragments become a tidy, symmetrical second set of
+  eyes.
+- DO NOT make the lattice symmetrical or evenly spaced.
+- DO NOT add a background, a shadow, a ground line or a border.

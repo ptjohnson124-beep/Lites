@@ -1,0 +1,14 @@
+Using the exact same art style, pose, shading and rendering as the
+attached image, make ONE addition: one of her floating panels now shows a
+small maintenance/diagnostic readout for KEVANNA'S LATTICE — the graft
+Kevanna built into Cole's arm and leg.
+
+Replace one of the existing abstract panels (the plain text-line readout
+is the best candidate) with a small thin cyan HUD-line icon of a forearm
+with a fine branching lattice pattern across it, paired with a short
+horizontal status bar beneath it (a flat cyan bar, mostly filled, no
+numbers or readable text) — same icon weight, scale and treatment as her
+other panels.
+
+Do not change her pose, face, hair, coat, the halo, or the two Story-End
+item panels. This is the one addition.

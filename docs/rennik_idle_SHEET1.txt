@@ -1,0 +1,97 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, crouched low.
+
+IMAGE A is Rennik, already drawn and approved. This exact drawing, this exact
+crouch, is the home pose. Copy him from it. IMAGE B is the cast style
+reference - match its line weight, flat cel shading and outline colour.
+
+He is a restless, impatient, jaded teenager waiting for something to happen.
+The idle is twitchy on purpose. But he never leaves his crouch for long and he
+always comes back to it.
+
+===========================================================================
+DO NOT CHANGE ANY OF THESE, IN ANY FRAME
+===========================================================================
+- THE CROUCH IS HOME. Knees deeply bent, hips low, weight forward on the toes
+  of both long rabbit feet. He returns to exactly the IMAGE A pose.
+- HIS TWO FEET STAY IN THE SAME TWO SPOTS on the ground, the same distance
+  apart, except where a frame says a foot lifts. He never steps, never shifts
+  sideways, never turns.
+- He faces DEAD-ON toward the viewer in every frame. No side view, no
+  three-quarter view, no turning, no mirroring.
+- THE THREE BLADES and their harness never move relative to his back. Same
+  size, same stack, same angle, every frame. They are short - about one and a
+  half head heights each - and reach only a little past his hips.
+- THE JACKET STAYS ZIPPED TO THE TOP AND THE COLLAR STAYS OVER HIS MOUTH, in
+  every single frame. Only his nose, eyes and hair show above it. Never show
+  his mouth, chin or neck.
+- THE GLASSES: the lens on the VIEWER'S LEFT carries its hard white glint in
+  EVERY frame, hiding that eye. The other lens stays clear with the eye
+  visible. Do not swap which lens glints.
+- The trousers, their panelling, pockets, thigh straps and the reinforced cuff
+  that seals onto the leg plating are identical in every frame.
+- The leg armour, piston rods, hydraulic lines, knee caps and four-toed feet
+  are identical in every frame.
+- His proportions never change: four and a half heads standing, head 22% of
+  standing height.
+- The camera never moves or zooms. The ground line is the same in all 8 cells.
+
+===========================================================================
+THE EARS - they are prosthetic and they move like machinery
+===========================================================================
+His long lop ears move throughout, and they move ROBOTICALLY: they SNAP from
+one angle to another and HOLD there. No soft easing, no gentle sway, no
+in-between drift. A small servo movement, instant and mechanical, with the
+hinged collar at the base visibly rotating.
+They never change length or shape. They never stand upright.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. No ear, blade handle or foot may touch or
+  cross a cell edge in any frame.
+- No floor, shadow, horizon, platform or background prop.
+- One figure per cell, same size, same spot.
+
+===========================================================================
+FRAMES 1 TO 8
+===========================================================================
+1. HOME. Exactly IMAGE A. The crouch, both feet flat on their front halves,
+   hands hanging loose and open near knee height, ears hanging straight down.
+2. IMPATIENT FOOT TAP. The toes of his VIEWER-RIGHT foot lift off the ground,
+   the rest of that foot staying put. Nothing else about him changes.
+3. Those toes STRIKE BACK DOWN, a sharp impatient tap. A tiny jolt runs up
+   that leg. Everything else still unchanged.
+4. EARS SNAP. Both ears flick instantly to a new angle - swung out and slightly
+   up from where they hung - and hold there, rigid. The hinged collars at their
+   bases have visibly rotated. His body has not moved from frame 1.
+5. EARS SNAP BACK down to where they started, instantly, and hold. Body still
+   unchanged.
+6. LOADING FOR A HOP. His hips drop lower, the crouch deepens, his torso tips
+   a little further forward. THE PISTON RODS PUSH DEEPER INTO THEIR CYLINDER
+   HOUSINGS - visibly shorter than in frame 1 - because the legs are being
+   loaded. Hands drop slightly. Ears hang straight.
+7. LAUNCH. The legs are extending hard, the piston rods EXTENDING OUT of their
+   housings, and both feet are JUST leaving the ground - toes still pointed
+   down, barely clear. His body rises. His arms trail slightly behind.
+8. APEX. Both feet are clear of the ground, about one foot-length up, toes
+   pointed down. THIS IS A SMALL HOP, not a leap - he rises only a little. His
+   legs are nearly straight, pistons fully extended, arms loose at his sides,
+   and his EARS TRAIL UPWARD because he is moving up underneath them.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not let him stand up straight at any point except at the apex of the hop,
+  and even there he is still in the air, not standing.
+- Do not move his feet to new positions on the ground.
+- Do not show his mouth, chin or neck. The collar covers them.
+- Do not let both lenses go clear. The viewer's-left lens always glints.
+- Do not make the ears sway, bob, or drift softly. They SNAP and HOLD.
+- Do not make the hop large. One foot-length of clearance at the apex.
+- Do not change the blades' size or position, or draw them unsheathed.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines, impact stars or sparkles.

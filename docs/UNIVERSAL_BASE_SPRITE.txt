@@ -1,0 +1,180 @@
+=============================================================================
+UNIVERSAL BASE SPRITE PROMPT — fill the [[SLOTS]] and send
+=============================================================================
+Replace every [[BRACKETED]] slot. Delete any section a character does not
+need. Everything NOT in brackets is fixed and should be sent as written —
+it is the accumulated set of corrections from the sprites built so far.
+
+ATTACH, IN THIS ORDER:
+  IMAGE A — the character (face/hair/skin/clothes source)
+  IMAGE B — sprites/vergil/ref/vergil_FINAL.webp     (style target)
+  IMAGE C — sprites/yaviel/ref/yaviel_FINAL.webp     (style target)
+  IMAGE D+ — one per weapon/prop that has reference art
+-----------------------------------------------------------------------------
+
+A single full-body character sprite, standing, facing the viewer, on a pure
+white background. One figure only.
+
+FRONT-FACING, SQUARELY. Shoulders and hips level and parallel to the
+viewer, both feet planted, head straight on. This is the cast standard and
+it is not optional: the tracker builds a unit's card image from FRAME 0 OF
+ITS IDLE CLIP, so the base pose and the animation are the same artwork. A
+side-facing base means a side-facing card. Action clips may rotate a few
+degrees into three-quarter DURING the clip; frame 0 stays square.
+
+IMAGE A is [[NAME]] — take their face, hair, skin and clothing from it.
+IMAGE B and IMAGE C are the STYLE TARGET AND NOTHING ELSE. Match their line
+quality, cel shading and detail density. DO NOT copy their height, build,
+clothing, weapons or colours.
+[[LIST EACH FURTHER IMAGE: "IMAGE D is <ITEM NAME>." etc.]]
+
+=============================================================================
+1. BUILD — stated as measurement, never as an age
+=============================================================================
+Realistic proportions, NOT chibi.
+
+  - THE HEAD IS [[HEAD FRACTION e.g. ONE FIFTH]] OF TOTAL HEIGHT —
+    [[N]] head-heights from the top of the hair to the soles of the boots.
+    Measure it.
+  - [[BUILD NOTES: e.g. short legs, large head, round soft unlined face with
+    full cheeks, narrow shoulders, small hands, no waist shaping]]
+  - SCALE ANCHOR: beside the figures in IMAGES B and C they would come up to
+    about [[CHEST / SHOULDER / EYE LEVEL]].
+
+Rendering, and only rendering, from IMAGES B and C: fine line weight that
+varies along its run, two-step hard-edged cel shading, hard narrow speculars
+on metal and none on cloth, dense hardware detail — every strap buckled,
+every plate seamed, wear and scorch on worn things. No gradients, no
+airbrush, no glow blur, no painterly rendering, no 3D look.
+
+=============================================================================
+2. FACE AND HAIR
+=============================================================================
+[[SKIN TONE — state it plainly and never soften it]]
+[[HAIR: colour, length, shape, how it is drawn — hard cel clumps with a
+second darker tone beneath, never strand by strand]]
+[[EYES: colour, shape, any lights or rings. If something sits near the eye,
+say whether it is ON the face or IN FRONT of it — "floating in front" will
+be drawn as spectacles.]]
+[[FACE MARKS: scars, freckles, tattoos — where exactly]]
+[[EXPRESSION: state the mood AND the mechanics. Brows level or drawn or
+raised; eyes wide or steady or half-lidded; mouth closed, or a narrow flat
+gap, or open. "Mouth slightly open" alone reads as a gasp.]]
+ORDINARY ROUNDED HUMAN EARS unless stated otherwise.
+
+=============================================================================
+3. CLOTHING
+=============================================================================
+[[GARMENTS, outer layer first. Count the layers and say the number. Say
+what fastens and what hangs. If nothing hangs, say "NOTHING HANGS OFF THEM
+— no belt, pouches, straps, chains or satchel."]]
+
+=============================================================================
+4. BODY MODIFICATIONS — one per limb, each described ONCE
+=============================================================================
+Name the limb, then what is on it. If a character has several, give each
+its own paragraph and state its QUALITY, because quality is character:
+
+[[RIGHT ARM: ...]]
+[[LEFT ARM: ...]]
+[[LEGS: ...]]
+[[ANY EXTRA LIMB: say explicitly whether it is ATTACHED (and exactly where)
+or DETACHED (and that clear white space separates it from the body).]]
+
+If one graft is crude and another is fine, SAY SO AND SAY WHY — "welded on,
+forced on them" versus "made for them, carefully, and it shows". Flattening
+that is the single most common failure.
+
+Wounds: say whether they are OLD AND HEALED or FRESH. "Long healed and
+permanent" reads far better in flat cel than anything wet.
+
+=============================================================================
+5. WEAPONS AND GEAR — PICK THREE OR FOUR, NOT EVERYTHING
+=============================================================================
+A character with nine weapons does not carry nine weapons in their sprite.
+Choose the three or four that say most about them. The rest do not exist in
+this image.
+
+For EACH one, give it ONE place and say WHICH ENDS STICK OUT PAST THE BODY.
+This is the only placement phrasing that has ever worked:
+
+  "[[WEAPON]] is [[WORN/HELD/CARRIED]] [[WHERE]]. Their body covers the
+   MIDDLE of it. [[END ONE]] STICKS OUT PAST [[LANDMARK]] and [[END TWO]]
+   PAST [[LANDMARK]]. Both stand clear of their outline against the white."
+
+Size by VISIBLE LANDMARK, never by ratio: "the tip reaches the ground at
+their boot", "the prongs rise past their head", "no longer than their own
+arm". A weapon with no stated length will grow into a polearm.
+
+Held weapons: say whether it is AIMED, RESTING or FORGOTTEN, and where the
+hand grips it (hilt, mid-haft, near the butt).
+
+[[WEAPON 1]]
+[[WEAPON 2]]
+[[WEAPON 3]]
+[[ANY TOOL OR NON-WEAPON — say what makes it special, or it will be drawn
+as a plain dark stick.]]
+
+=============================================================================
+6. POSE
+=============================================================================
+Square to the viewer, both feet planted, weight even, shoulders level.
+[[WHAT EACH ARM IS DOING — be concrete. A pose built from their ROLE reads
+better than a generic stance: a director gives an order, a bulwark braces,
+an oracle is already looking somewhere else.]]
+[[MOOD — and what it is NOT: not angry, not shouting, not lunging, not
+crouched, not posed for a fight.]]
+
+=============================================================================
+7. COLOUR — each accent in exactly one place, and they never swap
+=============================================================================
+[[BASE COLOURS that carry the figure]]
+  [[COLOUR]] — [[the one place it appears]]
+  [[COLOUR]] — [[the one place it appears]]
+  [[COLOUR]] — [[the one place it appears]]
+Nothing else glows. Every light in this image is named above.
+
+=============================================================================
+REFUSALS — send all of these every time
+=============================================================================
+- DO NOT draw them chibi, big-headed, squashed or sticker-style, and do not
+  outline them in a thick even line.
+- DO NOT copy the height, build, clothing or weapons of IMAGES B and C.
+- DO NOT lighten or alter the stated skin tone.
+- DO NOT draw spectacles, goggles, lenses or floating hoops near the eyes
+  unless the character actually wears them.
+- DO NOT give them pointed or elven ears unless stated.
+- DO NOT add weapons, straps, buckles, pouches or hardware that were not
+  asked for.
+- DO NOT draw any weapon fully hidden behind the body, and do not crop the
+  figure — only a weapon may leave the frame.
+- DO NOT fire, swing or discharge anything: no muzzle flash, no beam, no
+  flame plume, no energy.
+- DO NOT render photorealistically, metallically or in 3D. Flat cel only.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering.
+- DO NOT write readable text, letters, numbers or symbols anywhere,
+  including on labels, screens or engravings.
+- DO NOT add a background, a shadow, a ground line or a border.
+[[ADD ANY CHARACTER-SPECIFIC REFUSALS — every mistake you see once, write
+here as a refusal before the next attempt.]]
+
+=============================================================================
+HOW TO USE THIS WELL — read once, it will save you generations
+=============================================================================
+1. READ THE CHARACTER'S OWN DOC FIRST (docs/<NAME>*.md). More than half the
+   faults in the sprites built so far were details already written down and
+   not carried into the prompt.
+2. NEVER state an age. Use the head fraction and a scale anchor. An age
+   label gets refused by some generators when the prompt also contains
+   injury or weapon detail, and it does not control proportions anyway.
+3. DESCRIBE EACH THING ONCE. A prompt that reads as a list of things to
+   include produces a collage. Give every item one place on the body.
+4. REOPEN THE REFERENCE before describing a prop. Describing weapon art
+   from memory is what produced a flat wedge instead of an axe and a plank
+   instead of a revolver.
+5. NAME THE SHAPE. If it is an axe, say "axe blade". If it has a blade on
+   top, say so. The defining feature left unsaid is the one that goes
+   missing.
+6. ADD EACH FAULT AS A REFUSAL and keep the prompt as the single source —
+   patch this file rather than stacking repaints, so a clean regeneration
+   carries every lesson.

@@ -1,0 +1,30 @@
+Using the exact same art style, pose, shading and rendering as the attached
+image, add FOUR more Story-End item icons to four of her existing abstract
+panels — the same treatment as her existing Blade Model V.1 and Last Signal
+icons: small, thin cyan HUD-line sketches (outline and a few internal
+construction lines only, no fill, no colour besides the cyan line), sized
+and placed like her other panel readouts. Do not draw any of them as real
+physical objects on her body or floating loose near her — they live only
+inside the panels, same as the two that are already there.
+
+One panel: STORY-END — LAB OF HORRORS. A closed book shown at a slight
+angle, its spine along one edge with two small rivet marks, a faceted
+diamond-shaped emblem centered on the front cover, and one thin line
+tracing the seam where the cover meets the page edges. Closed, inert, no
+visible text.
+
+One panel: STORY-END — MESH-RENDER. A break-action double-barrel shotgun
+in side profile — pistol grip, stock, and a slim elongated capsule shape
+running along the top of the barrel for the internal render chamber, with
+a small pivot mark near the grip where it hinges open.
+
+One panel: STORY-END — HOVER ARCER. A hoverboard deck split into two
+segments by a center hinge, a cross-hatched tread pattern on each footpad,
+and a small circular finned node at the front tip.
+
+One panel: STORY-END — STORM PUSHER. A boxy high-clearance transport truck
+in a slight 3/4 view — flat front grille, two small rectangular headlight
+marks, large deep-tread wheels, and a short flat cargo bed at the rear.
+
+Do not change her pose, face, hair, coat, the halo, or the existing Blade
+Model V.1 / Last Signal panels. These four are the only additions.

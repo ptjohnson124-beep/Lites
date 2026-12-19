@@ -1,0 +1,207 @@
+A single full-body character sprite, standing still, facing the viewer. One
+figure only, on a pure white background.
+
+IMAGE A is CHARITY - copy her face, hair, headband, choker, sweater, skin
+tone and colours from it exactly. It is a head-and-shoulders portrait; you
+are drawing the whole body from it.
+IMAGE B is the cast style sheet - match its line weight, flat cel shading
+and outline colour exactly.
+
+IMAGE A's hot pink background is NOT part of her. Discard it. White only.
+
+===========================================================================
+WHAT THIS IS
+===========================================================================
+She is a field medic who has been rebuilt into artillery, and the machine
+has opened itself up to work. Nothing here is an injury. Every open part of
+her is a MECHANISM THAT HAS DEPLOYED ON PURPOSE - hinged, seated, aligned,
+working. She is not damaged, not falling apart, not in pain.
+
+The horror is that NOTHING CUTE HAS BEEN REMOVED. The lace headband with
+its heart charm is still perfectly in place, clean, straight, untouched.
+The lace choker is still fastened. The sweater is still oversized and soft.
+All of it survives intact on top of the machine, and SHE IS CALM.
+
+===========================================================================
+THE RIGHT ARM - read this before drawing anything
+===========================================================================
+Her right forearm HAS OPENED. This is the single most important shape in
+the image, so it is placed by WHICH PARTS STICK OUT PAST HER ARM.
+
+  - The forearm's outer casing is FOUR LONG CURVED PLATES. They are hinged
+    at the elbow end and have SWUNG OUTWARD, held apart in the air on short
+    bright struts, like a blast shroud opening.
+  - TWO PLATES STAND OUT PAST THE LEFT EDGE OF HER ARM AND TWO PAST THE
+    RIGHT, clear of her body, clear of her sweater, with white visible
+    between each plate and the next. They do not lie flat against the arm.
+  - In the gap they leave sits the BLASTER: a thick dark barrel assembly
+    running down the middle of the opened arm, with a WIDE HEXAGONAL MUZZLE
+    at the bottom. The bore is black inside with a dull orange ember deep
+    down it. Not firing. No beam, no flare, no plume.
+  - THE MUZZLE REACHES DOWN TO ABOUT HER KNEE and points at the floor.
+  - HER HAND IS STILL THERE, below the muzzle, at the end of the arm, and
+    it HANGS DEAD - fingers slack and slightly curled, doing nothing. The
+    hand still being attached is the point. Keep it.
+  - Inside the opened arm, between barrel and plates, show tight ribbed
+    feed lines and a narrow orange heat channel running the length of it.
+
+Her LEFT arm is completely normal and closed. Sweater sleeve down over it,
+hand visible, fingers relaxed. The contrast is the whole effect.
+
+===========================================================================
+THE WIRE DISPLAY BEHIND HER
+===========================================================================
+A fan of wires rises FROM HER BACK, spread behind her like a peacock
+display or a halo. They emerge from under the hem and collar of the sweater
+- you never see where they enter her.
+
+  - SEVEN OR EIGHT WIRES, thick as a finger, dark grey, segmented and
+    ribbed, each stiff and holding its own curve in the air.
+  - THEY SPREAD WIDER THAN HER SHOULDERS - about an arm's length past her
+    on each side - AND THE TALLEST RISE ABOVE HER HEAD. Every wire must
+    stand clear of her outline against the white.
+  - They are ARRANGED. Evenly spaced, deliberate, symmetrical-ish, like
+    something on display. Not tangled, not drooping, not a mess.
+  - FOUR OF THEM END IN EYES: a lidless red lens eye capping the wire,
+    each in a small dark socket housing. THE EYES ARE THE SAME RED AS HER
+    OWN EYES so they read as hers. They do not all look the same way -
+    two at the viewer, one off to a side, one up.
+  - THE OTHER WIRES END IN SMALL BLUNT MECHANICAL CLAWS, and each claw is
+    CARRYING SOMETHING MEDICAL: one holds a glass ampoule of cloudy fluid,
+    one holds a large syringe with the plunger drawn back, one holds a
+    squat brown bottle with a plain label. Held carefully, upright, the way
+    a nurse's tray holds them.
+  - The medical things are CLEAN. Spotless glass, no blood on them. They
+    are the only clean objects in the picture besides the headband.
+
+That contrast is deliberate: hospital things, carried by machinery, off a
+girl covered in blood.
+
+===========================================================================
+THE CHEST
+===========================================================================
+The sweater's lace panel across her chest is still there, exactly as in
+IMAGE A. BEHIND THE LACE, SOMETHING IS BURNING. A deep orange furnace glow
+comes up THROUGH the lace holes, so the lace pattern is drawn in silhouette
+against the light. Brightest at the centre, falling off at the edges.
+
+The glow is contained. It does not light her face, it does not light the
+room, it does not spill past the panel. The fabric is not burnt or holed.
+It is a window, not a wound.
+
+From the bottom edge of the panel, TWO THIN ORANGE-LIT LINES run down and
+across under the sweater - visible as faint raised ridges in the fabric -
+and into her right shoulder. The chest feeds the arm. Keep that readable.
+
+===========================================================================
+THE FACE
+===========================================================================
+Her face from IMAGE A, unchanged - same shape, same freckles across the
+nose and cheeks, same small downturned mouth, same sullen half-lidded set.
+She is NOT snarling, NOT grinning, NOT screaming. She looks exactly as
+bored and tired as she does in the reference. That is what makes it bad.
+
+A BAND OF SHADOW falls across the upper half of her face, from the fringe
+down to just under the eyes - a hard-edged cel shadow, not a gradient.
+
+HER EYES BURN OUT OF THAT SHADOW. Flat red lens discs with a bright red
+ring and a black centre, giving off a faint red glow onto the shadowed skin
+immediately around them. They are lenses, not organic eyes - machined, with
+a fine seam around the rim. Both eyes level, both aimed straight at the
+viewer.
+
+A HAIRLINE SEAM runs along her jaw on the shadowed side, and a narrow
+SEGMENTED RING sits around her neck UNDER the lace choker - only glimpsed
+above and below the lace, never obscuring it. These are small. They are
+there so the head can move in steps later. Do not make them large or
+obvious.
+
+===========================================================================
+HER - FROM IMAGE A, KEEP ALL OF IT
+===========================================================================
+Rose-maroon shaggy hair, chin length, choppy fringe, the dark under-layer.
+The CREAM LACE HEADBAND with the heart charm and the small bow - clean,
+straight, perfect. The CHAIN EARRING with its dangling links on one ear.
+The CREAM LACE CHOKER. The oversized dark maroon knit sweater with the
+lace panel and the skull motif, sleeves long and loose.
+
+Below the sweater, which she has: dark leggings and heavy dark boots with
+thick soles. Plain, scuffed, practical. Nothing decorative down there.
+
+Her build is a TEENAGER'S, slight and narrow-shouldered, head about a
+QUARTER of her total height. The sweater is oversized on her and reads that
+way. Modest and fully covered throughout - the sweater is loose, high at
+the neck, and long over the hips.
+
+===========================================================================
+THE BLOOD
+===========================================================================
+She is covered in blood AND IT IS NOT HERS.
+
+  - It is OLD AND DRY. Dark, almost black-maroon, matte, flat cel shapes
+    with hard edges. Nothing wet, nothing glossy, nothing running, nothing
+    dripping, nothing in the air.
+  - SOAKED INTO the sweater down its whole front and down the right sleeve,
+    in large irregular patches with darker edges where it dried.
+  - SPLASHED ACROSS the opened plates of the right arm and down the barrel.
+  - HEAVY ON BOTH HANDS and up the left forearm, as if she had them in
+    something up to the wrist.
+  - A FEW FLECKS on one cheek and along the jaw, small and scattered.
+  - CLEAN: her face apart from those flecks, the headband, the choker, the
+    glass and bottles on the wires.
+
+NO WOUNDS ANYWHERE ON HER. No cuts, no gashes, no torn flesh, no exposed
+anatomy, no bone, no injury of any kind. She is not bleeding. The blood is
+ON her, never FROM her. Do not draw a source for it and do not draw anyone
+else, any body, or any part of a body in the image.
+
+===========================================================================
+COLOUR
+===========================================================================
+Her palette is cold - deep maroon, rose, dark plum, cream lace, pale skin.
+Keep it cold. Flat cel shading, hard-edged shadows, no gradients, no glow
+blur, no painterly rendering. The whole image should sit under about 500
+distinct colours.
+
+Only THREE warm things exist in the picture, and they never mix:
+  - ORANGE is the machine, and only the machine: the chest furnace through
+    the lace, the heat channel in the open arm, the ember in the bore, the
+    two feed lines.
+  - RED is the eyes, and only the eyes: hers, and the four on the wires.
+  - The DARK BLOOD is neither. It stays almost black.
+
+===========================================================================
+POSE
+===========================================================================
+She stands square to the viewer, both shoulders visible and level, both
+feet planted, weight even, looking straight ahead. Perfectly still and
+perfectly relaxed. Shoulders down, not braced, not aiming, not posed, not
+threatening anyone.
+
+She has just finished doing something and is waiting for the next thing.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw any wound, cut, gash, torn flesh, exposed anatomy or injury
+  on her. The opened arm is a hinged mechanism, not a wound.
+- DO NOT draw any other person, body, corpse or body part.
+- DO NOT draw wet, running, dripping or airborne blood.
+- DO NOT let the opened arm plates lie flat - they stand out past her arm
+  on both sides with white between them.
+- DO NOT remove her hand from the end of the opened arm.
+- DO NOT open, modify or damage her left arm.
+- DO NOT let the back wires tangle, droop or overlap her body - they are
+  arranged, behind her, clear of her outline.
+- DO NOT put blood on the headband, the choker, the glass or the bottles.
+- DO NOT burn, hole or tear the lace chest panel - the glow passes through
+  it intact.
+- DO NOT let the chest glow or the eyes light up the rest of her.
+- DO NOT fire the blaster - no beam, no muzzle flash, no plume.
+- DO NOT give her a snarl, grin, scream or glare. Her expression is the
+  bored one from IMAGE A.
+- DO NOT make the jaw seam or neck ring large or obvious.
+- DO NOT use gradients, glow blur or painterly shading.
+- DO NOT write readable text, letters, numbers or symbols anywhere,
+  including on the bottle labels.
+- DO NOT add a background, a shadow, a ground line or a border.

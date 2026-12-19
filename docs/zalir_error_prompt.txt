@@ -1,0 +1,133 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH IMAGE A AND IMAGE B ONLY. ===
+=== Do NOT attach the earlier full-body attempt.                     ===
+
+A single full-body character sprite, standing still, facing DEAD-ON toward
+the viewer. One figure only, on a pure white background.
+
+IMAGE A is Zalir — copy the face, the hair, the skin tone and the eyes from
+it exactly. He is a KID and he stays a kid.
+IMAGE B is the cast style reference — match its line weight, its FLAT CEL
+shading and its outline colour.
+
+===========================================================================
+READ THIS FIRST — HE IS NOT WEARING ARMOUR
+===========================================================================
+An earlier attempt at this drawing failed by armouring him: strapped
+shoulder pauldrons, plated thigh guards, a shield the size of a door. That
+is wrong and it is the single most important thing to avoid.
+
+HE IS A CYBORG. The machine is not ON him, it IS him. He was rebuilt out of
+WINGS components by a Pillar, and what he has instead of arms and legs are
+arms and legs — his own, as far as he is concerned, and he has had them
+long enough to stop thinking about it.
+
+At a glance he should read as AN ORDINARY KID IN ORDINARY CLOTHES. Hoodie,
+tee, shorts, chunky boots. A boy you would walk past.
+
+TWO THINGS GIVE HIM AWAY, and nothing else does:
+  1. his limbs are machine
+  2. his eyes are wrong
+And then, on this version, the third thing: half his face is coming off.
+
+===========================================================================
+HIS BODY
+===========================================================================
+- CLOTHES, normal and his own: the open dark hooded jacket and white tee
+  from IMAGE A, plain dark shorts, heavy black boots. They fit him. They
+  are not over anything.
+- HIS ARMS ARE PROSTHETIC, from the shoulder down, and they are SLIM —
+  limb-shaped, not armour-shaped. Matte desert-pale casing over a dull
+  gunmetal frame, with the joint structure visible at the elbow and wrist
+  the way a real joint would be. No pauldrons. No shoulder pads. His
+  silhouette at the shoulder is a boy's silhouette.
+- HIS LEGS ARE PROSTHETIC the same way, visible below the shorts: slim
+  machine thighs and shins, the knee a real mechanism rather than a plate,
+  the right leg a slightly different build from the left with a row of
+  small ports down the outside of the calf.
+- HIS LEFT FOREARM carries a narrow plate that folds flat along it — a
+  shield, stowed, no wider than his arm. It is barely visible and it is
+  NOT held out.
+- HIS RIGHT ARM, elbow to fingertips, is soaked: deep dark already-tacky
+  red, run down into the seams of the casing and gone matte. Not dripping,
+  not bright, not his.
+- COLOURS: desert pale and dull gunmetal for the limbs, black and white for
+  the clothes, one deep earth-green hairline in the limb seams, one dark
+  red on the right arm.
+
+===========================================================================
+HIS EYES
+===========================================================================
+Copy them from IMAGE A and push them one step further. Unnaturally pale —
+near-white irises, far too little contrast against the whites, no warmth in
+them at all. They look at the viewer directly and they do not read as
+friendly or unfriendly. They are the one thing about him that was already
+wrong before any of this started.
+
+===========================================================================
+HALF HIS FACE IS COMING OFF
+===========================================================================
+Not a strip. Not a crack. A clean VERTICAL HALF.
+
+- Split his face down the centre line, forehead to chin. The whole of ONE
+  SIDE — hairline to jaw, nose to ear — has separated and PEELED FORWARD
+  like a decal lifting, still attached along the jaw, curling away from the
+  head and holding its own shape. His skin tone, his eyebrow and the corner
+  of his mouth are still printed on the lifted piece.
+- UNDERNEATH IS NOT A BODY. It is a flat, matte, featureless PALE GREY
+  surface — no texture, no anatomy, nothing — and across it a bank of
+  evenly spaced flat vertical BARS, the placeholder structure standing in
+  for a face nobody ever drew.
+- THE EYE ON THAT SIDE IS STILL THERE AND STILL WORKING, sitting in the
+  blank grey with no socket around it, aimed at the viewer.
+- THE OTHER HALF IS PERFECT. Untouched kid's face, exactly as IMAGE A,
+  calm, faintly apologetic. Both halves at once is the whole effect.
+- Nothing is cut, torn, bleeding or wounded. A surface is lifting off a
+  blank. There is nothing underneath to injure.
+
+===========================================================================
+THE ANGELIC PART
+===========================================================================
+ONE THIN RING standing upright behind his head, a FLAT HAIRLINE OUTLINE in
+dull gunmetal. No glow, no thickness, no light. Nothing else — no wings, no
+second ring, no markings.
+
+===========================================================================
+PROPORTIONS AND POSE
+===========================================================================
+- A CHILD: about FIVE heads tall, slight, narrow-shouldered. Nothing about
+  his build is heavy.
+- Standing square, at ease, both arms hanging at his sides, bloodied right
+  hand open. Calm. Settled. Waiting.
+- Facing DEAD-ON. Not a side view, not three-quarter, not mirrored.
+- Whole figure visible, clear margin all round.
+- Pure white background, #FFFFFF. No floor, no shadow, no prop, no text.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- NO ARMOUR WORN OVER HIM. No shoulder pauldrons, no chest plate, no thigh
+  or hip guards, no gorget, no bolted-on slabs, no large shield. His
+  shoulders are a boy's shoulders under a jacket. This is the main failure
+  to avoid.
+- Do not make the limbs bulky, armoured or oversized. They are SLIM and
+  limb-shaped, the size real arms and legs would be.
+- Do not peel less than half the face. It is a full vertical half, hairline
+  to jaw.
+- Do not draw a wound, cut, tear, burn, exposed muscle, bone or viscera.
+  The face is a surface lifting off a blank placeholder.
+- Do not make him look broken or glitched anywhere EXCEPT that one half of
+  the face. The rest of him is clean and complete.
+- Do not add scanlines, RGB split, pixel-sorting, static or chromatic
+  aberration.
+- Do not age him up or broaden him. He is a child.
+- Do not make his expression sinister, smirking, blank or menacing. The
+  intact half is calm and faintly sorry.
+- Do not make the blood bright, wet, glossy, dripping or splattered. Dark,
+  matte, tacky, right forearm and hand only.
+- Do not put green growth, moss, shoots or leaves anywhere on him.
+- Do not light the leg ports.
+- Do not add scuffs, dents, rust or battle damage.
+- Do not make the halo glow or thicken.
+- Do not use gradients, airbrushing, glow, bloom or painterly texture.
+- Do not draw a dark background. The background is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

@@ -1,0 +1,135 @@
+Repaint of the attached figure. KEEP EVERYTHING ELSE — her proportions,
+height, hair, eyes, coat, trousers, boots, rail-arm, tail, PROUD LUV,
+RED-LINNER, MIX N' BITCH and colour palette are all correct and stay exactly
+as they are. FOUR things change.
+
+IMAGE D is DORMANT FEAST — the real object. Build it from this.
+
+=============================================================================
+1. DORMANT FEAST — REBUILD IT COMPLETELY
+=============================================================================
+What is on her face now is a thin silver chin-guard. That is wrong. DORMANT
+FEAST IS A STAINLESS STEEL JAW AND MUSCLE REPLACEMENT — her entire lower jaw
+has been removed and replaced with a machine. Build it from IMAGE D.
+
+THE MANDIBLE:
+  - HER WHOLE LOWER JAW IS POLISHED STAINLESS STEEL. Not a plate laid over
+    skin, not a strap, not a mask — the jawbone itself is chrome and it is
+    the outer surface of her face along that line.
+  - It is ANATOMICALLY SHAPED: a real mandible, with the curve of the chin,
+    the angle at the back, and the rising branch toward the hinge in front
+    of her ear. Mirror-polished, with hard narrow highlights along the ridge
+    of the jaw and under the chin.
+  - SMALL SLOTS AND FITTINGS are visible along its length, and fine seams
+    where the sections meet.
+
+THE TEETH:
+  - A FULL SET OF HARD WHITE TEETH IS SET INTO THAT STEEL JAW, visible as a
+    row along its upper edge even when her mouth is closed — her lower lip
+    does not fully cover them, so a line of teeth shows.
+  - PRONOUNCED CANINE FANGS at the corners.
+  - The teeth are MACHINE TEETH: too even, too hard, seated in visible
+    sockets along the steel gum line.
+
+THE RED MUSCLE — this is the part that is missing entirely and it matters:
+  - BUNDLES OF RED SYNTHETIC MUSCLE run from the back of the steel jaw UP
+    HER CHEEKS toward her temples, anchored at each end by small steel
+    fittings.
+  - They are WOVEN AND FIBROUS, like braided red mesh cord, several strands
+    per side, and they are VISIBLE ON THE SURFACE of her face — not hidden
+    under skin. The skin of her lower cheek is simply not there over them.
+  - They are the SAME RED as her lattice, so the jaw and the nervous system
+    read as one system.
+
+WHERE SKIN MEETS STEEL: the edge is a clean surgical line, old and healed,
+with the lattice branching brightly in the skin immediately around it.
+
+IN THIS BASE SPRITE THE JAW IS SEATED AND CLOSED. It does not hang open and
+it does not deploy — that is a separate state. Her mouth stays shut, teeth
+showing at the lip line.
+
+=============================================================================
+2. THE LATTICE — VEINS AND SPIDERWEB, NOT CRACKS
+=============================================================================
+It currently reads as a few red cracks, as though she were broken. Wrong
+idea. It is a NERVOUS SYSTEM and it must read as one.
+
+  - DRAW IT AS A SPREADING WEB OF VEINS. From each origin point, a few thick
+    trunks fork into thinner branches, and those fork again into finer ones,
+    and again — THREE OR FOUR LEVELS OF BRANCHING, getting finer every time
+    until the tips are hairlines that fade out.
+  - THE BRANCHES INTERCONNECT. Nearby branches link across to each other, so
+    the whole thing forms a connected MESH rather than separate lines — that
+    cross-linking is what makes it a web instead of a crack.
+  - IT SPREADS MUCH FURTHER THAN IT DOES NOW: across her whole throat, up
+    both sides of her neck, over her collarbones, up her temple and around
+    the augmented eye, out across her cheekbone, and down her organic left
+    arm to the fingers.
+  - DENSEST at the throat under the collar, around the eye, and at the
+    rail-arm's shoulder join. Sparsest at the extremities, where it thins to
+    almost nothing.
+  - IT IS LIGHT UNDER MEAT: the skin over the thickest trunks looks thin and
+    backlit. It is NOT cracks, NOT scars, NOT tattoos, NOT surface markings,
+    NOT cables.
+
+=============================================================================
+3. THE SHIRT — REPLACE IT
+=============================================================================
+Remove the filigree button-up entirely. It is too decorative and too open.
+
+She wears A PLAIN BLACK HIGH-NECKED TECHNICAL TOP: close-fitting, matte,
+with a HIGH COLLAR that comes up the throat, no buttons, no embroidery, no
+pattern, and NO OPEN CHEST. Simple flatlock seams at the shoulders and a
+narrow ribbed band at the collar. Functional kit, nothing decorative.
+
+The collar of the top sits JUST BELOW the obsidian throat collar, so the
+obsidian band and the lattice on her throat are the only things visible
+between the top and her jaw. That gap is deliberate — it is where her two
+most important features read.
+
+Her jacket stays exactly as it is, worn open over it.
+
+=============================================================================
+4. THE STANCE — BORED, NOT SWITCHED OFF
+=============================================================================
+She currently stands straight with both arms limp at her sides and looks
+like she is queuing for something. She should look bored AND coiled.
+
+Keep both feet planted and keep her square to the viewer, but:
+  - WEIGHT SHIFTED ONTO ONE LEG, hip pushed out on that side, the other knee
+    slightly bent and that foot a little forward.
+  - SHOULDERS UNEVEN — one dropped lower than the other, both loose.
+  - A SLIGHT FORWARD LEAN through the upper body, as though she is already
+    half-committed to walking at you.
+  - HER CHIN DOWN a little, so she looks UP AT THE VIEWER FROM UNDER HER
+    BROW and through the stray hair across her face.
+  - Her organic hand hangs loose and slightly open, fingers curled. The
+    rail-arm's hand is HALF-CLOSED, not limp.
+  - The tail stays high and still.
+
+Still NOT crouched, NOT lunging, NOT aiming, NOT posed for a fight. The
+expression stays flat and bored — low heavy eyelids, level brows, mouth
+closed.
+
+The read should be: she is bored of standing here, she is not bored of you,
+and she has already decided how this goes.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw the jaw as a chin-guard, a strap, a muzzle, a mask or a plate
+  laid over skin. The lower jaw IS steel.
+- DO NOT omit the red synthetic muscle bundles running up her cheeks.
+- DO NOT open her mouth or deploy the jaw in this sprite.
+- DO NOT draw the lattice as cracks, scars, tattoos, surface markings or
+  cables. Branching, interconnected, under the skin.
+- DO NOT put filigree, embroidery, buttons or an open chest on the top.
+- DO NOT cover the obsidian throat collar with the shirt collar.
+- DO NOT make her crouch, lunge, aim or pose for a fight.
+- DO NOT change her proportions, height, hair, eyes, coat, trousers, boots,
+  rail-arm, tail or any weapon.
+- DO NOT put pink on her body, lattice, optic or tail.
+- DO NOT use gradients, airbrushing, glow blur, bloom or painterly
+  rendering.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

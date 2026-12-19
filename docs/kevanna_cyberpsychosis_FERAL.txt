@@ -1,0 +1,96 @@
+KEVANNA — CYBERPSYCHOSIS, FERAL STANCE
+FULL SPRITE GENERATION
+
+A single, high-quality, full-body 2D game character sprite on a pure white
+background. Same character, same identity, same cel-shaded rendering style
+as the established cast — FRONT-FACING, square to the viewer.
+
+IMAGE A is KEVANNA'S APPROVED BASE SPRITE — her face, skin tone, hair
+colour and length, jacket, top, trousers, boots, and the augmented red
+optic/organic violet eye pairing. Keep all of this.
+IMAGE B is RED-LINNER — its shape, colour and hilt design.
+IMAGE C is the CYBERPUNK EDGERUNNERS reference for the eye effect in
+section 4 below — study it directly, it is the actual target.
+
+=============================================================================
+1. STANCE — ANIMALISTIC AND PRIMITIVE, NOT HUMAN-COMPOSED
+=============================================================================
+She is still on two feet, still standing, but every line of her body reads
+as something stalking rather than someone posing. Weight is pitched forward
+over the balls of her feet. Her knees are bent, not locked. Her spine curves
+forward from the hips, shoulders hunched up and rounded toward her ears
+rather than held back. Her head is dropped low and tilted, chin down,
+looking up at the viewer from under her brow — the posture of a predator
+that has just noticed something and is deciding whether to move. Her free
+hand hangs loose with the fingers slightly curled, not relaxed open. Do NOT
+put her hands or knees on the ground, do not have her crouching low enough
+to touch anything, and do not break her into a four-legged pose — she stays
+upright and bipedal, just coiled and wrong-looking in how she holds it.
+
+=============================================================================
+2. RED-LINNER — DRAGGED, NOT CARRIED
+=============================================================================
+Her organic hand holds RED-LINNER so loosely it is barely a grip at all —
+fingers curled around the hilt without strength behind them, wrist slack.
+The blade hangs straight down from that loose hand, its full length reaching
+all the way to the ground, its tip resting on the same baseline as her boot
+soles as though she is dragging it along behind her rather than wielding it.
+There is no effort or readiness in her arm. It is dead weight she happens to
+still be holding.
+
+=============================================================================
+3. THE TAIL — ACTIVE AND PREDATORY, NOT A PASSIVE LOOP
+=============================================================================
+The tail is not hanging decoratively behind her any more. It is coiled low
+and tight, close behind her lower back and legs, held in a tensed S-curve
+the way a scorpion holds its tail before it strikes — clearly ready to move,
+not resting. Its single bladed tip is raised and angled forward over one
+shoulder, pointed down toward the viewer, as though it is the thing actually
+watching the room. Keep its established plating, segments and the lit
+crimson channel down its centre exactly as in IMAGE A — same material, same
+thickness — but render the silhouette SHARPER and MORE AGGRESSIVE: push the
+serrations into harder, more pronounced points, and let the whole shape read
+as closer to a demon's tail than a machine part.
+
+=============================================================================
+4. HER EYES — GENUINELY MULTIPLIED, DIGITAL GLITCH STYLE
+=============================================================================
+This has failed to render correctly multiple times and must be unmistakable
+this time. Study IMAGE C directly — this is exactly the effect wanted.
+
+Around her augmented red eye, there are now visibly THREE OR FOUR
+TRANSLUCENT DUPLICATE COPIES of that same eye shape, each offset to a
+different side — up, out toward the temple, down toward the cheekbone —
+overlapping each other and her face. Each duplicate is semi-transparent, so
+her skin and hair show faintly through it, and each has a thin colour-
+fringe along its offset edge: one tinted faintly red, another faintly cyan,
+the way a glitching video signal splits colour channels apart. This reads
+as a broken digital signal laid over her face, NOT as extra physical
+eyeballs — there is no new flesh, no new eye socket, no biological growth
+anywhere on her forehead or hairline. Her two real eyes (the red optic and
+the organic violet one) stay exactly as they are underneath all of this.
+
+=============================================================================
+5. PROUD LUV IS NOT IN THIS IMAGE
+=============================================================================
+The pink shotgun is gone entirely — not on her back, not in a hand, not
+leaning nearby. Nothing replaces it. Her right arm (the Ossia Rail-Arm,
+silver, five mechanical fingers) hangs at her side, empty hand loosely
+clawed, matching the predatory stance in section 1.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw Proud Luv anywhere in this image.
+- DO NOT put her hands or knees on the ground, or break her stance into a
+  four-legged pose. She stays upright and bipedal.
+- DO NOT draw the eye duplicates as solid, opaque, biological eyeballs, and
+  do not place any of them outside her face/hairline area as a separate
+  growth. Translucent, offset, colour-fringed — a glitch, not a mutation.
+- DO NOT soften the tail back into a passive hanging loop — it is tensed
+  and forward-angled.
+- DO NOT change her face, hair, jacket, trousers, boots or established
+  colours.
+- DO NOT add a background, a shadow, a ground line or a border.
+- DO NOT use soft gradients, bloom or painterly rendering — flat cel
+  shading with hard edges throughout.
