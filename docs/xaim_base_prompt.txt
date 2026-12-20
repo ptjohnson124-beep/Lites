@@ -1,0 +1,119 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is XAIM's current chibi art and IMAGE B is a closer face/hair
+reference of him — take his face, hair colour/style and eye colour from
+both. His current art is drawn in an old chibi-mascot convention the rest
+of the cast has moved past; this prompt corrects that.
+IMAGE C is VERGIL and IMAGE D is YAVIEL — RENDERING TARGET ONLY: fine line
+weight that varies along its run, two-step hard-edged cel shading, hard
+narrow speculars on metal. Do NOT copy their build, proportions, clothing
+or colours.
+IMAGE E is a reference for the SHAPE AND DETAIL of his Dual Lace Tread
+blades ONLY — gold accents, mechanical trigger grips, ribbed plating. Do
+NOT copy its logos, readable text, or anything else about that image.
+
+=============================================================================
+0. BUILD
+=============================================================================
+Same age bracket as Vergil and Kevanna (his siblings/peers) — real
+young-teen proportions, NOT chibi. He is NOT the tallest of his group —
+noticeably shorter than Vergil, an average build for his age, not
+towering. Militant, put-together posture: straight-backed, disciplined,
+controlled — not slouched, not relaxed.
+
+=============================================================================
+1. FACE AND HAIR
+=============================================================================
+Long black hair, parted at the centre, falling past his shoulders. Violet
+eyes. Expression calm, focused, a little guarded — disciplined rather
+than warm.
+
+=============================================================================
+2. CLOTHES — REWORKED, FITTED AND STRUCTURED
+=============================================================================
+A fitted, structured, high-collared tactical coat/jacket — clean lines,
+not baggy, not scavenged-looking. It reads as "put together" the way his
+demeanor is: a disciplined soldier's coat, not armour and not civilian
+wear. The left sleeve is full-length; the right sleeve is cut or rolled
+back at the forearm to leave his mechanical arm (section 6) visible.
+Simple, practical trousers and boots underneath.
+
+A small black communication device sits on his right ear. A pair of
+headphones hangs resting around his neck, unworn over his ears — stowed,
+the same way a real pair rests when not in use.
+
+=============================================================================
+3. LIA — A KATANA, SLUNG AT HIS BACK
+=============================================================================
+A single katana in a visibly weathered sheath — worn, scuffed, clearly
+been through countless battles, never pristine. The hilt is personal and
+lived-in: a worn wrapped cord, one small carved mark. Her name, LIA, is
+engraved into the blade itself (not readable text elsewhere, just this
+one name, small, on the blade). Slung across his back on one side,
+sheathed, not drawn.
+
+=============================================================================
+4. CHANGER — A MATCHING KATANA, SLUNG AT HIS BACK
+=============================================================================
+A second katana, the same length as Lia and equally weathered, sheathed
+and slung across his back on the other side, crossing behind him. Its
+hilt also has a small personal, worn touch of its own — different from
+Lia's, not identical.
+
+=============================================================================
+5. DUAL LACE TREAD — TWO ORNATE BLADES AT HIS WAIST
+=============================================================================
+Rebuild IMAGE E's shape and detail: a matched pair of ornate, extravagant
+blades with gold accents, mechanical trigger-grip mechanisms, ribbed
+plating. Newer and far more decorative than Lia and Changer. Both
+sheathed, worn at his waist at an angle, one on each hip.
+
+=============================================================================
+6. HIS RIGHT ARM — THE LOOM GRAFT
+=============================================================================
+From the forearm down to the hand, his arm is fully mechanical — built
+around a visible thread-spooling mechanism: small bobbins, a spindle, a
+couple of thread-guide loops along the forearm. One small section of the
+casing (a panel near the wrist is a reasonable choice) reads as a
+slightly newer, different finish than the rest of the graft — a later
+modification, not matching material, but not elaborated further than
+that one subtle difference.
+
+=============================================================================
+7. POSE
+=============================================================================
+Standing square to the viewer, both feet planted, weight even, straight-
+backed and controlled. Both hands relaxed at his sides — all four blades
+stay sheathed, nothing drawn or raised.
+
+=============================================================================
+8. COLOUR
+=============================================================================
+Black hair. Violet eyes. Dark, muted coat colours (black/charcoal/deep
+grey) — clean rather than battle-worn in the clothing itself, in
+contrast to the visibly weathered katana sheaths. Gold accents on the
+Dual Lace Tread blades only. Pale green (`#6fce88`) as his signature
+accent, used sparingly on the loom-arm graft or a small coat detail.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw him chibi, as a mascot, or with a big head and a tiny body.
+- DO NOT make him the tallest figure if shown with peers — he reads as
+  average/shorter for his age bracket.
+- DO NOT draw Lia or Changer pristine/new-looking — both are visibly
+  weathered from long use.
+- DO NOT draw the Dual Lace Tread blades drawn/unsheathed, or copy any
+  logo/readable text from IMAGE E.
+- DO NOT give him a slouched, relaxed, or casual posture — disciplined
+  and controlled throughout.
+- DO NOT make his mechanical arm generically robotic — it must show the
+  spool/bobbin/thread-guide detail described in section 6.
+- DO NOT put the headphones over his ears or the katana in his hands —
+  everything stays stowed/sheathed/resting.
+- DO NOT write readable text anywhere except Lia's name, small, engraved
+  on her blade.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout.
+- DO NOT add a background, a shadow, a ground line or a border.
