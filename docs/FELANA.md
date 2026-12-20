@@ -83,6 +83,15 @@ the nearby skin, delicate, like a faint spiderweb.
 `docs/felana_base_prompt_v3.txt`. All six items landed in one pass once
 built from their actual reference art instead of guessed from names.
 
+## Dreamsmokes, lit — approved separately
+`sprites/felana/ref/felana_dreamsmoke_EDIT_approved.png`. The generator
+used for the base image refused a lit-cigarette depiction (most likely a
+minors-plus-smoking rule, a harder line than the violence/wording issues
+elsewhere in this project — declined to draft a prompt aimed at routing
+around another service's filter for that specific depiction). User
+adjusted her in-universe lore to make the depiction fit what they wanted
+and produced this version with a different tool themselves.
+
 ## From her existing chibi art (`chibi/Felana.webp`) — keep these
 - Wavy, tan/dirty-blonde hair.
 - Round, pink-tinted sunglasses pushed up into her hair, not worn over
