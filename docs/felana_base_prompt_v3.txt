@@ -1,0 +1,153 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is FELANA — her current art is drawn in an old chibi-mascot
+convention the rest of the cast has moved past; this prompt corrects that
+while keeping everything that makes her identifiably her: take her face,
+hair, skin tone and colouring from it.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine line
+weight that varies along its run, two-step hard-edged cel shading, hard
+narrow speculars on metal/glass, dense detail on worn or technical items.
+Do NOT copy their build, proportions, clothing or colours.
+IMAGE D is RINNE VEIL, IMAGE E is THE CRANK, IMAGE F is her DIGITAL
+FABRICATOR, IMAGE G is a DREAMSMOKES cigarette pack, IMAGE H is WAKEBURST,
+IMAGE I is her SURD ENGINE — six separate items of hers. See sections
+3-8 for exactly where each goes and how each is rebuilt from its image.
+
+=============================================================================
+0. BUILD — A YOUNG TEEN, DRAWN IN PROPORTION, NOT A MASCOT
+=============================================================================
+She is one of the founding four who walked out of the Junkyard together
+with Cole, Vergil and Kevanna — the same age bracket as that group. Real
+young-teen proportions, NOT chibi: a similar build and head-to-body ratio
+to IMAGE B (Vergil), just her own face and colouring.
+
+=============================================================================
+1. HER FACE, HAIR AND EYE
+=============================================================================
+Wavy, tan/dirty-blonde hair, loose and a little tousled, falling past her
+shoulders. Round, pink-tinted sunglasses are pushed UP into her hair,
+resting on top of her head — not worn over her eyes.
+
+Her two eyes are DELIBERATELY ASYMMETRIC. Her right eye has a plain, warm
+brown organic iris. Her LEFT eye is mechanical: its iris reads like a
+small camera aperture/lens, concentric rings of metal rather than a
+natural pupil. Around that eye, fine, thread-thin metallic circuit-trace
+lines spread out a short way across the nearby skin — delicate, like a
+faint spiderweb, not a heavy graft or a visible seam.
+
+A small bandage/plaster sits on one cheek. Her expression is calm,
+faintly bored, a little detached — not smiling, not alarmed. A pearl
+necklace sits at her throat.
+
+=============================================================================
+2. HER CLOTHES — SCAVENGED AND PRETTY, NOT A UNIFORM
+=============================================================================
+Mismatched pieces she picked up and liked, or thought were worth a
+photograph — not one designed outfit. A lace-trimmed blouse or ruffled
+collar under a found, slightly-too-big cardigan or wrap, an uneven,
+flowing asymmetric-hem skirt over dark leggings, one standout found
+accessory (a ribbon, a brooch, or a second mismatched bit of jewellery
+besides the pearls). Soft, feminine and a little romantic in feel —
+deliberately pretty, a visible contrast against the heavy mechanical gear
+around her. Simple dark boots.
+
+=============================================================================
+3. RINNE VEIL — WORN AT HER NECK, PER IMAGE D
+=============================================================================
+Rebuild IMAGE D's actual headset: white/cream industrial casing, a
+cushioned head strap, red accent dials, a round window on one side
+showing a fleshy reddish-brown organic component inside, a short
+spike/antenna on top, one cable trailing off it. She wears it pushed down
+around her neck, resting there the way real headphones rest when not in
+use — not on her ears, not covering her eyes. The organic window and the
+antenna spike stay visible.
+
+=============================================================================
+4. THE CRANK — SLUNG ACROSS HER BACK, PER IMAGE E
+=============================================================================
+Rebuild IMAGE E's actual blade: long, black, forward-curved and single-
+edged, a row of small square notches along the top spine, a complex
+mechanical trigger/hammer/crank mechanism built into the grip. Sheathed,
+slung diagonally across her back on a strap, the hilt reaching up past
+one shoulder where her hand could reach it, the sheathed blade running
+down toward her opposite hip. Not drawn, not in her hand.
+
+=============================================================================
+5. DIGITAL FABRICATOR — MOUNTED ON ONE SHOULDER, PER IMAGE F
+=============================================================================
+Rebuild IMAGE F's actual device: a grey/white mechanical hub with a
+round holographic lens on top, several thin black wire-tentacles trailing
+from its sides, each with a faint organic vein-like texture. Mounted high
+on one shoulder/upper back, compact, dormant — its lens dark, its wire-
+tentacles hanging loosely down along that arm and side rather than
+reaching or moving.
+
+=============================================================================
+6. A DREAMSMOKE — HELD LOOSELY IN ONE HAND, PER IMAGE G
+=============================================================================
+A single lit cigarette, held loosely between two fingers of one hand, a
+thin wisp of smoke rising from it. The rest of the pack from IMAGE G
+(colourful sci-fi packaging, no readable text) is tucked into a pocket or
+waistband, just a corner of it visible.
+
+=============================================================================
+7. WAKEBURST — SHEATHED AT ONE HIP, PER IMAGE H
+=============================================================================
+Rebuild IMAGE H's actual knife: a folding knife, red and black, with a
+visible cylindrical pneumatic chamber built into the grip. Small, sheathed
+at one hip — the opposite side from where The Crank's sheath reaches —
+only the handle and a short length of the sheath visible. Not drawn.
+
+=============================================================================
+8. SURD ENGINE — WORN AS A GLOVE, PER IMAGE I
+=============================================================================
+Rebuild IMAGE I's actual gauntlet: an ornate clawed glove, gold and
+black, articulated fingers, a pink lotus-flower light/energy motif
+blooming faintly at the palm. Worn on the hand that is NOT holding the
+cigarette, hanging relaxed at her side — a healing tool, not a weapon in
+feel; the lotus glow is soft, not blazing.
+
+=============================================================================
+9. POSE
+=============================================================================
+Standing square to the viewer, both feet planted, weight even. Calm, a
+little detached — the same deadpan photographer-at-a-crime-scene energy
+as her character, not combat-ready. Everything on her is stowed, worn or
+held loosely; nothing is drawn, aimed or activated.
+
+=============================================================================
+10. COLOUR
+=============================================================================
+Tan/dirty-blonde hair. Warm brown skin tone (match IMAGE A). Soft,
+feminine colours in her scavenged clothes (keep them gentle, not dark and
+heavy — pastels, cream, dusty pink are all fair game here, a contrast to
+the mechanical gear). Pink-tinted sunglasses. Pearl-white necklace. Black
+for The Crank and Wakeburst's casing. White/cream and red for Rinne Veil.
+Grey/black for the Digital Fabricator. Gold and black for Surd Engine,
+with its soft pink lotus glow. Pale cyan (`#7ef0ff`) appears as a small
+accent somewhere on the tech items — her signature colour, used sparingly.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
+- DO NOT make both her eyes match — one plain brown, one mechanical
+  camera-lens iris, always.
+- DO NOT draw her left eye as a vague swirl or spiral shape — it is a
+  camera-aperture/lens iris with fine circuit-trace lines near it, per
+  section 1.
+- DO NOT put the sunglasses over her eyes.
+- DO NOT draw her holding, aiming or using The Crank, Wakeburst, or the
+  Digital Fabricator — all three are stowed/mounted and inert.
+- DO NOT draw her clothes as a single matching uniform — scavenged,
+  mismatched, soft and feminine, per section 2.
+- DO NOT invent a different design for any of the six items — rebuild
+  each from its own reference image (D-I), not from the item's name
+  alone.
+- DO NOT write readable text, letters, numbers or symbols anywhere,
+  including on the Dreamsmokes packaging.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout (a soft small glow at Surd
+  Engine's palm lotus is the one exception, kept small and contained).
+- DO NOT add a background, a shadow, a ground line or a border.

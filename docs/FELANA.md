@@ -24,24 +24,59 @@ distinct marking (confirmed in her existing chibi art: one eye shows a
 pink/magenta spiral iris). Keep that asymmetry in the base image; the
 matched-violet state is a separate, later event, not this one.
 
-## Full kit (five named items — narrow to the most evocative, per the
-established lesson that a full item-dump reads as clutter, not identity)
-- **THE CRANK** — a named slashing blade.
-- **RINNE VEIL** — tech-integrated, special damage, unblockable, Dreamlite.
-  Reads as a veil/garment, not a held prop — ties to her name and to
-  "unblockable."
-- **SURD ENGINE** — melee tool, Dreamlite.
-- **DIGITAL PROJECTOR** — tech-integrated, unblockable. Ties directly to
-  her `lens` icon and photographer identity — a camera/projector device.
-- **WAKEBURST** — small ammo-tracked pneumatic pierce weapon.
-- Also carries `dreamSmokePacks`/`dragsInPack` — a smoking/vape habit
-  tied to her Dreamlite, "dream-smoke."
+## Full kit — corrected against reference art, ALL SIX included
+First pass guessed at three of these from the item names alone and got
+several wrong (Rinne Veil is not a veil; Digital Projector is not a
+camera). User supplied reference art for all six; nothing below is
+guessed anymore.
 
-**Decision for the base sprite: draw THE CRANK (blade), a camera/lens
-device for DIGITAL PROJECTOR, and RINNE VEIL as an actual worn veil —
-three items, each a different silhouette, each legible at a glance.**
-SURD ENGINE and WAKEBURST sit out of the base image, same call made for
-Cole's overstuffed kit earlier this project.
+- **RINNE VEIL** (`ref/rinneveil_ref.jpg`) — a VR-style headset, not a
+  veil. White/cream industrial casing, a cushioned head strap, red accent
+  dials, a round window on one side showing a fleshy reddish-brown
+  organic component inside, a short spike/antenna on top, a cable
+  trailing off one side.
+- **THE CRANK** (`ref/thecrank_ref.jpg`) — a long, black, forward-curved
+  machete-like blade, wide and single-edged, a row of square notches
+  along the top spine, a complex mechanical trigger/hammer/crank
+  mechanism built into the grip (the source of the name). Her signature
+  weapon; Xaim is teaching her to use it.
+- **DIGITAL FABRICATOR** (`ref/digitalfabricator_ref.jpg`) — corrected
+  name (not "Digital Projector"). A grey/white mechanical hub with a
+  round holographic lens on top, and MANY thin black wire-tentacles
+  trailing from its sides, veined like something organic. A gift from
+  Vergil; lets her manifest things through her Dreamlite while "under the
+  influence."
+- **DREAMSMOKES** (`ref/dreamsmokes_ref.png`) — a cigarette pack (generic
+  sci-fi packaging, no readable brand text in the final art) tied to the
+  `dreamSmokePacks`/`dragsInPack` stats — her addiction and coping
+  mechanism.
+- **WAKEBURST** (`ref/wakeburst_ref.jpg`) — corrected to a pneumatic
+  folding knife, red and black, a visible cylindrical pneumatic chamber
+  built into the grip, matching the tracker's own "YAV-PNEU" tag. A gift
+  from Yaviel — her first weapon, for self-defense.
+- **SURD ENGINE** (`ref/surdengine_ref.png`) — an ornate clawed gauntlet,
+  gold and black, articulated fingers, a pink lotus-flower light/energy
+  motif blooming at the palm — a Mender's healing tool, not a weapon in
+  feel.
+
+**All six fit in the base image, one per body slot, nothing doubled up:**
+Rinne Veil worn around her neck/head, Surd Engine as a glove on one hand,
+a lit Dreamsmoke held loosely in the other hand, Digital Fabricator
+mounted high on one shoulder/back with its wire-tentacles trailing, The
+Crank slung diagonally across her back, Wakeburst sheathed at one hip.
+Everything stowed/inert, matching her calm non-combat demeanor — nothing
+drawn or activated.
+
+**Her clothes are scavenged, not a uniform** — mismatched pretty things
+she picked up and liked or thought were photograph-worthy, not a single
+designed outfit. Her overall style reads as notably girly/feminine
+(pearls, pink accents, lace) as a deliberate contrast against the heavy
+mechanical gear.
+
+**Her eye, corrected:** not a vague "pink spiral" — her left eye's iris
+reads mechanically, like a small camera aperture/lens, and fine
+thread-thin circuit-trace lines spread out from around that eye across
+the nearby skin, delicate, like a faint spiderweb.
 
 ## From her existing chibi art (`chibi/Felana.webp`) — keep these
 - Wavy, tan/dirty-blonde hair.
