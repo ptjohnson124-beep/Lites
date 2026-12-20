@@ -78,6 +78,11 @@ reads mechanically, like a small camera aperture/lens, and fine
 thread-thin circuit-trace lines spread out from around that eye across
 the nearby skin, delicate, like a faint spiderweb.
 
+## Base — approved
+`sprites/felana/ref/felana_base_v3_APPROVED.png`. Prompt:
+`docs/felana_base_prompt_v3.txt`. All six items landed in one pass once
+built from their actual reference art instead of guessed from names.
+
 ## From her existing chibi art (`chibi/Felana.webp`) — keep these
 - Wavy, tan/dirty-blonde hair.
 - Round, pink-tinted sunglasses pushed up into her hair, not worn over
