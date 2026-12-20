@@ -10,9 +10,11 @@ weight that varies along its run, two-step hard-edged cel shading, hard
 narrow speculars on metal/glass, dense detail on worn or technical items.
 Do NOT copy their build, proportions, clothing or colours.
 IMAGE D is RINNE VEIL, IMAGE E is THE CRANK, IMAGE F is her DIGITAL
-FABRICATOR, IMAGE G is a DREAMSMOKES cigarette pack, IMAGE H is WAKEBURST,
-IMAGE I is her SURD ENGINE — six separate items of hers. See sections
-3-8 for exactly where each goes and how each is rebuilt from its image.
+FABRICATOR, IMAGE G is a DREAMSMOKES cigarette pack (for its packaging
+design ONLY — she is not shown smoking, see section 6), IMAGE H is
+WAKEBURST, IMAGE I is her SURD ENGINE — six separate items of hers. See
+sections 3-8 for exactly where each goes and how each is rebuilt from its
+image.
 
 =============================================================================
 0. BUILD — A YOUNG TEEN, DRAWN IN PROPORTION, NOT A MASCOT
@@ -84,12 +86,12 @@ tentacles hanging loosely down along that arm and side rather than
 reaching or moving.
 
 =============================================================================
-6. A DREAMSMOKE — HELD LOOSELY IN ONE HAND, PER IMAGE G
+6. DREAMSMOKES — THE CLOSED PACK, TUCKED AT HER WAIST, PER IMAGE G
 =============================================================================
-A single lit cigarette, held loosely between two fingers of one hand, a
-thin wisp of smoke rising from it. The rest of the pack from IMAGE G
-(colourful sci-fi packaging, no readable text) is tucked into a pocket or
-waistband, just a corner of it visible.
+The pack itself (colourful sci-fi packaging, no readable text, per
+IMAGE G) is tucked into a pocket or waistband, closed, just a corner of
+it visible. Nothing lit, nothing held, no smoke — just the pack, as one
+small part of what she carries.
 
 =============================================================================
 7. WAKEBURST — SHEATHED AT ONE HIP, PER IMAGE H
@@ -104,9 +106,9 @@ only the handle and a short length of the sheath visible. Not drawn.
 =============================================================================
 Rebuild IMAGE I's actual gauntlet: an ornate clawed glove, gold and
 black, articulated fingers, a pink lotus-flower light/energy motif
-blooming faintly at the palm. Worn on the hand that is NOT holding the
-cigarette, hanging relaxed at her side — a healing tool, not a weapon in
-feel; the lotus glow is soft, not blazing.
+blooming faintly at the palm. Worn on her left hand, hanging relaxed at
+her side — a healing tool, not a weapon in feel; the lotus glow is soft,
+not blazing. Her right hand is bare, also relaxed at her side.
 
 =============================================================================
 9. POSE
@@ -140,6 +142,9 @@ REFUSALS
 - DO NOT put the sunglasses over her eyes.
 - DO NOT draw her holding, aiming or using The Crank, Wakeburst, or the
   Digital Fabricator — all three are stowed/mounted and inert.
+- DO NOT show her smoking, holding a lit cigarette, or holding anything
+  to her mouth — Dreamsmokes appears only as the closed pack, per
+  section 6.
 - DO NOT draw her clothes as a single matching uniform — scavenged,
   mismatched, soft and feminine, per section 2.
 - DO NOT invent a different design for any of the six items — rebuild
