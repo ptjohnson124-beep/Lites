@@ -66,3 +66,8 @@ specifics — flag for correction once there's an exact reference.
   strap-harness-over-shirt doesn't fit him. Proposing a fitted, structured,
   high-collar tactical coat (clean and "put together," not baggy or
   scavenged-looking like Felana's) as a first pass, open to correction.
+
+## Base — approved
+`sprites/xaim/ref/xaim_base_APPROVED.png`. Prompt: `docs/xaim_base_prompt.txt`
++ `docs/xaim_EDIT_fix_gaps_and_loop.txt` (fixed two rendering gaps in the
+jacket and a mismatched belt-loop on one Dual Lace Tread blade).
