@@ -18,6 +18,9 @@ pillbug-type beetle and an ornate gold jewelled beetle. Use them for
 shape and colour only, at a much smaller, real-insect scale.
 IMAGE H is a mantis — use it for the shape of the FLYING mantis in
 section 5, not a landed one.
+IMAGE I is a blue metallic beetle — use it for the shape and colour of a
+second FLYING insect in section 5, positioned higher up, above him
+rather than beside his head.
 
 =============================================================================
 0. BUILD
@@ -72,9 +75,9 @@ of a choker or collar — an actual small centipede he keeps there, calm
 and still.
 
 =============================================================================
-5. HIS KEPT INSECTS — FOUR, NOT ALL RESTING
+5. HIS KEPT INSECTS — FIVE, NOT ALL RESTING
 =============================================================================
-He keeps four small insects, each distinct, small in scale, and clearly
+He keeps five small insects, each distinct, small in scale, and clearly
 visible — do not drop or merge any of them:
   - A single small moth resting on his shoulder or collar, pale wings,
     calm and still. No reference image; keep it plain and generic.
@@ -89,7 +92,11 @@ visible — do not drop or merge any of them:
     perched or landed. It is caught MID-FLIGHT close beside his head or
     shoulder, wings open, a short distance off his body rather than
     resting on him.
-All four read as calm, tended, and clearly cared for — not swarming or
+  - One small blue metallic beetle, per IMAGE I's shape and colouring,
+    also NOT perched — caught mid-flight ABOVE him, higher up than the
+    mantis, wings open, clearly up and away from his body rather than
+    sharing the mantis's airspace beside his head.
+All five read as calm, tended, and clearly cared for — not swarming or
 menacing — and each is clearly distinguishable from the others.
 
 =============================================================================
@@ -121,11 +128,11 @@ his shoulders and feet stay square to the viewer.
 9. COLOUR
 =============================================================================
 Dark navy-blue hair and antennae. Dark jacket. The centipede in muted
-natural dark tones. The moth pale and soft. The pillbug, gold beetle and
-mantis each keep their own reference colouring (F, G, H) but at small
-scale. Molt-Shell plating in a muted, organic tone. Pale green
-(`#6fce88`) as his signature accent — the antenna arc, a jacket detail,
-or similar — used sparingly.
+natural dark tones. The moth pale and soft. The pillbug, gold beetle,
+mantis and blue beetle each keep their own reference colouring (F, G, H,
+I) but at small scale. Molt-Shell plating in a muted, organic tone. Pale
+green (`#6fce88`) as his signature accent — the antenna arc, a jacket
+detail, or similar — used sparingly.
 
 =============================================================================
 REFUSALS
@@ -136,10 +143,10 @@ REFUSALS
 - DO NOT make his insect-like body features (section 2) obvious or
   grotesque — subtle, human-passing at a glance.
 - DO NOT draw a plain chain or fabric choker — it is the centipede.
-- DO NOT drop, merge, or omit any of the four kept insects — all four
+- DO NOT drop, merge, or omit any of the five kept insects — all five
   must be clearly visible and distinguishable.
-- DO NOT land the mantis on him — it is flying, a short distance off his
-  body, per section 5.
+- DO NOT land the mantis or the blue beetle on him — both are flying,
+  at different heights, per section 5.
 - DO NOT copy anything from IMAGE E besides the antenna shape.
 - DO NOT make the electromagnetic arc bright, large, or dramatic — small
   and faint.
