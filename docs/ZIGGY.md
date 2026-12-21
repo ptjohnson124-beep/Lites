@@ -21,20 +21,50 @@ Down-quote: *"(swarm scatters)."* This isn't flavor text to skip — a
 recon specialist whose attention is constantly split between the fight
 and the insect life around everyone is the whole character.
 
-## Design decisions
-- **A moth, literally on him somewhere** — directly grounded in his own
-  line ("there's a moth on you, by the way"), not an invented motif.
+## Design decisions — revised against the user's own reference set
+
+The user supplied a much better identity reference than the old chibi:
+`sprites/ziggy/ref/ziggy_portrait_ref.jpg` — his actual design. Corrects
+several guesses from the first pass:
+
+- **The "choker" is a live centipede**, wrapped around his throat in
+  place of a collar/choker — confirmed directly in his own portrait
+  reference, not a chain.
+- **Both his covered and visible eye carry a spiral motif** — the
+  diamond patch over one eye has a drawn eye-and-spiral design printed on
+  it, and his real visible eye also has a spiral iris pattern. Not a
+  plain dark diamond marking as first guessed.
+- **He has real antennae of his own** — a bio-attunement feature, not
+  jewelry or a sensor gadget. Reference for SHAPE ONLY:
+  `sprites/ziggy/ref/antenna_shape_ref.jpg` (a character's helmet-horns
+  next to a giant water bug) — take only the curved antenna shape from
+  it, recoloured to his own navy/green scheme. Nothing else about that
+  reference (the armour, the weapons, the gold colouring) belongs to him.
+- **He keeps several small, well-cared-for insects on his person** — "he
+  takes great care of them." Per the user: present somehow, small, in
+  his hair and on him. Reference images supplied for variety/shape, not
+  all meant to appear at once:
+  `insect_pillbug_ref.png` (a cute rolled/unrolled iridescent pillbug),
+  `insect_mantis_ref.png` (a green mantis-like winged insect),
+  `insect_stagbeetle_ref.jpg` (two ornate stag-beetle colour variants),
+  `insect_beetle2_ref.jpg` (a red/purple/blue ornate beetle),
+  `insect_bluebeetle_ref.jpg` (a blue metallic stag-beetle, dynamic
+  flying pose), `insect_goldbeetle_ref.jpg` (a gold jewelled stag-beetle
+  with a hanging crescent-moon charm). Scope decision for the base
+  sprite: the centipede-choker and the moth (already grounded in his own
+  dialogue) are the two must-haves; adding 1-2 more small beetles tucked
+  in his hair for variety, not all six at once, to keep the illustration
+  legible. Open to the user asking for more if they want the fuller
+  "covered in bugs" effect pushed further.
+  `maple_dragon_UNCLEAR.jpg` (the "Japanese Maple Dragon" concept sheet)
+  doesn't fit the insect set — flagged to the user rather than guessed
+  into the design.
 - **Molt-Shell reads as partial insect-carapace plating** — segmented,
   a little cracked/flaking at the edges like something recently shed and
   regrowing, not a clean uniform armor piece. Matches the name and the
   regen mechanic.
-- **Echolite/recon identity** shows as a small sound-sensor or antenna
-  detail near his ear — he's listening to more than the fight.
-- Keep from his existing chibi (`chibi/Ziggy.webp`): dark navy-blue hair
-  with a buzzed/shaved section carrying small X-shaped stitch marks, one
-  eye covered by a dark diamond-shaped marking, the other a visible green
-  eye, a chain choker, a small dangling earring, a dark jacket, and his
-  easy, playful smile.
+- Keep from his portrait: dark navy messy hair, a dark jacket with a
+  visible strap, a small teardrop earring, his easy grin.
 - Same general young-teen cast bracket as the rest of the party (no
   evidence either way in the tracker, defaulting to the house norm this
   session has used for everyone without a stated adult build).
