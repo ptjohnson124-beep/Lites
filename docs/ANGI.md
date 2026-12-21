@@ -45,6 +45,24 @@ New identity details from the user, not in the old doc below:
 - Her current clothes read as "kinda basic" and want a light rework, not
   a full redesign.
 
+## Base — approved
+`sprites/angi/ref/angiel_base_FINAL_APPROVED.png`. Landed everything
+except the horizontal slot-shaped goat pupils — four attempts across two
+tools, including an isolated minimal fresh-chat try with a real goat-eye
+photo, all came back with ordinary round pupils. Logged as a real limit
+of this approach (a precise shape inside an already-small iris on a
+full-body illustration), not a wording problem, and the user chose to
+accept round pupils rather than keep spending generations on it.
+
+Landed: adult/voluptuous/towering build, open purple energy arc above
+her head (not a headband), cream-white eyelashes, mechanical
+receiver-horns with cables running to her hair/shoulder, a waist-mounted
+device as the actual source of her hover-glow, hyper-detailed
+weapon-rig/cables/wool, large hooves with cream leg-wrap covering most
+of the shin, a black jacket clearly distinct from her cream wool/hair,
+consistent green nail colour, and a small cracked-ground patch under
+the weapon's own weight.
+
 ---
 
 # Angi — ritualized form
