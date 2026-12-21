@@ -1,0 +1,89 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is ZIGGY — his current chibi art, drawn in an old chibi-mascot
+convention the rest of the cast has moved past; this prompt corrects
+that while keeping everything that makes him identifiably him: take his
+face, hair, eye marking, choker and jacket colours from it.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine
+line weight that varies along its run, two-step hard-edged cel shading,
+hard narrow speculars on metal/glass. Do NOT copy their build,
+proportions, clothing or colours.
+
+=============================================================================
+0. BUILD
+=============================================================================
+Same young-teen age bracket as the rest of the party, real proportions,
+NOT chibi — a similar build and head-to-body ratio to IMAGE B (Vergil),
+just his own face and colouring.
+
+=============================================================================
+1. HIS FACE AND HAIR
+=============================================================================
+Dark navy-blue hair, with one side buzzed/shaved shorter and carrying a
+few small X-shaped stitch marks cut into it. One eye is covered by a
+dark, diamond-shaped marking; the other eye is clearly visible, green.
+An easy, playful smile — not serious or brooding. A small dangling
+earring on one ear.
+
+=============================================================================
+2. HIS CLOTHES
+=============================================================================
+A dark jacket, per IMAGE A's colouring. A chain choker at his throat
+with small bead/link detail.
+
+=============================================================================
+3. THE MOTH
+=============================================================================
+A single small moth rests somewhere visible on him — his shoulder or
+collar is a good spot — pale wings, drawn as a real small insect, calm
+and still, not stylised into a glowing symbol or a logo.
+
+=============================================================================
+4. MOLT-SHELL — PARTIAL INSECT-CARAPACE PLATING
+=============================================================================
+A patch of segmented, insect-carapace-like plating on one shoulder or
+forearm — a few overlapping curved plates, a little cracked and flaking
+at the edges, like something recently shed that's still regrowing. Not a
+full suit of armour, just this one partial patch, matte and organic
+rather than shiny metal.
+
+=============================================================================
+5. THE RECON EAR-PIECE
+=============================================================================
+A small sound-sensor or short antenna detail sits near one ear, tucked
+into or just behind the buzzed section of hair — compact, easy to miss
+at a glance, not a large or obvious piece of hardware.
+
+=============================================================================
+6. POSE
+=============================================================================
+Standing square to the viewer, relaxed and easy, weight even, not a
+combat-ready stance. His attention reads as slightly elsewhere — eyes
+not quite locked on the viewer, as if something off to the side just
+caught his notice.
+
+=============================================================================
+7. COLOUR
+=============================================================================
+Dark navy-blue hair. Dark jacket. Pale, soft moth wings. Molt-Shell
+plating in a muted, organic tone (not bright metal). Pale green
+(`#6fce88`) as his signature accent, used sparingly — the eye marking's
+edge, the ear-piece, or a small jacket detail.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw him chibi, as a mascot, or with a big head and a tiny body.
+- DO NOT uncover his marked eye, or change which eye it is.
+- DO NOT turn the moth into a glowing symbol, logo, or anything other
+  than a real small insect.
+- DO NOT make the Molt-Shell plating a full suit of armour, or render it
+  as shiny clean metal — matte, segmented, slightly cracked/organic.
+- DO NOT make the ear-piece large or obvious.
+- DO NOT give him a combat-ready stance or a serious/brooding expression
+  — easy and playful, attention slightly elsewhere.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout.
+- DO NOT write readable text anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
