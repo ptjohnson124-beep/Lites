@@ -10,9 +10,11 @@ proportions, clothing or colours.
 IMAGE D is a reference for ANTENNA SHAPE ONLY (see section 5) — take
 only the curved shape of the antennae shown, nothing else about that
 image (not its armour, colours, weapons, or character).
-IMAGES E and F are two small insects to place on him per section 4 — a
-pillbug-type beetle and an ornate stag-beetle. Use them for shape and
-colour only, at a much smaller, real-insect scale.
+IMAGES E, F and G are three small insects to place on him per section 4
+— a pillbug-type beetle, an ornate gold jewelled beetle, and a green
+mantis-like insect. Use each for shape and colour only, at a much
+smaller, real-insect scale. The fourth insect in section 4 (the moth) has
+no reference image — keep it generic, plain and pale.
 
 =============================================================================
 0. BUILD
@@ -44,19 +46,25 @@ of a choker or collar — this is not jewelry shaped like one, it is an
 actual small centipede he keeps there, calm and still, per IMAGE A.
 
 =============================================================================
-4. HIS KEPT INSECTS — SMALL, WELL-CARED-FOR, A FEW OF THEM
+4. HIS KEPT INSECTS — SMALL, WELL-CARED-FOR, FOUR OF THEM
 =============================================================================
-He keeps several small insects on his person, each tucked somewhere
-specific and small in scale — never large, never the focal point of the
-image on their own:
+He keeps four small insects on his person, each tucked somewhere
+specific, small in scale, and visually distinct from the others — never
+large, never the focal point of the image on their own:
   - A single small moth resting on his shoulder or collar, pale wings,
-    calm and still.
-  - One small iridescent pillbug-type beetle tucked into his hair, per
-    IMAGE E's shape and colouring, shrunk to a real insect's scale.
-  - One small ornate stag-beetle, per IMAGE F's shape, also tucked into
-    his hair on the other side, shrunk to a real insect's scale.
-All of them read as calm, tended, and clearly cared for — not swarming,
-not menacing, not attacking anything.
+    calm and still. No reference image; keep it plain and generic.
+  - One small iridescent pillbug-type beetle tucked into his hair on one
+    side, per IMAGE E's shape and colouring, shrunk to a real insect's
+    scale.
+  - One small ornate gold jewelled beetle tucked into his hair on the
+    other side, per IMAGE F's shape and colouring, shrunk to a real
+    insect's scale.
+  - One small green mantis-like insect somewhere on his jacket collar or
+    lapel, per IMAGE G's shape and colouring, shrunk to a real insect's
+    scale.
+All four read as calm, tended, and clearly cared for — not swarming, not
+menacing, not attacking anything, and each clearly distinguishable from
+the others at a glance.
 
 =============================================================================
 5. HIS ANTENNAE — HIS OWN, NOT A SEPARATE CREATURE
@@ -86,10 +94,10 @@ something off to the side just caught his notice.
 8. COLOUR
 =============================================================================
 Dark navy-blue hair and antennae. Dark jacket. The centipede in muted
-natural dark tones. The moth pale and soft. The two kept beetles keep
-their own reference colouring (E and F) but at small scale. Molt-Shell
-plating in a muted, organic tone. Pale green (`#6fce88`) as his
-signature accent, used sparingly.
+natural dark tones. The moth pale and soft. The pillbug, gold beetle and
+mantis each keep their own reference colouring (E, F, G) but at small
+scale. Molt-Shell plating in a muted, organic tone. Pale green
+(`#6fce88`) as his signature accent, used sparingly.
 
 =============================================================================
 REFUSALS
