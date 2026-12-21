@@ -8,148 +8,154 @@ IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine
 line weight that varies along its run, two-step hard-edged cel shading,
 hard narrow speculars on metal/glass. Do NOT copy their build,
 proportions, clothing or colours.
+IMAGE D is a real photo of a goat's eye — RENDERING TARGET FOR THE PUPIL
+SHAPE ONLY, see section 1. Do NOT copy its realism, colour or anything
+else about it.
 
 =============================================================================
-0. BUILD — ADULT, VOLUPTUOUS
+0. BUILD — ADULT, VOLUPTUOUS, TOWERING
 =============================================================================
 An adult woman's proportions, not a teenager's — full thighs, a full
-bust. Curvy rather than lean or willowy, unlike the rest of this cast.
-Dark skin, matching IMAGE A.
+bust, genuinely tall and imposing (roughly 6'8", longer-limbed and a
+smaller head-to-body ratio than an ordinary adult). Dark skin, matching
+IMAGE A.
 
 =============================================================================
 1. HER FACE, EYES AND EXPRESSION
 =============================================================================
-Visible, clearly drawn eyelashes — a feminine detail, not subtle. Her
-pupils are HORIZONTAL and PILL-SHAPED — a rounded-end oval/capsule lying
-on its side, like a real sheep or goat's eye — NOT a round human pupil
-and not a thin rectangle; it has soft rounded ends, like a pill. Green
-iris colour, per IMAGE A.
+Thick, full eyelashes along both eyes, in the SAME CREAM-WHITE as her
+hair — not black.
+
+Her pupils: copy IMAGE D exactly in shape — a thin, flat, horizontal
+black bar with only slightly rounded corners, more rectangular slot than
+oval, set in her green iris. Not a circle, not a plump oval egg-shape —
+a narrow horizontal slot, per IMAGE D.
 
 She is SHY AND TIMID — awkward, a little withdrawn, not bold or
-confident. Her expression reads as nervous and uncertain, eyes slightly
-unsure rather than steady, as if she's quietly afraid of hurting someone
-with her own strength. Shoulders a touch drawn in, not squared or proud.
-This is a core part of her character, not just a passing mood.
-
-Her headband/visor across her brow visibly carries a faint ELECTRIC
-STATIC charge — a few short, thin jagged light-streaks or a subtle
-crackling shimmer along its surface, so it clearly reads as an active
-energy device, not a plain fabric headband. Small and contained — one of
-only two permitted glows in the image, the other being the hover-light
-in section 8.
+confident. Her expression reads as nervous and uncertain, as if she's
+quietly afraid of hurting someone with her own strength. Shoulders a
+touch drawn in, not squared or proud.
 
 =============================================================================
-2. HER ARMS AND HANDS — EXACTLY TWO, NOTHING MORE
+2. THE ENERGY ARC ABOVE HER HEAD — NOT A HEADBAND
 =============================================================================
-She has EXACTLY TWO ARMS. No third arm, hand, or limb anywhere in the
-image. ONE hand grips the top handle of the big weapon-rig's lime-green
-frame, holding it upright beside her. The OTHER hand holds the small
-game controller by itself — a ONE-HANDED grip, not both hands. That is
-the complete job for both hands; nothing else is held or touched.
+Remove the brow-level headband entirely. In its place: a single thin,
+curved ARC of purple energy floating ABOVE her head, NOT touching her
+forehead or hair — like an incomplete, partial halo ring, open rather
+than closed into a full circle. It crackles with the same jagged purple
+light-arcing described before. This is drawn exactly like an "Angel"
+character's halo, just broken into one open arc rather than a closed
+ring.
 
 =============================================================================
-3. HER HAIR AND HORNS — HYPER-DETAILED
+3. HER ARMS AND HANDS — EXACTLY TWO, NOTHING MORE
+=============================================================================
+She has EXACTLY TWO ARMS. ONE hand grips the top handle of the big
+weapon-rig's lime-green frame, holding it upright beside her. The OTHER
+hand holds the small game controller by itself — a ONE-HANDED grip, not
+both hands.
+
+=============================================================================
+4. HER HAIR AND HORNS — HYPER-DETAILED, WIRES NEAR THE HORNS
 =============================================================================
 Long, cream-white wavy hair, rendered in full detail — individual locks
 and strand clusters, not a flat mass.
 
-Her horns read as MECHANICAL RECEIVERS rather than purely organic sheep
-horns — shaped like small curved antenna-dishes or signal receivers,
-with visible segment lines or a dish-like concavity, while keeping the
-overall curved sheep-horn silhouette. Keep them large, the same scale as
-IMAGE A shows.
+Her horns read as MECHANICAL RECEIVERS — shaped like small curved
+antenna-dishes or signal receivers, with visible segment lines or a
+dish-like concavity, keeping the overall curved sheep-horn silhouette
+and scale from IMAGE A.
+
+A couple of thin cables run from near the base of her horns down along
+her hair/shoulder, connecting back toward the weapon-rig's cable system
+— wires attached NEAR THE HORNS specifically, not just at her waist or
+legs.
 
 =============================================================================
-4. THE WOOL COAT — HYPER-DETAILED FLUFF
+5. THE WOOL COAT — HYPER-DETAILED FLUFF
 =============================================================================
 Her cream wool coat is rendered with real texture — individual curled
 wool locks and clumps throughout, varying in size, with hard-edged cel
-shading on each clump (a lit side and a shadow side), not a flat fluffy
-outline.
+shading on each clump.
 
 =============================================================================
-5. HER HOOVES — LARGE AND CLEARLY SHAPED
+6. HER HOOVES AND LEG WEAR
 =============================================================================
-Her feet are clearly cloven hooves, not human feet or boots — larger and
-more prominent than a human foot, unambiguous at the end of her legs,
-matching the scale IMAGE A shows them at.
+Large, clearly cloven hooves. Cream fabric/padding wrapping covers most
+of the lower leg down to near the hoof, with only the tip of each hoof
+peeking out underneath — not a fully bare shin-and-hoof look.
 
 =============================================================================
-6. CLOTHES — A LIGHT REWORK, NOT A REDESIGN
+7. CLOTHES — A LIGHT REWORK, NOT A REDESIGN
 =============================================================================
-Keep the same dark outfit, silhouette and colour as IMAGE A, but add a
+Keep the same dark outfit, silhouette and colour as IMAGE A, with a
 little more structure and detail than the source shows — a few more
-seams, a buckle or strap detail, some visible stitching — so it reads as
-considered rather than plain. Not a different outfit, just more finished.
+seams, a buckle or strap detail, some visible stitching.
 
 =============================================================================
-7. HER GEAR — TWO SEPARATE OBJECTS, BOTH HYPER-DETAILED
+8. HER GEAR — FULLY DETAILED, NOTHING SIMPLIFIED
 =============================================================================
-THE WEAPON-RIG: the large lime-green framed unit from IMAGE A — rebuild
-it completely and continuously, with no gap or missing segment anywhere
-in the frame; the top hook/handle shape closes into one unbroken piece,
-exactly as IMAGE A shows it, not cut off partway. Include the phone-slab
-body with its camera array, the finned heatsink panels, every part fully
-rendered, not simplified. It stands upright beside her, connected to her
-by the thick cable runs described below, its own base touching the
-ground (section 8).
+THE WEAPON-RIG: rebuild IMAGE A's lime-green framed unit in full,
+hyper-detailed rendering — every part crisp and fully rendered, not
+softened or simplified: the phone-slab body with its camera array, the
+finned heatsink panels, the top handle frame as one complete, unbroken
+shape with no gap anywhere in it.
+
+A separate, small WAIST-MOUNTED DEVICE sits at her hip/waist, connected
+to the weapon-rig by one of the thick cables — this device is the
+source of the glow described in section 9, not her feet.
 
 THE CONTROLLER: a separate, small, two-toned handheld game controller,
-the one she holds in her other hand per section 2 — its own distinct
-object, not part of the big rig.
+held in her other hand per section 3.
 
-THE CABLES connecting the rig to her are hyper-detailed and individually
-rendered — each cable with its own highlights and a real sagging curve,
-not a single flat bundle.
-
-=============================================================================
-8. WEIGHT AND FLOAT
-=============================================================================
-She hovers slightly — her hooves sit a small distance above the ground,
-not touching it. A soft neon glow (pick one accent colour, e.g. magenta
-or pale green) sits directly beneath her hooves, like light pooling
-under something that's hovering — this is what actually sells the float,
-per IMAGE A's own technique.
-
-The weapon-rig itself is heavy enough that its own base rests on the
-ground and has cracked it there — a small, localized spread of ground
-cracks directly beneath that one contact point ONLY. Apart from the
-hover-glow and this one small cracked patch, the background stays pure
-white and empty — no ground, floor or shadow anywhere else.
+All cables — to the weapon-rig, to the waist device, and the pair near
+her horns — are individually rendered, each with its own highlights and
+a real sagging curve, not a single flat bundle. Keep the denser web of
+small cable connections across her hip/thigh area from before as well.
 
 =============================================================================
-9. POSE
+9. WEIGHT, FLOAT AND LIGHT
 =============================================================================
-Standing, facing the viewer squarely, the weapon-rig upright beside her
-per section 7, her posture a little withdrawn per her shy demeanor in
-section 1 — not a bold or commanding stance.
+She hovers slightly, hooves a small distance above the ground. The float
+comes from the WAIST-MOUNTED DEVICE in section 8 — a soft neon glow
+emits from underneath that device specifically, not from her feet or
+hooves directly.
+
+The weapon-rig is heavy enough that its own base rests on the ground and
+has cracked it there — a small, localized spread of ground cracks
+directly beneath that one contact point ONLY. Apart from the waist-
+device glow and this one cracked patch, the background stays pure white
+and empty.
+
+=============================================================================
+10. POSE
+=============================================================================
+Standing, facing the viewer squarely, the weapon-rig upright beside her,
+her posture a little withdrawn per her shy demeanor in section 1.
 
 =============================================================================
 REFUSALS
 =============================================================================
-- DO NOT draw her lean, young, or teenage — full adult, curvy
-  proportions per section 0.
-- DO NOT simplify the weapon-rig, the cables, or her hair/wool — all stay
-  hyper-detailed, the opposite instruction from a packed sprite.
-- DO NOT leave any gap or missing segment in the weapon-rig's frame — it
-  is one complete, continuous shape.
+- DO NOT draw a headband/visor across her brow — the energy arc floats
+  above her head instead, per section 2.
+- DO NOT make her eyelashes black — cream-white, matching her hair.
+- DO NOT give her round or oval pupils — a thin horizontal slot per
+  IMAGE D exactly.
+- DO NOT simplify, soften or under-detail the weapon-rig or any cable —
+  all stay hyper-detailed.
+- DO NOT leave any gap in the weapon-rig's frame.
 - DO NOT give her more than two arms, or have either hand hold more than
-  one object — per section 2.
-- DO NOT have her hold the controller with both hands — one hand only.
-- DO NOT give her human feet or shoes — large, clear hooves.
-- DO NOT give her round human pupils — pill-shaped horizontal pupils per
-  section 1.
-- DO NOT make the horns purely organic, or shrink them — mechanical
-  receiver detailing, same scale as IMAGE A.
-- DO NOT draw her bold, confident, or commanding — shy and timid per
-  section 1.
-- DO NOT leave the headband as plain fabric — it carries a visible
-  electric static charge.
+  one object. Controller stays one-handed.
+- DO NOT put the hover-glow at her feet/hooves — it comes from the
+  waist-mounted device per section 9.
+- DO NOT omit the cables near her horns.
+- DO NOT give her human feet or shoes — large, clear hooves, per
+  section 6.
+- DO NOT draw her bold, confident, or commanding — shy and timid.
 - DO NOT add any glitch, fragmentation, gold cracks, or ritualization
-  effect anywhere — this is her clean base, not her ritualized state.
-- DO NOT add a ground, floor or background beyond the hover-glow and the
-  one small patch of cracked ground under the weapon's contact point.
+  effect anywhere — this is her clean base.
+- DO NOT add a ground, floor or background beyond the waist-device glow
+  and the one small cracked patch under the weapon's contact point.
 - DO NOT use gradients, airbrushing, glow blur or painterly rendering —
-  flat cel shading with hard edges throughout, per IMAGES B/C (the two
-  named small glows are the only exceptions).
+  flat cel shading with hard edges throughout, per IMAGES B/C.
 - DO NOT write readable text anywhere.
