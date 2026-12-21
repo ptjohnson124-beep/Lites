@@ -1,3 +1,52 @@
+## 2026-12 — simple redo, this session's workflow
+
+Her real name is **Angiel**. Decided to stop extending the old
+measurement-driven pipeline below (edge density / flatness / colour-count
+acceptance tests, built for packed sprites at 63-96px) and instead redo
+her base art the same simple way as every other character this session:
+reference images + one numbered prompt + iterate, full detail allowed
+since this is a standalone illustration, not a packed sprite.
+
+This redo is her **clean base — no ritualization glitch, no gold cracks,
+no fragmentation.** The user's brief for it made no mention of the
+glitch/ritualization effects at all, which matches the pattern every
+other character followed (clean base first, corrupted/hostile variant as
+a separate later pass — see Mira's Prime Distortion, Zalir's Error
+reveal). The old doc below argues she has no "un-ritualized" state in
+canon and that the half-ritualized look IS her default — that's still
+presumably true lore, but it isn't what this base art pass covers; if a
+ritualized/glitched version is wanted later, treat it as its own task,
+same as Mira/Zalir's second states.
+
+Reference used: `sprites/angi/ref/angiel_source_clean.jpg` — a cleaner,
+higher-detail copy of the same 羊仙/SHEEP FAIRY source art, supplied by
+the user, with no glitch overlay. This also follows the old doc's own
+best-practice lesson (never attach a rejected/prior generation — attach
+the concept art and start fresh).
+
+New identity details from the user, not in the old doc below:
+- She has an **adult, voluptuous build** — full thighs and bust, not the
+  lean/young-teen proportions the rest of this session's cast has.
+- Her **horns read as mechanical receivers/antennae**, not purely organic.
+- **The padding in her clothing is what lets her hover slightly** — a
+  simpler in-fiction mechanism than the old doc's "ritualization is
+  eating her from the top down" explanation, though both can coexist.
+- **Hooves and eyelashes should be clearly visible.**
+- Her eyes have **horizontal, rectangular "minus-sign" pupils**, like a
+  real sheep/goat's.
+- The weapon, its wires, and her hair/wool all need to be **hyper-
+  detailed**, not simplified — this is the opposite instruction from the
+  old sprite-legibility budget below, and that's fine, this art isn't
+  being packed down to 90px.
+- **The weapon's weight should crack the ground** directly beneath where
+  it rests — the one deliberate, scoped exception to this session's
+  usual plain-white-background rule; nothing else about the background
+  changes.
+- Her current clothes read as "kinda basic" and want a light rework, not
+  a full redesign.
+
+---
+
 # Angi — ritualized form
 
 Her design is not being invented. Almost all of it is already written into
