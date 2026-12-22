@@ -1,0 +1,84 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is DAHLIA — her current art is drawn in an old chibi-mascot
+convention the rest of the cast has moved past; this prompt corrects that
+while keeping everything that makes her identifiably her: take her face,
+hair, skin tone and clothing colours from it.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine
+line weight that varies along its run, two-step hard-edged cel shading,
+hard narrow speculars on metal/glass. Do NOT copy their build,
+proportions, clothing or colours.
+
+=============================================================================
+0. BUILD
+=============================================================================
+Same young-teen age bracket as the rest of the party, real proportions,
+NOT chibi — a similar build and head-to-body ratio to IMAGE B (Vergil),
+just her own face and colouring.
+
+=============================================================================
+1. HER FACE AND HAIR
+=============================================================================
+Red, wavy hair, per IMAGE A. Calm, composed, measured expression — not
+smiling broadly, not alarmed. She reads as exact and unshaken, someone
+who has already worked out what happens next.
+
+=============================================================================
+2. HER CLOTHES
+=============================================================================
+An open, pale/white hoodie-jacket over dark pants and boots, per IMAGE
+A's colouring. Clean, not battle-worn — she is protected by her team,
+not a front-line fighter.
+
+=============================================================================
+3. CINDER BLADE — SMOLDERING, NOT IGNITED
+=============================================================================
+A single-edged dagger or short blade, sheathed or held low and
+undramatic. Along its edge, a faint ember-orange glow sits just under
+the surface of the metal — smoldering, not an open flame. This is
+"a Pyrelite still waiting to fully light," not yet triggered.
+
+=============================================================================
+4. OBELITH CORE OS — A SMALL PRISM CORE
+=============================================================================
+A small, semi-transparent crystalline/prism-faceted core device, worn or
+carried at her hip or chest — not a weapon, a small computing/sight
+core. Light catches and splits faintly across its facets.
+
+=============================================================================
+5. ANGEL CITY KNIFE — A SMALL BUTTERFLY KNIFE
+=============================================================================
+A small folding butterfly knife, closed, carried at her belt — secondary
+and easy to miss at a glance, not drawn or in use.
+
+=============================================================================
+6. POSE
+=============================================================================
+Standing square to the viewer, both feet planted, weight even, calm and
+still. Not a combat stance — composed, exact, watching.
+
+=============================================================================
+7. COLOUR
+=============================================================================
+Red hair. Pale/white jacket. Dark pants and boots. Ember-orange glow on
+Cinder Blade's edge only. Pale, faintly prismatic colour-splitting on the
+Obelith Core only. Orange (`#f08a3a`) as her signature accent, used
+sparingly elsewhere (a trim detail, a small accent).
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
+- DO NOT ignite Cinder Blade into an open flame — smoldering ember glow
+  only, per section 3.
+- DO NOT draw GRAV-AMP PROTO V1 or DESERT WAVE in this image — only
+  Cinder Blade, Obelith Core OS, and the Angel City Knife appear.
+- DO NOT draw the butterfly knife open/in use.
+- DO NOT give her a combat-ready or alarmed expression — calm and
+  composed throughout.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout (the two named small glows
+  are the exceptions).
+- DO NOT write readable text anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.
