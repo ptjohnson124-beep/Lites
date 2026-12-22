@@ -67,4 +67,30 @@ several guesses from the first pass:
   visible strap, a small teardrop earring, his easy grin.
 - Same general young-teen cast bracket as the rest of the party (no
   evidence either way in the tracker, defaulting to the house norm this
-  session has used for everyone without a stated adult build).
+  session has used for everyone without a stated adult build) — but
+  notably SMALL/SHORT, not Vergil-scale (Vergil is the cast's tallest
+  child elsewhere in these docs, so using him as Ziggy's size target was
+  a mistake).
+
+## Added lore, from the user directly
+- **His full name**: Ziggy **Hemipterolala** — a last name built on
+  "Hemiptera," the true-bug insect order. Matches the project's pattern
+  of thematically-loaded names.
+- **Origin: experimented on at "Engene Inc."** — a company, logo
+  unspecified beyond "it should have one." His insect nature (antennae,
+  kept insects, Molt-Shell) traces back to this, not an unexplained
+  mutation.
+- **He carries a lab ID badge from Engene Inc on his satchel** — his own
+  face, his last name, a blood splotch, and the company logo. This is
+  the one deliberate exception to the house "no readable text" rule used
+  everywhere else this session — flagged to the user that small legible
+  text/logos are a known weak spot for image generators and may need a
+  dedicated redo pass.
+- **His default demeanor is a daze**, not just "distracted" — most of
+  the time he's looking down at centipedes crawling on his own hands,
+  which is the actual cause of his unfocused gaze, not a vague
+  stylistic choice.
+- **Footwear note for the whole cast going forward**: the user flagged
+  that recent base-sprite redos have defaulted to similar heavy buckled
+  boots repeatedly. Vary footwear per character from here on rather than
+  reusing the same boot design.

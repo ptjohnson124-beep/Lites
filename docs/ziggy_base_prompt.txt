@@ -3,10 +3,10 @@ on a pure white background. One figure only.
 
 IMAGE A is ZIGGY — his real design. Take his face, hair and build from
 it.
-IMAGE B is a first take on him that got his CLOTHES AND SATCHEL right —
-use it ONLY for the jacket's cut/toggle closures, the cross-body strap,
-and the small satchel bag at his hip. Do NOT copy its pose, expression,
-antennae, or insect placement — those are all corrected below.
+IMAGE B is a prior take that got his CLOTHES AND SATCHEL right — use it
+ONLY for the jacket's cut/toggle closures, the cross-body strap, and the
+small satchel bag at his hip. Do NOT copy its pose, hands-in-pockets,
+expression, antennae, boots, or insect placement — all corrected below.
 IMAGE C is VERGIL and IMAGE D is YAVIEL — RENDERING TARGET ONLY: fine
 line weight that varies along its run, two-step hard-edged cel shading,
 hard narrow speculars on metal/glass. Do NOT copy their build,
@@ -18,30 +18,29 @@ pillbug-type beetle and an ornate gold jewelled beetle. Use them for
 shape and colour only, at a much smaller, real-insect scale.
 IMAGE H is a mantis — use it for the shape of the FLYING mantis in
 section 5, not a landed one.
-IMAGE I is a blue metallic beetle — use it for the shape and colour of a
-second FLYING insect in section 5, positioned higher up, above him
-rather than beside his head.
+IMAGE I is a blue metallic beetle — use it for the shape, colour AND the
+small lightning/electric effect around it, flying above him per
+section 5.
 
 =============================================================================
-0. BUILD
+0. BUILD — SMALL, NOT VERGIL-SCALE
 =============================================================================
-Same young-teen age bracket as the rest of the party, real proportions,
-NOT chibi — a similar build and head-to-body ratio to IMAGE C (Vergil),
-just his own face and colouring.
+Young-teen age bracket, real proportions, NOT chibi, but notably SMALL
+and SHORT — one of the smaller builds in the cast, not matching IMAGE C
+(Vergil)'s height, just his line/shading style.
 
 =============================================================================
-1. HIS FACE, EXPRESSION AND GAZE
+1. HIS FACE, MOUTH AND DAZED EXPRESSION
 =============================================================================
 Dark navy-blue, messy hair. One eye is covered by a flat diamond-shaped
 patch with a drawn eye-and-spiral design printed on its surface. His
 other, real eye is visible and carries its own spiral pattern in the
-iris. An easy, playful grin. A small teardrop earring on one ear.
+iris. A small teardrop earring on one ear. His mouth is slightly
+parted/gapped, not a closed grin.
 
-He is NOT looking at the viewer. His gaze is cast slightly to one side
-or upward, as if something off-frame just caught his attention — he
-struggles to hold focus on any one thing, and his face should read that
-way: pleasant and unguarded, but visibly distracted, not posed or
-composed for a portrait.
+He is in a DAZE — his gaze is tilted down toward his own hands (section
+3), unfocused and absent, as if he's only half-present. Not alarmed, not
+smiling broadly — a quiet, spaced-out half-attention.
 
 =============================================================================
 2. SUBTLE INSECT FEATURES ON HIS OWN BODY
@@ -49,110 +48,111 @@ composed for a portrait.
 He should read as fundamentally human, but with a few small, unmistakably
 non-human details, kept restrained rather than overwhelming:
   - A faint, fine network of segmented, chitin-like texture is visible
-    at his knuckles and along the sides of his neck — subtle enough to
-    look like skin at a glance, but clearly not ordinary human skin up
-    close.
+    at his knuckles and along the sides of his neck.
   - The whites of his eyes carry the faintest multi-facet sheen, like a
-    very slight compound-eye glint, without changing their basic human
-    shape or his pupils.
-These are quiet details, not a transformation — he still looks like a
-boy, just an uncanny one.
+    very slight compound-eye glint.
+These are quiet details, not a transformation.
 
 =============================================================================
-3. HIS CLOTHES AND SATCHEL
+3. HIS HANDS — OUT, WITH CENTIPEDES ON THEM
+=============================================================================
+Both hands are out in front of him or at chest height, NOT in his
+pockets. A couple of small centipedes crawl on his hands/fingers, and
+his downward, dazed gaze (section 1) is directed at them — this is what
+he's actually looking at.
+
+=============================================================================
+4. HIS CLOTHES, SATCHEL AND LAB BADGE
 =============================================================================
 Per IMAGE B: a dark jacket with toggle closures, a cross-body strap, and
-a small satchel/bag riding at his hip on that strap. The satchel is
-partly open or has a visible flap, and a few small insect-collecting
-items peek out of it — a specimen jar, a small net handle — nothing with
-readable text or labels.
+a small satchel/bag at his hip. A few small insect-collecting items peek
+out of the satchel (a specimen jar, a small net handle), no readable
+text on those.
+
+A small ID BADGE hangs from the satchel strap — this one item DOES carry
+readable content: a small printed photo of his face, the name
+"HEMIPTEROLALA", a small company logo for "ENGENE INC", and a dark blood
+splotch/stain across part of it. This is the one deliberate exception to
+having no readable text anywhere else in the image.
+
+Footwear: simple low lace-up boots or shoes — NOT the heavy buckled
+combat-boot style.
 
 =============================================================================
-4. THE CENTIPEDE — HIS CHOKER
+5. HIS CHOKER AND KEPT INSECTS
 =============================================================================
 A real, small, segmented centipede is wrapped around his throat in place
-of a choker or collar — an actual small centipede he keeps there, calm
-and still.
+of a choker/collar, separate from the ones on his hands (section 3).
 
-=============================================================================
-5. HIS KEPT INSECTS — FIVE, NOT ALL RESTING
-=============================================================================
-He keeps five small insects, each distinct, small in scale, and clearly
-visible — do not drop or merge any of them:
+He also keeps:
   - A single small moth resting on his shoulder or collar, pale wings,
     calm and still. No reference image; keep it plain and generic.
   - One small iridescent pillbug-type beetle tucked into his hair, per
-    IMAGE F's shape and colouring, shrunk to a real insect's scale. This
-    one must actually be visible and distinguishable from the gold
-    beetle below — do not let them blend together or drop one.
+    IMAGE F's shape and colouring, shrunk to a real insect's scale.
   - One small ornate gold jewelled beetle tucked into his hair on the
     other side, per IMAGE G's shape and colouring, shrunk to a real
     insect's scale.
-  - One small green mantis, per IMAGE H's shape — this one is NOT
-    perched or landed. It is caught MID-FLIGHT close beside his head or
-    shoulder, wings open, a short distance off his body rather than
-    resting on him.
+  - One small green mantis, per IMAGE H's shape, caught MID-FLIGHT close
+    beside his head or shoulder, wings open, not landed.
   - One small blue metallic beetle, per IMAGE I's shape and colouring,
-    also NOT perched — caught mid-flight ABOVE him, higher up than the
-    mantis, wings open, clearly up and away from his body rather than
-    sharing the mantis's airspace beside his head.
-All five read as calm, tended, and clearly cared for — not swarming or
-menacing — and each is clearly distinguishable from the others.
+    flying ABOVE him, higher up than the mantis, with a small, clearly
+    visible crackle of lightning/electric energy around it, matching
+    IMAGE I's own effect.
+All of these read as calm and clearly cared for, each distinguishable
+from the others, none swarming or menacing.
 
 =============================================================================
-6. HIS ANTENNAE, WITH A FAINT ELECTROMAGNETIC ARC
+6. HIS ANTENNAE, WITH A CLEARLY VISIBLE ELECTROMAGNETIC ARC
 =============================================================================
 A pair of curved antennae grow from the top of his head, matching IMAGE
 E's curved shape, recoloured to his own dark navy/green scheme. Between
-the two antenna tips, add a very small, faint arc of pale green
-electromagnetic energy — thin and subtle, like a tiny signal discharge,
-not a bright or dramatic effect.
+the two antenna tips, a clearly visible arc of pale green electromagnetic
+energy — small in physical size, but crisp and legible, not washed out
+or barely-there this time.
 
 =============================================================================
 7. MOLT-SHELL — PARTIAL INSECT-CARAPACE PLATING
 =============================================================================
 A patch of segmented, insect-carapace-like plating on one shoulder or
-forearm — a few overlapping curved plates, a little cracked and flaking
-at the edges, like something recently shed that's still regrowing. Not a
-full suit of armour, matte and organic rather than shiny metal.
+forearm — a few overlapping curved plates, cracked and flaking at the
+edges. Matte and organic, not shiny metal.
 
 =============================================================================
 8. POSE
 =============================================================================
-Standing square to the viewer in body/shoulders, relaxed and easy,
-weight even, hands loosely at his sides or in his pockets, not a
-combat-ready stance. His head/gaze may turn slightly per section 1, but
-his shoulders and feet stay square to the viewer.
+Standing square to the viewer, shoulders and feet level, weight even.
+Both hands out per section 3, head tilted slightly down toward them.
+Not a combat-ready stance.
 
 =============================================================================
 9. COLOUR
 =============================================================================
-Dark navy-blue hair and antennae. Dark jacket. The centipede in muted
+Dark navy-blue hair and antennae. Dark jacket. The centipedes in muted
 natural dark tones. The moth pale and soft. The pillbug, gold beetle,
-mantis and blue beetle each keep their own reference colouring (F, G, H,
-I) but at small scale. Molt-Shell plating in a muted, organic tone. Pale
-green (`#6fce88`) as his signature accent — the antenna arc, a jacket
-detail, or similar — used sparingly.
+mantis and blue beetle keep their own reference colouring (F, G, H, I)
+at small scale. Molt-Shell plating in a muted, organic tone. Pale green
+(`#6fce88`) as his signature accent.
 
 =============================================================================
 REFUSALS
 =============================================================================
-- DO NOT draw him chibi, as a mascot, or with a big head and a tiny body.
-- DO NOT have him looking directly at the viewer — gaze cast aside, per
-  section 1.
-- DO NOT make his insect-like body features (section 2) obvious or
-  grotesque — subtle, human-passing at a glance.
-- DO NOT draw a plain chain or fabric choker — it is the centipede.
-- DO NOT drop, merge, or omit any of the five kept insects — all five
-  must be clearly visible and distinguishable.
-- DO NOT land the mantis or the blue beetle on him — both are flying,
-  at different heights, per section 5.
-- DO NOT copy anything from IMAGE E besides the antenna shape.
-- DO NOT make the electromagnetic arc bright, large, or dramatic — small
-  and faint.
-- DO NOT make the Molt-Shell plating a full suit of armour or shiny
-  metal.
+- DO NOT draw him chibi, or at Vergil's height — small and short.
+- DO NOT put his hands in his pockets — out, with centipedes on them.
+- DO NOT draw a closed-mouth grin — mouth slightly parted.
+- DO NOT have him looking at the viewer or into open space — gaze down
+  at his own hands.
+- DO NOT make his insect-like body features obvious or grotesque.
+- DO NOT make the antenna arc barely visible — crisp and legible this
+  time, per section 6.
+- DO NOT drop, merge, or omit any of the five kept insects, or the hand-
+  centipedes, or the throat-centipede.
+- DO NOT land the mantis or the blue beetle — both fly, at different
+  heights.
+- DO NOT omit the blue beetle's lightning/electric effect.
+- DO NOT give him the same heavy buckled combat boots as other cast
+  redos — simple low lace-ups instead.
+- DO NOT write readable text anywhere EXCEPT the lab badge in section 4
+  — that one item is the sole exception.
 - DO NOT use gradients, airbrushing, glow blur or painterly rendering —
   flat cel shading with hard edges throughout.
-- DO NOT write readable text anywhere.
 - DO NOT add a background, a shadow, a ground line or a border.
