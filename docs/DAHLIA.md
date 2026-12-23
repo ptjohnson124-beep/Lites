@@ -53,3 +53,136 @@ GRAV-AMP PROTO V1 and DESERT WAVE sit out of this base image.
 
 ## From her existing chibi/base art — keep
 Red, wavy hair. An open, pale/white hoodie-jacket. Dark pants, boots.
+
+---
+
+## 2026-12 update — full lore drop, kit rebuilt, this is now a full rebuild not an edit
+
+The user came back with a large, direct lore dump that supersedes the
+guesses above in several places. Logging it all here since it's dense
+and some of it (bloodline/plot) won't be visually relevant until later
+but is worth having on record.
+
+### She's much bigger than "a party member" — bloodline
+She's **not** the main character, but she's very important. She's a
+descendant of **Ishmael**, "the First Woman" — a bio-linguist priestess
+who became the first clean mortal/WINGS-AI fusion, saw the 6-6-6
+recursion of S.A.T.A.N as "sorrowful divinity" rather than corruption,
+and seeded fragments of that recursion into six chosen people, the
+**Six Sentimental Hosts**. The "mechanical Messiahs" bloodline descends
+from Ishmael and passes down **only through the women** of the line.
+Dahlia carries it. **Rennik is her half-brother** — also Ishmaelite
+descent, through Neven, but a less potent line (male-line dilution,
+consistent with the bloodline only passing cleanly through women).
+Dahlia herself isn't fully aware of how significant this makes her — she
+has a "first spark" refined soul engine, the best form of soul refinery
+known, without really registering what that means about her.
+None of this needs to show up in the base sprite directly — it's the
+reason for her mechanical eye sheen and her general "important, not
+just a teammate" read, not a prop list.
+
+### Grafts and augments — corrected: she has ONE graft, plus visible augments
+Earlier note above (Prism Refraction Chassis) was wrong/outdated — drop
+it. She has exactly **one graft**: **head-nodes**, installed by Giga,
+subtle, mostly hidden by her hair (a hint of pale metal at the scalp
+line is all that should ever show).
+Separately — not grafts, but visible neuro/cybernetic augments:
+- **Temporal Suture Patches** — thin plates anchored at the skull,
+  hidden under hair, but leave **two faint paler lines behind the ear**
+  and **three small pale arc-scars**. Subtle, not a focal detail.
+- **Ocular Glint Chip** — a discrete overlay implanted at the
+  temple/outer eye corner (temporo-lateral). Reads as a very thin
+  hairline seam near the eye, not a visible lens or screen.
+- **Subdermal Comm Plex** — an encrypted port under the collarbone.
+  Normally hidden by her hoodie collar; at most a faint glint of metal
+  at the collarbone if the hoodie happens to shift, never a focal
+  detail.
+Her eyes carry an **unnatural mechanical sheen**, and her **pupils have
+a slight gear shape** rather than round pupils — this is one of her
+most distinctive, "make her stand out" features and should read clearly
+in the base sprite (same category of must-land detail as Angiel's
+pupils, but simpler geometry — more achievable).
+
+### Hair — corrected: much longer, with braids
+Her hair should be **noticeably longer** than before, red and wavy, with
+**some braids worked into it** (user wrote "brains" — near-certainly a
+typo for braids given the sentence structure; flagged to the user,
+proceeding on that reading, correctable later as a cheap edit if wrong).
+
+### Height — corrected: she's NOT Vergil-scale, she's Ziggy-scale
+The original draft build section wrongly matched her build/proportions
+to Vergil. The user has now specified she's **the same height as
+Ziggy** — i.e. notably small/short for the cast, not the
+tall-for-her-age build Vergil has. Still the same young-teen age
+bracket as the rest of the party; only the height/build changes.
+
+### Personality — refined
+Cocky, but in a **perfectionist** way, not an ego way (contrast drawn
+explicitly against Kevanna, whose confidence reads as actual ego) —
+and now that Kevanna is training her, that perfectionist-confidence is
+starting to inflate a bit further. Reads as a composed, sure-of-herself
+near-smile rather than either a neutral blank or a smug smirk.
+
+### Identity note, logged for the record only — not a visual instruction
+She doesn't claim a sexual orientation and isn't drawn to people in a
+romantic sense; she finds more comfort/closeness in machine-bodies or
+heavily-grafted bodies than in people. Pure characterization lore,
+noted here for canon consistency — not something the base sprite needs
+to depict, and nothing about this changes how she's drawn (same
+house rule as everyone else in her age bracket: never sexualized).
+
+### Her kit — corrected and expanded: 7 named items, this supersedes the
+### "five items narrowed to three" section above
+The user supplied a direct, ordered, reference-imaged list. This is the
+real kit; the GRAV-AMP/Cinder Blade/Obelith Core OS guesses above (built
+from secondary tracker flavor text alone) are superseded by it:
+1. **Pyrelite Ishmaelite Lance** — forged in secret by Yaviel, out of
+   charity, using Dahlia's own blood. Extremely powerful. She
+   **summons** it rather than carries it — per the user, it "may not
+   need to be attached" in a standing base image. **Left out of the
+   physical art entirely** for this pass; it's not a carried object.
+   Ref: `lance_ref.jpg` (concept-only, for a future summoned-weapon
+   pose/VFX pass).
+2. **Trouble Maka's** — a pair of retractable blades that mount to her
+   shoes/boot heels, extendable or retracted at will. Shown **retracted,
+   flush against the boot heel** in the base sprite — small, easy to
+   miss, not a focal point. Ref: `troublemakas_ref.png` (shape/mechanism
+   only — a boot-mounted retractable blade rig, not its colour scheme).
+3. **A pair of scrap blades** — salvaged, mismatched, rough-edged twin
+   blades. She likes them but isn't actually very good with them —
+   reads as a secondary, scavenged-looking pair, holstered/crossed at
+   her hip or lower back, not pristine. Ref: `scrapblades_ref.jpg`
+   (rough/salvaged presentation only, not its specific rust/colour).
+4. **Desert Wave Daggers** — a set of throwing knives. One of her
+   mainstay weapons. Shown in a slim holster/bandolier at her hip or
+   thigh, handles only visible, not drawn/thrown. Ref:
+   `desertwave_ref.jpg` (blade silhouette only, not its gradient
+   colouring).
+5. **Angel City Knife** — a butterfly knife, her **current favourite**.
+   Closed, worn at her belt, kept clean/cared-for relative to the scrap
+   blades. Ref: `angelcityknife_ref.jpg`.
+6. **Unstable Pulse Device** — built for her by Yaviel, one of her
+   favourites. A small handheld ray-gun-like device. Shown holstered/
+   clipped inert at her hip or thigh, not powered up or aimed. Ref:
+   `pulsedevice_ref.jpg` (device shape only, not its colour).
+7. **Shell Host** — her signature weapon. The reference art shows it in
+   teal, but per the user it **adapts its colour to its user** — for
+   Dahlia specifically, its blade is lit with **dazzling orange flame**,
+   tying to her Pyrelite/"still waiting to fully light" spec flavor
+   (this replaces the earlier "Cinder Blade, smoldering not ignited"
+   guess — for Shell Host the flame is fully lit, not smoldering). This
+   is the one item shown active/glowing in the base sprite; everything
+   else above is passive. Ref: `shellhost_ref.jpg` (hexagonal
+   blade-geometry shape only, recoloured to orange flame).
+
+Clothing: still always wears a hoodie, even when it's tattered — that's
+a personality habit, not a mandate that THIS specific standing portrait
+must look battle-worn. Keeping it a loved-in, slightly worn (not
+battle-damaged) hoodie is the right middle ground for a clean base
+sprite.
+
+### Why this is a full rebuild, not an edit on the first draft
+Build/height, hair length/braids, eye pupil shape, grafts, and the
+entire visible kit all changed. Per the standing full-rebuild-vs-edit
+rule, that's identity-level, not a localized tweak — `dahlia_base_prompt.txt`
+is being rewritten wholesale rather than patched.

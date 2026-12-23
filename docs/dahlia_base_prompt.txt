@@ -3,82 +3,136 @@ on a pure white background. One figure only.
 
 IMAGE A is DAHLIA — her current art is drawn in an old chibi-mascot
 convention the rest of the cast has moved past; this prompt corrects that
-while keeping everything that makes her identifiably her: take her face,
-hair, skin tone and clothing colours from it.
-IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine
+while keeping everything that makes her identifiably her: take her face
+shape, skin tone, and hoodie/pants/boots colouring from it.
+IMAGE B is ZIGGY — BUILD/HEIGHT REFERENCE ONLY: Dahlia is the same
+notably small/short height and proportions as Ziggy. Do NOT copy his
+face, clothes, colours, or any of his own items.
+IMAGE C is VERGIL and IMAGE D is YAVIEL — RENDERING TARGET ONLY: fine
 line weight that varies along its run, two-step hard-edged cel shading,
 hard narrow speculars on metal/glass. Do NOT copy their build,
 proportions, clothing or colours.
+IMAGE E (troublemakas_ref), IMAGE F (scrapblades_ref), IMAGE G
+(desertwave_ref), IMAGE H (angelcityknife_ref), IMAGE I (pulsedevice_ref),
+IMAGE J (shellhost_ref) are SHAPE REFERENCES ONLY, one per item below —
+take only each item's physical form/mechanism from its image, nothing
+about its colour, material finish, or background.
 
 =============================================================================
 0. BUILD
 =============================================================================
 Same young-teen age bracket as the rest of the party, real proportions,
-NOT chibi — a similar build and head-to-body ratio to IMAGE B (Vergil),
-just her own face and colouring.
+NOT chibi — notably small/short, matching IMAGE B (Ziggy)'s height and
+head-to-body ratio, just her own face and colouring.
 
 =============================================================================
-1. HER FACE AND HAIR
+1. HER FACE, EYES, AND HAIR
 =============================================================================
-Red, wavy hair, per IMAGE A. Calm, composed, measured expression — not
-smiling broadly, not alarmed. She reads as exact and unshaken, someone
-who has already worked out what happens next.
+Red, wavy hair — noticeably LONG (past the shoulders), with a few
+visible braids worked into it. Her eyes have an unnatural mechanical
+sheen, and her pupils are a distinct, slight GEAR shape rather than
+round — this detail must read clearly, it's one of her most
+identifying features. Expression: composed, sure of herself, a faint
+confident near-smile — perfectionist-cocky, not arrogant, not smiling
+broadly, not alarmed. She reads as exact and unshaken, someone who has
+already worked out what happens next.
+
+Subtle, easy-to-miss cybernetic details (none of these should be a
+focal point of the image):
+- A hint of pale metal peeking through her hair near the scalp (a
+  hidden head-node graft).
+- Two faint, thin pale lines behind one ear, with three tiny pale
+  arc-shaped scars nearby.
+- A very thin hairline seam near the outer corner of one eye.
 
 =============================================================================
 2. HER CLOTHES
 =============================================================================
-An open, pale/white hoodie-jacket over dark pants and boots, per IMAGE
-A's colouring. Clean, not battle-worn — she is protected by her team,
-not a front-line fighter.
+An open, pale/white hoodie-jacket (loved-in and a little worn, not
+battle-damaged) over dark pants and boots, per IMAGE A's colouring. She
+is protected by her team, not a front-line fighter — nothing about her
+should read combat-ready.
 
 =============================================================================
-3. CINDER BLADE — SMOLDERING, NOT IGNITED
+3. TROUBLE MAKA'S — RETRACTED, AT HER BOOT HEELS
 =============================================================================
-A single-edged dagger or short blade, sheathed or held low and
-undramatic. Along its edge, a faint ember-orange glow sits just under
-the surface of the metal — smoldering, not an open flame. This is
-"a Pyrelite still waiting to fully light," not yet triggered.
+Per IMAGE E's mechanism only: a small retractable blade rig mounted to
+each boot heel, shown fully RETRACTED/flush — easy to miss, not a focal
+point.
 
 =============================================================================
-4. OBELITH CORE OS — A SMALL PRISM CORE
+4. A PAIR OF SCRAP BLADES — HOLSTERED, ROUGH/SALVAGED
 =============================================================================
-A small, semi-transparent crystalline/prism-faceted core device, worn or
-carried at her hip or chest — not a weapon, a small computing/sight
-core. Light catches and splits faintly across its facets.
+Per IMAGE F's presentation only: a mismatched, rough-edged pair of
+salvaged blades, sheathed and crossed at her hip or lower back. They
+should read as scavenged and not pristine — secondary gear, not a
+primary weapon.
 
 =============================================================================
-5. ANGEL CITY KNIFE — A SMALL BUTTERFLY KNIFE
+5. DESERT WAVE DAGGERS — HOLSTERED THROWING KNIVES
 =============================================================================
-A small folding butterfly knife, closed, carried at her belt — secondary
-and easy to miss at a glance, not drawn or in use.
+Per IMAGE G's blade silhouette only: a small set of throwing knives in a
+slim holster/bandolier at her hip or thigh — handles visible, not
+drawn or in use.
 
 =============================================================================
-6. POSE
+6. ANGEL CITY KNIFE — HER FAVOURITE, CLOSED AT HER BELT
+=============================================================================
+Per IMAGE H: a small folding butterfly knife, closed, worn at her belt —
+kept visibly cleaner/better-cared-for than the scrap blades, but still
+secondary and not drawn/in use.
+
+=============================================================================
+7. UNSTABLE PULSE DEVICE — HOLSTERED, INERT
+=============================================================================
+Per IMAGE I's device shape only: a small handheld ray-gun-like device,
+holstered/clipped at her hip or thigh, powered down — not aimed, not
+glowing.
+
+=============================================================================
+8. SHELL HOST — HER SIGNATURE WEAPON, ACTIVE AND GLOWING
+=============================================================================
+Per IMAGE J's hexagonal blade geometry only (NOT its teal colour — it
+adapts its colour to its user, and for Dahlia it burns orange): a blade
+held low/sheathed-but-visible or slung at her side, its edge wreathed in
+dazzling ORANGE flame. This is the one active/glowing item on her —
+everything above this section is passive/inert.
+
+=============================================================================
+9. POSE
 =============================================================================
 Standing square to the viewer, both feet planted, weight even, calm and
 still. Not a combat stance — composed, exact, watching.
 
 =============================================================================
-7. COLOUR
+10. COLOUR
 =============================================================================
-Red hair. Pale/white jacket. Dark pants and boots. Ember-orange glow on
-Cinder Blade's edge only. Pale, faintly prismatic colour-splitting on the
-Obelith Core only. Orange (`#f08a3a`) as her signature accent, used
-sparingly elsewhere (a trim detail, a small accent).
+Long red hair with braids. Pale/white jacket. Dark pants and boots.
+Dazzling orange flame on Shell Host only. Orange (`#f08a3a`) as her
+signature accent, used sparingly elsewhere (a trim detail, a small
+accent). Everything else (Trouble Maka's, scrap blades, Desert Wave
+Daggers, Angel City Knife, Unstable Pulse Device) in muted, worn
+metal/gear tones — none of them glow or compete with Shell Host.
 
 =============================================================================
 REFUSALS
 =============================================================================
 - DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
-- DO NOT ignite Cinder Blade into an open flame — smoldering ember glow
-  only, per section 3.
-- DO NOT draw GRAV-AMP PROTO V1 or DESERT WAVE in this image — only
-  Cinder Blade, Obelith Core OS, and the Angel City Knife appear.
-- DO NOT draw the butterfly knife open/in use.
-- DO NOT give her a combat-ready or alarmed expression — calm and
-  composed throughout.
+- DO NOT match her height/build to IMAGE C (Vergil) — she is
+  Ziggy-scale, small/short, per section 0.
+- DO NOT draw the Pyrelite Ishmaelite Lance — it's a summoned weapon,
+  not carried, and does not appear in this image.
+- DO NOT draw GRAV-AMP PROTO V1 or OBELITH CORE OS — they are not part
+  of this pass.
+- DO NOT draw any item except Shell Host glowing or lit — all other
+  items are inert/retracted/sheathed.
+- DO NOT draw the butterfly knife, Trouble Maka's, or Desert Wave
+  Daggers open/extended/in use.
+- DO NOT give her round pupils — gear-shaped pupils only, per section 1.
+- DO NOT give her a combat-ready or alarmed expression — composed and
+  quietly confident throughout.
 - DO NOT use gradients, airbrushing, glow blur or painterly rendering —
-  flat cel shading with hard edges throughout (the two named small glows
-  are the exceptions).
+  flat cel shading with hard edges throughout (Shell Host's flame is the
+  one exception).
 - DO NOT write readable text anywhere.
 - DO NOT add a background, a shadow, a ground line or a border.
