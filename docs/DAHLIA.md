@@ -52,7 +52,9 @@ identity:
 GRAV-AMP PROTO V1 and DESERT WAVE sit out of this base image.
 
 ## From her existing chibi/base art — keep
-Red, wavy hair. An open, pale/white hoodie-jacket. Dark pants, boots.
+Red, wavy hair. A white **pullover** hoodie, closed front, kangaroo pocket
+(this line used to say "open hoodie-jacket"; that was a misread, see take 1
+below). Charcoal cargo trousers.
 
 ---
 
@@ -144,9 +146,9 @@ from secondary tracker flavor text alone) are superseded by it:
    Ref: `lance_ref.jpg` (concept-only, for a future summoned-weapon
    pose/VFX pass).
 2. **Trouble Maka's** — a pair of retractable blades that mount to her
-   shoes/boot heels, extendable or retracted at will. Shown **retracted,
-   flush against the boot heel** in the base sprite — small, easy to
-   miss, not a focal point. Ref: `troublemakas_ref.png` (shape/mechanism
+   shoes, extendable or retracted at will. The blade flips up out of a
+   metal cap on the **toe** (an earlier version of this line said heel,
+   which was wrong). Ref: `troublemakas_ref.png` (shape/mechanism
    only — a boot-mounted retractable blade rig, not its colour scheme).
 3. **A pair of scrap blades** — salvaged, mismatched, rough-edged twin
    blades. She likes them but isn't actually very good with them —
@@ -186,3 +188,37 @@ Build/height, hair length/braids, eye pupil shape, grafts, and the
 entire visible kit all changed. Per the standing full-rebuild-vs-edit
 rule, that's identity-level, not a localized tweak — `dahlia_base_prompt.txt`
 is being rewritten wholesale rather than patched.
+
+---
+
+## Take 1 — rejected, and why
+`sprites/dahlia/ref/dahlia_base_take1.png`. Most of the misses trace back to
+the brief, not the generator.
+
+| fault | cause | fix in the v2 prompt |
+|---|---|---|
+| Reads taller than the cast | Measures **6.3 heads**. Ziggy is **5.3**, Vergil 6.0, Xaim 6.6. "Ziggy's height" gave no number | States five and a quarter heads and short legs |
+| Zip jacket, not a hoodie | Prompt said "open hoodie-jacket" | Closed pullover, from `assets/dahlia_apose.png` |
+| Blank face | Prompt asked for "composed, faint near-smile" | Lopsided toothy smirk and angled brows, from her own idle sheet |
+| Stiff stance | Prompt refused a combat stance | Low dagger stance, from her own idle sheet |
+| Blaster looked like a camcorder | Prompt said "shape only, nothing about its colour" and "inert" | Copy shape and colours, with its parts listed |
+| Desert Wave and scrap blades unreadable | Prompt sheathed and holstered them | Bare blades, each with its own clear space |
+| Head graft obvious | Prompt asked for "a hint of metal" | Not mentioned; hair covers it |
+| Gear pupils lumpy and uneven | Text only, no reference | Drawn guide, `v2_C_gear_eyes.png`: six teeth, both eyes identical |
+| Heavy buckled boots again | Broke the cast-wide footwear note | High-top sneakers |
+
+**Look in `assets/` first.** Take 1 was briefed from a 256 px bust sticker
+while a full-body reference (`assets/dahlia_reference.png`,
+`assets/dahlia_apose.png`) and dozens of animation sheets sat in the repo.
+Her idle (`assets/dahlia_idle_sheet.png`) already has the stance, the smirk
+and the Shell Host trailing in her back hand.
+
+## Hands, settled
+**Shell Host in the back hand, Angel City Knife in the front hand in a
+reverse grip** (user: "in back hand grip in her hand not holding the
+shell"). In her idle animation the front hand is empty, so the knife fills it.
+
+## Augments stay canon but are not drawn
+Head-nodes, suture lines, arc-scars, ocular chip and comm port are all under
+her hair or hoodie. Asking for them "subtly" is what put a stud in her
+parting.

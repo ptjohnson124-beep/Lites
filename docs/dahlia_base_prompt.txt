@@ -1,138 +1,162 @@
-A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
-on a pure white background. One figure only.
+A single full-body character illustration of one girl in a low dagger
+stance, on a pure white background. One figure only. Whole body in frame,
+including both shoes and every weapon tip.
 
-IMAGE A is DAHLIA — her current art is drawn in an old chibi-mascot
-convention the rest of the cast has moved past; this prompt corrects that
-while keeping everything that makes her identifiably her: take her face
-shape, skin tone, and hoodie/pants/boots colouring from it.
-IMAGE B is ZIGGY — BUILD/HEIGHT REFERENCE ONLY: Dahlia is the same
-notably small/short height and proportions as Ziggy. Do NOT copy his
-face, clothes, colours, or any of his own items.
-IMAGE C is VERGIL and IMAGE D is YAVIEL — RENDERING TARGET ONLY: fine
-line weight that varies along its run, two-step hard-edged cel shading,
-hard narrow speculars on metal/glass. Do NOT copy their build,
-proportions, clothing or colours.
-IMAGE E (troublemakas_ref), IMAGE F (scrapblades_ref), IMAGE G
-(desertwave_ref), IMAGE H (angelcityknife_ref), IMAGE I (pulsedevice_ref),
-IMAGE J (shellhost_ref) are SHAPE REFERENCES ONLY, one per item below —
-take only each item's physical form/mechanism from its image, nothing
-about its colour, material finish, or background.
-
-=============================================================================
-0. BUILD
-=============================================================================
-Same young-teen age bracket as the rest of the party, real proportions,
-NOT chibi — notably small/short, matching IMAGE B (Ziggy)'s height and
-head-to-body ratio, just her own face and colouring.
+WHAT EACH IMAGE IS FOR
+IMAGE A is DAHLIA — take her face, skin tone, hair colour, hoodie and
+  trousers from it. Not her stiff pose, and not her boots.
+IMAGE B is her POSE and her EXPRESSION only. Its big head and short body
+  are an old mascot style; do not copy those proportions.
+IMAGE C is HER EYES — copy the gear pupil from it exactly.
+IMAGE D is ZIGGY — the drawing style to match, and her body size. Not his
+  face, hair, clothes, insects or items.
+IMAGE E is the ANGEL CITY KNIFE. Take only the knife, not the hand.
+IMAGE F is the SHELL HOST, for its shape. Its teal becomes orange fire.
+IMAGE G is the PULSE BLASTER. Copy its shape AND its colours.
+IMAGE H is the DESERT WAVE knives. Copy their shape and colours.
+IMAGE I is the SCRAP BLADES. Copy their shape and colours.
+IMAGE J is the SHOE BLADES, shown closed, flipped open, and on their own.
 
 =============================================================================
-1. HER FACE, EYES, AND HAIR
+0. BODY SIZE — SHE IS SMALL
 =============================================================================
-Red, wavy hair — noticeably LONG (past the shoulders), with a few
-visible braids worked into it. Her eyes have an unnatural mechanical
-sheen, and her pupils are a distinct, slight GEAR shape rather than
-round — this detail must read clearly, it's one of her most
-identifying features. Expression: composed, sure of herself, a faint
-confident near-smile — perfectionist-cocky, not arrogant, not smiling
-broadly, not alarmed. She reads as exact and unshaken, someone who has
-already worked out what happens next.
-
-Subtle, easy-to-miss cybernetic details (none of these should be a
-focal point of the image):
-- A hint of pale metal peeking through her hair near the scalp (a
-  hidden head-node graft).
-- Two faint, thin pale lines behind one ear, with three tiny pale
-  arc-shaped scars nearby.
-- A very thin hairline seam near the outer corner of one eye.
+She is one of the smallest kids in the cast, exactly IMAGE D's size. Her
+standing height is five and a quarter of her own heads, no more. Short
+legs, no longer than half her height, narrow shoulders, small hands. Her
+hoodie is a size too big and her weapons look large next to her. She must
+NOT have the long legs of a tall teenager. Natural proportions, not a
+mascot.
 
 =============================================================================
-2. HER CLOTHES
+1. POSE — LOW DAGGER STANCE, READY TO MOVE
 =============================================================================
-An open, pale/white hoodie-jacket (loved-in and a little worn, not
-battle-damaged) over dark pants and boots, per IMAGE A's colouring. She
-is protected by her team, not a front-line fighter — nothing about her
-should read combat-ready.
+The stance in IMAGE B, but only slightly crouched instead of a deep lunge.
+Her body is turned three-quarters toward the RIGHT side of the picture and
+her face is turned to the viewer so both eyes are fully visible. Knees
+bent, feet wide apart, weight on the balls of her feet, back slightly
+hunched, chin a little down.
+
+Her BACK arm (left side of the picture) trails low behind her, holding the
+Shell Host in a normal grip, blade pointing down and away from her.
+
+Her FRONT arm (right side of the picture) is bent, fist raised at chest
+height in front of her, holding the Angel City Knife in a REVERSE GRIP:
+the blade comes out of the BOTTOM of her fist, on the little-finger side,
+and lies back along the underside of her forearm toward her elbow, sharp
+edge facing out. Four fingers wrapped round the handle, thumb resting on
+top of it. Relaxed and practised, like she does this all the time.
 
 =============================================================================
-3. TROUBLE MAKA'S — RETRACTED, AT HER BOOT HEELS
+2. FACE — COCKY, BECAUSE SHE KNOWS SHE'S EXACT
 =============================================================================
-Per IMAGE E's mechanism only: a small retractable blade rig mounted to
-each boot heel, shown fully RETRACTED/flush — easy to miss, not a focal
-point.
+The expression in IMAGE B: a lopsided smirk, one corner of her mouth pulled
+up high and showing a few teeth. Heavy red eyebrows angled down toward her
+nose, one slightly higher than the other. Eyes sharp, locked on the viewer.
+She has already worked out how this fight ends and is enjoying it.
+
+Her eyes are IMAGE C. Golden iris. The pupil is a small dark cog: SIX
+short square teeth, evenly spaced, with a round golden hole in the middle.
+Both eyes are identical, with clean geometric edges. One hard-edged pale
+streak crosses each iris like light on polished brass. Draw her eyes
+slightly large so the cogs stay crisp.
 
 =============================================================================
-4. A PAIR OF SCRAP BLADES — HOLSTERED, ROUGH/SALVAGED
+3. HAIR — VERY LONG, WITH REAL BRAIDWORK
 =============================================================================
-Per IMAGE F's presentation only: a mismatched, rough-edged pair of
-salvaged blades, sheathed and crossed at her hip or lower back. They
-should read as scavenged and not pristine — secondary gear, not a
-primary weapon.
+Deep red and wavy, loose hair reaching the backs of her knees, streaming
+behind her toward the LEFT side of the picture with the movement.
+The braids are a feature, not an afterthought:
+- Two thick three-strand braids frame her face and fall in front of her
+  shoulders, past her waist.
+- One wider, flatter fishtail braid runs through the loose hair behind her.
+- Four or five very thin braids are scattered through the rest.
+Every crossing in a braid is drawn: each strand overlaps the next, with
+its own shadow under the overlap and a few fine hair lines following its
+curve. Orange cord is woven through the two thick braids, and they are
+clasped with small brass rings and one tiny brass gear each. Loose wisps
+escape along their length.
+Her hair and forehead are otherwise bare. There is no metal on her head.
 
 =============================================================================
-5. DESERT WAVE DAGGERS — HOLSTERED THROWING KNIVES
+4. CLOTHES
 =============================================================================
-Per IMAGE G's blade silhouette only: a small set of throwing knives in a
-slim holster/bandolier at her hip or thigh — handles visible, not
-drawn or in use.
+A white PULLOVER HOODIE, as in IMAGE A: closed front with NO zip, one big
+front pocket, two drawstrings, hood down and bunched thick behind her neck.
+Oversized, sleeves pushed up slightly at the wrists. She has worn it to
+death: frayed hem and cuffs, a small tear at one elbow, two mismatched
+patches sewn on by hand with orange thread, a scorch mark on the cuff
+nearest the flaming blade. Orange tips on the drawstrings.
+Charcoal cargo trousers, loose, gathered at the ankle.
+Chunky high-top sneakers, scuffed grey and off-white with orange laces and
+thick soles. They are sneakers, not combat boots, and have no buckles.
 
 =============================================================================
-6. ANGEL CITY KNIFE — HER FAVOURITE, CLOSED AT HER BELT
+5. HER WEAPONS — EACH ONE FULLY VISIBLE AND EASY TO NAME
 =============================================================================
-Per IMAGE H: a small folding butterfly knife, closed, worn at her belt —
-kept visibly cleaner/better-cared-for than the scrap blades, but still
-secondary and not drawn/in use.
+Every weapon has its own clear space and is recognisable from its
+silhouette. None is hidden in a pouch, a sheath or behind her body.
+
+ANGEL CITY KNIFE (front hand, IMAGE E) — her favourite. A butterfly knife,
+open: long clip-point blade with a saw-toothed section on its spine and a
+groove down its length, pale rose-tinted steel. Its two slim handles are
+folded together inside her fist, with the engraved wing-shaped ends showing
+where the blade begins. Spotless and polished.
+
+SHELL HOST (back hand, IMAGE F) — a heavy dagger as long as her arm: grey
+mechanical grip with a finger ring, a split two-pronged blade patterned in
+hexagons with diamond cut-outs down the middle. The blade is black and
+glowing amber, and dazzling orange flames pour off its edges.
+
+PULSE BLASTER (front hip, IMAGE G) — built by Yaviel, a genius engineer,
+so it is the most intricate and best-made thing in the picture. It hangs
+from a wide shoulder strap at her front hip, pointing toward the RIGHT side
+of the picture into empty white space below her raised fist. Nearly as long
+as her torso. Reproduce IMAGE G faithfully:
+- the front is a ball of separate dark triangular armour plates, each with
+  a yellow window, FLOATING apart from each other, held by thin violet
+  beams coming from a violet ringed coil at the centre;
+- a rounded pale-grey body with worn paint, a side handle, and a pistol
+  grip with an orange trigger;
+- a small square control screen on top covered in orange, violet and blue
+  buttons, with a long thin aerial ending in a red ball;
+- the back is a clear tube of violet crystal ending in a big round yellow
+  lens.
+
+SCRAP BLADES (on her back, IMAGE I) — two bare machetes with no sheaths.
+Both blades rise from behind her shoulder on the RIGHT side of the picture,
+spread in a V against the white background, away from her hair. Rust-red
+steel, a chipped hazard-yellow strip bolted along each one, a jagged
+sawtooth edge, and a row of round holes near the hooked tip.
+
+DESERT WAVE (back thigh, IMAGE H) — three throwing knives on a flat open
+rack strapped to the outside of her back thigh, fanned like playing cards
+so each whole knife shows: ring at the end of the handle, finger grooves,
+broad curved blade. One blade is banded orange, coral and violet like a
+desert sunset, one is white, one is grey with a red dash pattern.
+
+SHOE BLADES (both shoes, IMAGE J) — on the front shoe the blade has flipped
+open: a curved white-steel blade with a red mount standing up from a metal
+cap on the TOE. On the back shoe it is closed inside the same metal cap.
 
 =============================================================================
-7. UNSTABLE PULSE DEVICE — HOLSTERED, INERT
+6. STYLE
 =============================================================================
-Per IMAGE I's device shape only: a small handheld ray-gun-like device,
-holstered/clipped at her hip or thigh, powered down — not aimed, not
-glowing.
+Match IMAGE D: fine dark outlines that vary in weight, flat cel shading in
+two hard-edged steps, small hard highlights on metal and glass, dense crisp
+detail on the braids and weapons. Redraw every reference in this style,
+even the photographic ones. Colours: deep red hair, white hoodie, charcoal
+trousers, with orange (#f08a3a) as her accent. The Shell Host is the
+brightest thing in the picture.
 
 =============================================================================
-8. SHELL HOST — HER SIGNATURE WEAPON, ACTIVE AND GLOWING
+DO NOT
 =============================================================================
-Per IMAGE J's hexagonal blade geometry only (NOT its teal colour — it
-adapts its colour to its user, and for Dahlia it burns orange): a blade
-held low/sheathed-but-visible or slung at her side, its edge wreathed in
-dazzling ORANGE flame. This is the one active/glowing item on her —
-everything above this section is passive/inert.
-
-=============================================================================
-9. POSE
-=============================================================================
-Standing square to the viewer, both feet planted, weight even, calm and
-still. Not a combat stance — composed, exact, watching.
-
-=============================================================================
-10. COLOUR
-=============================================================================
-Long red hair with braids. Pale/white jacket. Dark pants and boots.
-Dazzling orange flame on Shell Host only. Orange (`#f08a3a`) as her
-signature accent, used sparingly elsewhere (a trim detail, a small
-accent). Everything else (Trouble Maka's, scrap blades, Desert Wave
-Daggers, Angel City Knife, Unstable Pulse Device) in muted, worn
-metal/gear tones — none of them glow or compete with Shell Host.
-
-=============================================================================
-REFUSALS
-=============================================================================
-- DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
-- DO NOT match her height/build to IMAGE C (Vergil) — she is
-  Ziggy-scale, small/short, per section 0.
-- DO NOT draw the Pyrelite Ishmaelite Lance — it's a summoned weapon,
-  not carried, and does not appear in this image.
-- DO NOT draw GRAV-AMP PROTO V1 or OBELITH CORE OS — they are not part
-  of this pass.
-- DO NOT draw any item except Shell Host glowing or lit — all other
-  items are inert/retracted/sheathed.
-- DO NOT draw the butterfly knife, Trouble Maka's, or Desert Wave
-  Daggers open/extended/in use.
-- DO NOT give her round pupils — gear-shaped pupils only, per section 1.
-- DO NOT give her a combat-ready or alarmed expression — composed and
-  quietly confident throughout.
-- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
-  flat cel shading with hard edges throughout (Shell Host's flame is the
-  one exception).
-- DO NOT write readable text anywhere.
-- DO NOT add a background, a shadow, a ground line or a border.
+- Do not draw a zip-up jacket, a tracksuit jacket or an open front.
+- Do not make her tall or long-legged, or stand her up straight.
+- Do not give her a blank, neutral or gentle smile.
+- Do not put a stud, node, jewel or clip on her forehead or hair parting.
+- Do not simplify the blaster into a camera, camcorder or plain pistol.
+- Do not point the Angel City Knife's blade up out of the top of her fist.
+- Do not add any other weapon, a second person, extra arms or extra hands.
+- Do not write letters, numbers or logos anywhere.
+- Do not add a background, ground line, cast shadow or border.
