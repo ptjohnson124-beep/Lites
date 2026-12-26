@@ -204,7 +204,7 @@ the brief, not the generator.
 | Blaster looked like a camcorder | Prompt said "shape only, nothing about its colour" and "inert" | Copy shape and colours, with its parts listed |
 | Desert Wave and scrap blades unreadable | Prompt sheathed and holstered them | Bare blades, each with its own clear space |
 | Head graft obvious | Prompt asked for "a hint of metal" | Not mentioned; hair covers it |
-| Gear pupils lumpy and uneven | Text only, no reference | Drawn guide, `v2_C_gear_eyes.png`: six teeth, both eyes identical |
+| Gear pupils lumpy and uneven | Text only, no reference | Drawn guide, `v2_C_eyes_and_augments.png`: six teeth, both eyes identical |
 | Heavy buckled boots again | Broke the cast-wide footwear note | High-top sneakers |
 
 **Look in `assets/` first.** Take 1 was briefed from a 256 px bust sticker
@@ -218,7 +218,17 @@ and the Shell Host trailing in her back hand.
 reverse grip** (user: "in back hand grip in her hand not holding the
 shell"). In her idle animation the front hand is empty, so the knife fills it.
 
-## Augments stay canon but are not drawn
-Head-nodes, suture lines, arc-scars, ocular chip and comm port are all under
-her hair or hoodie. Asking for them "subtly" is what put a stud in her
-parting.
+## Which augments are drawn
+User call: include the head augments that could actually be seen.
+
+| augment | drawn? | how |
+|---|---|---|
+| Ocular Glint Chip | yes | flat pale sliver flush at the temple, one amber line |
+| Temporal Suture Patches | yes | two pale parallel lines behind the ear |
+| Arc-scars | yes | three tiny pale arcs above the same ear |
+| Head-nodes | no | the hair covers them |
+| Subdermal Comm Plex | no | under the collarbone, covered by the hoodie |
+
+All on the picture-left side, with the hair swept back off that ear. Size and
+position are fixed by a drawn guide, because "a subtle hint of metal" in take
+1 came back as a stud in her parting.
