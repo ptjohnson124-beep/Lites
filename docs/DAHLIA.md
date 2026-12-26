@@ -252,3 +252,33 @@ weapons.
 
 Keep: `v2_C_eyes_and_augments.png`. The gear pupils landed from it first try.
 The ear lines and scars were drawn over hair rather than skin.
+
+---
+
+## Scrap blades — canon, and prominent
+From the user. This replaces every earlier note calling them secondary gear.
+
+- She found them while **trapped in an abandoned convenience store with
+  Vergil**. She felt a **faint magnetism** toward them, and following it also
+  led the two of them to **Ralkis's Angelic Scythes**.
+- She can't use them properly **yet**. The arc: they become her last ditch,
+  and she does better with them than she expects, because she likes mastering
+  things that are unorthodox.
+- **Each blade is kept by its own chain.** The chain ends are burned by heat,
+  which lets her channel her Lite (Pyrelite) down the chain and into the
+  blade. The blades carry small overheat marks from it.
+
+How that is drawn:
+- Crossed behind her back, tips framing her head, grips out at her hips.
+- One chain per blade, crossing in an X over the white hoodie. Deliberately
+  NOT wrapped round her forearms: chained twin blades on the arms read as
+  Kratos.
+- Heat shows as temper colours (straw, violet, blue, black), not as glow or
+  fire. The Shell Host stays the only thing that glows.
+
+## Take 3 plan — build her up
+1. Base: her, the chained scrap blades, Angel City Knife mid-flip, Shell Host.
+2. Then one edit each: Pulse Blaster, Desert Wave, Trouble Maka's.
+
+Guides are the `v3_*` files in `sprites/dahlia/ref/`. `v3_B_layout.png` fixes
+the pose, the 5.25-head size and every weapon position.
