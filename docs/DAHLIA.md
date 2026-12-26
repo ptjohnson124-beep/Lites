@@ -270,11 +270,20 @@ From the user. This replaces every earlier note calling them secondary gear.
 
 How that is drawn:
 - Crossed behind her back, tips framing her head, grips out at her hips.
-- One chain per blade, crossing in an X over the white hoodie. Deliberately
-  NOT wrapped round her forearms: chained twin blades on the arms read as
-  Kratos.
+- One chain per arm, wound round the wrist and spiralling up the sleeve to
+  the blade on her back, with a spare length hanging from each grip. The
+  user is fine with the Kratos resemblance. (An earlier draft crossed the
+  chains on her chest instead.)
+- Each grip has a brake-style **lever**, black-wrapped with a ball end.
+- Heat shows at her wrists, where the Lite enters, and at the loose ends.
 - Heat shows as temper colours (straw, violet, blue, black), not as glow or
   fire. The Shell Host stays the only thing that glows.
+
+## Angel City Knife — the wings
+Each handle has a **folded, feathered angel wing** sculpted on its outer side
+by the pivot. Open, the two make a small spread pair at the base of the
+blade. `v3_E_angel_city_knife.png` shows the real design beside a drawing of
+how she holds it.
 
 ## Take 3 plan — build her up
 1. Base: her, the chained scrap blades, Angel City Knife mid-flip, Shell Host.

@@ -14,7 +14,8 @@ IMAGE D is ZIGGY. Match his drawing style and his body size, nothing else.
 IMAGE E is her BUTTERFLY KNIFE: the real design on the left, and how it is
   held open on the right. Take only the knife, not the robot hand.
 IMAGE F is the SHELL HOST dagger. Copy its shape and colours.
-IMAGE G is the SCRAP BLADES. Copy their shape and colours.
+IMAGE G is the SCRAP BLADES, with a close-up of the GRIP and LEVER. Copy
+  their shape and colours.
 
 =============================================================================
 1. POSE AND SIZE
@@ -71,14 +72,21 @@ her hair. Both wrapped GRIPS STICK OUT PAST HER HIPS, one on each side, close
 to her hands. They sit in front of her loose hair.
 As in IMAGE G: rust-red steel, a chipped hazard-yellow strip bolted along
 each one, a jagged sawtooth edge, round holes near the tip.
+EACH GRIP HAS A LEVER, like the brake lever on a motorbike: a grey steel arm
+bolted on just below the blade, curving away and then running alongside the
+grip with a clear gap between them. It is wrapped in black tape, ends in a
+small metal ball, and is nearly as long as the grip. Both levers are fully
+visible beside her hips.
 
-Each blade has ITS OWN CHAIN that keeps it on her. The chain runs from the
-grip at her hip, up across the front of her hoodie, and over the opposite
-shoulder, so the two chains cross in an X on her chest. Heavy dark iron
-links, each one drawn.
-A spare length of each chain hangs loose from the grip to mid-thigh. Its
-last few links are HEAT-BURNED: straw yellow, then violet, then blue, then
-charred black at the end, the way steel discolours when overheated.
+THE CHAINS. Each blade has its own heavy iron chain, and she wears it on her
+arm. The chain is wound tightly THREE TIMES AROUND HER WRIST, over the hoodie
+cuff, then spirals up the outside of her sleeve to her shoulder and goes over
+it to the blade on her back. One chain per arm, both arms the same. Every
+link is drawn, and the sleeve bunches slightly under them.
+A spare length also hangs loose from the end of each grip to mid-thigh.
+The links around her wrists and the last few links of each hanging end are
+HEAT-BURNED: straw yellow, violet and blue, the way steel discolours when
+overheated, with the very last link charred black.
 Each blade carries two small patches of the same straw, violet and blue heat
 stain on its visible steel. They are stains, not light. The chains and scrap
 blades do not glow and are not on fire.
@@ -90,8 +98,12 @@ BUTTERFLY KNIFE, caught mid-flip. It has ONE blade and TWO separate slim
 handles joined to it by two pivots. One handle is in her fist. The blade
 points straight DOWN out of the bottom of her fist. The second handle swings
 out loose to the side, clear of her hand, so blade and handles make a Y.
+EACH HANDLE CARRIES AN ANGEL WING: a folded metal wing with rows of engraved
+feathers, sculpted onto the handle's outer side. It starts at the pivot,
+arches outward, and sweeps back to a point partway along the handle. The two
+wings sit on either side of the blade's base like a small spread pair.
 Smooth curved blade with one short saw-toothed section on its spine, pale
-rose steel, engraved handles, spotless.
+rose steel, spotless.
 
 SHELL HOST. A split two-pronged dagger, grey mechanical grip with a finger
 ring. The blade is black with a clear pattern of glowing orange HEXAGONS and
@@ -111,9 +123,10 @@ DO NOT
 =============================================================================
 - Do not turn her body or head to the side, and do not make her tall.
 - Do not spread dirt, scratches or grime over her clothes.
-- Do not fold both knife handles together, or give the knife extra spikes.
+- Do not fold both knife handles together, or leave off the knife's wings.
+- Do not leave the levers off the scrap blade grips.
 - Do not cover the Shell Host's blade with fire.
-- Do not wrap the chains around her arms.
+- Do not run chains across her chest.
 - Do not add any other weapon, holster, pouch, person, arm or hand.
 - Do not write letters, numbers or logos.
 - Do not add a background, ground line, shadow or border.
