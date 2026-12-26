@@ -21,6 +21,8 @@ it is not optional: the tracker builds a unit's card image from FRAME 0 OF
 ITS IDLE CLIP, so the base pose and the animation are the same artwork. A
 side-facing base means a side-facing card. Action clips may rotate a few
 degrees into three-quarter DURING the clip; frame 0 stays square.
+BATTLE-READY IS STILL SQUARE: bend the knees and raise the hands, but keep
+shoulders and hips facing the viewer.
 
 IMAGE A is [[NAME]] — take their face, hair, skin and clothing from it.
 IMAGE B and IMAGE C are the STYLE TARGET AND NOTHING ELSE. Match their line
@@ -178,3 +180,20 @@ HOW TO USE THIS WELL — read once, it will save you generations
 6. ADD EACH FAULT AS A REFUSAL and keep the prompt as the single source —
    patch this file rather than stacking repaints, so a clean regeneration
    carries every lesson.
+7. OPEN ALL THE ART THAT EXISTS FIRST, including assets/ and the animation
+   sheets, not just the chibi sticker.
+8. NEVER LET THE POSE HIDE THE FEATURE THAT NAMES THE ITEM. A butterfly
+   knife with both handles inside a fist is just a knife.
+9. ONE REFERENCE, ONE JOB, FACING THE RIGHT WAY. Say what to take from each
+   image and what to leave. Mirror it first if the item must point the other
+   way. Crop out logos and text.
+10. SMALL DETAILS NEED A DRAWN GUIDE. Text alone gave lumpy gear pupils; a
+   clean drawing of one fixed them in a single take.
+11. SIX ITEMS ONLY WORK STOWED, one per body slot, on a square standing
+   figure (Felana). Add an active pose and the limit drops to three or four.
+12. VARY THE SHOES. The default is always the same heavy buckled boot.
+13. REBUILD OR EDIT: wrong pose, body or identity means a new build from clean
+   art, never with the rejected take attached. Mostly right means an edit on
+   that image: one change, one vivid paragraph, silence about the rest.
+14. BEFORE APPROVING: count the heads, stand it beside the approved cast, and
+   zoom in on every item next to its reference.

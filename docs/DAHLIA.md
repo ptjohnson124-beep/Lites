@@ -232,3 +232,23 @@ User call: include the head augments that could actually be seen.
 All on the picture-left side, with the hair swept back off that ear. Size and
 position are fixed by a drawn guide, because "a subtle hint of metal" in take
 1 came back as a stud in her parting.
+
+---
+
+## Take 2 — rejected. Only the eyes are a keeper
+`sprites/dahlia/ref/dahlia_base_take2.png`. The brief ignored rules already in
+`UNIVERSAL_BASE_SPRITE.txt`: face the viewer square, and pick three or four
+weapons.
+
+| fault | cause |
+|---|---|
+| Body turned away | Prompt asked for three-quarter. Front-facing is the cast standard, because frame 0 is the card image |
+| Desert Wave juts out sideways, blades hidden | "Fanned like playing cards" on a rack gives no direction. Say which way the blades point and what sticks out past what |
+| Butterfly knife unrecognisable | Prompt folded both handles inside her fist, which hid the one feature that makes it a butterfly knife |
+| Shell Host lost its hexagons and finger-ring grip | Flames described louder than the blade under them |
+| Blaster points into her own body | Reference faces left, prompt asked for right |
+| Scrap blades float out of her hair on the wrong side | No attachment point given |
+| Grime over everything | "Worn to death" plus "scorch" spread to every surface |
+
+Keep: `v2_C_eyes_and_augments.png`. The gear pupils landed from it first try.
+The ear lines and scars were drawn over hair rather than skin.
