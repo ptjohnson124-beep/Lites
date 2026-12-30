@@ -291,3 +291,26 @@ how she holds it.
 
 Guides are the `v3_*` files in `sprites/dahlia/ref/`. `v3_B_layout.png` fixes
 the pose, the 5.25-head size and every weapon position.
+
+---
+
+## Take 3 — closest yet, fix by editing
+`sprites/dahlia/ref/dahlia_base_take3.png`. Keepers: gear eyes, braids,
+crossed scrap blades with levers, knife wings, heat colours, shoes, and the
+size (about five heads).
+
+| fault | cause | fix |
+|---|---|---|
+| Butterfly knife sword-sized | My layout drew it that big | No longer than her forearm |
+| Wide, stiff stance | My layout drew it symmetrical | Weight on one leg, feet within shoulder width |
+| Looks angry, not smug | Angled brows in my guides and prompt | Relaxed brows, one raised, half lids |
+| Shell Host carried by its loop | Loop read as the handle | `v4_dagger_grip.png` |
+| Chains never reach the blades | No anchor point described | Steel ring on each blade |
+| Hoodie untouched by the chains | Prompt asked for clean fabric | Damage where chain touches |
+| Ear and lines look stuck on | Ear fully bared, lines crossed the braid | Smaller ear, lines on neck skin only |
+
+The generator copies drawn guides closely, sizes and posture included, so a
+guide has to be right in proportion and not only in position.
+
+Two edits, in order: `dahlia_EDIT_1_pose_and_hands.txt` (take 3 plus the grip
+guide), then `dahlia_EDIT_2_chains_hoodie_face.txt` on that result.
