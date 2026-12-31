@@ -270,10 +270,11 @@ From the user. This replaces every earlier note calling them secondary gear.
 
 How that is drawn:
 - Crossed behind her back, tips framing her head, grips out at her hips.
-- One chain per arm, wound round the wrist and spiralling up the sleeve to
-  the blade on her back, with a spare length hanging from each grip. The
-  user is fine with the Kratos resemblance. (An earlier draft crossed the
-  chains on her chest instead.)
+- **The chain runs from each wrist to the end of the grip** on the same side,
+  wrapped round her arm with a loose loop between, so she can pull a blade off
+  her back and swing it on the chain whenever she likes. Nothing goes over her
+  shoulders or bolts to the blade itself. Spare lengths hang from the grips.
+  The user is fine with the Kratos resemblance.
 - Each grip has a brake-style **lever**, black-wrapped with a ball end.
 - Heat shows at her wrists, where the Lite enters, and at the loose ends.
 - Heat shows as temper colours (straw, violet, blue, black), not as glow or
@@ -331,3 +332,13 @@ describe. The generator then only has to redraw them.
 **Knife hold, decided by the user: the split-handle flip**, as in the original
 Angel City Knife art. This replaces the backhand grip.
 `v5_knife_flip_hold.png` is that art mirrored to match her hand.
+
+## Take 5 — nearly there
+`dahlia_base_take5.png`: the user called it great. Left to fix: six fingers on
+the dagger hand, spotted burns, chains joining at the shoulders, and trousers
+that weren't hers. The knife also lost its wings.
+
+`dahlia_take5_paintover.png` has the finger, the scorch bands and the grip-to-
+wrist chains painted on. Attach it with `assets/dahlia_apose.png` (her own
+trousers) and `v6_knife_wings.png`, using
+`dahlia_EDIT_4_chains_trousers_knife.txt`.
