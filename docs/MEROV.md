@@ -44,8 +44,7 @@ of GIGA's resurrection-generator key.
 | Coat slipped off one shoulder | Shows the arm; separates him from Vergil and Xaim |
 | One dress shoe, one bare metal foot | Borrowed parts; keeps footwear varied |
 | Neck seam and cables | Where Vergil took his head |
-| Key ring with one odd key | The possible Giga key |
 
-Open: what the black hooked shapes behind his shoulders in the picture are
-(left out), and whether he carries any weapon besides Veydra. The head on
-wires could be a second sprite later.
+From the user: **he carries no gear** beyond what is part of him (Veydra and
+the orbs), and the black hooked shapes behind his shoulders are **his hair**.
+The head on wires could be a second sprite later.
