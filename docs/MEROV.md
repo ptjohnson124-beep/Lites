@@ -76,9 +76,12 @@ each iris is a different shade of red or crimson.
 Asked for: a futuristic Blackbox ID instead of dog tags, a better shoulder
 launcher, and multiple pupils in the eye (**canon: seven**).
 
-`merov_take2_paintover.png` fixes all three by hand, with no further generation
-(`paint_take2.py`, run from the repo root): seven crowded irises, each a
-different red with its own pupil; three capped tubes in a shoulder plate; a
-Blackbox ID card. The generator had dropped the extra pupils, so another edit
-pass risks losing them again. The forearm blade from the take 1 edit prompt
-did not appear.
+`merov_take2_paintover.png` is painted by hand, with no further generation
+(`paint_take2.py`, run from the repo root):
+
+- **Eye:** three irises fused inside the eye as it was drawn, each a different
+  red, with **seven pupils** between them. Seven separate irises were tried and
+  rejected ("kinda bad").
+- **Shoulder:** three capped tubes in a plate, replacing the open hatch.
+- **Blackbox ID card** in place of the dog tags.
+- **Folded blade** unfolding from the forearm, behind the snake.

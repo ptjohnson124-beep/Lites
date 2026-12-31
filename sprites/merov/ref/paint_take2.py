@@ -34,41 +34,60 @@ def pod(z,d,P):
     for x,y in ((327,398),(346,388),(363,378)):
         X,Y=P(x,y);d.ellipse([X-1.9*S,Y-1.9*S,X+1.9*S,Y+1.9*S],fill=(188,180,180),outline=ink,width=S)
 paste_hi((300,340,384,416),pod)
-# ---- eye: seven stolen irises in a wide-open eye, tilted with the head
+# ---- eye: the drawn eye kept, three irises fused inside it, seven pupils between them
+FUSED=[(535,159,10.8,(232,46,24)),(548.2,156.6,8.8,(196,12,60)),(547,169.4,10.8,(120,4,40))]
+PUPILS=[(533.6,158.2,3.5),(539,163,1.8),(530.4,163.8,1.3),(549,156.8,2.9),(552,152.8,1.5),(546.4,170.4,3.4),(551.4,174,1.7)]
+GLINTS=[(538.4,154.4,2.1),(552,159.6,1.3),(551.2,165.6,2.1)]
 def eye(z,d,P):
-    cx,cy,th=542.5,162.5,math.radians(-18);c,s=math.cos(th),math.sin(th)
-    L=lambda u,v:P(cx+u*c-v*s,cy+u*s+v*c)
-    W,A,B=26,21.5,20
-    us=[-W+2*W*i/60 for i in range(61)]
-    up=lambda u:-A*max(0,1-(u/W)**2)**.55
-    lo=lambda u:B*max(0,1-(u/W)**2)**.62
-    # erase the old eye with the surrounding skin, soft edged
-    skin=out.getpixel((531,139))
-    m=Image.new('L',z.size,0);md=ImageDraw.Draw(m)
-    md.polygon([L(u*1.04,up(u)-2) for u in us]+[L(u*1.04,lo(u)+1.5) for u in reversed(us)],fill=255)
-    z.paste(Image.new('RGB',z.size,skin),(0,0),m.filter(ImageFilter.GaussianBlur(1.6*S)))
-    white=Image.new('L',z.size,0);ImageDraw.Draw(white).polygon([L(u,up(u)) for u in us]+[L(u,lo(u)) for u in reversed(us)],fill=255)
-    w=Image.new('RGB',z.size,(244,239,239));wd=ImageDraw.Draw(w)
-    wd.polygon([L(u,up(u)) for u in us]+[L(u,up(u)*.55) for u in reversed(us)],fill=(208,194,196))
-    def disc(u,v,r,col):
-        X,Y=L(u,v);wd.ellipse([X-r*S,Y-r*S,X+r*S,Y+r*S],fill=col)
-    spots=[(-4,-12.5,7,(240,52,26)),(10.5,-9,6.2,(118,0,48)),(15,3.5,7.2,(232,70,100)),(6,13,6.4,(134,8,8)),
-           (-9.5,11,7.4,(250,96,40)),(-15.5,-2,6,(164,0,78)),(-1,1,9,(216,12,44))]   # main one last, on top
-    for u,v,r,col in spots:
-        disc(u,v,r,(30,6,10))
+    lid=[(178,560),(192,456),(228,366),(280,304),(352,262),(444,236),(538,238),(620,258),(682,294),(712,350),
+         (724,424),(720,500),(698,586),(644,658),(560,716),(470,736),(380,730),(280,708),(214,668),(184,612)]
+    white=Image.new('L',z.size,0);ImageDraw.Draw(white).polygon([P(x/14+510,y/14+130) for x,y in lid],fill=255)
+    w=Image.new('RGB',z.size,(237,233,232));wd=ImageDraw.Draw(w)
+    def disc(q,x,y,r,col):
+        X,Y=P(x,y);q.ellipse([X-r*S,Y-r*S,X+r*S,Y+r*S],fill=col)
+    wd.ellipse([*P(516,136),*P(570,153)],fill=(206,196,197))       # shade under the upper lid
+    w=w.filter(ImageFilter.GaussianBlur(1.2*S));wd=ImageDraw.Draw(w)
+    for x,y,r,_ in FUSED: disc(wd,x,y,r,(28,5,9))                  # one outline round all three
+    colour=Image.new('RGB',z.size,(28,5,9));cd=ImageDraw.Draw(colour)
+    shape=Image.new('L',z.size,0);sd=ImageDraw.Draw(shape)
+    for x,y,r,col in FUSED:
         for k in range(10):
-            t=k/9;disc(u,v+r*.2*t,(r-1.15)*(1-.5*t),tuple(min(255,int(q*(.62+.55*t))) for q in col))
-        disc(u,v,r*.34,(14,0,4))
-        disc(u+r*.34,v-r*.38,r*.17,(255,240,242))
-    z.paste(w,(0,0),white)
-    d=ImageDraw.Draw(z);ink=(36,20,24)
-    th_=lambda u:1.3+3.1*max(0,1-(u/W)**2)**.5
-    d.polygon([L(u,up(u)+.6) for u in us]+[L(u,up(u)-th_(u)) for u in reversed(us)],fill=ink)
-    d.line([L(u,lo(u)) for u in us if -19<u<23],fill=(92,56,58),width=int(1.2*S),joint='curve')
-    for a,b_ in (((24,-6),(30,-11)),((25,-1),(31,-4)),((21,-11),(25,-17))):
-        d.polygon([L(a[0]-1,a[1]-1.2),L(*b_),L(a[0],a[1]+1.4)],fill=ink)
-    d.line([L(u*.92,up(u)-6.4) for u in us if -20<u<20],fill=(160,116,112),width=int(1.1*S),joint='curve')
-paste_hi((506,126,580,196),eye)
+            f=k/9;disc(cd,x,y+r*.18*f,(r-1.3)*(1-.45*f),tuple(min(255,int(v*(.68+.5*f))) for v in col)) if k else disc(cd,x,y,r-1.3,tuple(int(v*.68) for v in col))
+        disc(sd,x,y,r-1.3,255)
+    w.paste(colour.filter(ImageFilter.GaussianBlur(1.7*S)),(0,0),shape)   # colours melt where they meet
+    wd=ImageDraw.Draw(w)
+    for x,y,r in PUPILS: disc(wd,x,y,r,(15,0,4))
+    for x,y,r in GLINTS: disc(wd,x,y,r,(255,240,240))
+    z.paste(w,(0,0),white.filter(ImageFilter.GaussianBlur(.5*S)))
+paste_hi((510,130,580,190),eye)
+# ---- folded blade unfolding from a forearm seam, running behind the snake
+def blade(z,d,P):
+    ink=(24,20,24)
+    back=[(325,672),(321,698),(316,722),(309,752),(306,780),(309,810)]
+    edge=[(329,658),(338,668),(343,695),(341,724),(334,756),(327,786),(320,814),(313,842)]
+    body=edge+back[::-1]
+    d.line([P(*q) for q in ((323,668),(319,698),(313,722),(305,752),(299,778),(295,802))],fill=ink,width=int(3.4*S),joint='curve')
+    d.polygon([P(*q) for q in body],fill=(92,88,98))
+    bevel=[(x-7 if i else x,y) for i,(x,y) in enumerate(edge[:-1])]
+    d.polygon([P(*q) for q in edge+bevel[::-1]],fill=(188,192,204))
+    mask=Image.new('L',z.size,0);ImageDraw.Draw(mask).polygon([P(*q) for q in body],fill=255)
+    shine=z.copy();sd=ImageDraw.Draw(shine)
+    for y,w in ((722,7),(738,2.6)):
+        sd.line([P(296,y+14),P(356,y-20)],fill=(252,253,255),width=int(w*S))
+    z.paste(shine,(0,0),mask)
+    d=ImageDraw.Draw(z)
+    d.line([P(x-1.5,y) for x,y in edge[1:-1]],fill=(250,251,255),width=int(1.3*S),joint='curve')
+    d.line([P(*q) for q in body+body[:1]],fill=ink,width=int(2*S),joint='curve')
+    for r,c in ((6,ink),(4.4,(150,143,146)),(1.7,ink)):
+        X,Y=P(330,667);d.ellipse([X-r*S,Y-r*S,X+r*S,Y+r*S],fill=c)
+import numpy as np
+box=(270,640,356,852);a=np.array(base.crop(box)).astype(int)
+red=(a[...,0]>75)&(a[...,0]>a[...,1]*1.6)&(a[...,0]>a[...,2]*1.5)
+m=Image.fromarray((red*255).astype('uint8')).filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+rim=np.array(m.filter(ImageFilter.MaxFilter(7)))>0
+snake=Image.fromarray((((np.array(m)>0)|(rim&(a.mean(2)<110)))*255).astype('uint8'))
+paste_hi(box,blade)
+out.paste(base.crop(box),box[:2],snake.filter(ImageFilter.GaussianBlur(.7)))
 # ---- Blackbox ID in place of the dog tags
 def card():
     w,h=42,52;c=Image.new('RGBA',(w*S,h*S),(0,0,0,0));d=ImageDraw.Draw(c);s=lambda *v:[t*S for t in v]
