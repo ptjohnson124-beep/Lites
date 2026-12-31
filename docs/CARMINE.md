@@ -37,3 +37,8 @@ colour.**
 blob-shaped eye glints. `carmine_take1_paintover.png` adds glossy red gloves,
 round red glasses low on the nose and four-pointed star glints, painted by hand
 (`paint_take1.py`, run from the repo root).
+
+Second round, also painted: a pearl sheen on the coat (hard white highlight
+bands and small sparkles), **red tie and belt**, the chunky buckled boots
+redrawn as sleek red-soled knee boots, and a **red smear** through every
+glitched, pixelated part.
