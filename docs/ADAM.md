@@ -32,3 +32,17 @@ Walks First, Refuse the Word.
   read as a second head, the arm merged into the sword grip, he stood about
   eight heads tall, and the ID copied Ziggy's blood splotch.
 - `adam_staff_card.png` is a clean drawn card to use as the reference.
+
+## Take 2 and paint-over (current, awaiting approval)
+- `adam_base_take2.png` was liked. Changes the user asked for, painted by
+  `paint_take2.py` into `adam_take2_paintover.png`:
+  - Stature close to Cole's: shorter legs and torso, slightly bigger head.
+    Pack him just under Cole's height.
+  - **The blade is part of the suit and grows from his wrist. He never holds it.**
+  - Bigger coat, **no shoulder barrels**, heftier bag.
+  - A detailed staff badge, saved large as `adam_badge.png`. "Subject 001",
+    "Class Angel", "Clearance None", "Site 01" and the serial are invented and
+    not yet confirmed.
+- The tracker record still lists built-in shoulder artillery; it is unchanged.
+- `adam_base_prompt.txt` predates these changes. The paint-over is the source
+  of truth.
