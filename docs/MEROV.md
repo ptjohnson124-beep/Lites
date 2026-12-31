@@ -70,3 +70,15 @@ Edit prompt: `merov_EDIT_1.txt`.
 
 **His eyes are stolen Verge eyes**, taken from others on the verge. That is why
 each iris is a different shade of red or crimson.
+
+## Take 2
+`sprites/merov/ref/merov_base_take2.png`. Mercenary kit and body seams worked.
+Asked for: a futuristic Blackbox ID instead of dog tags, a better shoulder
+launcher, and multiple pupils in the eye (**canon: seven**).
+
+`merov_take2_paintover.png` fixes all three by hand, with no further generation
+(`paint_take2.py`, run from the repo root): seven crowded irises, each a
+different red with its own pupil; three capped tubes in a shoulder plate; a
+Blackbox ID card. The generator had dropped the extra pupils, so another edit
+pass risks losing them again. The forearm blade from the take 1 edit prompt
+did not appear.
