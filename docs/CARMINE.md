@@ -1,0 +1,30 @@
+# Carmine Vell
+
+## Canon
+- A HARMONIA director, **very kind**.
+- She took her own life and let Burham consume her. Her soul engine (camera
+  and surveillance node) now runs inside him.
+- Her current state is a **digital projection** made by Grace through merging
+  with Burham, cast mainly by the cameras her soul engine produces. Tracker:
+  "there is no body here"; "the cameras are the body".
+- **Soft Pulse device:** a gun that inflames all of a target's nerves, causing
+  intense paralysis that leads to falling unconscious.
+- Her lab coat has a prestigious white sheen.
+
+## Tracker record (`Carmine Vell — Projection`)
+Plate-G's shepherd. HARMONIA ally, Camera Net, HP 80, EVA 42, ATK 4, accent
+`#ff7a8a`. Camera Sweep, Watchful Eyes, Chirp Relay. Vanishes if Burham is
+captured. The record says "red-gloved, red-glassed"; the user's art of her
+current state shows neither, so the prompt follows the art.
+
+## References (`sprites/carmine/ref/`)
+| file | what |
+|---|---|
+| `carmine_projection_current.png` | current state |
+| `carmine_before_director.png` | before: lab coat, spiral glasses, green slippers |
+| `carmine_soul_engine.jpg` | soul engine and its cameras |
+| `carmine_soft_pulse_device.png` | the gun is item 1 on the sheet |
+
+## Plan
+1. Base of the projection (`carmine_base_prompt.txt`).
+2. Then her former director self, from the second reference.
