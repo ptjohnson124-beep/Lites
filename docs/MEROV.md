@@ -48,3 +48,22 @@ of GIGA's resurrection-generator key.
 From the user: **he carries no gear** beyond what is part of him (Veydra and
 the orbs), and the black hooked shapes behind his shoulders are **his hair**.
 The head on wires could be a second sprite later.
+
+## Take 1 — the user's words: "some of ur best work"
+`sprites/merov/ref/merov_base_take1.png`. Keep this look. Changes asked for:
+more pupils in the pink eye with a deep shining Crimson Verge iris; clothes a
+little more mercenary; a bit taller and broader; the raised hand mechanical
+but not loud; more head stitches; seams that barely reveal the arsenal in his
+body, taken from his tracker kit.
+
+| tell | tracker ability |
+|---|---|
+| Folded blade in a forearm seam | Integrated Arsenal |
+| Capped tubes in the shoulder hatch | Concealed Ordnance Bay |
+| Red core in the chest | Last Rites Directive |
+| Ring emitter on the hand | Kinetic Barrier |
+| Head stitches and bolts | A Voice From the Verge (grafted minds) |
+
+`merov_take1_paintover.png` has the size and the eye painted on. Pupils are
+kept uneven on purpose: three evenly spaced ones read as Naruto's Sharingan.
+Edit prompt: `merov_EDIT_1.txt`.
