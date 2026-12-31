@@ -314,3 +314,16 @@ guide has to be right in proportion and not only in position.
 
 Two edits, in order: `dahlia_EDIT_1_pose_and_hands.txt` (take 3 plus the grip
 guide), then `dahlia_EDIT_2_chains_hoodie_face.txt` on that result.
+
+## Take 4 — paint fixes onto the picture, leave the generator the hands
+`dahlia_base_take4.png` fixed the stance but had a tiny knife, a dagger grip
+parallel to the forearm, inward-caving knees, an odd ear and came out under
+five heads.
+
+`dahlia_take4_paintover.png` is take 4 with the mechanical fixes painted on
+directly: legs lengthened, sleeves charred, chains hooked to rings on the
+blades, ear covered by hair. Attach it alone with
+`dahlia_EDIT_3_redraw_paintover.txt`.
+
+Lesson: height, damage and missing connections are cheaper to paint on than to
+describe. The generator then only has to redraw them.
