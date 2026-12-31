@@ -14,8 +14,11 @@
 ## Tracker record (`Carmine Vell — Projection`)
 Plate-G's shepherd. HARMONIA ally, Camera Net, HP 80, EVA 42, ATK 4, accent
 `#ff7a8a`. Camera Sweep, Watchful Eyes, Chirp Relay. Vanishes if Burham is
-captured. The record says "red-gloved, red-glassed"; the user's art of her
-current state shows neither, so the prompt follows the art.
+captured.
+
+She wears **red gloves and red glasses**, confirmed by the user although her
+current-state art shows neither. **Red is her favourite and her main bling
+colour.**
 
 ## References (`sprites/carmine/ref/`)
 | file | what |
