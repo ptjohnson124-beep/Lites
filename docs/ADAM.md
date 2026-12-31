@@ -22,15 +22,13 @@ shoulder artillery. Kit: Seal, Shrug It Off, Siege Shot, Barrage, The Suit
 Walks First, Refuse the Word.
 
 ## Art notes
-- `sprites/adam/ref/adam_armor_inspiration_sheet.png` carries another artist's
-  watermark. Only the armour-plate and opening-arm ideas are used, from a crop
-  without the character or text.
-- The user asked for the sheet's **sliding face mask and blade**; both are his
-  own designs: a blank angel face on temple rails, and a pale slotted sword lit
-  gold. Neither is traced from the sheet.
-- Base shows the mask slid up so his face reads; the closed suit can be a second
-  sprite. The bag stays zipped.
-- Grey hair and pale eyes are read from the sheet, not yet confirmed.
-- The first prompt returned "something went wrong". The picture is toned down:
-  a zipped black duffel with cards and no stains. What the bag holds is canon
-  and stays out of the image.
+- **The user wants Adam to look like the character on the sheet**
+  (`sprites/adam/ref/adam_armor_inspiration_sheet.png`): face, hair, top,
+  plated limbs, black sliding mask and slotted blade. The design is by the
+  artist watermarked on it (汤仔制造, Weibo); credit them if the art is shared.
+- Adam's own additions: the bag, staff cards, bangle, his ID and the gun
+  battery.
+- Take 1 (`adam_base_take1.png`) was rejected apart from **the bag**: the mask
+  read as a second head, the arm merged into the sword grip, he stood about
+  eight heads tall, and the ID copied Ziggy's blood splotch.
+- `adam_staff_card.png` is a clean drawn card to use as the reference.
