@@ -31,3 +31,9 @@ colour.**
 ## Plan
 1. Base of the projection (`carmine_base_prompt.txt`).
 2. Then her former director self, from the second reference.
+
+## Take 1 — the user's words: "first try peak"
+`carmine_base_take1.png` came out without the red gloves and glasses, and with
+blob-shaped eye glints. `carmine_take1_paintover.png` adds glossy red gloves,
+round red glasses low on the nose and four-pointed star glints, painted by hand
+(`paint_take1.py`, run from the repo root).
