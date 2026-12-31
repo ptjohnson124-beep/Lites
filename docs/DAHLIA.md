@@ -342,3 +342,19 @@ that weren't hers. The knife also lost its wings.
 wrist chains painted on. Attach it with `assets/dahlia_apose.png` (her own
 trousers) and `v6_knife_wings.png`, using
 `dahlia_EDIT_4_chains_trousers_knife.txt`.
+
+## APPROVED base
+`sprites/dahlia/ref/dahlia_base_APPROVED.png`. The user approved take 6
+(`dahlia_base_take6.png`). The approved file is take 6 with three repairs:
+
+- Gear pupils and both grip levers copied back from take 5, which take 6 had
+  smeared and dropped. The two takes are pixel aligned.
+- The white streak beside one eye redrawn as a flush metal seam.
+
+Not on the base: Pulse Blaster, Desert Wave, Trouble Maka's, the lance.
+
+At pack time, scale her so hair top to soles matches Ziggy. She came out
+taller in proportion (about 5.9 heads to Ziggy's 5.3).
+
+Lesson: every edit pass redraws the whole picture, so small signature details
+drift. Compare them against the previous pass before approving.
