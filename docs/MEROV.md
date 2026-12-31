@@ -67,3 +67,6 @@ body, taken from his tracker kit.
 `merov_take1_paintover.png` has the size and the eye painted on. Pupils are
 kept uneven on purpose: three evenly spaced ones read as Naruto's Sharingan.
 Edit prompt: `merov_EDIT_1.txt`.
+
+**His eyes are stolen Verge eyes**, taken from others on the verge. That is why
+each iris is a different shade of red or crimson.
