@@ -327,3 +327,7 @@ blades, ear covered by hair. Attach it alone with
 
 Lesson: height, damage and missing connections are cheaper to paint on than to
 describe. The generator then only has to redraw them.
+
+**Knife hold, decided by the user: the split-handle flip**, as in the original
+Angel City Knife art. This replaces the backhand grip.
+`v5_knife_flip_hold.png` is that art mirrored to match her hand.
