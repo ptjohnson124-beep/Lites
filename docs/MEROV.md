@@ -85,3 +85,9 @@ launcher, and multiple pupils in the eye (**canon: seven**).
 - **Shoulder:** three capped tubes in a plate, replacing the open hatch.
 - **Blackbox ID card** in place of the dog tags.
 - **Folded blade** unfolding from the forearm, behind the snake.
+
+## APPROVED base
+`sprites/merov/ref/merov_base_APPROVED.png` ("it's great"). It is the painted
+take 2, so treat this file as the source of truth: an edit pass through a
+generator risks losing the fused eye and the blade. Not yet packed into the
+tracker.
