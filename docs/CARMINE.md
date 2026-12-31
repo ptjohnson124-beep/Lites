@@ -42,3 +42,8 @@ Second round, also painted: a pearl sheen on the coat (hard white highlight
 bands and small sparkles), **red tie and belt**, the chunky buckled boots
 redrawn as sleek red-soled knee boots, and a **red smear** through every
 glitched, pixelated part.
+
+## APPROVED base
+`sprites/carmine/ref/carmine_base_APPROVED.png` ("lock it in"). Painted by hand
+over take 1, so treat this file as the source of truth. Still to do: her former
+director self. Not yet packed into the tracker.

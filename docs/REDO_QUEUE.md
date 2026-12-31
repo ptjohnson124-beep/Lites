@@ -1,6 +1,7 @@
 # Art still to redo (as listed by the user)
 
-1. Carmine: projection, then her former director self (in progress)
+1. Carmine: projection **approved**; her former director self still to do
+1a. Adam Offman (in progress)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel
