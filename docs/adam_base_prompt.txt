@@ -1,6 +1,6 @@
 A single full-body character illustration of ADAM, a slight, lean male
 character, FACING THE VIEWER SQUARELY, on a pure white background. One figure
-only, whole body and whole bag in frame.
+only, whole body and whole pack in frame.
 
 IMAGE A shows ARMOUR PARTS ONLY: smooth pale plates over black joints, and an
 arm whose plates open like petals round a dark weapon core. Use it for the
@@ -13,7 +13,7 @@ IMAGE C is the design of an ENGENE INC staff card.
 1. BODY AND POSE
 Five and a half heads tall, narrow shoulders, slim, not muscular. Shoulders
 and hips level and facing the viewer, both feet planted, taking the weight of
-the bag. Chin a little low, looking straight ahead.
+his pack. Chin a little low, looking straight ahead.
 
 2. FACE AND HAIR
 Pale skin, short tousled ash-grey hair, pale grey eyes. A calm, flat, tired
@@ -41,20 +41,18 @@ slanted chisel tip and a short black grip. It angles slightly outward, clear of
 his leg, the tip nearly touching the ground.
 
 4. CLOTHES
-Under the armour, a plain loose sleeveless grey test-subject shirt with a high
-collar and a torn hem.
+Under the armour, a plain loose sleeveless grey shirt with a high collar.
 
-5. THE BAG
-A MASSIVE closed black canvas body bag with a long zip and thick straps,
-bulging and lumpy with heavy shapes. It is slung over the shoulder on the LEFT
-of the picture and hangs behind him, its bottom at knee height, bulging out
-well clear of his side. His hand on that side grips its neck at the shoulder.
-Stolen staff cards are taped all over it at crooked angles, and it has a few
-old dark stains. It stays zipped shut: nothing inside is visible.
+5. THE PACK
+A very large black canvas duffel with a long zip and thick straps, stuffed
+full. It is slung over the shoulder on the LEFT of the picture and hangs behind
+him, its bottom at knee height, standing well clear of his side. His hand on
+that side grips its neck at the shoulder. Staff cards are taped all over it at
+crooked angles.
 
 6. CARDS
 On the wrist on the LEFT of the picture, a large steel ring worn like a
-bangle, threaded with a thick fan of stolen staff cards.
+bangle, threaded with a thick fan of staff cards.
 His own staff card is clipped to the front of his shirt, laid out like IMAGE C
 but with HIS face in the photo and the name "OFFMAN", with the green octagon
 and "ENGENE INC".
@@ -62,12 +60,12 @@ and "ENGENE INC".
 7. STYLE
 Match IMAGE B: fine dark outlines that vary in weight, flat cel shading in two
 hard-edged steps, hard narrow highlights on the armour. Pale plates, black
-joints and bag, grey shirt. Gold only in the armour seams, mask slit and blade slot, green only
+joints and duffel, grey shirt. Gold only in the armour seams, mask slit and blade slot, green only
 on the card logos.
 
 DO NOT
 - Do not lower the mask over his face or turn him side-on.
-- Do not open the bag or show anything inside it.
+- Do not open the duffel.
 - Do not give him wings, a halo, other weapons or extra bags.
 - Do not write any words except on his own card.
 - Do not add a background, ground line, shadow or border.

@@ -31,3 +31,6 @@ Walks First, Refuse the Word.
 - Base shows the mask slid up so his face reads; the closed suit can be a second
   sprite. The bag stays zipped.
 - Grey hair and pale eyes are read from the sheet, not yet confirmed.
+- The first prompt returned "something went wrong". The picture is toned down:
+  a zipped black duffel with cards and no stains. What the bag holds is canon
+  and stays out of the image.
