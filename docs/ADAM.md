@@ -25,6 +25,9 @@ Walks First, Refuse the Word.
 - `sprites/adam/ref/adam_armor_inspiration_sheet.png` carries another artist's
   watermark. Only the armour-plate and opening-arm ideas are used, from a crop
   without the character or text.
-- Base shows the helmet open so his face reads; the closed suit can be a second
+- The user asked for the sheet's **sliding face mask and blade**; both are his
+  own designs: a blank angel face on temple rails, and a pale slotted sword lit
+  gold. Neither is traced from the sheet.
+- Base shows the mask slid up so his face reads; the closed suit can be a second
   sprite. The bag stays zipped.
 - Grey hair and pale eyes are read from the sheet, not yet confirmed.

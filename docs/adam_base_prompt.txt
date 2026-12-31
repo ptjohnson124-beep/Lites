@@ -4,7 +4,8 @@ only, whole body and whole bag in frame.
 
 IMAGE A shows ARMOUR PARTS ONLY: smooth pale plates over black joints, and an
 arm whose plates open like petals round a dark weapon core. Use it for the
-armour and nothing else.
+armour and nothing else. The face mask and blade are not in any image: draw
+them as described.
 IMAGE B is only for DRAWING STYLE: line work and cel shading. Copy nothing
 else from it: not the person, their clothes, stick or ring.
 IMAGE C is the design of an ENGENE INC staff card.
@@ -24,13 +25,20 @@ Smooth pale grey-white enamel plates, layered like folded feathers over black
 joints, growing straight out of his body with no straps. It covers both arms
 to the fingertips and both legs down to armoured feet. Warm gold light shows
 in the seams. On the plate over his breastbone is a single closed eye.
-His helmet is open: its plates are folded back into a tall collar behind his
-neck, ready to close over his face. Behind his head floats a thin cracked ring
-of pale stone with gold in the cracks.
+He has a sliding face mask on two short rails at his temples. It is slid UP,
+resting tipped back on top of his head, so the whole mask and his whole face
+both show. The mask is a smooth, blank, serene angel face in pale plate, with
+one narrow gold slit across the eyes and a thin crack down one cheek. A high
+plated collar stands round the back of his neck.
 Folded behind the shoulder on the RIGHT of the picture, a short battery of
 three gun barrels rises just past the shoulder.
 On the arm on the RIGHT of the picture, the forearm plates stand slightly open
 like petals, showing a dark weapon core inside.
+The hand on that side holds his blade low, point down: a long straight flat
+sword about as long as his leg, pale armour plate over a black spine and edge,
+split down the middle by a narrow open slot filled with warm gold light, with a
+slanted chisel tip and a short black grip. It angles slightly outward, clear of
+his leg, the tip nearly touching the ground.
 
 4. CLOTHES
 Under the armour, a plain loose sleeveless grey test-subject shirt with a high
@@ -45,7 +53,7 @@ Stolen staff cards are taped all over it at crooked angles, and it has a few
 old dark stains. It stays zipped shut: nothing inside is visible.
 
 6. CARDS
-On the wrist on the RIGHT of the picture, a large steel ring worn like a
+On the wrist on the LEFT of the picture, a large steel ring worn like a
 bangle, threaded with a thick fan of stolen staff cards.
 His own staff card is clipped to the front of his shirt, laid out like IMAGE C
 but with HIS face in the photo and the name "OFFMAN", with the green octagon
@@ -54,12 +62,12 @@ and "ENGENE INC".
 7. STYLE
 Match IMAGE B: fine dark outlines that vary in weight, flat cel shading in two
 hard-edged steps, hard narrow highlights on the armour. Pale plates, black
-joints and bag, grey shirt. Gold only in the armour seams and ring, green only
+joints and bag, grey shirt. Gold only in the armour seams, mask slit and blade slot, green only
 on the card logos.
 
 DO NOT
-- Do not close the helmet or turn him side-on.
+- Do not lower the mask over his face or turn him side-on.
 - Do not open the bag or show anything inside it.
-- Do not give him wings, hand-held weapons or extra bags.
+- Do not give him wings, a halo, other weapons or extra bags.
 - Do not write any words except on his own card.
 - Do not add a background, ground line, shadow or border.
