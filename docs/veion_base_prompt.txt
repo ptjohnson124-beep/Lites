@@ -8,7 +8,7 @@ IMAGE C is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
 else from it. Draw IMAGE A and IMAGE B in that style.
 
 1. FACE
-A grown adult, seven heads tall. Keep IMAGE A's face and expression exactly:
+A grown man, seven heads tall. Keep IMAGE A's face and expression exactly:
 short twisted locs falling over the forehead, dark skin, heavy-lidded black
 eyes, flat unimpressed mouth, a thin dark line running down from under each eye,
 a double-barred cross earring. Quiet, watching, not amused.

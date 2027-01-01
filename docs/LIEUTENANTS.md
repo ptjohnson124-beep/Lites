@@ -13,7 +13,8 @@
 
 ## Tracker
 `Maxium` (lvl 34, ever curious, Curiosity Rig, reflex graft) and `Veion` (lvl 36,
-observant, Observation Scope-Blade, ocular weave). Both cyborg, matched katanas.
+observant, Observation Scope-Blade, ocular weave). Both cyborg, matched katanas,
+both written as "him".
 The tracker calls Maxium's katana "edge-worn"; drawn pristine, per the user's
 latest description.
 
