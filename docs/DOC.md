@@ -19,7 +19,8 @@ the tracker yet. Anti-Rovers: fake star-badges, bodycams, citations, warrants.
 
 ## Mine, not confirmed
 Bodycam, handcuffs, bone-tooth tattoo, the wording, the brainwave cable to an
-ear clip, the light blade under the barrel, the pose, seven heads tall.
+ear clip, the light blade under the barrel, the pose, seven heads tall,
+"ANTI-ROVER" on the crossed straps.
 
 ## References (`sprites/doc/ref/`)
 - `doc_look_inspiration.jpg`: another artist's character.
