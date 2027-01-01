@@ -40,3 +40,14 @@ side". PMF 78, MF 82. Kit: House Kraneir's Sworn Blade and a sidearm; spec
   folded lance after the model kit, black laser edges; two great halos
   interlocked behind their heads, throat linked to his wrist, halos at waist,
   wrist and ankles joined by chains of light. Awaiting the user's verdict.
+
+## Take 1 paint-over: rejected
+Prongs still too small; the tether floated and the whole thing looked painted on.
+The head halos and chains were wrong: the user described halos **wrapped on
+their bodies**.
+
+## Next: one redraw
+- Guide: `f4th3r_guide.png` (`paint_guide.py`, placeholders, not final art):
+  bigger prongs, bands wrapped round throat, wrists, waist and ankles, strands
+  with a sound-wave ripple.
+- Prompt: `docs/f4th3r_EDIT_1.txt` (A = guide, B = lance model photo).
