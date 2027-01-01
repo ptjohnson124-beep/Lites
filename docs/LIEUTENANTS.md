@@ -68,6 +68,14 @@ as floating, not magnetic; weak cybernetics; add a pack of dream smokes
 (`maxium_blade_preview.png`), cord rehung to fall downward. After the edit: rerun
 without moving the drone and case, then letter ANTI-ROVER on the tie.
 
+## Maxium take 2
+`maxium_base_take2.png` (the edit was run on the sword preview, so the sword is
+already in it). Asked: a sling holding the blade from the belt, and something on
+the mechanical hand that stands out, not a repulsor. `paint_take2.py` adds two
+stitched straps, an eye behind a shutter in the palm (my choice, from his sword's
+pommel and guard) and ANTI-ROVER on the tie. Output
+`maxium_take2_paintover.png`. Awaiting the user's verdict.
+
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
