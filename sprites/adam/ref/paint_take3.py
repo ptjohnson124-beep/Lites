@@ -16,7 +16,7 @@ gx, gy = np.meshgrid(np.arange(W), np.arange(H))
 sy = gy.astype(float)
 for cx, cy in ((442, 236), (538, 235)):
     d2 = ((gx - cx) / 34) ** 2 + ((gy - cy) / 24) ** 2
-    s = 1 + .45 * np.clip(1 - d2, 0, 1) ** .6
+    s = 1 + .26 * np.clip(1 - d2, 0, 1) ** .6
     sy = np.where(d2 < 1, 246 + (gy - 246) / s, sy)
 y0 = np.floor(sy).astype(int).clip(0, H - 2); f = (sy - y0)[..., None]
 A = A[y0, gx] * (1 - f) + A[y0 + 1, gx] * f
@@ -36,6 +36,35 @@ def sheet():
 down = lambda o: o.resize((W, H), Image.LANCZOS)
 q = lambda pts: [(x * S, y * S) for x, y in pts]
 
+# lower lids pushed up into a smiling squint
+def lid(x, cx):
+    return 246.5 - 8.0 * max(0.0, 1 - ((x - cx) / 22.0) ** 2)
+L = np.array(img).astype(float)
+for cx in (442, 537):
+    for x in range(cx - 20, cx + 21):
+        top = lid(x, cx)
+        skin_here = L[253, x, :3].copy()
+        if not (skin_here[0] > 215 and skin_here[0] - skin_here[2] > 8):
+            skin_here = np.array((240., 220., 212.))
+        for y in range(int(top), 249):
+            k = min(1.0, y + 1 - top)
+            L[y, x, :3] = L[y, x, :3] * (1 - k) + skin_here * k
+img = Image.fromarray(L.round().astype('uint8'), 'RGBA')
+
+def taper(d, pts, width, fill):
+    n = len(pts) - 1
+    for i in range(n):
+        w = width * (.35 + .65 * math.sin(math.pi * (i + .5) / n) ** .6)
+        d.line(q(pts[i:i+2]), fill=fill, width=max(1, int(w * S)))
+        x, y = pts[i + 1]
+        d.ellipse([(x - w/2) * S, (y - w/2) * S, (x + w/2) * S, (y + w/2) * S], fill=fill)
+
+o, d = sheet()
+for cx in (442, 537):
+    taper(d, [(x, lid(x, cx)) for x in np.linspace(cx - 19, cx + 19, 30)], 1.7, (104,66,66,255))
+    taper(d, [(x, lid(x, cx) + 4.5) for x in np.linspace(cx - 10, cx + 10, 16)], .9, (214,168,158,200))
+img.alpha_composite(down(o))
+
 # blush, on skin only
 o, d = sheet()
 for cx, cy in ((437, 265), (545, 263)):
@@ -46,27 +75,35 @@ skin = (r > 225) & (g > 195) & (r - b > 9)
 o.putalpha(Image.fromarray((np.array(o)[..., 3] * skin).astype('uint8')))
 img.alpha_composite(o)
 
-# grin
-xs = np.linspace(465, 517, 60); t = (xs - 491) / 26
-upper = list(zip(xs, 289 - 3.5 * t**2))
-lower = list(zip(xs, 285.5 + 21 * np.clip(1 - t**2, 0, 1) ** .8))
-mouth = q(upper + lower[::-1])
+# grin, a little lopsided
+def bez(p0, p1, p2, n=30):
+    return [tuple((1-u)**2*np.array(p0) + 2*u*(1-u)*np.array(p1) + u*u*np.array(p2))
+            for u in np.linspace(0, 1, n)]
+cl, cr = (469.5, 287.5), (515, 283.5)
+upper = bez(cl, (492, 292.5), cr)
+lower = bez(cr, (505, 306), (491, 305)) + bez((491, 305), (476, 304), cl)[1:]
+mouth = q(upper + lower)
 m = Image.new('L', (W * S, H * S), 0); ImageDraw.Draw(m).polygon(mouth, fill=255)
 o, d = sheet()
-d.polygon(mouth, fill=(112,34,44,255))
-d.ellipse(q([(476, 298), (506, 313)]), fill=(222,108,112,255))
-d.polygon(q(upper + [(x, min(y + 7, l)) for (x, y), (_, l) in zip(upper, lower)][::-1]), fill=(253,251,249,255))
+d.polygon(mouth, fill=(104,40,48,255))
+d.ellipse(q([(479, 297.5), (507, 311)]), fill=(194,92,98,255))
+d.ellipse(q([(486, 298.5), (497, 301.5)]), fill=(214,122,122,255))
+teeth = upper + [(x, y + 5.6 * math.sin(math.pi * k / 29) ** .35) for k, (x, y) in enumerate(upper)][::-1]
+d.polygon(q(teeth), fill=(246,240,238,255))
+taper(d, [(x, y + 1.3) for x, y in upper[2:-2]], 1.6, (206,188,190,255))
 clip = Image.new('RGBA', o.size, (0,0,0,0)); clip.paste(o, (0,0), m); d = ImageDraw.Draw(clip)
-d.line(mouth + mouth[:2], fill=(52,28,32,255), width=int(1.7 * S), joint='curve')
-d.line(q([(462.5, 283.5), (466.5, 287)]), fill=(52,28,32,255), width=int(1.5 * S))
-d.line(q([(519.5, 283.5), (515.5, 287)]), fill=(52,28,32,255), width=int(1.5 * S))
+taper(d, upper, 2.1, (58,30,34,255))
+taper(d, lower, 1.2, (122,62,64,255))
+taper(d, [(466.5, 285), (469.5, 287.5), (470.5, 290.5)], 1.3, (122,70,70,255))
+taper(d, [(513.5, 280.5), (515.5, 283.5), (517.5, 285.5)], 1.3, (122,70,70,255))
+taper(d, bez((484, 309.5), (492, 311.5), (500, 309), 14), 1.2, (212,160,150,230))
 img.alpha_composite(down(clip))
 
 # eye glints
 o, d = sheet()
-for cx, cy in ((442, 233), (536, 232)):
-    d.ellipse(q([(cx-9, cy-8), (cx-1, cy+1)]), fill=(255,255,255,255))
-    d.ellipse(q([(cx+3, cy+4), (cx+7, cy+8)]), fill=(255,255,255,245))
+for cx, cy in ((442, 231), (536, 230)):
+    d.ellipse(q([(cx-7.5, cy-5), (cx-1.5, cy+1.5)]), fill=(255,255,255,255))
+    d.ellipse(q([(cx+3, cy+2), (cx+5.5, cy+4.5)]), fill=(255,255,255,230))
 img.alpha_composite(down(o))
 
 # --- blood on the bag ---------------------------------------------------------

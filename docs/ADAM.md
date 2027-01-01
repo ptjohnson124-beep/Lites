@@ -55,7 +55,7 @@ Walks First, Refuse the Word.
   not the source of truth. `adam_EDIT_1.txt` redraws from take 2; paint the
   badge on afterwards.
 
-## Take 3 (liked, awaiting approval)
+## Take 3
 - **Canon: he is energetic and beaming. He believes he is a great hero who saved
   everyone at Engene.**
 - `adam_base_take3.png` came from `adam_EDIT_1.txt` and was liked.
@@ -63,3 +63,10 @@ Walks First, Refuse the Word.
   bag**, and the detailed badge at small size (`badge.py`). The result is
   `adam_take3_paintover.png`.
 - The generator spelled the card "Endemic Inc"; the painted badge covers it.
+
+## APPROVED
+- `sprites/adam/ref/adam_base_APPROVED.png` is Adam's base sprite.
+- The user found the first painted grin fake. The approved face has lower lids
+  raised into a squint and a lopsided, softer grin. A real smile needs the eyes
+  to join in.
+- Pack him a little taller than Ziggy and just under Cole.
