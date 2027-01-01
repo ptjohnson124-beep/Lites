@@ -1,7 +1,8 @@
 # Art still to redo (as listed by the user)
 
-1. Carmine: projection **approved**; her former director self still to do
+1. Carmine: projection **approved**; her director self is dropped for now
 1a. Adam Offman: **approved**
+1b. Grace, the SATAN code (next; see `GRACE.md`)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel
