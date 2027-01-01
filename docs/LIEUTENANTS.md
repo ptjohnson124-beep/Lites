@@ -35,6 +35,13 @@ sheath, a bigger case, minor cybernetics. Applied to Maxium's prompt too.
 concealed gun, "ANTI-ROVER" on the tie or a clip, slightly longer locs. The
 lettering is to be painted on afterwards. The gun is read as a holstered pistol.
 
+## Veion take 4
+`veion_base_take4.png`. Character is close. To fix: the scabbard vanishes between
+his arm and body; the ring sight faces sideways (it must face down the blade);
+the katana is their main weapon and needs far more detail, high-grade Dreamer
+tech. Plan: design the blade alone (`lieutenant_blade_prompt.txt`), then put it
+on both of them.
+
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
