@@ -42,15 +42,23 @@ the katana is their main weapon and needs far more detail, high-grade Dreamer
 tech. Plan: design the blade alone (`lieutenant_blade_prompt.txt`), then put it
 on both of them.
 
-## The blade
+## Veion's blade
 `sprites/lieutenants/ref/blade_design.png` (user's generation from
-`lieutenant_blade_prompt.txt`). Both carry it; Maxium's wrap and cord are dark
-green-grey.
+`lieutenant_blade_prompt.txt`).
 
 ## Veion paint-over
 `sprites/veion/ref/paint_take4.py` puts the blade on take 4 behind him (sheath
 unbroken, sight along the blade) and letters ANTI-ROVER down the tie. Output
-`veion_take4_paintover.png`. Awaiting the user's verdict.
+`veion_take4_paintover.png`.
+
+## Veion: APPROVED
+`sprites/veion/ref/veion_base_APPROVED.png` (the paint-over).
+
+## Maxium
+Own sword, not Veion's (`maxium_blade_prompt.txt`). The tracker still calls
+Veion's katana "matched to Maxium's" and Maxium's "edge-worn". Case carried by a
+drone on magnetism. `maxium_base_prompt.txt` draws him with no sword; paint his
+design on afterwards, across the waist behind him as in the look reference.
 
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.

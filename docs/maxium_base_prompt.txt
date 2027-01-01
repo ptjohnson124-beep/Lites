@@ -2,41 +2,42 @@ A single full-body illustration of one character on a pure white background,
 tall portrait canvas. Highly detailed, crisp fine linework. The figure fills
 almost the whole height of the canvas.
 
-IMAGE A is the CHARACTER: face, expression, hair, skin, suit and mood.
+IMAGE A is the CHARACTER: face, expression, hair, skin, suit, mood and pose.
+IMAGE A has a sword behind him: LEAVE THE SWORD OUT. Draw no weapon, handle or
+scabbard at all.
 IMAGE B is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
 else from it.
-IMAGE C is his SWORD. Take only the sword from it.
 
 1. HIM
-A grown man, slim, seven and a half heads tall. Keep IMAGE A's face and
-expression exactly: very long straight black hair with loose strands across the
-face, pale skin, wide round eyes with small dark pupils and red rims, a small
-closed curled smile, the long thin scar across the cheek, head tilted slightly.
-Minor cybernetics, high-grade and custom: a thin seam down the side of the neck
-from a small flush port behind the ear, and fine inlaid joint lines of deep blue
-and gold across both hands.
+A grown man, very tall and long-limbed, eight heads tall. Keep IMAGE A's face
+exactly: very long straight black hair to his thighs with loose strands across
+the face, pale skin, wide round keen eyes with small dark pupils and red rims
+fixed straight on the viewer, a small closed curled smile, the long thin scar
+across the cheek, head tilted slightly. He looks far too happy to see you.
 
 2. CLOTHES
-Exactly the clean look of IMAGE A: black suit, white shirt, loose black tie,
-black trousers, plain black leather ankle boots. One small gold star pin, on the
-tie, slightly crooked. Nothing else: no straps, harness, pouches, armband or
-gadgets.
+Black suit, white shirt, loose black tie, black trousers, plain black leather
+ankle boots. One small gold star pin on the lapel, slightly crooked.
 
-3. THE KATANA
-The sword in IMAGE C, the same design in every part: long curved scabbard with
-gold filigree, layered ring guard, ring sight facing along the blade, gold
-cartridge collar, closed-eye pommel, trigger, knotted cord. Only the handle wrap
-and the cord differ: dark green-grey, as in IMAGE A. It is worn sheathed at his
-waist, as in IMAGE A, drawn out a hand's width, with the whole scabbard visible.
+3. CYBERNETICS, minor, high-grade and custom
+A thin seam down the side of the neck from a small flush port behind the ear,
+and fine inlaid joint lines of deep blue and gold across both hands.
 
-4. POSE
+4. POSE, as in IMAGE A
 He faces the viewer, relaxed. On the RIGHT of the picture he waves, palm out,
-fingers parted between the middle and ring fingers. On the LEFT, his other hand
-holds a large, plain, matte-black metal case with brushed steel edges, its
-bottom edge at mid-shin.
+fingers parted between the middle and ring fingers. His hand on the LEFT rests in
+his trouser pocket.
+
+5. THE DRONE AND CASE
+On the LEFT of the picture, beside his head, a sleek matte-black drone hovers: a
+flat, well-machined disc with brushed steel edges and one round glass lens like
+an eye, no propellers. Under it hangs a large plain matte-black metal briefcase
+with brushed steel edges, level with his chest. Nothing connects them: there is a
+clear gap of a hand's width, with a flat steel magnet plate under the drone and a
+matching one on top of the case. He touches neither.
 
 DO NOT
-- Do not draw glowing lines, zigzags, floating parts or lettering.
-- Do not draw a toy-like or oversized weapon.
+- Do not draw a sword, glow, lettering, cables or straps.
+- Do not add pouches, armbands or other gadgets.
 - Do not add background, shadow, border or other people.
-- Do not crop the feet or the scabbard.
+- Do not crop the feet or the hair.
