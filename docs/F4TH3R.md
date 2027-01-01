@@ -51,3 +51,11 @@ their bodies**.
   bigger prongs, bands wrapped round throat, wrists, waist and ankles, strands
   with a sound-wave ripple.
 - Prompt: `docs/f4th3r_EDIT_1.txt` (A = guide, B = lance model photo).
+
+## APPROVED
+- Redraw (`f4th3r_base_take2.png`) liked ("great"). Added a BlackBox ID under
+  his waist band (`paint_id.py`): `f4th3r_base_APPROVED.png`, card alone in
+  `f4th3r_blackbox_id.png`.
+- Mine: registration `CN/KRA/RITTER/0013`, "LEGENDARY" with five stars.
+- Tracker packing: scale by the man, not the image; the lance is taller than
+  he is.
