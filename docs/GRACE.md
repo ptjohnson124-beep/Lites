@@ -47,3 +47,7 @@ She has no unit record.
 - A **nexus / digital sheen**.
 - **More detail on the staff** (redrawn by `draw_staff.py`). A small bitten
   apple on a chain was added as one more hint; not yet confirmed.
+
+## APPROVED
+- `sprites/grace/ref/grace_base_APPROVED.png` is Grace's base: floating, sitting
+  on her staff ("ok lock in"). `grace_base_take1.png` is the standing version.
