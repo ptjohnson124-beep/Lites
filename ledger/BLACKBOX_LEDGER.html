@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACKBOX TÖTUNGSREGISTER — Das Schwarzbuch der Wüste</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IBM+Plex+Mono:wght@400;500;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#0a0a0c; --panel:#101014; --panel2:#15151b; --line:#26262e; --line2:#1c1c22;
+ --bone:#e8e4da; --dim:#9a958a; --faint:#5c584f;
+ --rot:#c8102e; --rotb:#ff2442; --rotd:#7a0a1c;
+ --gold:#c9a227; --goldb:#e8c968;
+ --grn:#1fa05a; --grnb:#3ce88a;
+ --frak:'UnifrakturMaguntia',serif;
+ --mono:'IBM Plex Mono',monospace;
+ --disp:'Oswald',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--ink);color:var(--bone);font-family:var(--mono);font-size:14px;overflow:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.14) 3px,rgba(0,0,0,.14) 4px)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:998;background:radial-gradient(ellipse at 50% 0%,rgba(200,16,46,.05),transparent 60%)}
+
+/* ===== masthead ===== */
+#mast{border-bottom:3px double var(--rot);background:linear-gradient(180deg,#131318,#0c0c10);padding:14px 22px 10px;position:relative}
+#mast .row1{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#seal{width:64px;height:64px;flex:0 0 64px}
+#mastTitle{font-family:var(--frak);font-size:clamp(30px,3.8vw,52px);color:var(--bone);letter-spacing:.02em;line-height:1;text-shadow:0 0 22px rgba(200,16,46,.35)}
+#mastTitle .rot{color:var(--rotb)}
+#mastSub{font-family:var(--disp);font-size:11px;letter-spacing:.42em;color:var(--dim);text-transform:uppercase;margin-top:5px}
+#kranier{margin-left:auto;text-align:right}
+#kranier .kTitle{font-family:var(--frak);font-size:20px;color:var(--goldb);cursor:pointer}
+#kranier .kTitle:hover{text-shadow:0 0 14px rgba(232,201,104,.6)}
+#kranier .kSub{font-family:var(--disp);font-size:9px;letter-spacing:.3em;color:var(--faint);text-transform:uppercase;margin-top:3px}
+#decree{font-family:var(--mono);font-size:10px;color:var(--faint);margin-top:8px;letter-spacing:.06em}
+#decree b{color:var(--rotb)}
+.stamp{position:absolute;right:220px;top:10px;font-family:var(--disp);font-size:10px;letter-spacing:.28em;color:var(--rot);border:2px solid var(--rot);padding:4px 12px;transform:rotate(-6deg);opacity:.8;text-transform:uppercase;pointer-events:none}
+
+/* ===== stat band + chart ===== */
+#statBand{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line2);border-bottom:1px solid var(--line)}
+.statCell{background:var(--panel);padding:8px 14px}
+.statCell .sl{font-family:var(--disp);font-size:8.5px;letter-spacing:.24em;color:var(--faint);text-transform:uppercase}
+.statCell .sv{font-family:var(--mono);font-size:21px;font-weight:700;color:var(--bone);margin-top:2px;font-variant-numeric:tabular-nums}
+.statCell .sv.up{color:var(--grnb)} .statCell .sv.down{color:var(--rotb)} .statCell .sv.gold{color:var(--goldb)}
+#chartWrap{display:flex;gap:0;border-bottom:1px solid var(--line);background:var(--panel)}
+#chartBox{flex:1;position:relative;height:130px}
+#blutChart{width:100%;height:130px;display:block}
+#chartLbl{position:absolute;left:12px;top:8px;font-family:var(--disp);font-size:9px;letter-spacing:.3em;color:var(--faint);text-transform:uppercase}
+#chartVal{position:absolute;right:12px;top:6px;font-family:var(--mono);font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+#chartVal.up{color:var(--grnb)} #chartVal.down{color:var(--rotb)}
+
+/* ===== ticker ===== */
+#ticker{border-bottom:1px solid var(--rot);background:#160a0d;height:34px;overflow:hidden;position:relative}
+#ticker:hover #tickerInner{animation-play-state:paused}
+#tickerInner{position:absolute;white-space:nowrap;font-family:var(--mono);font-size:14px;font-weight:500;line-height:34px;color:#d8d3c8;letter-spacing:.01em;text-shadow:0 0 6px rgba(0,0,0,.9),0 1px 0 rgba(0,0,0,.8);animation:tick linear infinite;will-change:transform}
+#tickerInner b.dead{color:var(--rotb);font-weight:700} #tickerInner b.new{color:var(--grnb);font-weight:700} #tickerInner b.warn{color:var(--goldb);font-weight:700}
+@keyframes tick{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+
+/* ===== controls ===== */
+#controls{display:flex;gap:8px;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--panel2);flex-wrap:wrap}
+#controls input,#controls select{background:#0c0c10;border:1px solid var(--line);color:var(--bone);font-family:var(--mono);font-size:11px;padding:6px 10px;border-radius:2px}
+#controls input:focus{outline:none;border-color:var(--rot)}
+.btn{font-family:var(--disp);font-size:10px;letter-spacing:.18em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--dim);padding:6px 12px;border-radius:2px;cursor:pointer}
+.btn:hover{border-color:var(--rot);color:var(--bone)}
+.btn.active{border-color:var(--rot);color:var(--rotb);background:rgba(200,16,46,.08)}
+.btn.gold{border-color:var(--gold);color:var(--goldb)}
+#feedState{margin-left:auto;font-family:var(--disp);font-size:9px;letter-spacing:.24em;color:var(--grnb);text-transform:uppercase}
+#feedState.paused{color:var(--goldb)}
+#feedState::before{content:"● ";animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.3}}
+
+/* ===== Vollstreckungsliste (enforcement docket) ===== */
+#docket{display:none;border-bottom:2px solid var(--gold);background:#121016;padding:10px 14px}
+#docket.open{display:block}
+#docketHead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+#docketTitle{font-family:var(--frak);font-size:21px;color:var(--goldb)}
+#docketSub{font-family:var(--disp);font-size:9px;letter-spacing:.26em;color:var(--faint);text-transform:uppercase}
+#docketCards{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+#docketCards::-webkit-scrollbar{height:8px}#docketCards::-webkit-scrollbar-thumb{background:var(--line)}
+.dkCard{flex:0 0 300px;border:1px solid var(--line);background:#0d0d12;padding:10px 12px;border-top:3px solid var(--rot)}
+.dkCard.jagd{border-top-color:var(--goldb)}
+.dkCard.intern{border-top-color:#6a8aa0}
+.dkName{font-family:var(--disp);font-size:14px;letter-spacing:.06em;color:var(--bone);font-weight:600}
+.dkMode{font-family:var(--disp);font-size:9px;letter-spacing:.2em;margin-top:3px;text-transform:uppercase}
+.dkMode.jagd{color:var(--goldb)} .dkMode.voll{color:var(--rotb)} .dkMode.intern{color:#8aa8c0}
+.dkGrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:8px;font-size:10.5px}
+.dkGrid .l{color:var(--faint);font-size:8.5px;letter-spacing:.14em;font-family:var(--disp);text-transform:uppercase}
+.dkGrid .v{color:var(--bone);font-variant-numeric:tabular-nums}
+.dkRitter{color:var(--rotb);font-weight:700}
+.dkRitter.flash{animation:fDn .9s}
+.dkSev{letter-spacing:2px;color:var(--rotb)}
+.dkWish{margin-top:8px;font-size:10.5px;color:var(--goldb);border-top:1px dashed var(--line);padding-top:6px;font-style:italic}
+.dkWish .l{font-style:normal;color:var(--faint);font-size:8.5px;letter-spacing:.14em;font-family:var(--disp);text-transform:uppercase;display:block;margin-bottom:2px}
+
+/* ===== main split ===== */
+#main{display:flex;height:calc(100vh - 0px);min-height:0}
+#listSide{flex:1;display:flex;flex-direction:column;min-width:0}
+#tableHead{display:grid;grid-template-columns:80px 36px minmax(230px,2.2fr) 1.2fr 1.3fr 98px 88px 90px 102px 98px 78px 100px;gap:0;background:#0d0d11;border-bottom:2px solid var(--rot);font-family:var(--disp);font-size:9px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase}
+#tableHead>div{padding:7px 8px 6px;border-right:1px solid var(--line2);white-space:nowrap;overflow:hidden}
+.en{display:block;font-size:8px;color:#4a463e;letter-spacing:.06em;text-transform:none;font-family:var(--mono);margin-top:1px}
+.enI{font-size:8.5px;color:#4a463e;letter-spacing:.04em;text-transform:none;font-family:var(--mono);font-style:italic}
+#rowsWrap{flex:1;position:relative;overflow:hidden;background:var(--ink)}
+#rowsHost{position:absolute;inset:0 14px 0 0}
+#vScroll{position:absolute;right:0;top:0;bottom:0;width:14px;background:#0c0c10;border-left:1px solid var(--line2)}
+#vThumb{position:absolute;left:2px;right:2px;background:var(--rotd);border-radius:2px;min-height:28px;cursor:grab}
+#vThumb:hover{background:var(--rot)}
+.mrow{display:grid;grid-template-columns:80px 36px minmax(230px,2.2fr) 1.2fr 1.3fr 98px 88px 90px 102px 98px 78px 100px;height:38px;line-height:38px;border-bottom:1px solid #141419;font-size:12.5px;cursor:pointer;background:transparent;transition:background .15s;font-variant-numeric:tabular-nums;position:relative}
+.mrow.swapUp{animation:swU .55s cubic-bezier(.2,.8,.3,1)}
+.mrow.swapDown{animation:swD .55s cubic-bezier(.2,.8,.3,1)}
+@keyframes swU{0%{transform:translateY(38px);background:rgba(31,160,90,.22);z-index:2}100%{transform:translateY(0);background:transparent}}
+@keyframes swD{0%{transform:translateY(-38px);background:rgba(200,16,46,.18)}100%{transform:translateY(0);background:transparent}}
+.mrow:hover{background:#15151d}
+.mrow.sel{background:rgba(200,16,46,.10);box-shadow:inset 2px 0 0 var(--rot)}
+.mrow.standout{background:rgba(201,162,39,.05)}
+.mrow.standout .mName{color:var(--goldb)}
+.mrow.customMerc{background:rgba(60,232,138,.045)}
+.mrow.customMerc .mName{color:var(--grnb)}
+.mrow.customMerc .mName::after{content:" ✒";font-size:9px;color:var(--grnb);opacity:.7}
+.mrow.flashUp{animation:fUp .9s} .mrow.flashDown{animation:fDn .9s}
+.mrow.flashDead{animation:fDead 2.6s}
+@keyframes fUp{0%{background:rgba(31,160,90,.35)}100%{background:transparent}}
+@keyframes fDn{0%{background:rgba(200,16,46,.3)}100%{background:transparent}}
+@keyframes fDead{0%,60%{background:rgba(200,16,46,.45)}100%{background:transparent}}
+.mrow>div{padding:0 8px;border-right:1px solid #131318;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mRank{color:var(--faint);text-align:right;font-weight:500}
+.mDelta{text-align:center;font-weight:700}
+.mDelta.up{color:var(--grnb)} .mDelta.down{color:var(--rotb)} .mDelta.flat{color:#3a3a42}
+.mName{color:var(--bone);font-weight:500}
+.mName .ep{color:var(--dim);font-style:italic;font-weight:400}
+.mTrade,.mPost{color:var(--dim);font-size:10.5px}
+.mKills{color:var(--rotb);text-align:right;font-weight:700}
+.mContracts{color:var(--dim);text-align:right}
+.mVerge{text-align:center;font-family:var(--disp);font-size:9px;letter-spacing:.1em}
+.vg0{color:#3a3a42}.vg1{color:var(--goldb)}.vg2{color:#ff7a3c}.vg3{color:var(--rotb);text-shadow:0 0 8px rgba(255,36,66,.6)}
+.mStatus{font-family:var(--disp);font-size:9px;letter-spacing:.12em;text-align:center}
+.stAKTIV{color:var(--grnb)}.stINAKTIV{color:var(--faint)}.stGEFALLEN{color:var(--rotb)}.stVERSCHOLLEN{color:#8a7ac0}.stFLÜCHTIG{color:var(--goldb)}.stRUHESTAND{color:#6a8aa0}.stREFORMIERT{color:#6ac0a0}.stGESPERRT{color:var(--rot)}.stHALBRUHESTAND{color:#c0a06a}
+.mRating{color:var(--goldb);letter-spacing:1px;font-size:10px}
+.mCairn{text-align:center;font-family:var(--disp);font-weight:600;font-size:11px}
+.cS{color:var(--goldb)}.cA{color:var(--grnb)}.cB{color:#9ac06a}.cC{color:var(--dim)}.cD{color:#c08a5a}.cE{color:var(--rotb)}.cX{color:var(--rot);font-size:8px;letter-spacing:.05em}
+.mVotes{display:flex;align-items:center;gap:4px;font-size:10px}
+.vBtn{background:none;border:none;color:var(--faint);cursor:pointer;font-size:11px;padding:0 2px;font-family:var(--mono)}
+.vBtn:hover.up{color:var(--grnb)} .vBtn:hover.dn{color:var(--rotb)}
+.vUp{color:var(--grnb)} .vDn{color:var(--rotb)}
+
+/* ===== dossier ===== */
+#dossier{width:450px;flex:0 0 450px;border-left:2px solid var(--rot);background:var(--panel);overflow-y:auto;padding:16px}
+#dossier::-webkit-scrollbar{width:8px}#dossier::-webkit-scrollbar-thumb{background:var(--line)}
+.dEmpty{color:var(--faint);font-size:11px;line-height:1.8;padding:20px 4px}
+.dHead{font-family:var(--frak);font-size:24px;color:var(--bone);line-height:1.15}
+.dEp{font-family:var(--mono);font-size:11px;color:var(--dim);font-style:italic;margin-top:2px}
+.dRankLine{font-family:var(--disp);font-size:10px;letter-spacing:.2em;color:var(--rotb);text-transform:uppercase;margin-top:8px}
+.dSec{font-family:var(--disp);font-size:9px;letter-spacing:.26em;color:var(--faint);text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:4px;margin:16px 0 8px}
+.dText{font-size:12px;line-height:1.75;color:#cfc9bd}
+.dGrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);margin-top:6px}
+.dCell{background:#0d0d11;padding:8px 10px}
+.dCell .l{font-family:var(--disp);font-size:8px;letter-spacing:.2em;color:var(--faint);text-transform:uppercase}
+.dCell .v{font-size:14px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+.dStampRow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.dStamp{font-family:var(--disp);font-size:10px;letter-spacing:.2em;border:2px solid;padding:5px 12px;transform:rotate(-3deg);text-transform:uppercase}
+.dStamp.rot{color:var(--rotb);border-color:var(--rotb)}
+.dStamp.gold{color:var(--goldb);border-color:var(--goldb)}
+.dStamp.grn{color:var(--grnb);border-color:var(--grnb)}
+#dSpark{width:100%;height:56px;background:#0c0c10;border:1px solid var(--line2);margin-top:6px}
+.vergeMeter{height:10px;background:#0c0c10;border:1px solid var(--line2);margin-top:6px;position:relative}
+.vergeFill{height:100%;background:linear-gradient(90deg,#5a1420,var(--rot),var(--rotb))}
+.dVoteRow{display:flex;gap:10px;margin-top:10px;align-items:center}
+.dVoteBtn{font-family:var(--mono);font-size:13px;background:#0c0c10;border:1px solid var(--line);color:var(--dim);padding:6px 16px;cursor:pointer;border-radius:2px}
+.dVoteBtn:hover{border-color:var(--grnb);color:var(--grnb)}
+.dVoteBtn.dn:hover{border-color:var(--rotb);color:var(--rotb)}
+#footer{border-top:1px solid var(--line);background:#0c0c10;padding:6px 16px;font-size:9px;color:var(--faint);letter-spacing:.08em;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+/* ===== Tagesspruch (daily quote) ===== */
+#quoteBar{border-bottom:1px solid var(--line);background:#0e0d12;padding:7px 16px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+#quoteBar .ql{font-family:var(--disp);font-size:8.5px;letter-spacing:.24em;color:var(--faint);text-transform:uppercase;flex:0 0 auto}
+#quoteBar .qt{font-family:var(--mono);font-size:12px;font-style:italic;color:var(--dim)}
+#quoteBar .qa{font-family:var(--disp);font-size:10px;letter-spacing:.08em;color:var(--goldb)}
+#quoteBar .qNext{background:none;border:none;color:var(--faint);cursor:pointer;font-size:11px;margin-left:auto;font-family:var(--mono)}
+#quoteBar .qNext:hover{color:var(--goldb)}
+
+/* ===== Prime-Verträge (contract board) ===== */
+#primeBoard{display:none;border-bottom:2px solid var(--grn);background:#0e1410;padding:10px 14px}
+#primeBoard.open{display:block}
+#primeHead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+#primeTitle{font-family:var(--frak);font-size:21px;color:var(--grnb)}
+#primeSub{font-family:var(--disp);font-size:9px;letter-spacing:.22em;color:var(--faint);text-transform:uppercase}
+#primeCards{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+#primeCards::-webkit-scrollbar{height:8px}#primeCards::-webkit-scrollbar-thumb{background:var(--line)}
+.pcCard{flex:0 0 320px;border:1px solid var(--line);background:#0d0d12;padding:10px 12px;border-top:3px solid var(--grn)}
+.pcCard.claimed{opacity:.55;border-top-color:var(--faint)}
+.pcTop{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pcTitle{font-family:var(--disp);font-size:13.5px;letter-spacing:.04em;color:var(--bone);font-weight:600}
+.pcReward{font-family:var(--mono);font-size:12px;color:var(--goldb);font-weight:700;white-space:nowrap}
+.pcMeta{font-family:var(--disp);font-size:9px;letter-spacing:.12em;color:var(--faint);text-transform:uppercase;margin-top:3px}
+.pcWho{font-size:10.5px;color:var(--dim);margin-top:2px}
+.pcBrief{font-size:11px;color:#cfc9bd;line-height:1.6;margin-top:8px}
+.pcBrief b{color:var(--bone)}
+.pcRisk{margin-top:6px;font-size:10px;letter-spacing:1px}
+.pcFoot{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:8px}
+.pcClaim{font-family:var(--disp);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--grn);color:var(--grnb);padding:5px 12px;cursor:pointer;border-radius:2px}
+.pcClaim:hover{background:rgba(60,232,138,.1)}
+.pcClaim:disabled{border-color:var(--line);color:var(--faint);cursor:default}
+.pcClaimedBy{font-size:9.5px;color:var(--faint);font-style:italic}
+
+/* ===== eigene Söldner (custom merc registry) ===== */
+#customModal{display:none;position:fixed;inset:0;background:rgba(4,4,6,.82);z-index:900;align-items:flex-start;justify-content:center;padding:5vh 20px;overflow-y:auto}
+#customModal.open{display:flex}
+#customBox{background:var(--panel);border:1px solid var(--gold);max-width:640px;width:100%;padding:20px 24px;margin-bottom:5vh}
+#customBox h3{font-family:var(--frak);font-size:24px;color:var(--goldb);margin-bottom:2px}
+#customBox .cmSub{font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-bottom:14px;line-height:1.6}
+#customList{max-height:180px;overflow-y:auto;border:1px solid var(--line2);margin-bottom:14px}
+.cmRow{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-bottom:1px solid var(--line2);font-size:11px}
+.cmRow:last-child{border-bottom:none}
+.cmRowName{color:var(--bone)}
+.cmRowRank{color:var(--faint);margin-left:8px}
+.cmDel{background:none;border:none;color:var(--rotb);cursor:pointer;font-size:13px}
+#customForm{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#customForm input,#customForm select,#customForm textarea{background:#0c0c10;border:1px solid var(--line);color:var(--bone);font-family:var(--mono);font-size:11px;padding:7px 9px;border-radius:2px;width:100%}
+#customForm textarea{grid-column:1/3;min-height:52px}
+#customForm label{grid-column:1/3;font-family:var(--disp);font-size:9px;letter-spacing:.16em;color:var(--faint);text-transform:uppercase;margin-top:4px}
+#customBtns{display:flex;gap:10px;margin-top:14px;justify-content:flex-end}
+#customMsg{font-size:10.5px;color:var(--rotb);margin-top:6px;min-height:14px}
+
+/* ===== flashing silhouettes ===== */
+#silhouetteLayer{position:fixed;inset:0;pointer-events:none;z-index:850;overflow:hidden}
+.silo{position:absolute;opacity:0;animation:siloFlash 760ms steps(1,end) forwards;text-align:center}
+.silo .siloArt{position:relative;width:100%;filter:drop-shadow(0 0 16px rgba(200,16,46,.35))}
+.silo .siloArt svg{position:absolute;top:0;left:0;width:100%;height:100%}
+.silo .siloArt svg.chR{fill:#c8102e;opacity:.65;animation:siloJitterR 90ms steps(2,end) infinite}
+.silo .siloArt svg.chC{fill:#2ec8e0;opacity:.55;animation:siloJitterC 110ms steps(2,end) infinite}
+.silo .siloArt svg.chK{fill:#0a0a0c;opacity:.92}
+.silo .siloCap{margin-top:6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--rotb);text-shadow:0 0 6px rgba(200,16,46,.6);white-space:nowrap}
+.silo .siloCap .re{color:#5c584f}
+@keyframes siloFlash{0%,100%{opacity:0}8%{opacity:1}14%{opacity:.2}20%{opacity:.9}55%{opacity:.75}80%{opacity:.5}100%{opacity:0}}
+@keyframes siloJitterR{0%{transform:translate(-1.5px,0)}50%{transform:translate(1.5px,.5px)}100%{transform:translate(-1px,-.5px)}}
+@keyframes siloJitterC{0%{transform:translate(1.5px,.5px)}50%{transform:translate(-1.5px,0)}100%{transform:translate(1px,-.5px)}}
+
+@media(max-width:1100px){#dossier{display:none}}
+</style>
+</head>
+<body>
+<div style="display:flex;flex-direction:column;height:100vh">
+<div id="mast">
+ <div class="stamp">Beglaubigt · Genehmigt · Vollstreckt</div>
+ <div class="row1">
+  <svg id="seal" viewBox="0 0 100 100">
+   <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="none" stroke="#c8102e" stroke-width="3"/>
+   <polygon points="50,14 81,32 81,68 50,86 19,68 19,32" fill="none" stroke="#3a3a42" stroke-width="1.5"/>
+   <circle cx="50" cy="46" r="13" fill="none" stroke="#e8e4da" stroke-width="2.5"/>
+   <circle cx="45" cy="44" r="2.2" fill="#e8e4da"/><circle cx="55" cy="44" r="2.2" fill="#e8e4da"/>
+   <path d="M44 52 q6 5 12 0" stroke="#e8e4da" stroke-width="2" fill="none"/>
+   <line x1="34" y1="66" x2="66" y2="66" stroke="#c8102e" stroke-width="3"/>
+   <line x1="38" y1="72" x2="62" y2="72" stroke="#c8102e" stroke-width="2"/>
+   <text x="50" y="30" text-anchor="middle" font-family="monospace" font-size="8" fill="#c9a227">BLACKBOX</text>
+  </svg>
+  <div>
+   <div id="mastTitle">Tötungsregister <span class="rot">der Wüste</span></div>
+   <div id="mastSub">BLACKBOX ENFORCEMENT DIVISION · DAS SCHWARZBUCH <span class="enI">(the black book)</span> · LIVE-RANGLISTE <span class="enI">(live standings)</span></div>
+  </div>
+  <div id="kranier" title="Open the Verwaltung dossier">
+   <div class="kTitle" id="kranierBtn">Lady Kranier</div>
+   <div class="kSub">Registerführerin <span class="enI">(keeper of the register)</span> · Haus Kranier · Unantastbar <span class="enI">(untouchable)</span></div>
+  </div>
+ </div>
+ <div id="decree">» Jeder Söldner der Wüste wird geführt. Jeder Tod wird gebucht. <b>Das Register vergisst nichts.</b> — per order of the Registerführerin. Disputes may be filed in person at any BLACKBOX Aussenposten. Survivors of the filing process will be heard. «</div>
+</div>
+
+<div id="statBand">
+ <div class="statCell"><div class="sl">Geführte Söldner <span class="enI">(mercs on the books)</span></div><div class="sv" id="stTotal">—</div></div>
+ <div class="statCell"><div class="sl">Aktiv <span class="enI">(active)</span></div><div class="sv up" id="stActive">—</div></div>
+ <div class="statCell"><div class="sl">Gefallen heute <span class="enI">(fallen today)</span></div><div class="sv down" id="stDeaths">0</div></div>
+ <div class="statCell"><div class="sl">Neuaufnahmen heute <span class="enI">(new registrations)</span></div><div class="sv up" id="stNew">0</div></div>
+ <div class="statCell"><div class="sl">Auf der Verge <span class="enI">(on the Verge)</span></div><div class="sv down" id="stVerge">—</div></div>
+ <div class="statCell"><div class="sl">Offene Verträge <span class="enI">(open contracts)</span></div><div class="sv gold" id="stContracts">—</div></div>
+</div>
+
+<div id="chartWrap">
+ <div id="chartBox">
+  <canvas id="blutChart"></canvas>
+  <div id="chartLbl">BLUTINDEX — DESERT CONTRACT ACTIVITY · LIVE</div>
+  <div id="chartVal" class="up">—</div>
+ </div>
+</div>
+
+<div id="ticker"><div id="tickerInner"></div></div>
+<div id="quoteBar">
+ <span class="ql">Tagesspruch <span style="font-style:italic;color:#4a463e">(quote of the day)</span></span>
+ <span class="qt" id="quoteText">—</span>
+ <span class="qa" id="quoteAttr"></span>
+ <button class="qNext" id="quoteNext" title="Nächster Spruch (next quote)">↻ anderer Spruch</button>
+</div>
+
+<div id="controls">
+ <input type="text" id="searchBox" placeholder="Suche: Name / Rang …" style="width:220px">
+ <input type="number" id="jumpBox" placeholder="Rang →" style="width:90px" min="1">
+ <button class="btn" id="jumpBtn">Springen</button>
+ <button class="btn" id="topBtn">Top 100</button>
+ <button class="btn" id="filterVerge">Nur Verge</button>
+ <button class="btn" id="filterStandout">Legenden</button>
+ <button class="btn gold" id="docketBtn">Vollstreckungsliste <span class="enI" style="color:inherit">(enforcement docket)</span></button>
+ <button class="btn" id="primeBtn" style="border-color:var(--grn);color:var(--grnb)">Prime-Verträge <span class="enI" style="color:inherit">(prime contracts)</span></button>
+ <button class="btn" id="customBtn">Eigene Söldner <span class="enI" style="color:inherit">(my own mercs)</span></button>
+ <button class="btn gold" id="pauseBtn">Feed anhalten</button>
+ <div id="feedState">LIVE-EINSPEISUNG</div>
+</div>
+
+<div id="docket">
+ <div id="docketHead">
+  <div id="docketTitle">Vollstreckungsliste der Registerführerin</div>
+  <div id="docketSub">WHO THE CAIRN LEDGER HAS IT OUT FOR · JAGD = the Cairn is hunting · VOLLSTRECKUNG = BLACKBOX enforcement, bones broken the proper Kranier way</div>
+ </div>
+ <div id="docketCards"></div>
+</div>
+<div id="primeBoard">
+ <div id="primeHead">
+  <div id="primeTitle">Prime-Verträge</div>
+  <div id="primeSub">HIGH-VALUE JOBS OPEN FOR PICKUP · BRIEF, LOCATION, METHOD, REWARD · CLAIM TO ASSIGN A REGISTERED SÖLDNER</div>
+ </div>
+ <div id="primeCards"></div>
+</div>
+<div id="main">
+ <div id="listSide">
+  <div id="tableHead">
+   <div style="text-align:right">Rang<span class="en">rank</span></div><div>Δ</div><div>Name / Beiname<span class="en">name / epithet</span></div><div>Gewerk<span class="en">trade</span></div><div>Aussenposten<span class="en">outpost of record</span></div>
+   <div style="text-align:right">Tötungen<span class="en">kills</span></div><div style="text-align:right">Verträge<span class="en">contracts</span></div><div style="text-align:center">Verge<span class="en">saturation</span></div>
+   <div style="text-align:center">Status<span class="en">standing</span></div><div>Bewertung<span class="en">rating</span></div><div style="text-align:center">Cairn<span class="en">court grade</span></div><div>Stimmen<span class="en">votes</span></div>
+  </div>
+  <div id="rowsWrap">
+   <div id="rowsHost"></div>
+   <div id="vScroll"><div id="vThumb"></div></div>
+  </div>
+ </div>
+ <div id="dossier"><div class="dEmpty">Kein Dossier geöffnet.<br><br>Select any name on the Rangliste to open their full enforcement file — why the Register holds them, what makes them worth the ink, their kill ledger, Verge saturation, outpost of record, and the Cairn court's official grading.<br><br>The Register is watching either way.</div></div>
+</div>
+
+<div id="footer">
+ <span>BLACKBOX TÖTUNGSREGISTER v2.7 · Haus Kranier lizenziert · manipulation of standings is a capital filing error</span>
+ <span id="footClock">—</span>
+</div>
+</div>
+<div id="silhouetteLayer"></div>
+<div id="customModal">
+ <div id="customBox">
+  <h3>Eigene Söldner registrieren</h3>
+  <div class="cmSub">Register your own mercenary characters permanently into the ledger — pinned at a fixed rank of your choosing, held there through every death/recruit/overtake cycle, separated from the procedurally generated 617,000+. Saved to this browser; add to them over time as you build more characters.</div>
+  <div id="customList"></div>
+  <div id="customForm">
+   <div><input type="number" id="cmRank" placeholder="Rang (1–617442)" min="1"></div>
+   <div><input type="text" id="cmName" placeholder="Name"></div>
+   <div><input type="text" id="cmEp" placeholder="Beiname / epithet (optional)"></div>
+   <div><input type="text" id="cmTrade" placeholder="Gewerk / trade"></div>
+   <div><input type="text" id="cmPost" placeholder="Aussenposten / outpost"></div>
+   <div><input type="text" id="cmKills" placeholder="Tötungen / kills (number or text)"></div>
+   <div><input type="number" id="cmContracts" placeholder="Verträge / contracts"></div>
+   <div><select id="cmVerge"><option value="0">Verge: —</option><option value="1">Verge: berührt</option><option value="2">Verge: tief</option><option value="3">Verge: total</option></select></div>
+   <div><select id="cmStatus"><option>AKTIV</option><option>INAKTIV</option><option>GEFALLEN</option><option>VERSCHOLLEN</option><option>FLÜCHTIG</option><option>RUHESTAND</option><option>REFORMIERT</option><option>GESPERRT</option></select></div>
+   <div><select id="cmCairn"><option>S</option><option>A</option><option>B</option><option selected>C</option><option>D</option><option>E</option><option>GESPERRT</option><option>VERWEIGERT</option></select></div>
+   <div><input type="number" id="cmRating" placeholder="Bewertung 0–5" min="0" max="5" step="0.1"></div>
+   <label>Warum geführt (why the Register holds them)</label>
+   <textarea id="cmWhy" placeholder="Why they're on the Register…"></textarea>
+   <label>Auffälligkeiten (standout points)</label>
+   <textarea id="cmPts" placeholder="What makes them worth the ink…"></textarea>
+  </div>
+  <div id="customMsg"></div>
+  <div id="customBtns">
+   <button class="btn" id="customClose">Schliessen</button>
+   <button class="btn gold" id="customAdd">Söldner eintragen</button>
+  </div>
+ </div>
+</div>
+<script>
+/* ============================================================
+   BLACKBOX TÖTUNGSREGISTER
+   A live murder-ledger of 600,000+ desert mercenaries.
+   - Every rank is materialized on demand from a deterministic
+     seeded generator, so the full register exists without
+     storing it.
+   - Legends (canon standouts) are pinned to fixed ranks.
+   - A live feed bounces standings, books deaths, registers
+     recruits, drifts votes, and ticks the BLUTINDEX like an
+     exchange floor.
+   ============================================================ */
+"use strict";
+const $=id=>document.getElementById(id);
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function fmt(n){return n.toLocaleString("de-DE");}
+
+let TOTAL = 617442;               // geführte Söldner — drifts live
+let deathsToday = 0, newToday = 0;
+let paused = false;
+let topRank = 1;                  // first visible rank
+let selRank = null;
+let filterMode = null;            // null | "verge" | "legend"
+const overrides = new Map();      // rank -> mutation record
+const ROW_H = 38;
+
+/* ---------- name generation ---------- */
+const FN = ["Aldric","Brenna","Cassia","Dorn","Edda","Falk","Greta","Hollis","Imre","Jora","Kellan","Liese","Marek","Nadja","Oskar","Petra","Quill","Rutger","Saskia","Torvald","Ulla","Veit","Wenzel","Xanthe","Yorick","Zelda","Ansel","Birgit","Corvin","Dagny","Ewald","Frieda","Gunnar","Hedwig","Ivo","Katja","Lothar","Margit","Nils","Ottilie","Ragnar","Sigrid","Tamsin","Ulrich","Verena","Wilm","Anneke","Bastian","Cordula","Detlef","Runa","Sable","Torren","Vex","Ash","Moriah","Kesh","Dune","Sorrel","Havik"];
+const LN = ["Aschermann","Blutstein","Cinderhall","Dünenwald","Eisenkatz","Fahlgrund","Grausamkeit","Hohlweg","Immerdar","Jägerin","Knochenrast","Leichenfeld","Morgenrot","Nachtfalter","Ossmann","Pulverberg","Quellental","Rostkrone","Salzriss","Totenkopf","Unruh","Vandermaas","Wüstenkind","Zahltag","Ashvane","Bonecarver","Cairnwright","Dustwalker","Emberlain","Fallowmere","Grimsson","Hollowgate","Ironquill","Kesselring","Lichtenmord","Marrowgale","Nebelgrau","Ostwind","Palefinger","Rauchfang","Schattenmehl","Sturmvogel","Trümmerlied","Veilsplitter","Wrackford","Zerreissen"];
+const EPITHETS = ["der Stille","the Hinge","die Klinge","Halbhand","the Debt","der Lächler","Dreifinger","the Kind One (ironic)","Aschenmund","the Patient","Salzblut","der Zähler","Two-Coffins","die Witwe","Glasauge","the Polite","Knochenleser","der Pünktliche","Sandflüsterin","the Reasonable Rate","Rotstich","der Buchstabe","Wüstentreu","the Second Shot","Eisenlied"];
+const TRADES = ["Angel-Bane Contracts","Karawanenschutz","Nassarbeit (wetwork)","Relic Retrieval","Schuldeneintreibung","Salvage Escort","Bounty Work","Belagerungsdienst","Surveillance / Spitzelwerk","Shifting Guard (Halo Spindle)","Ossia-Site Security","Cantor Suppression","Grenzpatrouille","Bodyguard / Leibwache","Ruin-Delving Support"];
+const POSTS = ["Saltreach Waystation","Aurel-Kesh Drill Chain","Spirefall Bazaar","Bone-Forged Bazaar (Junkyard)","Bone-Cairn Outpost (Graveyard Rim)","Gavrielleon","Azrionis","Chamoria Markets","Ishmael City Gates","Aussenposten Aschgrat","Dünenwacht VII","Feldstation Knochenrast","Wachtturm Salzriss","Lager Ebonhof","Sky-Shade Circuit (mobile)","Cairn Court Register","Station Rostkrone","Aussenposten Fahlgrund","Posten Trümmerlied","Relay Nebelgrau"];
+const STATI = ["AKTIV","AKTIV","AKTIV","AKTIV","AKTIV","INAKTIV","INAKTIV","VERSCHOLLEN","RUHESTAND"];
+const CAIRN = ["S","A","A","B","B","B","C","C","C","C","D","D","E"];
+const WHY = [
+ "Registered after a confirmed kill inside BLACKBOX jurisdiction — standard entry, stamped and filed.",
+ "Transferred in from a Cairn outpost register; grading carried over under protest.",
+ "Self-registered. The Register notes that self-registration is either confidence or advertising, and bills for both.",
+ "Entered by a client's posthumous paperwork. The client was thorough. The client is also the first line of the kill ledger.",
+ "Flagged by outpost surveillance after a contract dispute resolved itself with unusual efficiency.",
+ "Inherited a parent's register number, contracts, and at least one of the enemies.",
+ "Registered at the Cairn court's insistence following an incident the court declines to describe in writing.",
+ "Walked into an Aussenposten, put a trophy on the desk, and asked for a number. Received one."
+];
+const STANDPTS = [
+ "Zero failed escort contracts on file — an outlier the Register has re-audited twice out of disbelief.",
+ "Preferred loadout is analog-only; contracts survive Verse-of-Collapse zones other crews return from empty-handed.",
+ "Known for collecting payment in advance and delivering anyway. The Register finds this suspicious and admirable.",
+ "Has killed three former clients, all with cause, all with paperwork. The paperwork is what impressed the court.",
+ "Works exclusively at night. Nobody has successfully invoiced them for daylight.",
+ "Maintains the cleanest collateral record in their bracket — buildings survive them, which cannot be said of their targets.",
+ "Once completed a contract during a Radiant Shockwind. The Register docked them a rating point for recklessness and privately kept the report as a favorite.",
+ "Their reviews are unanimous, brief, and written by survivors, which is the highest praise this Register recognizes."
+];
+
+/* ---------- legends: pinned canon standouts ---------- */
+const LEGENDS = {
+ 1:{name:"DIE KÖNIGIN",ep:"the Queen",trade:"— (the Register does not presume)",post:"— (wherever she is, that is the capital)",kills:"ungezählt — by her instruction",contracts:"alle, eventually",verge:0,status:"AKTIV",rating:5.0,cairn:"S",votes:[312044,17],
+  why:"Rank 1 is not held. It is OCCUPIED. The Register did not rank her; the Register was reorganized beneath her, and Lady Kranier — who bows to procedure and nothing else — signs this entry personally, every audit, without being asked.",
+  pts:"The seventeen downvotes were each investigated as filing errors. Sixteen were. The seventeenth stands, defiant and anonymous, and the Register privately admires whoever it is while declining to protect them. No confirmed engagement footage exists. Every merc in the top hundred has a story about why they are not Rank 1, and every story ends the same way: they met her, or they were wise enough not to."},
+ 33:{name:"DER TOBSÜCHTIGE",ep:"the Crazed Merc",trade:"Alles. Lachend.",post:"UNBEKANNT — deliberately",kills:"unzählbar",contracts:99999,verge:3,status:"AKTIV",rating:0.0,cairn:"GESPERRT",votes:[666,48213],
+  why:"The Register did not enter him. He entered the Register — the record simply began existing after a certain contract in the deep east, complete, back-dated, and laughing in the marginalia. Rank 33 was not assigned; it is simply where the laughing stopped moving.",
+  pts:"The standard other madmen get measured against. Full Crimson Verge saturation, scarlet eyes worn openly, contracts nobody else will take. The Cairn court banned him from grading, which he has framed. He has never once contested his rank, which the analysts find more frightening than if he had. Field advisory, co-signed by every outpost: if you hear the laugh, LEAVE."},
+ 2:{name:"SIEBEN-SÄRGE SILKE",ep:"Seven-Coffins",trade:"Nassarbeit (wetwork)",post:"Lager Ebonhof",kills:1204,contracts:388,verge:1,status:"AKTIV",rating:4.9,cairn:"S",votes:[31240,890],
+  why:"Registered forty years ago. Has outlived four Registerführer, two outpost sieges, and — per her own filing — 'six of the seven people worth outliving.'",
+  pts:"Pre-dug seven coffins for her seven greatest enemies before her first contract. Six are filled. She visits the seventh on the anniversary of nothing in particular, and the desert's entire merc class checks the ledger the next morning to see who's still ranked."},
+ 3:{name:"DER BUCHHALTER",ep:"the Accountant",trade:"Schuldeneintreibung",post:"Cairn Court Register",kills:2891,contracts:11406,verge:0,status:"AKTIV",rating:5.0,cairn:"S",votes:[28904,12],
+  why:"Entered by the Cairn court itself, which needed someone defaults could be referred to. Defaults are no longer common.",
+  pts:"Kills exclusively ledger defaulters, exclusively after the third notice, exclusively with the invoice pinned to the coat. The Register notes his 5.0 rating is unanimous and includes reviews from two people he collected from, filed in advance."},
+ 4:{name:"WITWE VON SALZRISS",ep:"the Widow",trade:"Nassarbeit (wetwork)",post:"Wachtturm Salzriss",kills:1633,contracts:610,verge:1,status:"AKTIV",rating:4.7,cairn:"S",votes:[27011,1204],
+  why:"Registered the day after her wedding. The Register has never asked what happened at the wedding. The Register has a policy about the wedding.",
+  pts:"Wears the veil on contract. Every target report notes the same detail: they saw her coming, clearly, from a distance, and did nothing — witnesses describe a paralytic courtesy, 'like being early to your own funeral and not wanting to be rude about it.'"},
+ 7:{name:"DER PÜNKTLICHE TOD",ep:"Punctual Death",trade:"Schuldeneintreibung",post:"Cairn Court Register",kills:1287,contracts:3340,verge:0,status:"AKTIV",rating:4.9,cairn:"S",votes:[24890,340],
+  why:"Registered by a client who wrote only: 'he arrived at the minute on the invoice.' The Register checked. He always arrives at the minute on the invoice.",
+  pts:"Contracts specify a time. He has never been early — early would be rude — and never late, because late would be worse. Three targets have tried moving the clocks. The Register files those three under 'optimists, former.'"},
+ 12:{name:"BRANDGRAF OTTO",ep:"the Burn-Count",trade:"Belagerungsdienst",post:"Lager Ebonhof",kills:2044,contracts:518,verge:2,status:"AKTIV",rating:3.9,cairn:"A",votes:[18233,6540],
+  why:"Registered after a siege the Register books, for insurance reasons, as a 'weather event.' Pyrelite saturation off the audit scale.",
+  pts:"Takes payment in fuel. Counts his fires the way other men count kills — the ledgers disagree on which number is his, and both numbers are four digits. The Cairn court graded him A and installed sprinklers the same week."},
+ 13:{name:"MUTTER MASCHE",ep:"knits between contracts",trade:"Karawanenschutz",post:"Ishmael City Gates",kills:456,contracts:2033,verge:0,status:"AKTIV",rating:5.0,cairn:"S",votes:[44012,203],
+  why:"Registered when her first caravan arrived intact through a corridor that had eaten the previous nine. Has repeated the trick two thousand times.",
+  pts:"Zero failed escorts. ZERO. Knits through ambush lulls; the pattern tension reportedly tells her crews how worried to be. Three generations of caravan houses request her by name and pay her scarf-rate without complaint."},
+ 21:{name:"GLASZUNGE VEYRA",ep:"Glass-Tongue",trade:"Bodyguard / Leibwache",post:"Spirefall Bazaar",kills:88,contracts:940,verge:0,status:"AKTIV",rating:4.8,cairn:"A",votes:[19883,344],
+  why:"Registered after negotiating the surrender of a twelve-gun ambush using nothing but a Glasslite duel and a tone of voice witnesses describe as 'legally binding.'",
+  pts:"Lowest collateral rating in Register history — her contracts end with everyone breathing more often than the actuarial tables permit. Her kill count is low. Her opponents' careers, however, rarely survive the conversation."},
+ 17:{name:"DIE ZWILLINGE HELL",ep:"the Hell Twins — one number, two people",trade:"Karawanenschutz",post:"Sky-Shade Circuit (mobile)",kills:1502,contracts:1710,verge:0,status:"AKTIV",rating:4.8,cairn:"A",votes:[22045,411],
+  why:"A filing error registered two siblings under one number in the Register's fourth year. Correcting it now would require admitting it, so the Register maintains, officially, that they are one very fast person.",
+  pts:"Their contracts complete in two places at once, which clients call a miracle and the filing office calls a MIGRAINE. The clerk responsible for the original error is on the Vollstreckungsliste. Severity: I. It's the principle."},
+ 29:{name:"SANKT SCHRAUBE",ep:"Saint Screw",trade:"Ossia-Site Security",post:"Aurel-Kesh Drill Chain",kills:876,contracts:990,verge:0,status:"AKTIV",rating:4.5,cairn:"A",votes:[16702,890],
+  why:"Registered as a machine-priest who blesses drills, guards them, and buries the ones that die. The Aurel-Kesh crews stopped laughing after downtime dropped forty percent.",
+  pts:"Speaks last rites over broken rigs. The rigs, uncomfortably often, restart. The Register's engineering consultants have submitted three explanations and withdrawn all three."},
+ 50:{name:"GRENZGÄNGERIN LIV",ep:"the Edge-Walker",trade:"Ruin-Delving Support",post:"Posten Trümmerlied",kills:433,contracts:806,verge:1,status:"AKTIV",rating:4.6,cairn:"A",votes:[19340,220],
+  why:"Registered as the only guide with a live return rate through drift-tracked Dead Zones. The Register asked her method. She submitted a hand-drawn map with a note: 'the zones drift. so do I.'",
+  pts:"Walks conversion weather the way others walk dunes. Her contracts include a clause that clients who sing, hum, or 'feel suddenly grateful' will be dragged out by the collar without refund. It has been invoked forty-one times. Forty-one clients are alive."},
+ 66:{name:"DER SCHROTTPLATZ-DÄMON",ep:"the Junkyard Demon",trade:"— (see ledger)",post:"FLÜCHTIG — last: Junkyard territories",kills:"ledger-sealed",contracts:0,verge:2,status:"FLÜCHTIG",rating:1.1,cairn:"VERWEIGERT",votes:[8912,30455],
+  why:"Junkyard ascension event, age 15. The public ledger is read aloud on dune roads by people wearing fake star-badges. TERMINATION AUTHORIZED — 4,200 SS, live bonus +1,800, unclaimed.",
+  pts:"The Register notes, in small type it will deny printing: the ledger stopped growing some time ago. The bounty has not. Attempts: several. Successes: zero. The Cairn court refused grading, citing 'jurisdictional self-preservation.'"},
+ 144:{name:"MEROV",ep:"the Laughing Merc, retired-ish",trade:"formerly Surveillance / Merc Control",post:"formerly the Cairn — now unlisted",kills:1877,contracts:1204,verge:3,status:"REFORMIERT",rating:3.2,cairn:"B",votes:[15602,9871],
+  why:"Cairn register transfer; later sold as collateral on a debt, which the Register books as a change of ownership and Merov books as a career highlight.",
+  pts:"Almost adjacent to Rank 1, once — the word 'almost' doing more load-bearing work than any word in this Register. Filed for delisting upon reform. The Register refuses to fully delist him and he keeps laughing at our letters. His snake is not registered. The snake has appealed."},
+ 333:{name:"PSALM-STILLE ANKE",ep:"the Deaf-by-Choice",trade:"Cantor Suppression",post:"Bone-Cairn Outpost (Graveyard Rim)",kills:611,contracts:502,verge:0,status:"AKTIV",rating:4.6,cairn:"A",votes:[21077,120],
+  why:"Registered after clearing a Cantor nest solo. When asked how she resisted the Whisperlink, she wrote on her slate: 'RESISTED WHAT?'",
+  pts:"Ruptured her own eardrums after her third Cantor contract and has taken exclusively anti-Ritualized work since. Reads lips, reads rooms, reads nothing the signal has to say. The WINGS Cache reportedly co-signs her methods, stuttering."},
+ 404:{name:"DER UNGEFUNDENE",ep:"the Unfound",trade:"Surveillance / Spitzelwerk",post:"— (that's rather the point)",kills:301,contracts:777,verge:0,status:"VERSCHOLLEN",rating:4.2,cairn:"B",votes:[14020,3020],
+  why:"Officially missing for eleven years. Unofficially, his contracts keep completing, his invoices keep arriving, and his rank keeps updating, which is not what VERSCHOLLEN is supposed to mean and everyone knows it.",
+  pts:"The Register lists him as missing because the Register cannot find him, and the Register finds EVERYONE. Payment is left at dead-drops. Once, an auditor staked out a drop for a month. The auditor's own payroll went missing that week. Point taken."},
+ 1024:{name:"HALLOW-JAW HENDRICK",ep:"rings before contracts",trade:"Belagerungsdienst",post:"Aussenposten Aschgrat",kills:934,contracts:377,verge:1,status:"AKTIV",rating:4.1,cairn:"A",votes:[13208,2044],
+  why:"Registered with a jaw graft cast from a church bell recovered at a siege he technically hadn't been hired for yet. Invoiced retroactively. Paid.",
+  pts:"Rings the jaw once before every contract. Outposts near his postings report that the sound carries further than physics permits, and that work in the area gets very quiet, very fast, for exactly one day."},
+ 7777:{name:"JAMIE",ep:"glasses stay ON",trade:"Tools, Fabrication, formerly Everything",post:"unlisted — 'a motel, none of your business'",kills:203,contracts:1466,verge:0,status:"HALBRUHESTAND",rating:4.4,cairn:"B",votes:[9904,411],
+  why:"Long register history under a rotation of identifiers the filing office has given up cross-indexing. Currently semi-retired following departure from Permitter Hand work.",
+  pts:"Final active-duty incident on file involved an unauthorized handling of a cosmetics case. Three injured. Per every witness statement collected: all three deserved it. The Register has closed the matter and, informally, agrees."}
+};
+const LEGEND_RANKS = Object.keys(LEGENDS).map(Number).sort((a,b)=>a-b);
+
+/* ============================================================
+   CUSTOM_MERCS — your own characters, pinned permanently.
+   Persisted to localStorage so you can add to the ledger over
+   time as you build more mercs, without touching the file.
+   Structure matches LEGENDS: { rank: {name, ep, trade, post,
+   kills, contracts, verge, status, rating, cairn, why, pts} }
+   ============================================================ */
+const CUSTOM_KEY = "blackbox_custom_mercs";
+let CUSTOM_MERCS = {};
+function loadCustomMercs(){
+ try{
+  const raw = localStorage.getItem(CUSTOM_KEY);
+  if(raw){ CUSTOM_MERCS = JSON.parse(raw) || {}; }
+ }catch(e){ CUSTOM_MERCS = {}; }
+ // sanitize: drop any entry missing a usable name (guards against stale/hand-edited storage)
+ Object.keys(CUSTOM_MERCS).forEach(k=>{
+  const c = CUSTOM_MERCS[k];
+  if(!c || typeof c.name!=="string" || !c.name.trim()) delete CUSTOM_MERCS[k];
+ });
+}
+function saveCustomMercs(){
+ try{ localStorage.setItem(CUSTOM_KEY, JSON.stringify(CUSTOM_MERCS)); }catch(e){}
+}
+function customRanks(){ return Object.keys(CUSTOM_MERCS).map(Number).sort((a,b)=>a-b); }
+function isPinned(seedRank){ return !!(LEGENDS[seedRank] || CUSTOM_MERCS[seedRank]); }
+</script>
+<script>
+"use strict";
+/* ---------- deterministic merc generation ---------- */
+/* rankSwap: displayRank -> seedRank. When two rows overtake each other,
+   their identities genuinely exchange positions and stay exchanged. */
+const rankSwap = new Map();
+function seedOf(rank){ return rankSwap.get(rank) ?? rank; }
+function mercAt(rank){
+ const seed = seedOf(rank);
+ const ov = overrides.get(seed);
+ if(ov && ov.replacement){ const rep = Object.assign({}, ov.replacement); rep.rank = rank; return rep; }
+ if(CUSTOM_MERCS[seed]){
+  const C = CUSTOM_MERCS[seed];
+  const base = { rank, legend:false, custom:true, name:C.name, ep:C.ep||"", trade:C.trade, post:C.post,
+   kills:C.kills, contracts:C.contracts, verge:C.verge||0, status:C.status||"AKTIV", rating:C.rating!=null?C.rating:4.0,
+   cairn:C.cairn||"C", up:C.up||0, dn:C.dn||0, why:C.why, pts:C.pts };
+  return applyOv(base, ov);
+ }
+ if(LEGENDS[seed]){
+  const L = LEGENDS[seed];
+  const base = { rank, legend:true, name:L.name, ep:L.ep, trade:L.trade, post:L.post,
+   kills:L.kills, contracts:L.contracts, verge:L.verge, status:L.status, rating:L.rating,
+   cairn:L.cairn, up:L.votes[0], dn:L.votes[1], why:L.why, pts:L.pts };
+  return applyOv(base, ov);
+ }
+ return mercAtSeed(rank, seed, ov);
+}
+function mercAtSeed(rank, seedRank, ov){
+ const r = mulberry32(seedRank*2654435761 % 4294967296);
+ const name = FN[(r()*FN.length)|0]+" "+LN[(r()*LN.length)|0];
+ const hasEp = r()<0.22;
+ const ep = hasEp ? EPITHETS[(r()*EPITHETS.length)|0] : "";
+ // kills scale with rank (log-ish): top ranks have more
+ const tier = Math.max(0, 1 - Math.log10(rank+9)/6);
+ void seedRank;
+ const kills = Math.max(0, Math.round(tier*tier*4000 + r()*120*(1+tier*8)));
+ const contracts = Math.max(1, Math.round(kills*(0.6+r()*2.4) + r()*40));
+ const verge = r()<0.06 ? (r()<0.25?3:(r()<0.5?2:1)) : (r()<0.08?1:0);
+ const status = STATI[(r()*STATI.length)|0];
+ const rating = Math.round((1.2 + r()*3.8 + tier)*10)/10;
+ const cairn = CAIRN[Math.max(0,Math.min(CAIRN.length-1, ((r()*CAIRN.length)|0) - (tier>0.4?2:0)))];
+ const up = Math.round(r()*kills*3 + r()*200);
+ const dn = Math.round(r()*kills*0.8 + r()*160);
+ const base = { rank, legend:false, name, ep, trade:TRADES[(r()*TRADES.length)|0], post:POSTS[(r()*POSTS.length)|0],
+  kills, contracts, verge, status, rating:Math.min(5,rating), cairn, up, dn,
+  why:WHY[(r()*WHY.length)|0], pts:STANDPTS[(r()*STANDPTS.length)|0] };
+ return applyOv(base, ov);
+}
+function applyOv(m, ov){
+ if(!ov) return m;
+ const out = Object.assign({}, m);
+ if(ov.dead){ out.status="GEFALLEN"; out.dead=true; }
+ if(ov.dUp) out.up += ov.dUp;
+ if(ov.dDn) out.dn += ov.dDn;
+ if(ov.dKills) out.kills = (typeof out.kills==="number"? out.kills+ov.dKills : out.kills);
+ return out;
+}
+function setOv(rank, patch){
+ const cur = overrides.get(rank)||{};
+ overrides.set(rank, Object.assign(cur, patch));
+ if(overrides.size>600){ const k = overrides.keys().next().value; overrides.delete(k); }
+}
+function makeRecruit(rank){
+ const r = mulberry32((Date.now()+rank)%4294967296);
+ const name = FN[(r()*FN.length)|0]+" "+LN[(r()*LN.length)|0];
+ return { rank, legend:false, name, ep:"NEUAUFNAHME", trade:TRADES[(r()*TRADES.length)|0], post:POSTS[(r()*POSTS.length)|0],
+  kills:(r()*4)|0, contracts:1, verge:0, status:"AKTIV", rating:2.5, cairn:"C", up:0, dn:0, fresh:true,
+  why:"Newly entered this session — ink still wet, number still warm. The Register extends its standard welcome: survive the quarter.",
+  pts:"No standout points on file yet. The Register finds that most entries stay that way, and treasures the exceptions." };
+}
+
+/* ---------- rows rendering (virtual window) ---------- */
+const VISIBLE = ()=>Math.max(10, Math.floor($("rowsWrap").clientHeight / ROW_H));
+function starStr(x){
+ if(typeof x!=="number") return "—";
+ const full = Math.round(x);
+ return "★".repeat(Math.max(0,Math.min(5,full))) + "☆".repeat(Math.max(0,5-full)) + " " + x.toFixed(1);
+}
+function cairnCls(c){ return c==="S"?"cS":c==="A"?"cA":c==="B"?"cB":c==="C"?"cC":c==="D"?"cD":c==="E"?"cE":"cX"; }
+function vergeStr(v){ return v===3?"TOTAL":v===2?"TIEF":v===1?"BERÜHRT":"—"; }
+function killStr(k){ return typeof k==="number"?fmt(k):k; }
+function rowHtml(m, deltaCls, deltaTxt){
+ const stCls = "st"+m.status.replace(/[^A-ZÄÖÜ]/g,"");
+ return '<div class="mrow'+(m.legend?" standout":"")+(m.custom?" customMerc":"")+(m.rank===selRank?" sel":"")+'" data-rank="'+m.rank+'">'+
+  '<div class="mRank">'+fmt(m.rank)+'</div>'+
+  '<div class="mDelta '+deltaCls+'">'+deltaTxt+'</div>'+
+  '<div class="mName">'+m.name+(m.ep?' <span class="ep">„'+m.ep+'“</span>':'')+'</div>'+
+  '<div class="mTrade">'+m.trade+'</div>'+
+  '<div class="mPost">'+m.post+'</div>'+
+  '<div class="mKills">'+killStr(m.kills)+'</div>'+
+  '<div class="mContracts">'+fmt(m.contracts)+'</div>'+
+  '<div class="mVerge vg'+m.verge+'">'+vergeStr(m.verge)+'</div>'+
+  '<div class="mStatus '+stCls+'">'+m.status+'</div>'+
+  '<div class="mRating">'+starStr(m.rating)+'</div>'+
+  '<div class="mCairn '+cairnCls(m.cairn)+'">'+m.cairn+'</div>'+
+  '<div class="mVotes"><button class="vBtn up" data-vote="up|'+m.rank+'">▲</button><span class="vUp">'+fmt(m.up)+'</span><button class="vBtn dn" data-vote="dn|'+m.rank+'">▼</button><span class="vDn">'+fmt(m.dn)+'</span></div>'+
+ '</div>';
+}
+const rowDeltas = new Map(); // rank -> {cls, txt, until}
+let pendingSwaps = []; // [{up:rank, down:rank}] applied as slide animation on next render
+function renderRows(){
+ const host = $("rowsHost");
+ const n = VISIBLE();
+ let html = "";
+ if(filterMode==="legend"){
+  LEGEND_RANKS.concat(customRanks()).sort((a,b)=>a-b).forEach(rk=>{
+   const m = mercAt(rk);
+   html += rowHtml(m, "flat", "◆");
+  });
+ } else {
+  for(let i=0;i<n;i++){
+   let rk = topRank+i;
+   if(filterMode==="verge"){
+    // sparse verge scan: map window onto every ~14th rank for density illusion
+    rk = topRank + i*13;
+    let guard=0;
+    while(mercAt(rk).verge===0 && guard<40){ rk++; guard++; }
+   }
+   if(rk>TOTAL) break;
+   const m = mercAt(rk);
+   const d = rowDeltas.get(rk);
+   const now = Date.now();
+   const cls = d && d.until>now ? d.cls : "flat";
+   const txt = d && d.until>now ? d.txt : "·";
+   html += rowHtml(m, cls, txt);
+  }
+ }
+ host.innerHTML = html;
+ // apply overtake slide animations
+ if(pendingSwaps.length){
+  pendingSwaps.forEach(sw=>{
+   const eu = host.querySelector('.mrow[data-rank="'+sw.up+'"]');
+   const ed = host.querySelector('.mrow[data-rank="'+sw.down+'"]');
+   if(eu) eu.classList.add("swapUp");
+   if(ed) ed.classList.add("swapDown");
+  });
+  pendingSwaps = [];
+ }
+ host.querySelectorAll(".mrow").forEach(el=>{
+  el.onclick = (ev)=>{
+   if(ev.target.closest(".vBtn")) return;
+   try{
+    selRank = +el.dataset.rank;
+    renderDossier(mercAt(selRank));
+    renderRows();
+    spawnMercSilhouette(selRank);
+   }catch(e){ console.warn("BLACKBOX row select recovered from:", e); }
+  };
+ });
+ host.querySelectorAll("[data-vote]").forEach(el=>{
+  el.onclick = ()=>{
+   const [dir, rk] = el.dataset.vote.split("|");
+   const sd = seedOf(+rk);
+   setOv(sd, dir==="up"?{dUp:((overrides.get(sd)||{}).dUp||0)+1}:{dDn:((overrides.get(sd)||{}).dDn||0)+1});
+   renderRows();
+   if(selRank===+rk) renderDossier(mercAt(+rk));
+  };
+ });
+ updateScrollbar();
+}
+function updateScrollbar(){
+ const wrap = $("rowsWrap"), thumb = $("vThumb");
+ const frac = topRank / Math.max(1,(TOTAL - VISIBLE()));
+ const trackH = wrap.clientHeight;
+ const thumbH = Math.max(28, trackH * (VISIBLE()/TOTAL) * 40); // exaggerated for usability
+ thumb.style.height = thumbH+"px";
+ thumb.style.top = Math.min(trackH-thumbH, frac*(trackH-thumbH))+"px";
+}
+
+/* ---------- dossier ---------- */
+let sparkData = [];
+function renderDossier(m){
+ const d = $("dossier");
+ if(!m){ d.innerHTML = '<div class="dEmpty">Kein Dossier geöffnet.</div>'; return; }
+ const stCls = "st"+m.status.replace(/[^A-ZÄÖÜ]/g,"");
+ let html = '';
+ html += '<div class="dRankLine">RANG '+fmt(m.rank)+' VON '+fmt(TOTAL)+(m.legend?' · LEGENDE DES REGISTERS':'')+'</div>';
+ html += '<div class="dHead">'+m.name+'</div>';
+ if(m.ep) html += '<div class="dEp">„'+m.ep+'“</div>';
+ html += '<div class="dStampRow">'+
+  '<span class="dStamp '+(m.status==="AKTIV"?"grn":m.status==="GEFALLEN"?"rot":"gold")+'">'+m.status+'</span>'+
+  (m.verge>0?'<span class="dStamp rot">VERGE: '+vergeStr(m.verge)+'</span>':'')+
+  '<span class="dStamp gold">CAIRN: '+m.cairn+'</span>'+
+ '</div>';
+ html += '<div class="dSec">Warum geführt — why the Register holds them</div><div class="dText">'+m.why+'</div>';
+ html += '<div class="dSec">Auffälligkeiten — standout points</div><div class="dText">'+m.pts+'</div>';
+ html += '<div class="dSec">Buchführung</div>';
+ html += '<div class="dGrid">'+
+  '<div class="dCell"><div class="l">Tötungen</div><div class="v" style="color:var(--rotb)">'+killStr(m.kills)+'</div></div>'+
+  '<div class="dCell"><div class="l">Verträge</div><div class="v">'+fmt(m.contracts)+'</div></div>'+
+  '<div class="dCell"><div class="l">Gewerk</div><div class="v" style="font-size:11px;font-weight:500">'+m.trade+'</div></div>'+
+  '<div class="dCell"><div class="l">Aussenposten</div><div class="v" style="font-size:11px;font-weight:500">'+m.post+'</div></div>'+
+  '<div class="dCell"><div class="l">Bewertung</div><div class="v" style="color:var(--goldb);font-size:12px">'+starStr(m.rating)+'</div></div>'+
+  '<div class="dCell"><div class="l">Stimmen</div><div class="v" style="font-size:12px"><span class="vUp">▲ '+fmt(m.up)+'</span> &nbsp;<span class="vDn">▼ '+fmt(m.dn)+'</span></div></div>'+
+ '</div>';
+ html += '<div class="dSec">Verge-Sättigung</div>';
+ html += '<div class="vergeMeter"><div class="vergeFill" style="width:'+(m.verge/3*100)+'%"></div></div>';
+ html += '<div class="dSec">Aktivität — 90 Tage</div><canvas id="dSpark" width="368" height="56"></canvas>';
+ html += '<div class="dVoteRow"><button class="dVoteBtn" id="dVoteUp">▲ Fürsprache</button><button class="dVoteBtn dn" id="dVoteDn">▼ Missbilligung</button></div>';
+ html += '<div class="dSec" style="margin-top:20px">Registervermerk</div><div class="dText" style="font-size:10.5px;color:var(--faint)">Filed under the seal of Haus Kranier. Falsification of standings, kill counts, or Cairn gradings is a capital filing error. The Register thanks you for your continued survivability.</div>';
+ d.innerHTML = html;
+ // spark — guarded: canvas can be blocked by privacy extensions/sandboxed
+ // contexts, and a dead sparkline should never take the whole dossier down
+ try{
+  const cv = $("dSpark");
+  const ctx = cv && cv.getContext && cv.getContext("2d");
+  if(ctx){
+   const r = mulberry32(m.rank*7919);
+   let v = 30+r()*20; ctx.strokeStyle="#c8102e"; ctx.lineWidth=1.5; ctx.beginPath();
+   for(let i=0;i<90;i++){ v = Math.max(4, Math.min(52, v + (r()-0.5)*8)); const x=i/89*364+2; const y=56-v; i?ctx.lineTo(x,y):ctx.moveTo(x,y); }
+   ctx.stroke();
+  }
+ }catch(e){ /* sparkline is decorative — degrade quietly */ }
+ const vu = $("dVoteUp"), vd = $("dVoteDn");
+ if(vu) vu.onclick = ()=>{ const sd=seedOf(m.rank); setOv(sd,{dUp:((overrides.get(sd)||{}).dUp||0)+1}); renderDossier(mercAt(m.rank)); renderRows(); };
+ if(vd) vd.onclick = ()=>{ const sd=seedOf(m.rank); setOv(sd,{dDn:((overrides.get(sd)||{}).dDn||0)+1}); renderDossier(mercAt(m.rank)); renderRows(); };
+}
+function renderKranierDossier(){
+ const d = $("dossier");
+ d.innerHTML = '<div class="dRankLine">RANG — · VERWALTUNG · UNANTASTBAR</div>'+
+ '<div class="dHead">Lady Kranier</div><div class="dEp">Registerführerin · Haus Kranier</div>'+
+ '<div class="dStampRow"><span class="dStamp gold">VERWALTUNG</span><span class="dStamp rot">NICHT GEFÜHRT</span></div>'+
+ '<div class="dSec">Warum geführt</div><div class="dText">She is not. Lady Kranier does not appear on her own ledger, holds no rank, carries no grading, and has never filed a kill — a fact the Register states in full awareness of how a fact like that usually gets made. Inquiries into her pre-Register career may be filed in person at Haus Kranier. The filing window is open one day a year. The date is not published.</div>'+
+ '<div class="dSec">Auffälligkeiten</div><div class="dText">Every death in the desert crosses her desk within the day. Every grading bears her seal. The House name surfaces, now and then, in files far from this one — a bomber\'s surname in a motel register, spelled almost the same. The Register does not comment on family. The Register is, itself, her family. That is the entire organizational chart.</div>'+
+ '<div class="dSec">Registervermerk</div><div class="dText" style="color:var(--faint)">» Das Register vergisst nichts. Ich auch nicht. « — L.K.</div>';
+}
+
+/* ---------- BLUTINDEX chart ---------- */
+let blutVal = 4213.7, blutHist = [];
+function tickChart(){
+ const drift = (Math.random()-0.48)*22;
+ blutVal = Math.max(1000, blutVal + drift);
+ blutHist.push(blutVal);
+ if(blutHist.length>260) blutHist.shift();
+ const cv = $("blutChart"); const dpr = window.devicePixelRatio||1;
+ const w = cv.clientWidth, h = cv.clientHeight;
+ if(cv.width!==w*dpr){ cv.width=w*dpr; cv.height=h*dpr; }
+ const ctx = cv.getContext && cv.getContext("2d");
+ if(!ctx){ updateChartValLabel(); return; } // some privacy extensions null out canvas contexts — degrade quietly
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ ctx.clearRect(0,0,w,h);
+ if(blutHist.length<2) return;
+ const mn = Math.min(...blutHist), mx = Math.max(...blutHist), span = Math.max(1,mx-mn);
+ // grid
+ ctx.strokeStyle="rgba(38,38,46,.8)"; ctx.lineWidth=1;
+ for(let gy=1;gy<4;gy++){ ctx.beginPath(); ctx.moveTo(0,h*gy/4); ctx.lineTo(w,h*gy/4); ctx.stroke(); }
+ // line with red/green segments
+ for(let i=1;i<blutHist.length;i++){
+  const x1=(i-1)/(blutHist.length-1)*w, x2=i/(blutHist.length-1)*w;
+  const y1=h-8-((blutHist[i-1]-mn)/span)*(h-20), y2=h-8-((blutHist[i]-mn)/span)*(h-20);
+  ctx.strokeStyle = blutHist[i]>=blutHist[i-1] ? "#3ce88a" : "#ff2442";
+  ctx.lineWidth=1.8; ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+ }
+ // glow tip
+ const lx=w, ly=h-8-((blutVal-mn)/span)*(h-20);
+ ctx.fillStyle="rgba(255,36,66,.9)"; ctx.beginPath(); ctx.arc(lx-2,ly,3,0,7); ctx.fill();
+ updateChartValLabel();
+}
+function updateChartValLabel(){
+ const up = blutHist.length<2 || blutVal>=blutHist[blutHist.length-2];
+ const cvEl=$("chartVal"); cvEl.textContent=(up?"▲ ":"▼ ")+blutVal.toFixed(1);
+ cvEl.className = up?"up":"down";
+}
+
+/* ---------- Prime-Verträge (pickup contract board) ---------- */
+const PRIME_CONTRACTS = [
+ {title:"Eskorte: Salvage-Konvoi", issuer:"Aurel-Kesh Ministerium", location:"Aurel-Kesh Drill Chain \u2192 Spirefall Bazaar",
+  brief:"Escort three ossia-laden rig-carts along the charted Dune Road. <b>Method:</b> flank formation, no engagement unless the convoy is directly threatened \u2014 client has fired escorts for 'enthusiasm.' <b>Threat profile:</b> AntiRover skim-patrols, opportunistic salvagers.",
+  reward:"1,450 SS", risk:2, type:"ESKORTE"},
+ {title:"Bergung: Miracle-Shard Kartierung", issuer:"Codex Gryphons", location:"Relic Grounds, Acidic Memory Pools sector",
+  brief:"Map and recover surface-level Miracle-Shard clusters without triggering a Feedback Quake. <b>Method:</b> SpectraRite scanner mandatory, two-person minimum, no open flame near the Pools. <b>Threat profile:</b> Oratorium choirfield pairs, Cantor-scale sinkholes.",
+  reward:"2,100 SS + shard commission", risk:3, type:"BERGUNG"},
+ {title:"Vollstreckung: Aussenposten-Skimmer", issuer:"BLACKBOX Register (Kranier-Siegel)", location:"Feldstation Knochenrast",
+  brief:"Confirm the registration-fee skim, recover the true ledger, and deliver the quartermaster to the Cairn court intact. <b>Method:</b> the Register specifies HANDS INTACT, everything else negotiable. <b>Threat profile:</b> low \u2014 this is a paperwork job wearing a knife.",
+  reward:"980 SS (Register-graded)", risk:1, type:"VOLLSTRECKUNG"},
+ {title:"Jagd: Cantor-Nest Räumung", issuer:"Sky-Shade Villages (Sirocco Clans)", location:"dune corridor east of Ashen Flats",
+  brief:"Clear a confirmed Cantor nest before the next twilight migration crosses it. <b>Method:</b> loud, chaotic, bright \u2014 Overstimulation Collapse is the intended trigger. Bring more noise than you think you need. <b>Threat profile:</b> Whisperlink infection if the sweep runs quiet.",
+  reward:"1,600 SS + Dune-Weave Garb (client-supplied)", risk:3, type:"JAGD"},
+ {title:"Wache: Winged Graveyard Dredge Pit", issuer:"Bone-Cairn Outpost", location:"Winged Graveyard, Dredge Pits",
+  brief:"Stand overwatch on a Register-sanctioned salvage crew pulling Residual WINGS code from the Pits. <b>Method:</b> maintain proper wards at all times; if a Ritualized Reanimation begins, the contract is to EXTRACT THE CREW, not hold ground. <b>Threat profile:</b> reanimation event, NecroBone Golems.",
+  reward:"1,780 SS", risk:4, type:"WACHE"},
+ {title:"Kurierdienst: versiegelte Depesche", issuer:"anonym \u2014 client requests no further description", location:"Saltreach Waystation \u2192 Ishmael City",
+  brief:"Deliver a sealed dispatch across the western caravan roads without opening, copying, or discussing its contents. <b>Method:</b> the Register notes this contract has been re-posted four times. The Register does not know why the first three couriers didn't finish it. Neither, apparently, will you.",
+  reward:"2,600 SS \u2014 unusually high for a courier run", risk:3, type:"KURIER"},
+ {title:"Rückgewinnung: Schuldner-Fracht", issuer:"Der Buchhalter (Rang 3)", location:"Chamoria Markets",
+  brief:"Recover collateral goods from a defaulted debtor's stall before the debtor does something irreversible with them. <b>Method:</b> the invoice is pinned to the crate on arrival, per standard Buchhalter procedure. Do not remove the invoice.",
+  reward:"1,020 SS + 5% of recovered value", risk:2, type:"RÜCKGEWINNUNG"},
+ {title:"Vollstreckung: Falsche Stern-Abzeichen", issuer:"BLACKBOX Register (Kranier-Siegel, Vollstreckungsliste)", location:"Dune Road Checkpoint sector",
+  brief:"Locate and process the counterfeit-badge cell operating roadside 'inspections.' <b>Method:</b> per the Registerführerin \u2014 'the proper Kranier way.' Fourteen Ritter are already assigned; this posting is for anyone who gets there first. <b>Threat profile:</b> four riders, unknown backup.",
+  reward:"3,300 SS \u2014 Kranier-graded, paid on confirmation", risk:4, type:"VOLLSTRECKUNG"},
+ {title:"Erkundung: Phantom Oasis Sichtung", issuer:"private client, grief-adjacent \u2014 Register recommends caution", location:"drifting \u2014 last confirmed near the Blessed Lands border",
+  brief:"Locate this cycle's Phantom Oasis and confirm whether it is safe for the client to attempt the Rite of Letting Go. <b>Method:</b> DO NOT DRINK. DO NOT LINGER. Confirm and report only. <b>Threat profile:</b> Echo-Mirror hallucination, permanent if the Rite fails.",
+  reward:"1,900 SS", risk:3, type:"ERKUNDUNG"}
+];
+const primeClaims = {};
+function riskStr(n){ return "▲".repeat(n)+"·".repeat(5-n); }
+function renderPrimeBoard(){
+ const host = $("primeCards");
+ if(!host) return;
+ host.innerHTML = PRIME_CONTRACTS.map((c,i)=>{
+  const claimed = primeClaims[i];
+  return '<div class="pcCard'+(claimed?" claimed":"")+'">'+
+   '<div class="pcTop"><span class="pcTitle">'+c.title+'</span><span class="pcReward">'+c.reward+'</span></div>'+
+   '<div class="pcMeta">'+c.type+' <span class="enI" style="text-transform:none">· issued by</span> '+c.issuer+'</div>'+
+   '<div class="pcWho">'+c.location+'</div>'+
+   '<div class="pcBrief">'+c.brief+'</div>'+
+   '<div class="pcRisk">Risiko <span class="enI">(risk)</span>: <span style="color:'+(c.risk>=4?"var(--rotb)":c.risk>=3?"var(--goldb)":"var(--grnb)")+'">'+riskStr(c.risk)+'</span></div>'+
+   '<div class="pcFoot">'+
+    (claimed
+     ? '<span class="pcClaimedBy">beansprucht von '+claimed+'</span><button class="pcClaim" disabled>Vergeben</button>'
+     : '<span class="pcClaimedBy">offen</span><button class="pcClaim" data-claim="'+i+'">Beanspruchen</button>')+
+   '</div>'+
+  '</div>';
+ }).join("");
+ host.querySelectorAll("[data-claim]").forEach(el=>{
+  el.onclick = ()=>{
+   const i = +el.dataset.claim;
+   const r = mulberry32((Date.now()+i*97)%4294967296);
+   const claimant = FN[(r()*FN.length)|0]+" "+LN[(r()*LN.length)|0];
+   const rk = 400 + ((r()*40000)|0);
+   primeClaims[i] = claimant+" (Rang ~"+fmt(rk)+")";
+   pushTicker('<b class="new">VERTRAG BEANSPRUCHT:</b> '+claimant+' \u2192 "'+PRIME_CONTRACTS[i].title+'"');
+   renderPrimeBoard();
+  };
+ });
+}
+
+/* ---------- Tagesspruch (daily merc quote) ---------- */
+const QUOTES = [
+ {t:"Man wird nicht reich vom Töten. Man wird reich vom Überleben danach.", en:"You don't get rich from killing. You get rich from surviving it afterward.", a:"— Sieben-Särge Silke, Rang 2"},
+ {t:"Der Vertrag endet, wenn der Vertrag endet. Nicht wenn es bequem wird.", en:"The contract ends when the contract ends. Not when it gets comfortable.", a:"— unbekannt, Aurel-Kesh Anschlagbrett"},
+ {t:"Ich zähle nicht die Toten. Ich zähle die Rechnungen, die sie hinterlassen.", en:"I don't count the dead. I count the invoices they leave behind.", a:"— Der Buchhalter, Rang 3"},
+ {t:"Wer laut lacht, hat nichts mehr zu verlieren. Sei vorsichtig mit dem.", en:"Whoever laughs loud has nothing left to lose. Be careful around that.", a:"— Feldstation Knochenrast, anonym"},
+ {t:"Das Register vergisst nichts, aber die Wüste vergisst noch weniger.", en:"The Register forgets nothing, but the desert forgets even less.", a:"— zugeschrieben Lady Kranier"},
+ {t:"Meine Nadel ist billiger als dein Stolz.", en:"My needle is cheaper than your pride.", a:"— Mutter Masche, Rang 13"},
+ {t:"Ich habe nie einen Klienten verloren. Nur ein paar, die aufgehört haben zu bezahlen.", en:"I've never lost a client. Only a few who stopped paying.", a:"— Glaszunge Veyra, Rang 21"},
+ {t:"Pünktlichkeit ist die letzte Höflichkeit, die man den Toten schuldet.", en:"Punctuality is the last courtesy owed to the dead.", a:"— Der Pünktliche Tod, Rang 7"},
+ {t:"Wenn du die Verge spürst, bist du schon zu spät dran, es zu verhindern.", en:"If you can feel the Verge, you're already too late to prevent it.", a:"— Aussenposten Aschgrat, Feldnotiz"},
+ {t:"Man registriert sich nicht für den Ruhm. Man registriert sich, damit jemand merkt, wenn man nicht zurückkommt.", en:"You don't register for glory. You register so someone notices if you don't come back.", a:"— Neuaufnahme, Wachtturm Salzriss"},
+ {t:"Der Schneide-Zweig zittert nicht. Nur die Hand, die ihn hält.", en:"The cutting edge doesn't tremble. Only the hand holding it.", a:"— Brandgraf Otto, Rang 12"},
+ {t:"Ich habe der Wüste nie etwas versprochen. Deshalb schuldet sie mir nichts.", en:"I never promised the desert anything. That's why it owes me nothing.", a:"— Grenzgängerin Liv, Rang 50"},
+ {t:"Ein Vertrag, den niemand nimmt, ist meistens der einzige, der es wert ist.", en:"A contract nobody takes is usually the only one worth taking.", a:"— Anschlagbrett-Weisheit, Spirefall Bazaar"},
+ {t:"Meine Schwester meldet sich noch immer nicht. Ich registriere trotzdem weiter.", en:"My sister still hasn't checked in. I keep registering anyway.", a:"— unbekannt, Sky-Shade Circuit"},
+ {t:"Bezahl im Voraus oder bete im Nachhinein.", en:"Pay in advance or pray afterward.", a:"— Register-Sprichwort"},
+ {t:"Ich vertraue keinem, der seine Rechnung nie in Frage stellt.", en:"I don't trust anyone who never questions their own bill.", a:"— Der Buchhalter, Rang 3"},
+ {t:"Die Königin hat nie einen Vertrag unterschrieben. Sie IST der Vertrag.", en:"The Queen has never signed a contract. She IS the contract.", a:"— Kranier-Kanzlei, inoffizielle Notiz"},
+ {t:"Ruhm ist ein Rang, der stirbt, bevor du es tust.", en:"Fame is a rank that dies before you do.", a:"— Sankt Schraube, Rang 29"},
+ {t:"Ich bin nicht mutig. Ich bin nur schlecht darin, wegzulaufen.", en:"I'm not brave. I'm just bad at running away.", a:"— Neuaufnahme, Aussenposten Fahlgrund"},
+ {t:"Wer den Tobsüchtigen sucht, findet nur, was er zurückgelassen hat, weil er es nicht wollte.", en:"Whoever hunts the Crazed Merc only finds what he left behind because he didn't want it.", a:"— Feldbericht, als Verlust verbucht"}
+];
+function dayOfYear(){ const d=new Date(); const start=new Date(d.getFullYear(),0,0); return Math.floor((d-start)/864e5); }
+let quoteIdx = null;
+function renderQuote(idx){
+ if(idx==null) idx = dayOfYear() % QUOTES.length;
+ quoteIdx = idx;
+ const q = QUOTES[idx];
+ $("quoteText").innerHTML = '„'+q.t+'“ <span class="enI">— '+q.en+'</span>';
+ $("quoteAttr").textContent = q.a;
+}
+
+/* ---------- flashing merc silhouettes ----------
+   Not decoration — each flash is an actual register entry:
+   a glitchy, RGB-split bust silhouette (like a corrupted file
+   photo) with its rank and a redacted name stamped underneath,
+   there and gone in under a second. Fires ambiently, and again
+   immediately whenever a merc is selected in the main list. */
+/* Frame variants — the Register does not standardize its subjects.
+   Broad-shoulder frames, frames with long hair and a narrower build,
+   and small/slight frames, each with their own size range so the
+   flashes read as genuinely different people, not one repeated icon. */
+const BUST_VARIANTS = [
+ { kind:"broad",  wMin:56, wMax:96,
+   d:"M30 6c9 0 15 7 15 16 0 7-3 12-7 15 11 4 18 13 19 27H13c1-14 8-23 19-27-4-3-7-8-7-15C25 13 21 6 30 6z" },
+ { kind:"broad",  wMin:52, wMax:88,
+   d:"M30 5c10 0 16 8 16 17 0 6-2 10-5 13 12 3 20 12 21 29H8c1-17 9-26 21-29-3-3-5-7-5-13 0-9 6-17 16-17z" },
+ { kind:"hair",   wMin:44, wMax:78,
+   d:"M30 4c9 0 15 7 15 15 0 4-1 8-3 11 3 2 5 4 6 6-1 4-4 6-8 6-1 3-4 5-7 5s-6-2-7-5c-4 0-7-2-8-6 1-2 3-4 6-6-2-3-3-7-3-11 0-8 6-15 15-15zM17 40c-6 6-9 16-10 34h46c-1-18-4-28-10-34-3 4-8 7-13 7s-10-3-13-7z" },
+ { kind:"hair",   wMin:40, wMax:70,
+   d:"M30 3c10 0 16 8 16 16 0 5-2 9-4 12 4 3 6 6 6 9-2 3-5 5-9 5-2 3-5 5-9 5s-7-2-9-5c-4 0-7-2-9-5 0-3 2-6 6-9-2-3-4-7-4-12 0-8 6-16 16-16zM16 44c-6 7-9 17-9 32h46c0-15-3-25-9-32-4 5-10 8-14 8s-10-3-14-8z" },
+ { kind:"small",  wMin:24, wMax:40,
+   d:"M30 9c7 0 12 6 12 13 0 4-1 7-3 9 8 3 13 11 14 23H17c1-12 6-20 14-23-2-2-3-5-3-9 0-7 5-13 12-13z" },
+ { kind:"small",  wMin:22, wMax:36,
+   d:"M30 10c6 0 11 5 11 12 0 4-1 6-2 8 7 3 12 10 13 21H18c1-11 6-18 13-21-1-2-2-4-2-8 0-7 5-12 11-12z" }
+];
+function redactName(name){
+ return name.split(" ").map(part=>{
+  if(part.length<=1) return part;
+  return part[0]+"\u2588".repeat(Math.max(2,part.length-1));
+ }).join(" ");
+}
+function spawnMercSilhouette(rankOverride){
+ const layer = $("silhouetteLayer");
+ if(!layer) return;
+ const rank = rankOverride || (1+((Math.random()*TOTAL)|0));
+ let m; try{ m = mercAt(rank); }catch(e){ return; }
+ if(!m || !m.name) return;
+ const variant = BUST_VARIANTS[(Math.random()*BUST_VARIANTS.length)|0];
+ const w = variant.wMin + Math.random()*(variant.wMax-variant.wMin);
+ const x = Math.max(2, Math.min(90, Math.random()*94));
+ const y = Math.max(4, Math.min(78, Math.random()*82));
+ const rot = (Math.random()*6-3).toFixed(1);
+ const svgOf = cls => '<svg class="'+cls+'" viewBox="0 0 60 74"><path d="'+variant.d+'"/></svg>';
+ const el = document.createElement("div");
+ el.className = "silo";
+ el.style.left = x+"vw"; el.style.top = y+"vh";
+ el.style.width = w+"px";
+ el.style.transform = "rotate("+rot+"deg)";
+ el.innerHTML =
+  '<div class="siloArt" style="height:'+(w*1.23)+'px">'+
+   svgOf("chR") + svgOf("chC") + svgOf("chK") +
+  '</div>'+
+  '<div class="siloCap">AKTE #'+fmt(rank)+' <span class="re">\u00b7 '+redactName(m.name)+'</span></div>';
+ layer.appendChild(el);
+ setTimeout(()=>{ el.remove(); }, 800);
+}
+function scheduleSilhouette(){
+ const delay = 2600 + Math.random()*6200;
+ setTimeout(()=>{
+  if(!paused && Math.random()<0.85) spawnMercSilhouette();
+  scheduleSilhouette();
+ }, delay);
+}
+
+/* ---------- Vollstreckungsliste (enforcement docket) ---------- */
+const DOCKET = [
+ {name:"DER SCHROTTPLATZ-DÄMON", rank:66, mode:"JAGD", ritter:9, sev:4, wish:"MIT NACHDRUCK — bring the ledger current. Alive is negotiable; CURRENT is not.",
+  infr:"Termination order outstanding (4,200 SS + live bonus). Ledger sealed. Bounty unclaimed through several attempts the Register books as 'tuition.'"},
+ {name:"DER TOBSÜCHTIGE", rank:33, mode:"VOLL", ritter:0, sev:5, wish:"— she has stopped wanting. She is waiting. The difference is worse.",
+  infr:"Grading ban violated by continued existence. Enforcement SUSPENDED by direct order of the Registerführerin: 'we do not spend Ritter on weather.'", susp:true},
+ {name:"FALSCHE STERN-ABZEICHEN (AntiRover cell)", rank:null, mode:"VOLL", ritter:14, sev:3, wish:"the proper Kranier way — every bone that saluted with a fake badge, and the badges melted into the splints.",
+  infr:"Impersonation of enforcement. Four riders in counterfeit star-badges conducting roadside 'inspections' on the dune roads. The Register does not franchise."},
+ {name:"AUSSENPOSTEN-QUARTIERMEISTER 'KELLE'", rank:null, mode:"VOLL", ritter:3, sev:2, wish:"bestimmt — hands intact, ledgers intact, everything BETWEEN them adjusted.",
+  infr:"Skimming registration fees at Feldstation Knochenrast. Books balanced to two decimal places, which is precisely how he was caught: the desert is never that tidy."},
+ {name:"DER SIEBZEHNTE STIMMER", rank:null, mode:"JAGD", ritter:1, sev:1, wish:"beiläufig — no harm ordered. She simply wants to know WHO. The Ritter has orders to shake their hand.",
+  infr:"Cast the seventeenth downvote against Rank 1 and evaded sixteen audits. The Register admires them and is hunting them anyway. These are compatible positions."},
+ {name:"AKTENFEHLER-SCHREIBER (the Hell Twins clerk)", rank:null, mode:"INTERN", ritter:0, sev:1, wish:"PERSÖNLICH. It has been YEARS. The number is still wrong. She thinks about it in quiet moments.",
+  infr:"Registered two siblings under one number in Year Four. Internal matter. The clerk retired. The docket entry did not."},
+ {name:"MEROV", rank:144, mode:"JAGD", ritter:0, sev:1, wish:"leidlich — cease laughing at official correspondence. Register the snake OR withdraw its appeal. Pick one.",
+  infr:"Ongoing administrative nuisance: refuses full delisting, mocks certified letters, snake's legal status unresolved. The Cairn hunts him gently, mostly by mail."},
+ {name:"ZAHLUNGSAUSFALL-KOLLEKTIV 'STAUBQUOTE'", rank:null, mode:"VOLL", ritter:22, sev:4, wish:"vollständig — every seat at their table, the Kranier way. The Buchhalter has asked to observe. Granted.",
+  infr:"Nineteen coordinated contract defaults across three outposts. Organized non-payment is not a loophole; it is a queue."}
+];
+function sevStr(n){ return "☠".repeat(n)+"·".repeat(5-n); }
+function renderDocket(){
+ const host = $("docketCards");
+ if(!host) return;
+ host.innerHTML = DOCKET.map((d,i)=>{
+  const modeCls = d.mode==="JAGD"?"jagd":(d.mode==="INTERN"?"intern":"voll");
+  const modeTxt = d.mode==="JAGD"?"JAGD LÄUFT <span class=\"enI\">(the Cairn is hunting)</span>"
+    : d.mode==="INTERN"?"INTERNE ANGELEGENHEIT <span class=\"enI\">(internal matter)</span>"
+    : (d.susp?"VOLLSTRECKUNG AUSGESETZT <span class=\"enI\">(enforcement suspended)</span>":"VOLLSTRECKUNG <span class=\"enI\">(bones will be broken)</span>");
+  return '<div class="dkCard '+modeCls+'" data-docket="'+i+'">'+
+   '<div class="dkName">'+d.name+(d.rank?' <span class="enI">· Rang '+fmt(d.rank)+'</span>':'')+'</div>'+
+   '<div class="dkMode '+modeCls+'">'+modeTxt+'</div>'+
+   '<div class="dkGrid">'+
+    '<div><div class="l">Ritter entsandt <span class="enI">(dispatched)</span></div><div class="v dkRitter" id="dkR'+i+'">'+d.ritter+'</div></div>'+
+    '<div><div class="l">Schweregrad <span class="enI">(severity)</span></div><div class="v dkSev">'+sevStr(d.sev)+'</div></div>'+
+   '</div>'+
+   '<div style="margin-top:8px;font-size:10.5px;color:var(--dim);line-height:1.6">'+d.infr+'</div>'+
+   '<div class="dkWish"><span class="l">Wunsch der Registerführerin <span class="enI">(how much she wants it done)</span></span>'+d.wish+'</div>'+
+  '</div>';
+ }).join("");
+ host.querySelectorAll("[data-docket]").forEach(el=>{
+  el.onclick = ()=>{
+   const d = DOCKET[+el.dataset.docket];
+   if(d.rank){ topRank = clampTop(Math.max(1,d.rank-3)); selRank = d.rank; filterMode=null; renderRows(); renderDossier(mercAt(d.rank)); }
+  };
+ });
+}
+function docketTick(){
+ if(paused) return;
+ if(Math.random()<0.18){
+  const idx = (Math.random()*DOCKET.length)|0;
+  const d = DOCKET[idx];
+  if(d.mode!=="INTERN" && !d.susp && d.ritter>0 && Math.random()<0.8){
+   d.ritter += 1;
+   const el = $("dkR"+idx);
+   if(el){ el.textContent = d.ritter; el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+   pushTicker('<b class="warn">RITTER ENTSANDT:</b> +1 → '+d.name+' (nun '+d.ritter+')');
+  }
+ }
+}
+
+/* ---------- ticker ---------- */
+const tickerItems = [];
+function pushTicker(html){
+ tickerItems.push(html);
+ if(tickerItems.length>14) tickerItems.shift();
+ const el = $("tickerInner");
+ el.innerHTML = tickerItems.join('&nbsp;&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;');
+ // scroll speed scales with content length so text is never rushed —
+ // roughly 60px/sec, floor 22s so even a short queue reads comfortably
+ const px = el.scrollWidth + window.innerWidth;
+ el.style.animationDuration = Math.max(22, px/60) + "s";
+}
+</script>
+<script>
+"use strict";
+/* ---------- live feed loop ---------- */
+let lastDeathAt = 0;
+function feedTick(){
+ if(paused) return;
+ try{
+ tickChart();
+ // global stat drift
+ const delta = (Math.random()<0.62?1:-1) * ((Math.random()*3)|0);
+ TOTAL = Math.max(600000, TOTAL + delta);
+ $("stTotal").textContent = fmt(TOTAL);
+ $("stActive").textContent = fmt(Math.round(TOTAL*0.716));
+ $("stVerge").textContent = fmt(Math.round(TOTAL*0.031));
+ $("stContracts").textContent = fmt(Math.round(TOTAL*1.83 + blutVal*10));
+ $("footClock").textContent = "STAND: "+new Date().toLocaleTimeString("de-DE")+" · WÜSTENZEIT";
+ // rank bouncing on visible rows
+ const n = VISIBLE();
+ const bounces = 2 + ((Math.random()*4)|0);
+ for(let i=0;i<bounces;i++){
+  const rk = topRank + ((Math.random()*n)|0);
+  const up = Math.random()<0.5;
+  const amt = 1 + ((Math.random()*3)|0);
+  rowDeltas.set(rk, {cls: up?"up":"down", txt:(up?"▲":"▼")+amt, until: Date.now()+2600});
+ }
+ // OVERTAKES: adjacent identities genuinely trade places, with a visible slide
+ if(filterMode===null && Math.random()<0.75){
+  const swaps = 1 + ((Math.random()*2)|0);
+  for(let s=0;s<swaps;s++){
+   const a = topRank + ((Math.random()*(n-1))|0);
+   const b = a+1;
+   const sa = seedOf(a), sb = seedOf(b);
+   if(isPinned(sa) || isPinned(sb)) continue;          // legends & your own mercs hold their ground
+   const ma = mercAt(a), mb = mercAt(b);
+   if(ma.dead || mb.dead) continue;
+   rankSwap.set(a, sb); rankSwap.set(b, sa);
+   if(rankSwap.size>1600){ const k=rankSwap.keys().next().value; rankSwap.delete(k); }
+   pendingSwaps.push({up:a, down:b});
+   rowDeltas.set(a, {cls:"up", txt:"▲1", until:Date.now()+2600});
+   rowDeltas.set(b, {cls:"down", txt:"▼1", until:Date.now()+2600});
+  }
+ }
+ // occasional kill-count ticks on a visible row
+ if(Math.random()<0.5){
+  const rk = topRank + ((Math.random()*n)|0);
+  if(!isPinned(seedOf(rk))) setOv(seedOf(rk), {dKills:((overrides.get(seedOf(rk))||{}).dKills||0)+1});
+ }
+ // vote drift
+ if(Math.random()<0.7){
+  const rk = topRank + ((Math.random()*n)|0);
+  const o = overrides.get(seedOf(rk))||{};
+  setOv(seedOf(rk), Math.random()<0.6?{dUp:(o.dUp||0)+1+((Math.random()*4)|0)}:{dDn:(o.dDn||0)+1+((Math.random()*3)|0)});
+ }
+ // deaths: every ~4-9 s
+ const now = Date.now();
+ if(now-lastDeathAt > 4000+Math.random()*5000){
+  lastDeathAt = now;
+  let rk = topRank + ((Math.random()*n)|0);
+  if(isPinned(seedOf(rk))) rk += 1;              // legends & your own mercs do not die on this feed
+  const victim = mercAt(rk);
+  if(!victim.dead && !isPinned(seedOf(rk))){
+   setOv(seedOf(rk), {dead:true});
+   deathsToday++; $("stDeaths").textContent = fmt(deathsToday);
+   pushTicker('<b class="dead">† GEFALLEN:</b> '+victim.name+' — '+victim.post);
+   // flash the row if visible
+   const el = document.querySelector('.mrow[data-rank="'+rk+'"]');
+   if(el) el.classList.add("flashDead");
+   // replacement recruit after a beat — hold the seed rank fixed at the
+   // moment of death, and keep a direct reference to the new recruit
+   // rather than re-fetching from the overrides map (which may have moved
+   // under a different key by the time this timeout fires, if an overtake
+   // swap touched this rank in the meantime).
+   const deathSeed = seedOf(rk);
+   setTimeout(()=>{
+    try{
+     const rec = makeRecruit(rk);
+     setOv(deathSeed, {dead:false, replacement: rec});
+     newToday++; $("stNew").textContent = fmt(newToday);
+     pushTicker('<b class="new">NEUAUFNAHME:</b> '+rec.name+' — '+rec.post);
+     renderRows();
+    }catch(e){ console.warn("BLACKBOX recruit replacement recovered from:", e); }
+   }, 2800);
+  }
+ }
+ // occasional verge warning
+ if(Math.random()<0.12){
+  const rk = topRank + ((Math.random()*Math.max(1,n))|0)*7;
+  const m = mercAt(rk);
+  if(m.verge>=2) pushTicker('<b class="warn">VERGE-WARNUNG:</b> '+m.name+' überschreitet Schwelle '+vergeStr(m.verge));
+ }
+ docketTick();
+ renderRows();
+ if(selRank!==null) { /* keep dossier stats fresh occasionally */ if(Math.random()<0.25) renderDossier(mercAt(selRank)); }
+ }catch(e){ console.warn("BLACKBOX feed tick recovered from:", e); }
+}
+
+/* ---------- wiring ---------- */
+function clampTop(v){ return Math.max(1, Math.min(TOTAL - VISIBLE() + 1, v)); }
+function wire(){
+ const wrap = $("rowsWrap");
+ wrap.addEventListener("wheel",(ev)=>{
+  ev.preventDefault();
+  const rows = ev.deltaY>0 ? 3+((Math.abs(ev.deltaY)/60)|0) : -(3+((Math.abs(ev.deltaY)/60)|0));
+  topRank = clampTop(topRank + rows);
+  renderRows();
+ },{passive:false});
+ // thumb drag
+ const thumb = $("vThumb");
+ let drag = null;
+ thumb.addEventListener("pointerdown",(ev)=>{ drag={y:ev.clientY, t:topRank}; ev.preventDefault(); });
+ window.addEventListener("pointermove",(ev)=>{
+  if(!drag) return;
+  const trackH = wrap.clientHeight;
+  const frac = (ev.clientY-drag.y)/Math.max(1,trackH);
+  topRank = clampTop(Math.round(drag.t + frac*TOTAL*0.05)); // damped for control
+  renderRows();
+ });
+ window.addEventListener("pointerup",()=>{ drag=null; });
+ // search
+ $("searchBox").addEventListener("keydown",(ev)=>{
+  if(ev.key!=="Enter") return;
+  const q = $("searchBox").value.trim().toLowerCase();
+  if(!q) return;
+  if(/^\d+$/.test(q)){ topRank = clampTop(+q); filterMode=null; renderRows(); return; }
+  // search legends and your own registered mercs by name
+  const pool = LEGEND_RANKS.concat(customRanks());
+  const hit = pool.find(rk=>{
+   const rec = LEGENDS[rk] || CUSTOM_MERCS[rk];
+   return rec.name.toLowerCase().includes(q) || (rec.ep||"").toLowerCase().includes(q);
+  });
+  if(hit){ topRank = clampTop(hit-3); selRank = hit; filterMode=null; renderRows(); renderDossier(mercAt(hit)); }
+  else pushTicker('<b class="warn">SUCHE:</b> „'+q+'" — kein Treffer unter Legenden oder eigenen Söldnern. Numerischer Rang springt direkt.');
+ });
+ $("jumpBtn").onclick = ()=>{
+  const v = +$("jumpBox").value;
+  if(v>=1){ topRank = clampTop(v); filterMode=null; renderRows(); }
+ };
+ $("topBtn").onclick = ()=>{ topRank=1; filterMode=null; setBtnActive(); renderRows(); };
+ $("filterVerge").onclick = ()=>{ filterMode = filterMode==="verge"?null:"verge"; setBtnActive(); renderRows(); };
+ $("filterStandout").onclick = ()=>{ filterMode = filterMode==="legend"?null:"legend"; setBtnActive(); renderRows(); };
+ function setBtnActive(){
+  $("filterVerge").classList.toggle("active", filterMode==="verge");
+  $("filterStandout").classList.toggle("active", filterMode==="legend");
+ }
+ $("pauseBtn").onclick = ()=>{
+  paused = !paused;
+  $("pauseBtn").textContent = paused ? "Feed fortsetzen" : "Feed anhalten";
+  const fs = $("feedState");
+  fs.textContent = paused ? "EINSPEISUNG ANGEHALTEN" : "LIVE-EINSPEISUNG";
+  fs.classList.toggle("paused", paused);
+ };
+ $("kranierBtn").onclick = ()=>renderKranierDossier();
+ $("docketBtn").onclick = ()=>{
+  const dk = $("docket");
+  dk.classList.toggle("open");
+  $("docketBtn").classList.toggle("active", dk.classList.contains("open"));
+  renderDocket();
+ };
+ $("primeBtn").onclick = ()=>{
+  const pb = $("primeBoard");
+  pb.classList.toggle("open");
+  $("primeBtn").classList.toggle("active", pb.classList.contains("open"));
+  renderPrimeBoard();
+ };
+ $("quoteNext").onclick = ()=>{
+  let idx;
+  do{ idx = (Math.random()*QUOTES.length)|0; }while(idx===quoteIdx && QUOTES.length>1);
+  renderQuote(idx);
+ };
+ $("customBtn").onclick = ()=>{ $("customModal").classList.add("open"); renderCustomList(); };
+ $("customClose").onclick = ()=>{ $("customModal").classList.remove("open"); };
+ $("customModal").addEventListener("click",(ev)=>{ if(ev.target.id==="customModal") $("customModal").classList.remove("open"); });
+ $("customAdd").onclick = addCustomMerc;
+ window.addEventListener("resize", renderRows);
+}
+
+/* ---------- custom merc form logic ---------- */
+function renderCustomList(){
+ const host = $("customList");
+ const ranks = customRanks();
+ if(!ranks.length){ host.innerHTML = '<div style="padding:10px;font-size:10.5px;color:var(--faint)">Noch keine eigenen Söldner registriert. <span class="enI">(no custom mercs registered yet)</span></div>'; return; }
+ host.innerHTML = ranks.map(rk=>{
+  const c = CUSTOM_MERCS[rk];
+  return '<div class="cmRow"><span><span class="cmRowName">'+c.name+'</span><span class="cmRowRank">Rang '+fmt(rk)+'</span></span><button class="cmDel" data-cmdel="'+rk+'" title="entfernen">✕</button></div>';
+ }).join("");
+ host.querySelectorAll("[data-cmdel]").forEach(el=>{
+  el.onclick = ()=>{
+   const rk = +el.dataset.cmdel;
+   delete CUSTOM_MERCS[rk];
+   saveCustomMercs();
+   renderCustomList();
+   renderRows();
+  };
+ });
+}
+function addCustomMerc(){
+ const msg = $("customMsg");
+ msg.textContent = "";
+ const rank = +$("cmRank").value;
+ const name = $("cmName").value.trim();
+ if(!rank || rank<1 || rank>TOTAL){ msg.textContent = "Gültigen Rang angeben (1–"+fmt(TOTAL)+")."; return; }
+ if(!name){ msg.textContent = "Name erforderlich."; return; }
+ if(LEGENDS[rank]){ msg.textContent = "Rang "+fmt(rank)+" ist bereits von einer Legende belegt — anderen Rang wählen."; return; }
+ if(CUSTOM_MERCS[rank] && !confirm('Rang '+fmt(rank)+' ist bereits "'+CUSTOM_MERCS[rank].name+'". Überschreiben?')) return;
+ const killsRaw = $("cmKills").value.trim();
+ CUSTOM_MERCS[rank] = {
+  name, ep: $("cmEp").value.trim(), trade: $("cmTrade").value.trim()||"unbekannt",
+  post: $("cmPost").value.trim()||"unbekannt",
+  kills: killsRaw==="" ? 0 : (isNaN(+killsRaw) ? killsRaw : +killsRaw),
+  contracts: +$("cmContracts").value || 0,
+  verge: +$("cmVerge").value || 0,
+  status: $("cmStatus").value,
+  cairn: $("cmCairn").value,
+  rating: $("cmRating").value===""? 4.0 : Math.max(0,Math.min(5,+$("cmRating").value)),
+  up:0, dn:0,
+  why: $("cmWhy").value.trim() || "Registered by the table. Full file pending.",
+  pts: $("cmPts").value.trim() || "Standout points pending — the Register keeps this rank warm for the story."
+ };
+ saveCustomMercs();
+ renderCustomList();
+ renderRows();
+ pushTicker('<b class="new">SÖLDNER REGISTRIERT:</b> '+name+' → Rang '+fmt(rank)+' (eigene Eintragung)');
+ ["cmRank","cmName","cmEp","cmTrade","cmPost","cmKills","cmContracts","cmRating","cmWhy","cmPts"].forEach(id=>{ $(id).value=""; });
+ $("cmVerge").value="0"; $("cmStatus").value="AKTIV"; $("cmCairn").value="C";
+ msg.style.color = "var(--grnb)";
+ msg.textContent = name+" wurde unter Rang "+fmt(rank)+" eingetragen.";
+}
+
+/* ---------- boot ---------- */
+function boot(){
+ loadCustomMercs();
+ renderQuote();
+ $("stTotal").textContent = fmt(TOTAL);
+ $("stActive").textContent = fmt(Math.round(TOTAL*0.716));
+ $("stVerge").textContent = fmt(Math.round(TOTAL*0.031));
+ $("stContracts").textContent = fmt(Math.round(TOTAL*1.83));
+ pushTicker('<b class="warn">REGISTER GEÖFFNET</b> — Das Schwarzbuch führt '+fmt(TOTAL)+' Söldner. Handel mit Standings ist ein Kapitalfehler.');
+ pushTicker('<b class="dead">† GEFALLEN:</b> Wenzel Palefinger — Dünenwacht VII');
+ pushTicker('<b class="new">NEUAUFNAHME:</b> Runa Sturmvogel — Saltreach Waystation');
+ pushTicker('<b class="warn">RANG 1:</b> DIE KÖNIGIN. Unverändert. Der Vorstand bittet, nicht nachzufragen.');
+ pushTicker('<b class="warn">VOLLSTRECKUNGSLISTE:</b> aktualisiert — '+DOCKET.length+' offene Posten. Ritter im Feld: '+DOCKET.reduce((a,d)=>a+d.ritter,0)+'.');
+ wire();
+ for(let i=0;i<80;i++){ blutHist.push(4200 + Math.sin(i/9)*40 + (Math.random()-0.5)*20); }
+ tickChart();
+ renderRows();
+ renderPrimeBoard();
+ scheduleSilhouette();
+ setInterval(feedTick, 650);
+}
+function safeBoot(){ try{ boot(); }catch(e){ console.error("BLACKBOX boot error:", e); try{ renderRows(); }catch(e2){} } }
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", safeBoot);
+else safeBoot();
+</script>
+</body>
+</html>
