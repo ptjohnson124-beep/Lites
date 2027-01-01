@@ -76,6 +76,11 @@ stitched straps, an eye behind a shutter in the palm (my choice, from his sword'
 pommel and guard) and ANTI-ROVER on the tie. Output
 `maxium_take2_paintover.png`. Awaiting the user's verdict.
 
+## Maxium: APPROVED, and the pair
+`sprites/maxium/ref/maxium_base_APPROVED.png`. Side by side:
+`sprites/lieutenants/ref/lieutenants_duo.png` (`make_duo.py`; Veion left, as in
+the look reference, drawn at 92% so Maxium stands taller).
+
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
