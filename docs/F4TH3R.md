@@ -15,8 +15,9 @@ side". PMF 78, MF 82. Kit: House Kraneir's Sworn Blade and a sidearm; spec
 `THE UNANSWERED CALL`. **The lance is not in the tracker yet.**
 
 ## Design notes
-- **Follow the user's references closely; no redesigns.** An earlier round
-  (own lance, reworked costume) was rejected as too far from the originals.
+- **Stay close to the user's references.** An earlier round (own lance, reworked
+  costume) was rejected as too far off; after take 1 the user said changes are
+  welcome and exact fidelity is not needed.
 - The picture of the two is another artist's (watermark signature ending
   "-Oki-"). The user says they have permission to use it. It is kept out of the
   repo. Credit the artist if the sprite is shared.
@@ -31,3 +32,11 @@ side". PMF 78, MF 82. Kit: House Kraneir's Sworn Blade and a sidearm; spec
 - `lance_black_beam.png`: **his lance**, cut from the user's sheet by
   `cut_lance.py`. Only the beam is changed, to black.
 - `lance_inspiration_sheet.jpg` (the source) and `lance_inspiration_model.jpg`.
+
+## Take 1
+- `f4th3r_base_take1.png`. Asked for: no white glove on him; a tether whose
+  purpose is clear; a lance with massive prongs, folded for now.
+- Painted in `f4th3r_take1_paintover.png` (`paint_take1.py`): black glove;
+  folded lance after the model kit, black laser edges; two great halos
+  interlocked behind their heads, throat linked to his wrist, halos at waist,
+  wrist and ankles joined by chains of light. Awaiting the user's verdict.
