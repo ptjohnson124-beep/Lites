@@ -29,6 +29,12 @@ Keep the clean suit look; no clutter, glow or floating parts.
 (Maxium wears his at the waist), a ring on the guard instead of a scope on the
 sheath, a bigger case, minor cybernetics. Applied to Maxium's prompt too.
 
+## Veion take 3
+`veion_base_take3.png`. Changes asked (`veion_EDIT_2.txt`): a higher-grade arm
+(the first read as a standard graft), a hand actually drawing the blade, a
+concealed gun, "ANTI-ROVER" on the tie or a clip, slightly longer locs. The
+lettering is to be painted on afterwards. The gun is read as a holstered pistol.
+
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
