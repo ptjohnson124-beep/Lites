@@ -27,11 +27,15 @@ She has no unit record.
 | cloven hooves | split-toe boots |
 | goat | horizontal pupils |
 | morning star | eight-point star inside the staff head |
-| fallen angel | broken halo head, two halos slipped down the pole |
+| serpent | the staff ring is a snake closing on its own tail |
+| fallen angel | that ring is also a broken halo, two halos slipped down the pole |
 | inverted cross | short crossbar low on the staff |
 | tempter | free hand held out, palm up |
 
 ## References (`sprites/grace/ref/`)
-Inspiration only, both other people's work: the witch sheet (look) and a staff
-sample marked by its seller as not to be taken. Grace's versions are described
-in words in `grace_base_prompt.txt`; neither picture is fed to the generator.
+- `grace_staff.png`: **her staff, our own design**, drawn by `draw_staff.py`.
+  Reuse it for every later sprite of her.
+- `grace_look_inspiration.jpg`: another artist's witch. A loose guide for the
+  outfit only, at the user's choice; credit them if the art is shared.
+- `grace_staff_inspiration.jpg`: a seller's sample marked as not to be taken.
+  Never fed to the generator.
