@@ -24,9 +24,13 @@ style, the case was bad, and the blade looked like a toy (it copied a flat guide
 drawing, now removed). User wants the katana sheathed, perhaps drawn slightly.
 Keep the clean suit look; no clutter, glow or floating parts.
 
+## Veion take 2: mostly right
+`veion_base_take2.png`. Changes asked (`veion_EDIT_1.txt`): katana on his back
+(Maxium wears his at the waist), a ring on the guard instead of a scope on the
+sheath, a bigger case, minor cybernetics. Applied to Maxium's prompt too.
+
 ## Mine, not confirmed
-Which picture is which name, the single star pin, the scope mounted at the
-guard, footwear. Two sprites, to be joined into one duo image afterwards.
+Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
 ## References
 The look reference is another artist's picture signed "GAV": credit them if
