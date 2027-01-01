@@ -15,14 +15,19 @@ side". PMF 78, MF 82. Kit: House Kraneir's Sworn Blade and a sidearm; spec
 `THE UNANSWERED CALL`. **The lance is not in the tracker yet.**
 
 ## Design notes
-- The picture the user showed of the two is watermarked by its artist as not to
-  be used, including by AI. It is not archived and never fed to the generator.
-  Only general ideas are taken: a tall man in long black with dark hair going
-  pale, a shorter pale-haired woman with an eye patch.
-- She is drawn as a grown woman, fully dressed, with nothing sexual.
-- Mine, not yet confirmed: a weathered face, a mechanical eye and hand, rib
-  plates (Cairn), riding boots with spurs, which rings pair with which.
+- **Follow the user's references closely; no redesigns.** An earlier round
+  (own lance, reworked costume) was rejected as too far from the originals.
+- The picture of the two is another artist's (watermark signature ending
+  "-Oki-"). The user says they have permission to use it. It is kept out of the
+  repo. Credit the artist if the sprite is shared.
+- Her: a grown woman, **willingly with him** (user: "consenting to be with him
+  in that manner"). Calm, leaning into him. Fully dressed, nothing sexual.
+- Added because the picture does not show it: legs and footwear, the tether
+  halos, the lance in his gloved hand, her free hand on his wrist.
+- Style anchor: Zalir's approved base, for line and shading only, so the cast
+  matches. Any approved sprite could serve.
 
 ## References (`sprites/f4th3r/ref/`)
-- `lancer.png`: **his lance, our own design**, drawn by `draw_lancer.py`.
-- `lance_inspiration_*.jpg`: other people's weapon designs, inspiration only.
+- `lance_black_beam.png`: **his lance**, cut from the user's sheet by
+  `cut_lance.py`. Only the beam is changed, to black.
+- `lance_inspiration_sheet.jpg` (the source) and `lance_inspiration_model.jpg`.
