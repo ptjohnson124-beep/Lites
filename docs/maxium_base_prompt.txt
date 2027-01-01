@@ -5,6 +5,7 @@ almost the whole height of the canvas.
 IMAGE A is the CHARACTER: face, expression, hair, skin, suit and mood.
 IMAGE B is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
 else from it.
+IMAGE C is his SWORD. Take only the sword from it.
 
 1. HIM
 A grown man, slim, seven and a half heads tall. Keep IMAGE A's face and
@@ -22,13 +23,11 @@ tie, slightly crooked. Nothing else: no straps, harness, pouches, armband or
 gadgets.
 
 3. THE KATANA
-A real, full-length Japanese katana, sleek and deadly, with the weight and
-finish of a well-made weapon. Dark green-grey wrapped handle, dark iron guard,
-long matte-black scabbard with fine machined seams. A ring sight is fixed to the
-guard: a small upright ring of dark metal, about as wide as the guard, with a
-fine crosshair inside it. It stays sheathed at his waist, as in IMAGE A, with a
-short length of bare steel showing below the guard and the whole scabbard
-visible.
+The sword in IMAGE C, the same design in every part: long curved scabbard with
+gold filigree, layered ring guard, ring sight facing along the blade, gold
+cartridge collar, closed-eye pommel, trigger, knotted cord. Only the handle wrap
+and the cord differ: dark green-grey, as in IMAGE A. It is worn sheathed at his
+waist, as in IMAGE A, drawn out a hand's width, with the whole scabbard visible.
 
 4. POSE
 He faces the viewer, relaxed. On the RIGHT of the picture he waves, palm out,
