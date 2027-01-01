@@ -60,6 +60,14 @@ Veion's katana "matched to Maxium's" and Maxium's "edge-worn". Case carried by a
 drone on magnetism. `maxium_base_prompt.txt` draws him with no sword; paint his
 design on afterwards, across the waist behind him as in the look reference.
 
+## Maxium take 1
+`sprites/maxium/ref/maxium_base_take1.png`; sword sheet
+`sprites/lieutenants/ref/maxium_blade_design.png`. Liked except: the case reads
+as floating, not magnetic; weak cybernetics; add a pack of dream smokes
+(`maxium_EDIT_1.txt`). `sprites/maxium/ref/paint_take1.py` adds the sword
+(`maxium_blade_preview.png`), cord rehung to fall downward. After the edit: rerun
+without moving the drone and case, then letter ANTI-ROVER on the tie.
+
 ## Mine, not confirmed
 Which picture is which name, the single star pin, which cybernetics, footwear. Two sprites, to be joined into one duo image afterwards.
 
