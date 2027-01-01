@@ -18,12 +18,16 @@ both written as "him".
 The tracker calls Maxium's katana "edge-worn"; drawn pristine, per the user's
 latest description.
 
+## Veion take 1: rejected
+`sprites/veion/ref/veion_base_take1_rejected.png`. The added gear is not their
+style, the case was bad, and the blade looked like a toy (it copied a flat guide
+drawing, now removed). User wants the katana sheathed, perhaps drawn slightly.
+Keep the clean suit look; no clutter, glow or floating parts.
+
 ## Mine, not confirmed
-Which picture is which name, floating bare blades and scope, the waveform that
-goes flat, the closed-eye star badge, drone design, footwear, the gear details.
-Two sprites, to be joined into one duo image afterwards.
+Which picture is which name, the single star pin, the scope mounted at the
+guard, footwear. Two sprites, to be joined into one duo image afterwards.
 
 ## References
 The look reference is another artist's picture signed "GAV": credit them if
-these are shared. It is not kept in the repo. `sprites/lieutenants/ref/` holds
-the blade guide and its script.
+these are shared. It is not kept in the repo.

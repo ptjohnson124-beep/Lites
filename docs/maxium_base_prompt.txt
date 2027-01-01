@@ -1,49 +1,38 @@
-A single full-body illustration of MAXIUM, an elite police lieutenant, on a pure
-white background, tall portrait canvas. One character only. Highly detailed,
-crisp fine linework. The figure fills almost the whole height of the canvas.
+A single full-body illustration of one character on a pure white background,
+tall portrait canvas. Highly detailed, crisp fine linework. The figure fills
+almost the whole height of the canvas.
 
-IMAGE A is this CHARACTER: face, expression, hair, skin and suit.
-IMAGE B is the WEAPON design.
-IMAGE C is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
-else from it. Draw IMAGE A and IMAGE B in that style.
+IMAGE A is the CHARACTER: face, expression, hair, skin, suit and mood.
+IMAGE B is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
+else from it.
 
-1. FACE
-A grown man, slim, seven and a half heads tall. Keep IMAGE A's face and expression
-exactly: very long straight black hair with loose strands across the face, pale
-skin, wide round eyes with small dark pupils and red rims, a small closed curled
-smile, a long thin scar running diagonally across one cheek. Delighted and far
-too curious, head tilted slightly.
+1. HIM
+A grown man, slim, seven and a half heads tall. Keep IMAGE A's face and
+expression exactly: very long straight black hair with loose strands across the
+face, pale skin, wide round eyes with small dark pupils and red rims, a small
+closed curled smile, the long thin scar across the cheek, head tilted slightly.
 
-2. SUIT
-Black suit, white shirt, loosened black tie, black trousers, black split-toe
-tabi boots with a thin blue seam of light.
+2. CLOTHES
+Exactly the clean look of IMAGE A: black suit, white shirt, loose black tie,
+black trousers, plain black leather ankle boots. One small gold star pin, on the
+tie, slightly crooked. Nothing else: no straps, harness, pouches, armband or
+gadgets.
 
-3. GEAR
-- A small chip port with a blue light behind one ear.
-- Thin segmented blue-lit metal implants down the side of the neck and over the
-  backs of both hands.
-- A chest rig of curious instruments: small lenses on bendy stalks, a
-  magnifying glass, a thin probe, a sealed glass sample vial.
-- A gold star badge with a closed eye in its centre, pinned crookedly on the tie.
-- A small black bodycam with a red dot.
-- A deep blue armband reading "ANTI-ROVER" on the upper arm.
+3. THE KATANA
+A real, full-length Japanese katana, sleek and deadly, with the weight and
+finish of a well-made weapon. Dark green-grey wrapped handle, dark iron guard,
+long matte-black scabbard with fine machined seams. A slim matte-black rifle
+scope, like a real optic, is mounted at the guard and lies along the scabbard.
+It stays sheathed at his hip, as in IMAGE A, with the whole scabbard visible.
 
-4. THE SCOPE-BLADE
-One long katana exactly as in IMAGE B, with a dark green-grey wrapped handle:
-mirror clean, the blue line on the flat starting as a jagged wave and going dead
-flat, the scope floating just above the spine with a visible gap and no mount, a
-tiny round gun bore at the point. It is unsheathed and floats beside the hip with
-no belt or strap, handle forward, the point angled down to the RIGHT of the
-picture.
-
-5. CASE AND POSE
-Faces the viewer, relaxed. The hand on the RIGHT of the picture is raised in a
-wave, palm out, fingers parted between the middle and ring fingers. The other
-hand is in the trouser pocket. On the LEFT, a small smooth drone with no rotors
-and one lens shaped like a closed eye floats at shoulder height, carrying a deep
-blue hard case with metal corners that hangs below it on two thin cables.
+4. POSE
+He faces the viewer, relaxed. On the RIGHT of the picture he waves, palm out,
+fingers parted between the middle and ring fingers. On the LEFT, his other hand
+holds a slim, plain, matte-black metal briefcase with brushed steel edges at his
+side.
 
 DO NOT
-- Do not draw a second person, a sheath, background, shadow or border.
-- Do not add any lettering except "ANTI-ROVER".
-- Do not crop the feet, the blade or the case.
+- Do not draw glowing lines, zigzags, floating parts or lettering.
+- Do not draw a toy-like or oversized weapon.
+- Do not add background, shadow, border or other people.
+- Do not crop the feet or the scabbard.
