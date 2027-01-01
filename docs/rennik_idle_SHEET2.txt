@@ -1,0 +1,109 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of a single
+character, crouched low. This is the SECOND HALF of a loop whose first half
+already exists.
+
+IMAGE A is Rennik, already drawn and approved. This exact drawing, this exact
+crouch, is the home pose. Copy him from it. IMAGE B is the cast style
+reference - match its line weight, flat cel shading and outline colour.
+
+IMAGE C IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match its
+line weight, colours, sizes, spacing and ground line exactly. Most importantly:
+THE TOP-LEFT CELL OF IMAGE C IS FRAME 1, and the last cell of this new sheet,
+frame 16, must be a near-copy of it. Look at it before you draw anything.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE C
+===========================================================================
+Frame 8, the last cell of IMAGE C, is the APEX OF A SMALL HOP: both feet about
+one foot-length clear of the ground with the toes pointed down, legs nearly
+straight, piston rods fully extended, arms loose, ears trailing upward.
+This sheet brings him back down, and then he gets bored again.
+
+===========================================================================
+DO NOT CHANGE ANY OF THESE, IN ANY FRAME
+===========================================================================
+- THE CROUCH IS HOME. He returns to exactly the IMAGE A pose by the end.
+- HIS TWO FEET LAND BACK IN THE SAME TWO SPOTS they left from in IMAGE C, the
+  same distance apart. He never steps, never shifts sideways, never turns.
+- He faces DEAD-ON toward the viewer in every frame. No side view, no
+  three-quarter view, no turning, no mirroring.
+- THE THREE BLADES and their harness never move relative to his back. Same
+  size, same stack, same angle, every frame.
+- THE JACKET STAYS ZIPPED TO THE TOP AND THE COLLAR STAYS OVER HIS MOUTH, in
+  every single frame. Only his nose, eyes and hair show above it. Never show
+  his mouth, chin or neck - not even while he scratches his head.
+- THE GLASSES: the lens on the VIEWER'S LEFT carries its hard white glint in
+  EVERY frame, hiding that eye. The other lens stays clear with the eye
+  visible. Do not swap which lens glints.
+- The trousers, their panelling, pockets, thigh straps and the reinforced cuff
+  that seals onto the leg plating are identical in every frame.
+- The leg armour, piston rods, hydraulic lines, knee caps and four-toed feet
+  are identical in every frame.
+- The camera never moves or zooms. The ground line matches IMAGE C.
+
+===========================================================================
+THE EARS - prosthetic, and they move like machinery
+===========================================================================
+They SNAP from one angle to another and HOLD. No soft easing, no gentle sway,
+no drifting. Instant servo movements, with the hinged collar at the base
+visibly rotating. They never change length or shape and never stand upright.
+
+===========================================================================
+SHEET FORMAT - identical to IMAGE C
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+- One figure per cell, same size, same spot.
+
+===========================================================================
+FRAMES 9 TO 16
+===========================================================================
+9.  COMING DOWN. He has dropped most of the way back, feet still just clear of
+    the ground, toes reaching down for it, legs beginning to bend again. Ears
+    still trailing slightly up.
+10. LANDING. Both feet are back on the ground in their original spots, and the
+    impact is being absorbed: knees folding, hips dropping, and THE PISTON RODS
+    DRIVEN DEEP INTO THEIR HOUSINGS, shorter than at any other point in the
+    loop. Ears have dropped and overshot slightly below their resting angle.
+11. SETTLED. He is back in the home crouch of IMAGE A, pistons back to their
+    normal length, ears snapped back to hanging straight down. This frame is
+    close to frame 1, but his hands are still a little loose from the landing.
+12. The hand on the VIEWER'S LEFT lifts away from his knee and starts up toward
+    his head, elbow swinging out. Everything else holds the crouch.
+13. SCRATCHING. That hand is up at the side and back of his head, fingers in
+    his white hair, and his head TILTS slightly toward that hand. The collar
+    still covers his mouth. His visible eye is half-lidded and bored. Ears
+    SNAP out of the way, angled back.
+14. The hand slides DOWN the side of his head and comes to rest on the frame of
+    his glasses, fingertips at the rim. Head straightening back up. Ears snap
+    back down.
+15. HE PUSHES HIS GLASSES UP, and THE GLINT FLARES. For this one frame the
+    hard white flash spreads across BOTH lenses - bright, flat, opaque, clean
+    edged - hiding both eyes completely. His hand is on the rim, pushing. The
+    rest of him does not move at all; this is a LIGHT change, not a pose
+    change.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE C. His hand has dropped back to
+    hang loose and open near his knee, the glint is back to one lens only, both
+    eyes read as they do in frame 1, the ears hang straight down, and he is in
+    the home crouch. The ONLY difference from frame 1 is that the hand on the
+    viewer's left is still a few pixels away from its resting place, and that
+    arm is very slightly further from his body. Draw this frame by copying the
+    top-left cell of IMAGE C and changing only that hand.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- Do not let him stand up straight at any point.
+- Do not move his feet to new positions on the ground. He lands where he left.
+- Do not show his mouth, chin or neck, even while scratching his head.
+- Do not pull his collar down or unzip the jacket to scratch.
+- Do not let both lenses go clear at any point. Frame 15 is the only frame
+  where BOTH glint, and no frame has neither.
+- Do not make the ears sway, bob, or drift softly. They SNAP and HOLD.
+- Do not change the blades' size or position, or draw them unsheathed.
+- Do not move anything but the lenses in frame 15.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines, impact stars or sparkles.

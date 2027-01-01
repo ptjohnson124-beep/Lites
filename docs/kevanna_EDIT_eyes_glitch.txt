@@ -1,0 +1,27 @@
+Using the exact same art style, line weight, shading approach and material
+rendering as the attached image, make ONE change: around her augmented red
+eye, add a DIGITAL GLITCH EFFECT — the kind seen in the attached Cyberpunk
+Edgerunners reference image, NOT biological extra eyeballs.
+
+What that reference actually does, which is what to copy:
+
+  - Two or three TRANSLUCENT, SEMI-TRANSPARENT DUPLICATE COPIES of her own
+    eye shape, each offset slightly to one side of the real eye — not
+    separate round eyeballs, but ghost copies of the SAME eye shape,
+    repeated and shifted.
+  - A THIN COLOUR-CHANNEL SPLIT along the edge of each offset copy — one
+    copy's edge fringed faintly red, another's fringed faintly cyan,
+    the way a glitching video signal separates colour channels.
+  - A SHORT HORIZONTAL SCAN-LINE DISPLACEMENT — a thin strip of the image
+    right at the eye that looks shifted sideways by a few pixels, as if a
+    row of the picture briefly glitched out of alignment.
+  - Everything here stays TRANSLUCENT and SEE-THROUGH, not solid, not
+    opaque, not a separate physical object. It reads as a broken signal
+    over her real eye, not as something growing on her face.
+
+Do not draw solid round biological eyeballs anywhere on her forehead,
+hairline or cheek. Do not make this look like a mutation or a growth. It is
+a digital artifact, not flesh.
+
+Do not change anything else — not her face shape, not her hair, not her
+expression, not her weapons or hands, not the rest of the image.

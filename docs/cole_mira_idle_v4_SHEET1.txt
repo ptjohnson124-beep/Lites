@@ -1,0 +1,110 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of two characters
+standing TOGETHER, pressed close.
+
+IMAGE A shows Cole and Mira and their designs - copy their faces, hair,
+clothes and colours from it. IMAGE B is Cole alone, IMAGE C is Mira alone.
+IMAGE D is the cast style reference - match its line weight, flat cel shading
+and outline colour.
+
+===========================================================================
+READ THIS FIRST - THE RED ARM BELONGS TO COLE
+===========================================================================
+THE FLOATING RED MECHANICAL ARM IS COLE'S. IT IS NOT MIRA'S.
+- It floats beside COLE'S RIGHT SHOULDER, which is the VIEWER'S RIGHT - the
+  FAR SIDE of him, the side AWAY from Mira.
+- It floats HIGH, at shoulder height and above, with a visible gap between it
+  and his body. It is detached and never attached.
+- IT IS NEVER ON MIRA'S SIDE. It never floats beside her, behind her, above
+  her, or anywhere between them. If a red arm appears on the viewer's left,
+  the drawing is wrong.
+- THERE IS ONLY ONE RED ARM IN THE WHOLE PICTURE. Mira has no mechanical arm
+  of any kind. Her arms are her own, in white coat sleeves, and her hands stay
+  tucked in the front of her coat.
+
+===========================================================================
+THEY ARE PRESSED TOGETHER
+===========================================================================
+No gap between them. Whichever side Mira is standing on, her shoulder
+OVERLAPS the silhouette of Cole's arm and her long hair falls across his
+sleeve. Their two outlines merge into ONE SHAPE. They are almost on top of
+each other, the whole time.
+
+===========================================================================
+WHAT HAPPENS ON THIS SHEET
+===========================================================================
+Mira glitch-steps around Cole from one side to the other, and Cole loses her.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- COLE'S FEET stay in the same two spots on the ground. He never steps, walks
+  or turns his body. Only his HEAD turns.
+- Cole is 3 heads tall, head exactly 1/3 of his height. Mira is 90% of Cole's
+  height; her crown reaches his eyebrows.
+- Both face DEAD-ON toward the viewer. Their bodies never turn to a side or
+  back view and are never mirrored. Cole's HEAD turning is the one exception.
+- MIRA HAS NO NECK. Her green hair and raised white collar are ONE unbroken
+  mass from crown to shoulders. Her lower face stays inside the collar.
+- Cole's REVOLVER stays low at his hip in every frame.
+- Mira carries NO weapon and NO mechanical parts.
+- The ground line is identical in all 8 cells. The camera never moves.
+
+===========================================================================
+WHAT MOVES - visibly, not subtly
+===========================================================================
+- A gentle BREATH on both of them, shoulders rising about half a head width.
+- MIRA'S BRAID swings. COLE'S FLAME licks and grows. His floating red arm
+  drifts up and down a little - always on the viewer's right.
+- Her HOLO PANELS drift slowly. Her HALO of cyan dashes turns steadily; across
+  these 8 frames it rotates by exactly HALF the spacing between two dashes.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, left to right, top row first.
+- NO gridlines, borders, numbers, labels or text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 1 TO 8
+===========================================================================
+1. HOME. Mira pressed against Cole's LEFT side, which is the VIEWER'S LEFT.
+   Cole's red arm floating high on the VIEWER'S RIGHT, far side. Both facing
+   front, breath low, flame low. This is the pose the loop returns to.
+2. Settled, breathing. Braid swinging. Flame growing. Nothing else changes.
+3. MIRA GLITCHES OUT. Her figure tears into HORIZONTAL SCAN BANDS offset
+   sideways from one another. Cole has not noticed and is still facing front.
+4. SHE IS GONE from the viewer's left. All that stands there is a flat,
+   featureless, translucent CYAN AFTER-IMAGE of her, fading. Cole is still
+   facing front, still unaware. The space beside him is empty.
+5. COLE NOTICES SOMETHING IS MISSING. His HEAD TURNS to the VIEWER'S LEFT,
+   toward the empty space and the last of the ghost. His body stays square to
+   the camera. His eyes are open wider than usual.
+6. HE IS LOOKING STRAIGHT AT NOTHING. Head fully turned to the viewer's left,
+   the ghost gone now, the space empty. He is visibly confused.
+7. MIRA REAPPEARS ON HIS OTHER SIDE - the VIEWER'S RIGHT - assembling out of
+   horizontal scan bands with a thin bright cyan seam where she arrived,
+   pressed up against that side of him, her shoulder overlapping his arm.
+   COLE IS STILL LOOKING THE WRONG WAY, head still turned to the viewer's
+   left. Cole's red arm is still on the viewer's right, floating high ABOVE
+   her head so they do not collide.
+8. Mira is fully solid on the viewer's right, looking up at the back of his
+   turned head. Cole is STILL looking left. Hold the joke for this frame.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT put the red arm on Mira's side, or give Mira any mechanical arm.
+  There is exactly one red arm and it is on the viewer's right, by Cole.
+- Do not leave a gap between them whenever they are side by side.
+- Do not let Cole turn his BODY. Only his head turns.
+- Do not let Cole's feet move.
+- Do not have Mira walk or step around him. She GLITCHES - she is in one
+  place, then gone, then in the other place.
+- Do not draw the after-image as a second character. It is a flat, featureless,
+  translucent cyan silhouette.
+- Do not give Mira a neck or expose her mouth and chin.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

@@ -1,0 +1,83 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is the drawing to repaint.
+IMAGE B IS THE RAIL GUN. It is the whole reason for this pass. Copy the
+weapon from it part for part. Ignore the handwriting, the arrows and the
+small inset drawings around it.
+
+KEEP from IMAGE A: his face, hair, white streak, hidden eye, violet eye,
+cyan earring, tan coat, maroon high-necked top, dark trousers, heavy boots,
+belt, the TWINRETURN hilt at his hip, the dark power gauntlets, the green
+verdant threading on his left shin, his proportions, the slim shoulder
+strap, the line weight, the shading and the white background.
+
+KEEP THE AXE EXACTLY AS IT IS, on the viewer's left, floating, gripped by
+the spiked gauntlet, with the booster, the optic disc and the gold rings.
+It is finished. Do not move it, resize it or redraw it.
+
+TWO FIXES.
+
+===========================================================================
+FIX 1 - THE RAIL GUN IS THE WRONG WEAPON ENTIRELY
+===========================================================================
+What is drawn is a chunky sci-fi ASSAULT RIFLE with a straight spike on the
+front. That is not it. Look at IMAGE B.
+
+WHAT IT ACTUALLY IS: a slim ONE-HANDED weapon whose whole front end is a
+set of BLADE PRONGS. Its silhouette is a long tapering fan of points, not a
+boxy receiver with a barrel stuck on.
+- THE FRONT SPLITS INTO THREE SEPARATE SLIM BLADE PRONGS of DIFFERENT
+  LENGTHS, stacked and layered over one another - the longest running
+  furthest forward down the centre, the shorter two flanking it and ending
+  early. This is the single most recognisable thing about the weapon and the
+  previous attempts all missed it by drawing one solid spike.
+- Each prong is built from LAYERED OVERLAPPING PLATES with sharp stepped
+  notches cut along its edges, tapering to a fine point.
+- MAGENTA-VIOLET ENERGY RUNS BETWEEN AND ALONG THE PRONGS - a bright
+  twisting vein of it visible in the gaps and spiralling down the longest
+  blade. There is a small open vent of raw violet energy at the junction
+  where the prongs leave the body, like a feed.
+- THE BODY IS SMALL AND ANGULAR, about a third of the way back: a compact
+  faceted black housing with a SMALL GRIP sized for ONE HAND and a trigger
+  under it. It is a fraction of the size of the blade assembly.
+- TWO CIRCULAR MAGENTA RING-PORTS set into the body, glowing.
+- THE REAR is a short angular swept-back tail with its own small notched
+  blade edge. NOT a stock, NOT a shoulder butt.
+- Carbon-black throughout with a cool sheen. The only colour on it is the
+  magenta-violet energy.
+
+MAKE IT MUCH SMALLER. The current version is enormous. IMAGE B shows a hand
+drawn beside it for scale - this is a ONE-HANDED weapon. The whole thing
+should be no longer than from his shoulder to his knee, and slim enough to
+read as elegant rather than as artillery.
+
+HOW IT SITS: racked across his back on the viewer's right, the bladed point
+rising past that shoulder and the hooked tail showing past his opposite hip.
+Both ends clear of his outline against the white. Keep the violet cables
+running from his left wrist up that same arm and shoulder into it, slack and
+curving, exactly as drawn.
+
+===========================================================================
+FIX 2 - TURN HIM THE OTHER WAY
+===========================================================================
+- Rotate him about ten degrees toward the VIEWER'S LEFT - the opposite
+  direction to the current drawing, toward the side the axe is on.
+- BOTH SHOULDERS STAY VISIBLE and roughly level, both feet stay planted and
+  visible, and his face stays almost fully front-on. A weight shift, not a
+  turn away. If one shoulder disappears behind the other it has gone too far.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not draw the rail gun as a rifle, a carbine or a cannon. No stock, no
+  magazine, no boxy receiver, no straight tube barrel.
+- Do not draw its front as a single solid blade or spike. THREE prongs of
+  different lengths.
+- Do not make the rail gun bigger than shoulder-to-boot length.
+- Do not move, resize or redraw the axe or its gauntlet.
+- Do not put either weapon in his hands. Both hands hang empty.
+- Do not run the cables across his chest or behind his neck.
+- Do not add a chest harness back.
+- Do not turn him into a three-quarter or side view.
+- Do not change his face, hair, coat, boots or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.

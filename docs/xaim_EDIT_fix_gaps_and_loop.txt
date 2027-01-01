@@ -1,0 +1,24 @@
+Keep this image exactly as it is. Fix only the two things below.
+
+FIX 1 — THE JACKET HAS TWO GAPS IN IT, NOT DESIGN DETAILS
+There is a patch of bright green showing through a gap in the jacket
+fabric near his right collarbone, and another at the bottom hem between
+the coat-tails. Both read as rendering errors, not intentional design —
+remove them. Fill both spots with the same continuous dark jacket fabric,
+folds and shading, as the rest of the coat around them. The jacket should
+read as one single, unbroken garment with no gaps anywhere on it.
+
+FIX 2 — BOTH DUAL LACE TREAD BLADES HANG THE SAME WAY
+The blade on his left hip hangs from a small ring/loop clip at his belt.
+The blade on his right hip is missing that same loop — it looks directly
+attached instead. Add the matching ring/loop clip to the right-hip blade
+so both hang from the belt the same way.
+
+DO NOT CHANGE — everything else stays pixel-identical
+- His face, hair, eyes, expression.
+- Both katana (Lia and Changer), their hilts, and how they're slung.
+- The mechanical loom arm and its thread/spool detail.
+- The headphones, the ear comm device, the belts and buckles.
+- The overall jacket design, colours, and silhouette — only the two gaps
+  named in FIX 1 are filled in with matching fabric.
+- The pose, proportions, and background.

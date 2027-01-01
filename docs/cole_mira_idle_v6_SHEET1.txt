@@ -1,0 +1,124 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of two chibi
+characters standing together.
+
+IMAGE A shows Cole and Mira - copy their faces, hair, clothes and colours.
+IMAGE B IS A TIGHT CLOSE-UP OF THE THIRD ARM AND ITS MOUNT. It is the most
+important reference on this page. Copy the arm from it exactly, part for part.
+IMAGE C is the cast style reference - line weight, flat cel shading, outlines.
+
+===========================================================================
+COLE'S THIRD ARM - IT IS ATTACHED TO HIM. READ THIS FIRST.
+===========================================================================
+Cole has THREE arms. The third is a red and black mechanical limb and IT IS
+BOLTED TO HIS BACK. It is NOT floating, NOT detached, NOT separate, and there
+is NO gap between it and him. It is part of his body and it goes where he goes.
+
+HOW IT IS BUILT - copy IMAGE B, which is a close-up of exactly this:
+- IT MOUNTS AT HIS SHOULDER BLADE, on the side where his own forearm is
+  covered in a RED CRACKED LATTICE pattern - the hand that holds his revolver.
+  A RED ARMOURED PAULDRON sits on that shoulder, half hidden behind his hair.
+  The limb runs up from behind that shoulder; the pauldron is the visible part
+  of the join.
+- TOP: a big curved RED SHOULDER CAP, like a helmet shell, with a dark
+  cylindrical PIVOT JOINT of concentric circles set into its inner face. The
+  top of this cap sits about level with the TOP OF HIS HAIR, outboard of his
+  head.
+- UPPER SECTION, hanging down and outward from the cap: MATTE BLACK, with TWO
+  pale TAN ELONGATED DIAMOND inlays set into it.
+- FOREARM: RED, with black accents, a long narrow slot cut through it and two
+  small dark rivet dots.
+- HAND: red and black, with slim ARTICULATED BLACK FINGERS, hanging open about
+  level with his hip.
+- The whole limb makes a long shallow S from the cap down to the hand. It
+  hangs at rest and never grips, points or gestures.
+
+WHERE IT IS, AND IT NEVER CHANGES:
+- On COLE'S OUTER SIDE - the VIEWER'S FAR LEFT, the side of the picture away
+  from Mira. It is the leftmost thing in every cell.
+- SAME SIZE, SAME SHAPE, SAME ARC, SAME PLACE in all eight cells. It does not
+  slide, swap sides, grow, shrink, re-pose or lift. It is bolted on. Draw it
+  the same way eight times.
+- EXACTLY ONE third arm in the picture. MIRA HAS NO MECHANICAL PARTS AT ALL -
+  no arm, no pauldron, nothing. Her arms are her own in white coat sleeves.
+- If Mira ever stands in front of it, SHE IS DRAWN IN FRONT and the arm is
+  partly hidden behind her. The arm does not move aside for her.
+
+===========================================================================
+WHERE THEY STAND
+===========================================================================
+COLE IS ON THE VIEWER'S LEFT. MIRA IS ON THE VIEWER'S RIGHT.
+Left to right the picture reads: third arm, Cole, Mira.
+They are PRESSED TOGETHER - no gap, her shoulder overlapping his arm, her hair
+falling across his sleeve, their outlines merging into one shape.
+
+- Cole is 3 heads tall, head exactly 1/3 of his height. Mira is 90% of his
+  height - her crown reaches his eyebrows.
+- MIRA HAS NO NECK. Her green hair and raised white collar are ONE unbroken
+  mass from crown to shoulders; her lower face stays inside that collar always.
+- Mira's hands stay tucked in the front of her coat. No weapon, no gestures.
+- Cole's REVOLVER stays low at his hip, in his red-lattice hand.
+- Both face DEAD-ON toward the viewer. Their BODIES never turn and are never
+  mirrored. Cole's HEAD turning is the only exception.
+- COLE'S FEET STAY IN THE SAME TWO SPOTS in all eight cells.
+- The ground line is identical in all eight cells. The camera never moves.
+
+===========================================================================
+SMALL CONTINUOUS MOTION
+===========================================================================
+A gentle breath on both, shoulders rising about half a head width. Mira's
+braid swings. Cole's flame licks and grows on his other hand. Her holo panels
+drift slowly, same count and size throughout. Her halo of cyan dashes turns
+steadily - across these eight cells it rotates by exactly HALF the spacing
+between two dashes.
+
+===========================================================================
+SHEET FORMAT
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 1 TO 8 - Mira glitch-steps round him and he looks the wrong way
+===========================================================================
+1. HOME. Cole on the viewer's left with his third arm outboard on the far
+   left. Mira pressed against his right - the VIEWER'S RIGHT. Both facing
+   front, breath low, flame low. This is the pose the loop returns to.
+2. Settled, breathing. Braid swinging. Flame growing. Nothing else changes.
+3. MIRA GLITCHES OUT. Her figure tears into HORIZONTAL SCAN BANDS offset
+   sideways from one another. Cole has not noticed and still faces front.
+4. SHE IS GONE from the viewer's right. A flat, featureless, translucent CYAN
+   AFTER-IMAGE of her fades there. Cole still faces front, unaware.
+5. COLE NOTICES THE GAP. His HEAD TURNS to the VIEWER'S RIGHT, toward the
+   empty space and the last of the ghost. Body square to the camera. Eyes
+   wider than usual.
+6. HE IS LOOKING AT NOTHING. Head fully turned right, the ghost gone, the
+   space empty. Visibly confused.
+7. MIRA REAPPEARS ON HIS OTHER SIDE - the VIEWER'S FAR LEFT - assembling out
+   of horizontal scan bands with a thin bright cyan seam, standing IN FRONT OF
+   HIS THIRD ARM, which has not moved and is partly hidden behind her now.
+   COLE IS STILL LOOKING THE WRONG WAY, head still turned to the right.
+8. Mira fully solid on the viewer's far left, still in front of the unmoved
+   arm, looking up at the back of his turned head. Cole STILL looking right.
+   Hold it.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT draw the third arm detached, floating, or with a gap. It is BOLTED to
+  his shoulder blade at a red pauldron.
+- DO NOT move, resize, re-pose or re-place it between cells.
+- DO NOT put it on Mira's side or give Mira any mechanical part. Exactly one
+  third arm, on the viewer's far left, Cole's.
+- DO NOT move it out of Mira's way. She goes in front of it.
+- Do not swap their positions. Cole left, Mira right.
+- Do not leave a gap between them when they are side by side.
+- Do not let Cole turn his BODY or move his feet. Only his head turns.
+- Do not have Mira walk or step. She GLITCHES - here, gone, there.
+- Do not draw the after-image as a second character. It is a flat, featureless,
+  translucent cyan silhouette.
+- Do not give Mira a neck or expose her mouth and chin.
+- Do not add text, numbers, borders, gridlines, backgrounds, shadows, speed
+  lines or sparkles.

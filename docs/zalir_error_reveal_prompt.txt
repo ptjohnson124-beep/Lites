@@ -1,0 +1,112 @@
+A single full-body character sprite, FACING THE VIEWER SQUARELY, on a pure
+white background. One figure only.
+
+IMAGE A is ZALIR's approved base — copy his face, hair, clothes and limbs
+from it exactly. This is a HOSTILE RENDER wearing his shape, not him, so
+the additions below go on top of IMAGE A. Nothing else about IMAGE A
+changes.
+IMAGE B is an ERROR-render colour reference — use it ONLY for the exact
+flat colour palette (hot magenta, cyan, white, sick yellow-green). Do NOT
+copy its body shape, its halo, its hand, or anything else about it.
+IMAGE C and IMAGE D are COLE and MIRA — RENDERING STYLE PEERS ONLY: match
+their exact line weight, flat cel shading and level of finish so this
+piece sits in the same house style as the rest of the cast. Do NOT copy
+their build, colours, or anything else about either of them.
+
+He does NOT carry the staff in this version. Both hands are visible.
+
+=============================================================================
+0. STANCE — IMPOSING, NOT PASSIVE
+=============================================================================
+He is NOT standing calmly at ease. He is braced low: feet planted wide
+apart, knees bent slightly, shoulders dropped and hunched a little forward,
+weight pitched slightly toward the viewer, like something mid-way into a
+lunge that hasn't happened yet. Head level, eyes locked on the viewer. The
+whole body reads as a held threat, not a resting pose.
+
+=============================================================================
+1. HALF HIS FACE IS WRONG — UNCANNY, NOT CARTOONISH
+=============================================================================
+Split his face down the centre line, forehead to chin. The whole of ONE
+SIDE — hairline to jaw, nose to ear — has separated and lifted forward
+off the skull by a small, uniform distance, like a mask coming loose, and
+hangs there, limp and still — NOT curling dynamically, NOT flung open,
+NOT exploding outward. The stillness of it is what makes it wrong.
+
+Underneath, visible in the gap, is flat RAW COLOUR per IMAGE B: hard-edged
+vertical bands of hot magenta, cyan, white and sick yellow-green, no
+blending. The eye on that side still sits in the colour, still aimed
+dead-on at the viewer, unblinking.
+
+Thin, fine digital noise — small square pixel blocks in the same colours,
+NOT round dots, NOT a burst or splatter shape — clings tightly along the
+seam where the mask has lifted, dense right at the edge and gone within a
+short distance. It does not fly outward or scatter into open air.
+
+Fine hairline cracks spread from that seam a short way across the
+INTACT half of his face too — thin, dark, barely visible unless you look
+for them, as if the wrongness is creeping into the untouched side as
+well. The intact half otherwise keeps its exact proportions and
+expression from IMAGE A.
+
+=============================================================================
+2. BOTH ARMS — THE SEAMS SHOW, AND SOMETHING IS WRONG IN BOTH
+=============================================================================
+Both forearms keep the fine serration-like seam-lines from IMAGE A,
+clearly visible this time — thin pale structural lines tracing under the
+skin-like surface on BOTH arms, not just one. This is not optional
+texture; it is what marks these as built limbs and it must be visible on
+both arms in this image.
+
+His RIGHT hand and forearm are marked with blood, dark red with a faint
+wet sheen in a few spots. Separately, a small gap shows low on that same
+forearm, and a cluster of thin mechanical wires and jointed
+tendril-appendages hangs out through it — tangled, uneven, hanging loose
+and still.
+
+His LEFT forearm has a matching gap in the same relative position, with
+its own loose cluster of thin wires and tendril-appendages hanging out of
+it. No blood on this side — just the wires.
+
+Nothing reaches, grasps, or gestures toward the viewer — everything hangs
+under its own weight.
+
+=============================================================================
+3. THE HALO — VISIBLY CORRUPTED, NOT JUST SPLIT
+=============================================================================
+His one thin gunmetal ring has broken into two or three curved, jagged-
+edged fragments that no longer line up — offset from each other, tilted
+slightly out of their original plane, with a couple of small loose
+splinter-pieces drifting further from the main arcs than the others. At
+one or two of the break points, a short flicker of the same flat magenta/
+cyan colour from section 1 shows through the gap, like the ring itself is
+glitching at the broken edges. Still thin and flat overall — corrupted and
+broken, not thickened, not glowing, not a different shape.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT change his face, hair, clothes, limbs or proportions from IMAGE A
+  except for the additions above.
+- DO NOT give him the staff in this version.
+- DO NOT draw him standing passively at ease — use the braced stance in
+  section 0.
+- DO NOT make the face-reveal effect look like a burst, explosion, paint
+  splatter, or confetti — it is still, limp, and uncanny, per section 1.
+- DO NOT peel less than half the face — it is a full vertical half,
+  hairline to jaw.
+- DO NOT omit the seam-lines on either arm — they must be visible on
+  BOTH forearms, per section 2.
+- DO NOT put blood on the left arm — wires only on that side.
+- DO NOT make the blood old, dried-out, or tacky — a faint wet sheen.
+- DO NOT make either wire cluster reach, grasp or gesture — they hang
+  loose and still.
+- DO NOT add a gap or wire cluster anywhere except the one spot on each
+  forearm.
+- DO NOT replace the halo with IMAGE B's star/spike shape, or make it
+  glow brightly or thicken — it stays thin, just broken and glitching at
+  the edges per section 3.
+- DO NOT render him in a different line weight or shading style than
+  IMAGES C and D.
+- DO NOT use gradients, airbrushing, glow bloom or painterly texture.
+- DO NOT add a background, a shadow, a ground line or a border.

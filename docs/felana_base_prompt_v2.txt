@@ -1,0 +1,104 @@
+A single full-body character sprite, standing, FACING THE VIEWER SQUARELY,
+on a pure white background. One figure only.
+
+IMAGE A is FELANA — her current art is drawn in an old chibi-mascot
+convention the rest of the cast has moved past; this prompt corrects that
+while keeping everything that makes her identifiably her: take her face,
+hair, skin tone and clothing colours from it.
+IMAGE B is VERGIL and IMAGE C is YAVIEL — RENDERING TARGET ONLY: fine line
+weight that varies along its run, two-step hard-edged cel shading, hard
+narrow speculars on metal/glass, dense detail on worn or technical items.
+Do NOT copy their build, proportions, clothing or colours.
+
+=============================================================================
+0. BUILD — A YOUNG TEEN, DRAWN IN PROPORTION, NOT A MASCOT
+=============================================================================
+She is one of the founding four who walked out of the Junkyard together
+with Cole, Vergil and Kevanna — the same age bracket as that group. Real
+young-teen proportions, NOT chibi: a similar build and head-to-body ratio
+to IMAGE B (Vergil), just her own face and colouring. No big-head, small-
+body mascot proportions anywhere.
+
+=============================================================================
+1. HER FACE AND HAIR
+=============================================================================
+Wavy, tan/dirty-blonde hair, loose and a little tousled, falling past her
+shoulders. Round, pink-tinted sunglasses are pushed UP into her hair,
+resting on top of her head — not worn over her eyes, not covering them.
+
+Her two eyes are DELIBERATELY ASYMMETRIC: her right eye has a plain,
+warm brown organic iris. Her LEFT eye is different — its iris is a
+distinct pink/magenta spiral pattern, like a small painted swirl, not a
+natural pupil shape. Keep this asymmetry exactly; do not make both eyes
+match.
+
+A small bandage/plaster sits on one cheek. Her expression is calm,
+faintly bored, a little detached — not smiling, not alarmed. A pearl
+necklace sits at her throat.
+
+=============================================================================
+2. HER CLOTHES
+=============================================================================
+A dark, oversized, off-shoulder sweater/top, loose and slouchy, one
+shoulder bared. Dark leggings underneath. Simple dark boots. Clean lines,
+nothing battle-worn — she reads as a medic, not a front-line fighter.
+
+=============================================================================
+3. RINNE VEIL — WORN, NOT HELD
+=============================================================================
+A long, sheer, pale cyan veil of fine gauzy fabric is pinned at the back
+of her head and falls down her back, past her waist — translucent enough
+that her hair and silhouette show faintly through it. It drifts and
+trails rather than sitting flat, like it moves on its own a little even
+when she's still. This is RINNE VEIL, a Dreamlite tool, not a piece of
+armour or a cloak for warmth.
+
+=============================================================================
+4. DIGITAL PROJECTOR — A CAMERA, SLUNG AT HER SIDE
+=============================================================================
+An old analogue-style camera hangs from a neck strap at her hip — boxy
+body, a single round lens on the front, a small viewfinder on top. This
+is her DIGITAL PROJECTOR. It hangs still and unused, resting against her
+side, not raised or aimed.
+
+=============================================================================
+5. THE CRANK — A BLADE, SHEATHED AT HER HIP
+=============================================================================
+A single slashing blade in a simple sheath, worn at her opposite hip from
+the camera strap, mostly covered — only the hilt and a short length of
+the sheath visible. Not drawn, not in her hand.
+
+=============================================================================
+6. POSE
+=============================================================================
+Standing square to the viewer, both feet planted, weight even, both arms
+resting naturally at her sides. Calm, a little detached — the same
+deadpan photographer-at-a-crime-scene energy as her character, not
+combat-ready.
+
+=============================================================================
+7. COLOUR
+=============================================================================
+Tan/dirty-blonde hair. Warm brown skin tone (match IMAGE A). Dark top and
+leggings and boots. Pink-tinted sunglasses and the pink/magenta spiral
+eye. Pearl-white necklace. Pale cyan (`#7ef0ff`) for the veil and for any
+metal trim on the camera — her signature accent, appearing nowhere else.
+
+=============================================================================
+REFUSALS
+=============================================================================
+- DO NOT draw her chibi, as a mascot, or with a big head and a tiny body.
+- DO NOT make both her eyes match — one plain brown, one pink spiral,
+  always, in this image.
+- DO NOT put the sunglasses over her eyes — they stay pushed up in her
+  hair.
+- DO NOT draw her holding, aiming or using the camera or the blade — both
+  are worn/slung, inert.
+- DO NOT draw SURD ENGINE or WAKEBURST in this image — only RINNE VEIL,
+  DIGITAL PROJECTOR and THE CRANK appear, per sections 3-5.
+- DO NOT give her a combat-ready stance or expression.
+- DO NOT use any colour besides the ones listed in section 7.
+- DO NOT use gradients, airbrushing, glow blur or painterly rendering —
+  flat cel shading with hard edges throughout.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

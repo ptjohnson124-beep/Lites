@@ -1,0 +1,173 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is the character. Almost everything about her is right and I want to
+keep it: her face, her mismatched eyes (pale blue and yellow-green), her hair
+and its blue streaks, the strapped mask, the pointed ear-pieces, the oversized
+brown-grey salvage shoulder, the fully mechanical grey left arm, the blade
+slung across her back, the blue plated legs and boots, the dead-on pose, the
+downcast expression, the line weight, the flat cel shading and the pure white
+background. KEEP ALL OF IT.
+
+IMAGE B and IMAGE C are WEAPON REFERENCES ONLY. Take nothing from them except
+the two weapons themselves - not their lighting, not their backgrounds, not
+their 3D rendering, not their text or watermarks. Redraw both weapons in the
+same flat cel-shaded style as IMAGE A.
+
+SIX CHANGES. Make these and change nothing else.
+
+===========================================================================
+CHANGE 1 - SHORTER
+===========================================================================
+She is slightly too tall and too long in the leg. Bring her down.
+
+Call her total height, crown of hair to sole of boot, 100 UNITS:
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 21     <- head is a bit over 1/5 of height
+  shoulder line ................. 27
+  elbow ......................... 43
+  wrist ......................... 53
+  fingertips .................... 57
+  crotch ........................ 54
+  jacket hem .................... 60
+  knee .......................... 78
+  sole of boot .................. 100
+
+Her head gets BIGGER relative to her body and her legs get SHORTER. She
+should read as a young teenager, not as a tall one.
+
+THICKNESS. Call the height of her head ONE HEAD:
+
+  shoulder width, outer edge to outer edge ... 1.75 HEADS WIDE
+      You drew about 1.4. Widen her shoulders.
+  thigh, thickness ........................... 0.42 of a head
+      You drew about 0.36. Thicken the legs.
+  boot, width across the foot ................ 0.52 of a head  (correct
+      already - the boots are good, leave them)
+
+===========================================================================
+CHANGE 2 - HER SKIN, A SHADE LIGHTER
+===========================================================================
+- She is Black and stays Black. Keep the deep warm brown - just take it ONE
+  OR TWO SHADES LIGHTER. A medium-deep warm brown with a visible warm
+  undertone, rather than the very dark brown you drew.
+- Every patch of skin shifts together: forehead, temples, eyelids, the skin
+  around both eyes, the strip of face above the mask, her throat, her right
+  hand, and the bare thigh in CHANGE 4.
+- Keep shading her in DEEPER WARMER BROWNS. Never grey, never black.
+  Highlights are a warm lighter brown, never white.
+
+===========================================================================
+CHANGE 3 - THE JACKET. THIS IS THE BIG ONE.
+===========================================================================
+You drew a normal fabric jacket with blue stripes painted on it. WRONG.
+
+SHE IS ONE OF THE GREATEST ENGINEERS ALIVE AND THIS IS HER OWN WORK. The
+jacket must be the single most advanced-looking object in the picture - far
+beyond anything else she is wearing, and in deliberate contrast to the crude
+salvage bolted into her body.
+
+IT IS NOT CLOTH. IT IS MOULDED HIGH-GRADE POLYMER:
+- Built from SEPARATE HARD POLYMER PANELS, each one a clean geometric shape
+  with CHAMFERED BEVELLED EDGES, fitted together like moulded armour rather
+  than cut and sewn. NO STITCHING, NO THREAD, NO SEAMS, NO HEMS, NO FOLDS,
+  NO WRINKLES anywhere. It does not crease. It does not drape.
+- The panels are SMOKED SEMI-TRANSLUCENT, so you can faintly see internal
+  structure through them: a fine HEXAGONAL MICRO-LATTICE inside the polymer,
+  and thin ribs running under the surface.
+- The COLD BLUE LIGHT IS INSIDE THE MATERIAL, not painted on top. It runs
+  along the chamfered edges of every panel as a thin bright line, so the
+  jacket looks like it is lit from within along all its seams. Replace your
+  flat painted blue stripes with these glowing bevel-edges.
+- HARD SHELL PLATES at the collar, the shoulders and the forearms visibly
+  FLOAT A FEW MILLIMETRES OFF the layer beneath, carried on tiny machined
+  standoffs, with a dark shadow gap under them.
+- Thin TRANSLUCENT COOLANT LINES run under the panel joins with faint pale
+  blue fluid visible inside them.
+- Rows of MICRO-VENTS, precise and tiny and evenly spaced, machined into the
+  chest and forearm plates.
+- Two or three FLUSH-SET MODULES let into the panels, sitting perfectly
+  level with the surface, each showing a blank glowing sliver of display.
+  NO READABLE TEXT, NO LETTERS, NO NUMBERS.
+- Every edge is machined and exact. The whole garment looks injection
+  moulded in one piece by someone who could build anything.
+
+KEEP: the jacket unzipped to mid-chest, the black collar seal and undershirt
+filling the opening, the diagonal harness strap, the belt, and the pouch.
+Those stay - but the jacket around them becomes the polymer shell above.
+
+THE CONTRAST IS THE POINT: her jacket is flawless, precise and expensive.
+Her shoulder, her left arm and her spine are crude mismatched scrap. The gap
+between them should be obvious at a glance.
+
+===========================================================================
+CHANGE 4 - BARE SKIN AT HER RIGHT THIGH AND HER THROAT
+===========================================================================
+THE THIGH - this is a prosthetic seam, not a fashion cutout:
+- Her LEFT leg stays as drawn: machine all the way up under the jacket.
+- Her RIGHT leg is DIFFERENT. It is still FLESH down to mid-thigh. The blue
+  mechanical leg begins LOWER on that side, at a POLYMER SOCKET RING that
+  clamps around the middle of her thigh.
+- So on her right leg a BAND OF BARE BROWN THIGH is visible between the hem
+  of the jacket and the top of the socket ring - her real leg, with the
+  machine starting below it.
+- At the socket ring show the join honestly: a hard polymer collar gripping
+  the limb, small fasteners around it, and faint scarring in the skin just
+  above where it clamps. It should read as a limb that was taken and
+  replaced, not as a stylish gap.
+
+THE THROAT:
+- Drop the front of the collar seal slightly so a little of her THROAT is
+  visible above it - the front of her neck between the bottom of the mask
+  and the top of the collar. Just a strip. The collar seal still covers her
+  chest completely.
+
+===========================================================================
+CHANGE 5 - THE POLYMER BLASTER, IN HER RIGHT HAND (see IMAGE C)
+===========================================================================
+She normally carries this. Put it in her RIGHT hand - the flesh one.
+- Copy it from IMAGE C: an angular pistol with a FACETED CARBON-BLACK body,
+  hard flat planes and sharp corners, a squared-off boxy module on top, and
+  a slim CYLINDRICAL BARREL running back out over the rear.
+- Through a CUTAWAY along its upper body you can see TRANSLUCENT TEAL AND
+  CYAN INTERNALS glowing softly inside it - that glow is the only bright
+  colour on the weapon.
+- A blocky magazine seated in the grip.
+- She holds it LOOSELY AT HER SIDE, MUZZLE POINTING DOWN AT THE FLOOR, arm
+  relaxed and straight down. She is not aiming it, not raising it, not
+  pointing it at anything, and not pointing it at herself.
+- Draw it IN FRONT OF the hanging grip of her back-blade so both read
+  clearly and do not overlap into one shape.
+
+===========================================================================
+CHANGE 6 - THE INJECTION GUN, HOLSTERED (see IMAGE B)
+===========================================================================
+This one is for herself, and she always has it on her. Mount it on the
+DIAGONAL HARNESS STRAP ACROSS HER CHEST, in a clip, where it is clearly
+visible.
+- Copy it from IMAGE B: a chunky WHITE-SILVER pistol-shaped injector with a
+  TRIANGULAR GRIP that has a large open cut-out through the middle of it,
+  and a fine hexagonal texture moulded into the flank.
+- Lying along the top is a HORIZONTAL GLASS CYLINDER holding BRIGHT ACID-
+  GREEN FLUID, with a metal plunger assembly at the rear of it. The green is
+  vivid and is the only green anywhere in the picture.
+- A small knurled metal knob underneath.
+- Draw it small enough to sit naturally on the strap, angled grip-down.
+- NO READABLE TEXT ON IT. Do not copy any writing from IMAGE B.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not change her face, her hair, her mask, her ear-pieces, her eye
+  colours, her salvage shoulder, her mechanical left arm, her blade or her
+  expression.
+- Do not make her skin pale or ambiguous. One or two shades lighter only.
+- Do not let the jacket go back to cloth. No folds, no wrinkles, no
+  stitching, no painted-on stripes.
+- Do not show skin anywhere except her face above the mask, her throat, her
+  right hand, and the band of right thigh at the socket ring. The jacket's
+  open front is filled by the opaque collar seal and undershirt.
+- Do not point either weapon at her, at the viewer, or upward.
+- Do not copy the backgrounds, lighting, watermarks or text from IMAGE B or
+  IMAGE C.
+- Do not add a background, a shadow, a ground line, text or a border.

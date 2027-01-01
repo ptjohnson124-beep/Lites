@@ -1,0 +1,105 @@
+ONE sprite sheet: frames 9 to 16 of a 16-frame LOOPING IDLE of ONE character
+and a translucent copy of herself. This is the SECOND HALF of a loop whose
+first half already exists.
+
+IMAGE A is Brit, already drawn and approved. This exact drawing is the home
+pose - copy her from it. IMAGE B is the cast style reference - match its line
+weight, flat cel shading and outline colour.
+
+IMAGE C IS THE FIRST HALF OF THIS LOOP, frames 1 to 8, already drawn. Match it
+exactly - line weight, colours, sizes, where the echo stands, and the ground
+line. THE TOP-LEFT CELL OF IMAGE C IS FRAME 1, and the last cell of this new
+sheet, frame 16, must be a near-copy of it. Look at it before you draw.
+
+She can erase and replay time, and she uses it to film herself doing a trend.
+A time-echo of her steps out, does the gesture, and collapses back.
+
+===========================================================================
+LOCKED - these do not change in any frame
+===========================================================================
+- BRIT'S FEET stay in the same two spots on the ground. She never steps,
+  turns, leans or shifts her weight. Her body stays square to the camera.
+- She faces DEAD-ON toward the viewer. No side view, no three-quarter view,
+  no mirroring.
+- SHE HOLDS THE PHONE UP in the same hand, at the same height, in every single
+  frame. It never lowers and she never puts it away. The screen keeps its
+  ghosted, doubled, overlapping-clock-face look throughout.
+- Her hair, her headset and its green lights, her cropped hoodie and its
+  yellow lining, her shorts and their grey panels, her hanging suspender
+  straps and her tall white boots are identical in every frame.
+- HER EXPRESSION IS HAPPY THE WHOLE TIME. A small, real, delighted smile,
+  bright engaged eyes, relaxed brows. She is enjoying this. She is never
+  bored, blank, annoyed, tired or unimpressed - not for one frame.
+- The ground line matches IMAGE C in all 8 cells. The camera never moves.
+
+===========================================================================
+THE TIME-ECHO
+===========================================================================
+- It is a COPY OF BRIT, same outfit, same hair, same everything, drawn
+  TRANSLUCENT in pale cyan-white - you can see through it to the white
+  background behind. It is never solid and never fully opaque.
+- It stands BESIDE HER, on the viewer's LEFT, clear of her body. IT NEVER
+  OVERLAPS HER and never touches her.
+- It is lit from within and throws a faint cold glow onto her nearest side.
+- It is not a second character. It has no separate expression and no phone -
+  it is a replay of her, so it wears the same small smile she does.
+- When it forms and when it goes, it does so in HORIZONTAL SCAN BANDS offset
+  sideways from one another, the way a frame tears.
+
+===========================================================================
+WHERE THE LOOP STANDS AT THE END OF IMAGE C
+===========================================================================
+Frame 8, the last cell of IMAGE C: the translucent echo stands beside Brit on
+the viewer's left, both its palms up and open in front of its chest, its
+VIEWER-RIGHT hand raised and its VIEWER-LEFT hand dropped. Brit is watching
+it, phone up, delighted.
+
+This sheet finishes the gesture and takes the echo away again.
+
+===========================================================================
+SHEET FORMAT - identical to IMAGE C
+===========================================================================
+- Pure white background, #FFFFFF.
+- 2 rows x 4 columns = 8 equal cells, read left to right, top row first.
+- NO gridlines, NO cell borders, NO frame numbers, NO labels, NO text anywhere.
+- Wide margin inside every cell. Nothing touching or crossing a cell edge.
+- No floor, shadow, horizon, platform or background prop.
+
+===========================================================================
+FRAMES 9 TO 16
+===========================================================================
+9.  Both of the echo's hands pass back through LEVEL, palms still up and open.
+10. The echo's VIEWER-LEFT hand rises while the VIEWER-RIGHT drops - the same
+    weighing tilt as before, the other way round. This is the last repetition.
+11. Both hands pass through LEVEL one final time and begin to lower.
+12. THE GESTURE ENDS. The echo's arms come back down to its sides. Brit's
+    smile is at its widest here - she got the shot.
+13. THE ECHO COMES APART, tearing into horizontal scan bands offset sideways
+    from one another, the same way it arrived.
+14. Most of it is gone - only a few faint bands and a pale cyan smear left
+    hanging in the space beside her.
+15. The space is EMPTY again. A last soft cyan glow fades off Brit's near
+    side. She is alone, phone still up, still smiling.
+16. A NEAR-COPY OF THE TOP-LEFT CELL OF IMAGE C. Brit alone, phone up,
+    watching it, the same small delighted smile, NO ECHO and NO GLOW, the
+    space on the viewer's left completely empty. The ONLY difference from
+    that cell is that her hair sits a few pixels differently where it settled.
+    Draw this frame by copying the top-left cell of IMAGE C and changing only
+    that.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not let Brit step, turn, lean or lower the phone.
+- Do not let the echo overlap, touch or stand in front of Brit.
+- Do not draw the echo solid or opaque at any point.
+- Do not give the echo a phone, a different outfit or a different expression.
+- Do not make the echo walk, step or move from its spot. Only its arms move.
+- Do not make Brit look bored, blank, annoyed, tired or unimpressed in any
+  frame. She is enjoying herself throughout, most of all in frame 12.
+- Do not turn the palms over. They stay UP and OPEN until the arms lower.
+- Do not add a second echo, a third, or a trail of them. There is ONE.
+- Do not leave any trace of the echo in frames 15 and 16. The space is empty.
+- Do not write readable text, letters, numbers or app icons anywhere.
+- Do not add text, borders, gridlines, backgrounds, shadows, speed lines or
+  sparkles.

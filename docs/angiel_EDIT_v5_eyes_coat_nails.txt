@@ -1,0 +1,46 @@
+=== Attach TWO images. IMAGE A is the sprite to edit. IMAGE B is the ===
+=== goat-eye photo, for CHANGE 1 only.                              ===
+
+Keep IMAGE A exactly as it is. Make ONLY the three changes below.
+
+=============================================================================
+CHANGE 1 — THE PUPIL SHAPE, ISOLATED THIS TIME
+=============================================================================
+This is the only change to her face. Replace her pupils with IMAGE B's
+exact shape: a thin, flat, horizontal black bar lying on its side, wider
+than it is tall, with only slightly rounded corners — a narrow slot,
+not round, not a plump oval. Keep the green iris colour and everything
+else about her face and eyes unchanged.
+
+=============================================================================
+CHANGE 2 — SEPARATE HER COAT FROM HER HAIR
+=============================================================================
+Right now her wool overcoat and her hair are the same shade of cream-
+white with the same curl texture, so they read as one undifferentiated
+mass. Fix this two ways:
+  - Make the coat's wool a slightly different, slightly warmer or
+    slightly greyer tone than her pure cream-white hair — close in
+    colour family, but visibly distinct side by side.
+  - Add a clear structural edge where the coat actually is a garment:
+    a visible collar or open-front lapel line at her chest/shoulders,
+    so the eye can trace where the coat starts and the hair falls free
+    behind and past it.
+
+=============================================================================
+CHANGE 3 — ALL HER NAILS ARE THE SAME COLOUR
+=============================================================================
+Make every fingernail on both hands the same consistent green, matching
+her other accent colour. Currently a couple of nails are a different
+shade than the rest — fix that inconsistency so all nails match.
+
+=============================================================================
+DO NOT CHANGE
+=============================================================================
+- Her pose, build, expression, and both hands' grips.
+- The weapon-rig, the waist device and its glow, the horn cables, the
+  hip/thigh cable web.
+- The energy arc above her head.
+- The hooves, leg wear, and overall silhouette of the wool coat/hair
+  mass — only its internal colour/edge distinction changes, not its
+  shape or volume.
+- The cracked ground patch and the background.

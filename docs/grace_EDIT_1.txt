@@ -1,0 +1,40 @@
+Redraw the character in IMAGE A, now floating on her staff. Keep her face,
+goat pupils, grin, hair, braid, hat, coat, gloves, boots, colours and drawing
+style exactly as they are. Pure white background, one figure, everything in
+frame, square picture.
+
+IMAGE B is her staff in full detail. Draw all of that detail.
+
+Change only these:
+
+1. FLOATING ON HER STAFF. She sits side-saddle on the staff as a witch sits on
+a broom, facing the viewer, floating well clear of the ground. The staff runs
+across the picture under her: the serpent ring on the LEFT and a little higher,
+the crossbar on the RIGHT and lower. Her legs hang in front of the pole, knees
+bent, one boot lower than the other, relaxed and swinging. One gloved hand
+holds the pole beside her on the LEFT of the picture. The other is still held
+out to the viewer, palm up. Her hair and coat lift slightly, as if weightless.
+
+2. THE STAFF. Exactly IMAGE B: the armoured serpent ring with gold horns, fins
+and circuit lines, the dial and star inside it, the spine neck with its two
+cables, the two gold rings, the wine-red grip wrap, and the crossbar with its
+red gem and small apple on a chain.
+
+3. TAIL. Remove the cable and plug hanging from her belt. Instead, ONE smooth
+glossy black tail comes from behind the base of her back, sweeps down below the
+staff in a long S curve and curls up at the end. Its tip is a flat wine-red
+spade shape edged in gold, like the spade on a playing card. Fine gold circuit
+lines run along the tail.
+
+4. DIGITAL SHEEN. Thin hard highlights across her hat, hair and coat that break
+into tiny square pixels at the edges. Fine glowing gold circuit lines with
+small dots at their joints run along the coat's seams, hem and hat brim, like a
+network. A few small squares drift off her hat, coat hem and tail, each with a
+thin red edge on one side and cyan on the other.
+
+DO NOT
+- Do not have her standing, turned away or side-on.
+- Do not draw a broom, a second staff, a second tail, a USB plug, horns on her
+  head or wings.
+- Do not crop the staff or tail.
+- Do not add text, background, ground line, shadow or border.

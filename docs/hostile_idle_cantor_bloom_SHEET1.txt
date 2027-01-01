@@ -1,0 +1,118 @@
+ONE sprite sheet: frames 1 to 8 of a 16-frame LOOPING IDLE of a single
+character, standing still. EIGHT CELLS, in one row, evenly spaced, same size,
+in order left to right.
+
+IMAGE A is the WIRE-BOUND CANTOR, black bloom build, already drawn and approved. That exact drawing is the HOME
+POSE. Copy it - the build, the palette, the proportions - and animate it.
+IMAGE B is the cast style reference - match its line weight, FLAT CEL shading
+and outline colour.
+
+It is not standing there. It is BLOOMING there, slowly, on a schedule that
+has nothing to do with anything else in the room, and the parts of it are
+opening and closing out of time with one another.
+
+===========================================================================
+LOCKED - these do not change in any cell
+===========================================================================
+- THE WHITE FLUTED LOWER BODY never moves, never bends, never sways and never
+  changes shape. It is a column. Its flutes are identical in every cell, and
+  its flat square base stays in exactly the same place.
+- Its small black head stays in the same place at the same tilt in every cell.
+  It never turns, nods or looks. It has no face and never gains one.
+- The red circle on the sternum stays exactly the same size and in exactly the
+  same place. It is the one thing in this loop that is perfectly steady.
+- The number of petals never changes and no petal ever detaches.
+- It faces DEAD-ON toward the viewer in every cell. No side view, no
+  three-quarter view, no mirroring, no turning.
+- The camera never moves, never zooms and never tilts. Every cell is framed
+  identically, with the figure at the same size in the same place.
+- Pure white background, #FFFFFF, in every cell. No floor, no shadow, no
+  horizon, no background prop, no text, no frame, no border, no cell numbers
+  and no dividing lines between cells.
+
+===========================================================================
+HOW IT MOVES - PETALS SNAPPING BETWEEN FIXED OPENINGS
+===========================================================================
+The single idea: EVERY PETAL HAS THREE POSITIONS and nothing else. Closed,
+half, wide. A petal is only ever drawn in one of those three, and it CUTS
+between them. There is no such thing as a petal partway.
+
+1. THE FOUR LARGE PETALS SNAP INDEPENDENTLY. Each one changes on its own
+   count, and no two change in the same cell more than once per sheet. At any
+   moment the four are in a mix of openings - that mismatch is the effect, and
+   a cell where all four match is a mistake.
+2. THE SMALL LOWER PETALS RUN FASTER. They snap every cell or every other
+   cell, always between the same three openings, never settling.
+3. THE RED VEINS PULSE OUTWARD, AND NOT TOGETHER. In each bloom the red
+   filament brightens from its core outward to the petal tips over two cells
+   and is dull again on the third. Each bloom is at a different point in that
+   three-cell count, so the figure is never uniformly bright or uniformly
+   dull. The red is always FLAT pure red - "brighter" means MORE veins drawn,
+   not a glow.
+4. THE STRANDS DO NOT PARTICIPATE. The long thin black strands hang in exactly
+   the same slack curves in every single cell. Nothing disturbs them. A thing
+   this busy that does not stir its own hair is the point.
+5. THE RED EYES RELOCATE. The small flat red almond shapes on the white column
+   do not move - they VANISH and REAPPEAR somewhere else. One eye at most
+   changes per cell: gone from where it was, present at a new height, no trail
+   and no fade. Over the loop they drift downward as a group and the last pair
+   returns to the frame 1 positions.
+
+===========================================================================
+THE FREQUENCY AROUND IT
+===========================================================================
+THIN RED RINGS, SHRINKING INWARD. Flat hard-edged red circle outlines, drawn
+around the sternum circle but LARGER, contracting toward it. Each cell a ring
+steps inward to a smaller diameter - never sliding - and when it reaches the
+sternum circle it is gone. A new one is born at the outermost diameter every
+third cell, so two are in flight at once. They travel INWARD, toward the
+figure, not outward from it. Nothing else on the sheet contracts, and that
+single reversed direction is what makes it wrong.
+
+===========================================================================
+FRAME BY FRAME
+===========================================================================
+1. HOME POSE, exactly as IMAGE A. Upper-left petal WIDE, upper-right HALF,
+   lower-left CLOSED, lower-right WIDE. Sternum veins at full. A ring at its
+   outermost diameter.
+2. Upper-right petal snaps to WIDE. Small petals all snap. Sternum veins dull.
+   Ring steps inward.
+3. Lower-left snaps to HALF. Small petals snap again. Lower-left bloom's veins
+   go to full. One eye vanishes and reappears lower on the column.
+4. Upper-left snaps to CLOSED. Sternum veins build. A new ring is born at the
+   outer diameter. Ring 1 continues inward.
+5. Lower-right snaps to HALF. Small petals snap. Lower-right veins full.
+   Ring 1 reaches the sternum circle and is gone.
+6. Upper-right snaps to CLOSED. Upper-left snaps to HALF - two in one cell,
+   the only time this sheet. Sternum veins full.
+7. Lower-left snaps to WIDE. Small petals snap. An eye relocates downward.
+8. Upper-left snaps to WIDE. Lower-right snaps to CLOSED. Sternum veins dull.
+   A new ring born.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not draw a petal part-open. Closed, half or wide, and nothing between.
+- Do not open or close the petals in unison. They run on separate counts.
+- Do not move, sway, bend or animate the white fluted column in any way.
+- Do not move the strands. They are identical in all sixteen cells.
+- Do not make the red glow, bloom, blur or change hue. More veins means
+  brighter; the red itself is one flat pure colour throughout.
+- Do not let an eye slide, fade or leave a trail. It is gone, then elsewhere.
+- Do not let the rings expand outward. They contract inward, always.
+- Do not add petals, remove petals or detach anything.
+- Do not animate SMOOTHLY. Nothing here eases in or out, and nothing travels
+  through the positions between its poses. Every change is a hard cut from
+  one held pose to the next.
+- Do not add digital-glitch decoration: no scanlines, no RGB split, no
+  pixel-sorting, no static, no datamosh, no chromatic aberration, no VHS
+  artefacts. The wrongness is in how the BODY behaves, not in the picture.
+- Do not change the design between cells. The build, palette and proportions
+  stay exactly as IMAGE A.
+- Do not change the figure's overall size or position in the frame.
+- Do not add motion blur, speed lines, trails, afterimages or ghosting.
+- Do not add gradients, soft shading, airbrushing, glow, bloom or painterly
+  texture. Flat cel colour with hard edges throughout.
+- Do not let anything cross or touch a cell edge.
+- Do not draw a dark background. Every cell is pure white.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

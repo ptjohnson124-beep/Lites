@@ -1,0 +1,175 @@
+Repaint of the attached figure. THE DESIGN IS FINISHED AND CORRECT - do not
+change it. Same face, hair, headband, choker, sweater, leggings, boots,
+pose, opened arm, wires, optics, medical items, blood placement and colours.
+Nothing moves and nothing is added or removed.
+
+This pass is RENDERING ONLY. The image is currently lit flat: wool, metal,
+glass, blood, leather and skin all carry one tone and one shadow, so no
+material reads as itself. Fix that, and only that.
+
+EVERYTHING BELOW IS HARD-EDGED CEL WORK. No gradients, no airbrushing, no
+soft blending, no glow blur, no painterly rendering, no 3D look. Every
+shadow and every highlight is a cut shape with a clean border. Keep the
+whole image under about 600 distinct colours.
+
+===========================================================================
+1. LINE WEIGHT - the fastest way to make it look designed
+===========================================================================
+Right now every line is the same thickness. Build a hierarchy:
+  - THICKEST: the outer contour of the whole figure against the white, and
+    the outline of each wire where it crosses in front of her body.
+  - MEDIUM: the boundaries between separate objects - sleeve against torso,
+    boot against legging, plate against barrel, housing against wire.
+  - THINNEST: detail inside a single object - knit ribbing, panel seams,
+    screw heads, aperture rims, label edges, lace holes.
+  - Let the heavy contour lines TAPER AND SWELL slightly along their run
+    rather than holding one width.
+
+===========================================================================
+2. ONE LIGHT, AND EVERYTHING AGREES WITH IT
+===========================================================================
+A single key light from the FRONT, ABOVE AND SLIGHTLY TO THE VIEWER'S LEFT.
+
+Every shadow in the image falls DOWN AND TO THE VIEWER'S RIGHT. Her left
+side (viewer's left) is the lit side; her right side carries the shadow.
+Do not light different parts from different directions.
+
+TWO SHADOW STEPS ON EVERYTHING, not one:
+  - a MID shadow on every surface turned away from the key
+  - a SECOND DEEPER SHADOW, much darker, only in the tightest places:
+    under her chin, inside the collar, under the sweater hem, in the
+    armpit folds, inside the opened arm between barrel and plates, inside
+    each torn hole in the knit, under the boot cuffs, and where her hair
+    overhangs her face.
+
+===========================================================================
+3. EACH MATERIAL GETS ITS OWN RULE - this is the whole pass
+===========================================================================
+THE SWEATER - WOOL. It does NOT shine. No highlights at all on the knit.
+Instead give it BULK AND DRAPE: heavy soft-cornered fold shapes hanging
+from the shoulders and gathering at the hem and the cuffs, a visible
+RIBBED BAND at the hem and wrists drawn with fine vertical lines, and a
+suggestion of knit texture as short broken strokes inside the shadow areas
+only. It is oversized, so it hangs away from her body and the folds should
+say so.
+
+THE TORN HOLES IN THE KNIT get a deep dark interior, a lifted lip of
+fabric on the lit side, and loose threads drawn as fine individual lines.
+
+GUNMETAL - the arm plates, barrel, wire segments, optic housings. This is
+the ONLY thing in the image that takes a bright highlight. Give each piece
+a HARD EDGE HIGHLIGHT along its top and lit edge - a crisp near-white
+line, thin and angular, broken where the form turns. Add one small sharp
+specular wedge on the roundest part of the barrel and on each optic
+housing. Darken the unlit sides hard so the metal has real range.
+
+GLASS - the syringe barrel, the ampoule, the bottle. Two highlights each:
+one LONG THIN VERTICAL STREAK down the lit side, and one SMALL BRIGHT DOT
+near the opposite edge. Show the fluid DARKER than the glass around it,
+with a hard flat meniscus line across the top. The brown bottle should
+read as thick-walled - darker at its edges than its centre.
+
+DRIED BLOOD - matte, no highlight ever. But give it DEPTH IT CURRENTLY
+LACKS: every patch gets a DARKER, almost black-brown RING AT ITS EDGE
+where it dried and pooled, with a slightly lighter body inside. On the
+sweater it SOAKS INTO the knit - the fabric's fold shadows still show
+through it, so it sits in the wool rather than painted over it. On the
+gunmetal it sits ON the surface instead, with harder, crisper edges and a
+few separate flecks and run marks. That difference between the two
+surfaces is the detail that will sell it.
+
+LEATHER BOOTS - a low, broad, soft-edged sheen across the toe cap and the
+ankle, nothing sharp. Buckles and lace eyelets are metal and take the
+hard metal highlight.
+
+SKIN - keep it simple. One shadow shape under the fringe across her upper
+face, one under the chin, one on the dead hand below the muzzle. Give the
+dead hand a deeper shadow than the live one - it should look colder.
+
+HAIR - a second darker tone in the under-layer and where it falls behind
+her shoulders, and ONE hard cel highlight band across the top of her head
+following its curve. Keep the clumps hard-edged. Do not draw strands.
+
+===========================================================================
+4. THE WIRES MUST SIT IN THE PICTURE, NOT ON TOP OF IT
+===========================================================================
+This is the biggest single fix. The wires crossing in front of her body
+currently cast NOTHING, which is why they look pasted on.
+
+  - EVERY WIRE THAT CROSSES IN FRONT OF HER CASTS A HARD SHADOW ONTO WHAT
+    IS BEHIND IT - onto the sweater, across the lace panel, down her
+    legging, over her hip. The shadow is offset DOWN AND TO THE VIEWER'S
+    RIGHT, matching the key light, and it follows the wire's curve.
+  - Where a wire passes OVER a fold in the sweater, its shadow BREAKS AND
+    STEPS across that fold instead of running smooth.
+  - CONTACT SHADOW at every point something touches something: where each
+    wire leaves its torn hole, where the opened arm meets her shoulder,
+    where the boots meet the legging, where her hair rests on her
+    shoulders, where the claws grip the glass.
+  - The wires nearest the viewer get the brightest edge highlights; the
+    ones furthest behind her get DARKER OVERALL with weaker highlights, so
+    the fan reads with depth instead of flat.
+
+===========================================================================
+5. THE LIGHTS THROW A LITTLE - HARD-EDGED, STILL CONTAINED
+===========================================================================
+Her emissive parts currently light nothing. Let each one throw a SMALL,
+HARD-EDGED, CEL-SHAPED patch of its own colour - not a soft glow, not a
+blur, not an aura, and never reaching more than a short distance.
+
+  - THE CHEST FURNACE throws a warm orange shape UP onto the underside of
+    her chin and the inside of her collar, and ONTO ANY WIRE CROSSING IN
+    FRONT OF IT. Hard edge where it stops.
+  - EACH RED OPTIC throws a small red patch on the housing rim around it
+    and, for her own two eyes, a faint red cast on her lower eyelids only.
+  - THE MUZZLE BORE gets a deeper interior: a black bore with a hot orange
+    core at the bottom and the inner wall of the bore catching that light
+    on one side. Still NOT firing - no beam, no flash, no plume.
+  - The orange heat channel inside the opened arm throws a thin orange
+    line onto the facing inner surfaces of the plates on either side.
+
+Nothing else in the image lights up, and no light reaches the white
+background.
+
+===========================================================================
+6. LIFT HER OFF THE WHITE
+===========================================================================
+She is dark on white and currently sits flat against it. Add a THIN COOL
+RIM LIGHT - a pale lavender-grey line - down her SHADOW side only: the
+outer edge of her right arm, her right leg and boot, the right side of her
+hair, and the outer edge of the furthest wires. Thin, hard-edged, broken in
+places. Do not outline the whole figure with it.
+
+===========================================================================
+7. THREE THINGS FROM THE LAST PASS THAT DID NOT LAND
+===========================================================================
+Fix these while you are in there, without changing anything else:
+  - THE APERTURE BLADES ARE MISSING. Inside every optic, draw SIX STRAIGHT
+    OVERLAPPING LEAVES forming a hexagonal opening, like a camera iris.
+    They must be visible and countable in each one.
+  - THE WIPED SMEAR IS MISSING. Along her left jaw and cheek, add a WIDE
+    SMEAR of blood with a CLEAN STREAK THROUGH THE MIDDLE of it, where a
+    forearm dragged across. It should read as a wipe, not as spatter.
+  - THE AMPOULE needs its SCORED BREAK-RING around the narrow neck and a
+    visible fluid level with a flat meniscus.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT change the design, the pose, the outfit, the wires, the optics,
+  the medical items or where the blood sits. Rendering only.
+- DO NOT put any highlight or shine on the wool. Wool is matte.
+- DO NOT put any highlight on dried blood. Blood is matte.
+- DO NOT let light from the chest, optics or bore spread into a soft glow,
+  an aura, particles or a halo, and do not let it reach the background.
+- DO NOT light different parts of the figure from different directions.
+- DO NOT outline the entire figure in rim light - shadow side only.
+- DO NOT use gradients, airbrushing, soft blending, glow blur or painterly
+  rendering anywhere.
+- DO NOT draw a wound, cut, gash or exposed anatomy. The arm is a hinged
+  mechanism.
+- DO NOT put blood on the headband, the choker, the glass, the needle, the
+  bottle or the label.
+- DO NOT write readable text, letters or numbers, including on the label.
+- DO NOT add a background, a cast shadow on the ground, a ground line or a
+  border.

@@ -1,0 +1,59 @@
+=== Attach TWO images. IMAGE A is the sprite to edit. IMAGE B is a ===
+=== narrow reference for the pupil shape ONLY — see CHANGE 2.      ===
+
+Keep IMAGE A's pose, weapon-rig, wool, hair, horns, colours, build and
+expression exactly as they are. Make ONLY the five changes below.
+
+=============================================================================
+CHANGE 1 — REPLACE THE HEADBAND WITH A FLOATING ENERGY ARC
+=============================================================================
+Remove the brow-level purple headband entirely. In its place: a single
+thin, curved ARC of purple energy floating ABOVE her head, NOT touching
+her forehead or hair — like an incomplete, partial halo ring, open
+rather than closed into a full circle. Keep the same jagged, crackling
+purple light quality it already has, just relocated and reshaped into
+this open arc above her head instead of a band across it.
+
+=============================================================================
+CHANGE 2 — HER PUPILS, FROM A REAL REFERENCE THIS TIME
+=============================================================================
+IMAGE B is a real photo of a goat's eye — use it ONLY for the pupil
+shape. Replace her current pupils with this exact shape: a thin, flat,
+horizontal black bar with only slightly rounded corners — a narrow
+slot, not a plump oval and not a circle. Keep her green iris colour.
+
+=============================================================================
+CHANGE 3 — EYELASHES TO CREAM-WHITE
+=============================================================================
+Her eyelashes are currently black. Recolour them to the same cream-white
+as her hair.
+
+=============================================================================
+CHANGE 4 — THE GLOW MOVES TO A NEW WAIST-MOUNTED DEVICE
+=============================================================================
+Add a small device at her hip/waist, connected to the weapon-rig by one
+of the existing cables. Move the soft neon glow that currently sits
+under her hooves to come from underneath THIS device instead — the
+glow's source changes location, but her hooves still hover the same
+small distance above the ground as before.
+
+=============================================================================
+CHANGE 5 — ADD A PAIR OF CABLES NEAR HER HORNS
+=============================================================================
+Add two thin cables running from near the base of her horns down along
+her hair toward her shoulder, joining the rest of her cable system. This
+is in addition to the existing cable web at her hips/thighs, which stays
+as it is.
+
+=============================================================================
+DO NOT CHANGE
+=============================================================================
+- Her pose, both hands and what each holds (one on the weapon handle,
+  one one-handed on the controller), her build and height.
+- The weapon-rig's design and detail level — keep it exactly this
+  sharp, do not soften it.
+- The wool coat, hair detail, horn shape and scale.
+- The leg wear style and the existing hip/thigh cable web.
+- Her shy/timid expression.
+- The cracked ground patch under the weapon.
+- The background.

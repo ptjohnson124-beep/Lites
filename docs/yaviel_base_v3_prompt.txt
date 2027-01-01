@@ -1,0 +1,324 @@
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is Yaviel. Take her HAIR, her SPIKED MECHANICAL EAR-PIECES, her
+STRAPPED MASK, her COLOURS and her general gear language from it. Take
+NOTHING else - not the adult body, not the pose, not the camera angle, not
+the city, not the signature.
+IMAGE B is the cast style reference - match its line weight, flat cel shading
+and outline colour exactly.
+IMAGE C is her INJECTION GUN. IMAGE D is her POLYMER BLASTER. Take the
+weapons from them and nothing else - no backgrounds, no 3D rendering, no
+watermarks, no text.
+
+===========================================================================
+WHAT SHE IS - read this before anything else
+===========================================================================
+A CRAZED, SLEEPLESS, TERMINAL-PSYCHOSIS CYBERPUNK THEOLOGICAL ENGINEER.
+
+She builds machines the way other people pray. Everything she made herself is
+beautiful, over-built and obsessive - too many fasteners, hand-soldered joins,
+glyphs scratched into metal by her own hand at odd angles, work that went
+three steps past what the job needed because she could not stop.
+
+Everything that was done TO her is junk. Other Yaviel models took her good
+parts out and bolted salvage in. That salvage is not cool and not heroic. It
+is humiliating. It is the reason she is weak right now, and it should look
+like a thing done to a kid by people who did not care.
+
+The picture has to hold both at once: holy machinery and bolted-on garbage,
+on the same small body.
+
+===========================================================================
+THREE RULES THAT OVERRIDE IMAGE A
+===========================================================================
+1. SHE IS BLACK. Her skin is a MEDIUM-DEEP WARM BROWN with a warm undertone -
+   brown, not tan, not olive, not light, not ambiguous. Every patch of skin
+   is that same brown: forehead, temples, eyelids, the skin around both eyes,
+   the strip of face above the mask, her throat, her LEFT hand, and the bare
+   band of her RIGHT thigh. The mask covers most of her face, so the forehead
+   and eye area is nearly all the skin there is - it must be unmistakably
+   brown there, never washed out by the mask, the hair shadow or the
+   lighting. Shade her in DEEPER WARMER BROWNS, never grey and never black;
+   highlights are a warm lighter brown, never white.
+
+2. SHE IS A YOUNG TEENAGER, and SLIGHTLY SHORTER than the tallest child in
+   the cast. IMAGE A shows an adult body. DO NOT USE IT. Short, slight, and
+   carrying gear a size too big for her.
+
+3. SHE IS COVERED. The jacket is unzipped to mid-chest but an opaque
+   high-necked collar seal and undershirt fills the whole opening. No skin
+   shows below her chin except her throat, her left hand and the thigh band.
+
+===========================================================================
+PROPORTIONS - these are numbers, not suggestions
+===========================================================================
+Call her total height, crown of hair to sole of boot, 100 UNITS:
+
+  crown of hair ................. 0
+  bottom of the mask (her chin) . 21     <- head is a bit over 1/5 of height
+  shoulder line ................. 27
+  elbow ......................... 43
+  wrist ......................... 53
+  fingertips .................... 57
+  crotch ........................ 54
+  jacket hem .................... 60
+  knee .......................... 78
+  sole of boot .................. 100
+
+THICKNESS. Call the height of her head ONE HEAD:
+
+  shoulder width, outer edge to outer edge ... 1.75 HEADS WIDE
+  upper arm, thickness ....................... 0.28 of a head
+  thigh, thickness ........................... 0.42 of a head
+  calf, thickness ............................ 0.36 of a head
+  boot, width across the foot ................ 0.52 of a head
+  neck ....................................... short, mostly hidden by collar
+
+===========================================================================
+THE PALETTE - five colours, and each one MEANS something
+===========================================================================
+  COLD BLUE-CYAN ...... everything she built: jacket, legs, blade plating
+  CANTICLE GOLD ....... everything holy: her right arm, the Voltlite arcs
+  DULL BROWN-GREY ..... the junk bolted into her. Never blue, never gold.
+  ACID GREEN .......... the fluid in the injector. Nowhere else.
+  WARM AMBER .......... the Prometheus Heart, and it is HIDDEN (see below)
+
+Keep these separate. The junk must never borrow the blue or the gold - that
+separation is how the picture tells its story.
+
+===========================================================================
+HER HEAD
+===========================================================================
+- Dark near-black hair with COLD BLUE-WHITE STREAKS, chin length, heavy
+  uneven points, messy, pushed out of shape where the mask straps cross it.
+- KEEP THE SPIKED MECHANICAL EAR-PIECES from IMAGE A: hard blue-and-white
+  plated spikes angled back and up, replacing the outer ear, with a visible
+  seam where they meet her skull. Keep them sharp and keep them prominent.
+- A STRAPPED RESPIRATOR MASK over her mouth, nose and jaw: dark grey plating,
+  a row of small fasteners down the centre, straps buckled behind her head
+  and biting into her hair. Only her eyes, brows and forehead show above it.
+- MISMATCHED EYES, AND THE LEFT ONE GLOWS. Her RIGHT eye is her own: pale
+  ice-blue. Her LEFT eye is the second-hand scrap optic - a GLOWING
+  YELLOW-GREEN lens that throws a faint light onto her cheekbone, set in a
+  dull mismatched metal ring that sits proud of her face, with a hairline
+  crack across the housing and one fastener replaced with the wrong one. It
+  is brighter than it should be. It never finished calibrating.
+- She has not slept. Deep shadows under both eyes, bloodshot sclera on the
+  flesh eye, a fine tremor implied in the hard edges around the socket.
+
+===========================================================================
+HER FACE - RESTING BITCH FACE, and it is a resting face, not a mood
+===========================================================================
+Only the eyes, brows and forehead are visible, so it all has to live there.
+- Eyes HALF-LIDDED and FLAT. Upper lids low, gaze level, looking slightly
+  past the viewer rather than at them.
+- Brows LEVEL and drawn slightly together, with the OUTER ends low. Not
+  angled up into anger, not tipped down into sadness. Just closed off.
+- The overall read is UNIMPRESSED AND DONE WITH THIS - the face of someone
+  who looks annoyed at rest and is not actually angry about anything.
+- Underneath it she is exhausted and miserable, and that shows only in the
+  shadows and the slackness, never in the brows.
+- NOT smirking. NOT smug. NOT snarling. NOT sad-eyed. NOT determined. NOT
+  cute. She is not performing anything for anyone.
+
+===========================================================================
+HER JACKET - the highest-technology object in the picture
+===========================================================================
+She built it. It should look a generation ahead of anything else on screen.
+
+- NOT CLOTH. Moulded high-grade polymer: separate hard panels, each a clean
+  geometric shape with CHAMFERED BEVELLED EDGES, fitted together like moulded
+  armour. NO stitching, NO thread, NO hems, NO folds, NO wrinkles. It does
+  not crease and it does not drape.
+- The panels are SMOKED SEMI-TRANSLUCENT. A fine HEXAGONAL MICRO-LATTICE and
+  thin internal ribs show faintly through the material, and you can see the
+  layer beneath them.
+- THE LIGHT IS INSIDE THE MATERIAL. A thin cold-blue line runs along the
+  chamfered edge of every panel, so the jacket reads as lit from within along
+  all its joins. Not painted stripes on cloth.
+- HARD SHELL PLATES at the collar, shoulders and forearms FLOAT a few
+  millimetres clear of the layer beneath on tiny machined standoffs, with a
+  dark shadow gap under each.
+- THIN TRANSLUCENT COOLANT LINES under the panel joins with pale blue fluid
+  moving in them, and a few FIBRE-OPTIC FILAMENTS that catch blue at the ends.
+- Rows of precise MICRO-VENTS machined into the chest and forearm plates,
+  and a layered VENTED SPINE running up the back of the collar.
+- Three or four FLUSH-SET MODULES let perfectly level into the panels, each
+  showing a blank glowing sliver of display. NO READABLE TEXT.
+- And then - because she cannot leave anything finished - a few HAND-ADDED
+  parts she bolted on herself at slightly wrong angles: an extra sensor pod
+  taped at the shoulder, a spare cable looped and clipped along the ribs,
+  a scratched glyph mark keyed into one panel by hand.
+- UNZIPPED TO MID-CHEST, the panels parting carelessly. Filling the opening
+  is her HIGH-NECKED BLACK COLLAR SEAL AND UNDERSHIRT - opaque, ribbed,
+  running from just under her throat down inside the jacket to the belt, with
+  three small cold-blue pips on it and a webbing harness strap across it.
+- A strip of her THROAT shows between the mask and the collar seal.
+
+===========================================================================
+THE PROMETHEUS HEART - DO NOT DRAW IT. INDICATE IT.
+===========================================================================
+It is an exposed brass-and-glass chamber hand-soldered into her sternum, with
+no sealant on it. It is the one thing they left inside her. It is UNDER the
+collar seal and it must NOT be visible. Show it ONLY through these:
+- A soft WARM AMBER GLOW bleeding through the ribbed undershirt at the
+  centre of her chest, in a small round shape with a soft edge - the only
+  warm colour anywhere on her, and it is behind cloth.
+- TWO HAND-SOLDERED COPPER CONDUIT STUBS emerging from under the collar seal
+  at the base of her throat and disappearing into the jacket. Crude, bare,
+  with visible solder beads. Nothing else on her is bare copper.
+- A small BRASS PORT COVER set into the jacket panel over the sternum, with
+  a wing-nut fastener - clearly made to be opened, clearly opened often, the
+  brass worn bright around the nut.
+Do not open the jacket to show the chamber. Do not draw glass, mechanism or
+anatomy. The glow through the cloth and the copper at her throat are all.
+
+===========================================================================
+HER ARMS - her best part and her worst part, one on each side
+===========================================================================
+HER RIGHT ARM IS A RITUALIZED ANGEL ARM. It is the finest thing on her and
+the only thing better than what they took out.
+- The WHOLE LIMB IS MACHINE, shoulder to fingertips, built from
+  STRANGER-METAL: a pale warm metal with a faint CANTICLE-GOLD sheen,
+  unlike any other metal in the picture.
+- It is ORNATE AND LITURGICAL, not industrial: fluted plates like vestment
+  folds, fine engraved script running along the forearm, a narrow HALO-RING
+  of thin gold standing a little off the elbow joint, and small winged
+  motifs worked into the knuckle plates.
+- The MACRO-ARRAY is built INTO the forearm rather than carried: a row of
+  recessed emitter ports along the underside, each ringed in gold.
+- A mechanical hand with slim segmented gold-lined fingers.
+- It is clean, precise and reverent. It does not match the rest of her, and
+  that is the point - it is hers, and it is holy.
+
+HER LEFT SIDE IS THE JUNK, and the junk is humiliating.
+- THE SCRAP SHOULDER: somebody else's shoulder, VISIBLY THE WRONG SIZE - too
+  big for her frame by half - and the WRONG COLOUR: scuffed dull brown-grey
+  salvage. It sits PROUD of the shoulder line, not flush, with a raw gap at
+  the seam and a crooked row of driven bolts. Pitted, scratched, rust at the
+  fasteners, one plate replaced with a plate that does not match. It looks
+  like it was hammered into a mount that was not built for it, because it was.
+- Her LEFT ARM below it is FLESH, brown, thin, ordinary, and looks small
+  hanging out of that enormous ugly shoulder.
+- THE SCRAP SPINE-BRACE shows over the collar and at the small of her back:
+  mismatched grey segments, threads that visibly do not match their housings,
+  one segment turned slightly out of line with the rest.
+
+===========================================================================
+HER LEGS
+===========================================================================
+- LEFT LEG mechanical from the hip down, under the jacket at the top: blue
+  and white plating, precise, her own work.
+- RIGHT LEG IS FLESH DOWN TO MID-THIGH. The mechanical leg begins lower on
+  that side, at a POLYMER SOCKET RING clamped around the middle of the thigh.
+  A BAND OF BARE BROWN THIGH shows between the jacket hem and the top of that
+  ring. Draw the join honestly: a hard collar gripping the limb, small
+  fasteners around it, faint scarring in the skin just above the clamp. It
+  reads as a limb that was taken and replaced, not as a stylish gap.
+- Heavy oversized blue-and-grey boots, thick-soled, scuffed.
+
+===========================================================================
+THE LIGHTWEAVER - her blade, and it runs GOLD VOLTLITE
+===========================================================================
+This is the centrepiece. Give it more detail than anything else in the image.
+
+- A LONG STRAIGHT BLADE SLUNG ACROSS HER BACK on a hard harness over the
+  jacket. AS LONG AS SHE IS TALL - the tip and upper length rise above one
+  shoulder and the grip ends below her hip on the other side.
+- Blue-and-white plated, squared tip, with a row of deep RECTANGULAR SLOTS
+  cut along the flat of the blade.
+- THE VOLTLITE IS GOLD, NOT WHITE, AND IT IS SHAPED LIKE WRITING. Thin
+  CANTICLE-GOLD arcs crawl along the fuller and across the slots in the shape
+  of SCRIPT AND LETTERFORMS - lines of unreadable liturgical lettering made
+  out of electricity, branching and re-forming. Not plain lightning. Not
+  blue. Gold, and written.
+- A few small GOLD GLYPH-SHARDS hang in the air within a hand's width of the
+  blade, like sparks that froze into letters. Only near the blade.
+- Build the thing out properly: layered panel seams, exposed bolt rows, a
+  vented spine along the back edge, a wrapped grip with the wrap worn through
+  in one place, a heavy counterweight pommel, and a hard-edged emitter block
+  where the blade meets the hilt.
+- AND THEN THE ONE UGLY PART: a CRUDE HAND-SOLDERED COLLAR clamped around the
+  base of the blade where she FORCED THE NODE IN - mismatched grey metal,
+  visible solder, a jubilee clip, two wires taped down. It does not belong on
+  a weapon this fine. She put it there herself so the Voltlite would come out
+  gold instead of white, and it worked, and it was not supposed to.
+- She is NOT drawing it and NOT reaching for it.
+
+===========================================================================
+THE POLYMER BLASTER - in her LEFT hand, the flesh one
+===========================================================================
+Build on IMAGE D and go further than it does.
+- Faceted CARBON-BLACK body, hard flat planes and sharp corners, a squared
+  boxy module on top, a slim cylindrical barrel running back over the rear.
+- A long CUTAWAY along the upper body shows TRANSLUCENT TEAL INTERNALS -
+  and inside, visible COIL WINDINGS and a stack of slugs in a translucent
+  magazine. That teal is the only bright colour on the weapon.
+- A flip-up GLYPH SIGHT folded down on the top rail. Vent slots along the
+  slide, discoloured bronze-brown from heat. A frayed lanyard cord on a loop.
+- A LINE OF FINE CANTICLE SCRIPT hand-engraved along the slide - decorative
+  marks only, NO READABLE TEXT.
+- She holds it LOOSELY AT HER SIDE, MUZZLE DOWN AT THE FLOOR, arm straight
+  and relaxed. Not aiming, not raising it, never pointing at her, at the
+  viewer, or upward. Draw it IN FRONT OF the blade's hanging grip so the two
+  do not merge into one shape.
+
+===========================================================================
+THE INJECTION GUN - clipped to the harness strap, and it is for herself
+===========================================================================
+Build on IMAGE C and go further than it does.
+- A chunky WHITE-SILVER pistol-shaped injector with a TRIANGULAR GRIP with a
+  large open cut-out through the middle and a fine hexagonal texture in the
+  flank.
+- Along the top, a HORIZONTAL GLASS CYLINDER of ACID-GREEN FLUID with a metal
+  plunger assembly at the rear. A thin CANTICLE-GOLD FILAMENT hangs suspended
+  inside the fluid. That green is the only green in the picture.
+- Hand-modified, because she services it herself: a COPPER COIL hand-wound
+  around the cylinder, a hairline crack in the glass patched with foil tape,
+  a short row of SCRATCHED TALLY MARKS gouged into the flank, and a guard
+  over the needle that has been bent and straightened again.
+- A CLIP OF THREE SPARE GREEN AMPOULES mounted beside it on the strap.
+- Angled grip-down, small enough to sit naturally on the harness.
+  NO READABLE TEXT ON IT.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing, body square and DEAD-ON to the viewer. Not a side view, not a
+  three-quarter view, not mirrored, not an action pose, not a combat stance.
+- Shoulders slightly rounded forward, head tipped a little down. Weight flat
+  on both feet, slightly pigeon-toed. Arms hanging straight and a little
+  stiff - the left loosely holding the blaster muzzle-down, the gold right
+  hand half-curled and empty.
+- Whole figure visible from the crown of her hair to the soles of her boots,
+  with the full length of the blade inside the image and clear margin all
+  round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no city,
+  no background prop, no text, no frame, no border, no logo, no signature.
+
+===========================================================================
+REFUSALS - do none of these
+===========================================================================
+- DO NOT remove the spiked ear-pieces. They stay.
+- DO NOT stop the left optic glowing. It glows yellow-green.
+- DO NOT draw the Prometheus Heart itself, open her jacket, or show glass or
+  mechanism at her chest. Glow through cloth, copper stubs, brass port cover.
+- DO NOT make the right arm look industrial, scrappy or dull. It is gold,
+  ornate and liturgical - the best thing on her.
+- DO NOT make the left shoulder look heroic, armoured or deliberate. It is
+  oversized salvage hammered into the wrong mount, and it is humiliating.
+- DO NOT let the junk borrow the blue or the gold. It is dull brown-grey.
+- DO NOT draw the Voltlite as white or blue lightning. Gold, and shaped like
+  written script.
+- DO NOT shorten the blade. It is as long as she is tall.
+- DO NOT draw an adult or a small adult, and do not draw a small child.
+- DO NOT make her skin pale or ambiguous.
+- DO NOT show skin anywhere except her face above the mask, her throat, her
+  left hand, and the band of right thigh at the socket ring.
+- DO NOT give her a smirking, smug, snarling, cute or determined expression.
+- DO NOT add wings, a halo above her head, a cape, a third weapon, a second
+  figure, a pet, a drone, or any aura or effect beyond the blade's gold arcs
+  and shards.
+- DO NOT write readable text, letters, numbers or symbols anywhere.
+- DO NOT add a background, a shadow, a ground line or a border.

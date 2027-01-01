@@ -1,0 +1,111 @@
+=== SEND THIS IN A CHAT OF ITS OWN. ATTACH ONLY IMAGE A AND IMAGE B. ===
+
+A single full-body character sprite, standing still, facing DEAD-ON toward the
+viewer. One figure only, on a pure white background.
+
+IMAGE A is the CHOIR HUSK reference. Take from it the black person-shaped
+silhouette, the ragged hanging edges, and the burst of rays from the head.
+IGNORE its background entirely - the scribbles, the water, the yellow and
+green field are all setting, not character.
+IMAGE B is the cast style reference - match its line weight and outline
+colour. This one figure is the single exception to its FLAT CEL SHADING rule,
+for the reason given below.
+
+===========================================================================
+WHAT A CHOIR HUSK IS
+===========================================================================
+What a storm leaves where a person was standing: the SHAPE of them, rendered
+out of choir-static. The signal keeps trying to finish a sentence it started
+decades ago.
+
+It is categorised as an ANGEL. It is not a shadow, not a ghost and not a
+burnt body - it is an ABSENCE in the shape of a person, with an angel's
+corona coming out of it.
+
+===========================================================================
+THE RENDERED STATE OF BEING - THIS IS THE WHOLE DESIGN
+===========================================================================
+The body is NEVER RENDERED AT ALL. It is a single flat fill of pure black,
+#000000, with NO interior detail whatsoever:
+- no face, no eyes, no mouth
+- no hands, no fingers, no feet
+- no clothing, no folds, no seams
+- no shading, no highlight, no rim light, no texture, no lighter black, no
+  second tone of any kind
+The only information in the figure is its OUTLINE. Anyone should be able to
+tell it is a person from the silhouette alone and learn nothing else from it.
+
+This is the exception to the cast's flat-cel rule: the cast is drawn with
+flat colour AND interior line work; this one has flat colour and NO interior
+line work. If you can see a single mark inside the black, it is wrong.
+
+===========================================================================
+HOW THE SILHOUETTE IS SHAPED
+===========================================================================
+- Head, shoulders, torso and arms are clearly human and clearly readable.
+- Below the waist the silhouette BREAKS DOWN into long ragged vertical
+  tatters - thirty or forty narrow strips of black of uneven length, hanging
+  straight down like a torn curtain, some reaching the bottom of the figure
+  and some stopping short. There are no legs and no feet; the tatters are
+  where legs would be.
+- The shoulders and upper arms carry the same tattered edge, smaller.
+- The arms hang at the sides and end before hands would start.
+
+===========================================================================
+THE ANGELIC PART - REQUIRED
+===========================================================================
+The corona is where the whole angel reads, and it comes out of the HEAD:
+- A BURST OF STRAIGHT RAYS from a single point at the centre of the skull,
+  radiating in EVERY direction - up, out sideways, and downward past the
+  shoulders. Forty or more. Straight, hard-edged, of even width along their
+  length, of widely differing lengths, the longest about two body-heights
+  across tip to tip.
+- They are drawn in exactly TWO colours and no others: flat pale acid-green
+  and flat black. Roughly two green to one black, mixed at random so neither
+  forms a block. No other colour appears in the drawing.
+- A HALO INSIDE THE BURST. Among the rays, one clean flat pale-green CIRCLE
+  outline, two head-widths across, centred on the same point - whole,
+  unbroken, hard-edged, sat behind the rays. It is the one deliberate shape in
+  an otherwise undirected explosion.
+- LOOSE STRANDS. Six or eight thin black lines wandering out of the burst in
+  slack irregular curves and small loops, quite unlike the straight rays -
+  the sentence it is still trying to finish.
+
+===========================================================================
+PROPORTIONS
+===========================================================================
+- SIX AND A HALF HEADS TALL to the base of the tatters; the head is about 15%
+  of the figure's height.
+- Shoulders about two and a half head-widths. An ordinary adult build.
+- The ray burst is WIDER than the figure is tall. Account for it in the
+  framing.
+
+===========================================================================
+POSE AND FRAMING
+===========================================================================
+- Standing upright, square and DEAD-ON to the viewer, arms at its sides. Not
+  a side view, not a three-quarter view, not mirrored, not an action pose.
+- Whole figure visible INCLUDING the full width of the ray burst, with clear
+  margin all round. Nothing touching or crossing the edge.
+- Pure white background, #FFFFFF. No floor, no shadow, no horizon, no water,
+  no ripples, no scribbles, no background prop, no text, no frame, no border.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- Do not put ANY detail inside the black body. No face, no eyes, no mouth, no
+  hands, no feet, no clothing, no folds, no shading, no highlights, no
+  texture, no second tone. One flat black fill, outline only.
+- Do not give the body a second colour, a glow, an aura or an edge light.
+- Do not draw the background from IMAGE A. No scribbles, no water, no
+  ripples, no yellow field, no green field, no moon, no trees. Pure white.
+- Do not make the rays curved, wavy, tapered, feathered, soft or blurred.
+  They are straight and hard-edged, of even width.
+- Do not use any colour other than black, pale acid-green and white.
+- Do not turn the halo into a glow, a soft ring or a lens flare. It is a flat
+  circle outline.
+- Do not give it wings of any kind. The ray burst does that work.
+- Do not give it legs, feet or shoes. Below the waist it is tatters.
+- Do not make it a shadow on a surface, a reflection, or a silhouette cast by
+  something else. It is a solid figure standing by itself.
+- Do not add text, numbers, borders, gridlines, shadows or sparkles.

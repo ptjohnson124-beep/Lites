@@ -1,0 +1,107 @@
+REPAINT IMAGE A. Do not generate a new character.
+
+IMAGE A is the drawing to repaint. It is the right look and the right build.
+IMAGE B is the RAIL GUN reference. Copy the weapon from it part for part.
+Ignore the handwriting, the arrows and the small inset drawings.
+
+KEEP from IMAGE A: his face, hair, white streak, hidden eye, violet eye,
+cyan earring, tan coat with its buckles, maroon high-necked top, dark
+trousers, heavy boots, belt, the TWINRETURN hilt at his hip, the dark power
+gauntlets, the green verdant threading on his left shin, his proportions,
+the line weight, the shading, the white background, and the fact that he
+wears NO strap, harness or satchel.
+
+KEEP THE AXE ITSELF: the broad squared head with its circular cut-outs, the
+blue-and-gold optic disc, the brass booster with its flared nozzle, the gold
+rings on the haft, the long haft, and the spiked black gauntlet gripping it.
+It is only the PLACEMENT and two missing parts that change.
+
+FOUR FIXES.
+
+===========================================================================
+FIX 1 - TURN HIM TOWARD THE AXE
+===========================================================================
+The axe stays where it is, floating on the VIEWER'S RIGHT.
+- Rotate him about ten to fifteen degrees TOWARD THE SIDE THE AXE IS ON, so
+  his body opens toward it and it sits in front of him rather than off
+  behind his shoulder. He should look like he is standing WITH it, not like
+  it is parked next to him.
+- BOTH SHOULDERS STAY VISIBLE and roughly level, both feet stay planted and
+  visible, and his face stays almost fully front-on, looking at the viewer.
+  A weight shift, not a turn away. If one shoulder disappears behind the
+  other, it has gone too far.
+
+===========================================================================
+FIX 2 - THE AXE IS BADLY PLACED. BRING IT IN AND DOWN.
+===========================================================================
+Right now it floats out at arm's length with a wide field of empty white
+between it and him, which makes it read as a separate object in the picture
+rather than as his weapon.
+- MOVE IT IN CLOSE: the gauntlet should hover JUST OFF HIS SHOULDER, with
+  only a narrow band of white between the gauntlet and his arm.
+- BRING IT DOWN so the haft runs roughly level with his shoulder rather than
+  sitting up by his head, and keep the whole assembly at or below the top of
+  his hair.
+- ANGLE IT so the axe head is nearer to him and the haft runs away
+  outward and slightly back - a weapon held ready beside him, not a shape
+  laid flat across the picture.
+- Tilt the head slightly out of square so it reads as hovering and alive,
+  not as pasted on.
+
+===========================================================================
+FIX 3 - THE THRUSTERS ARE MISSING
+===========================================================================
+Nothing currently explains how a detached gauntlet stays in the air, or how
+an axe this heavy gets swung. Add both.
+- ON THE BACK OF THE FLOATING GAUNTLET: a THRUSTER UNIT - a squat cylinder
+  housing set into the back of the hand and wrist, with a flared nozzle
+  pointing down and back, fine vents around its collar, and dark heat
+  staining burnt into the metal around the mouth. This is what holds it up.
+- ON THE REAR EDGE OF THE AXE HEAD, opposite the blade: a SECOND, SMALLER
+  EXHAUST - a short angled nozzle with vent slots, again heat-stained. This
+  is what drives the swing.
+- NEITHER IS FIRING. No flame, no exhaust plume, no thrust, no glow. Cold
+  hardware only - just the housings, the nozzles and the burn marks that say
+  they have been used.
+
+===========================================================================
+FIX 4 - THE RAIL GUN GOES ON HIS BACK, AND IT IS FAR TOO SMALL
+===========================================================================
+- TAKE IT OUT OF HIS HAND. Both hands hang empty at his sides, fingers
+  relaxed and slightly curled.
+- MOUNT IT ACROSS HIS BACK on the VIEWER'S LEFT - the opposite side to the
+  axe, so the two weapons balance each other instead of crowding. The bladed
+  point rises past that shoulder and the swept tail shows past the opposite
+  hip. BOTH ENDS must stand clear of his outline against the white; flat
+  behind him it disappears.
+- SIZE IT PROPERLY: from the tip of its longest prong to the end of its tail
+  it is ROUGHLY AS LONG AS HE IS TALL, crown to boot soles. The version in
+  IMAGE A is about half that and reads as a toy.
+- Lengthen the BLADE ASSEMBLY to do it. The body and grip stay compact - do
+  not scale the whole weapon up evenly into a cannon.
+- BUILD IT FROM IMAGE B: three slim BLADE PRONGS of different lengths
+  layered over one another, the longest down the centre; stepped notches
+  along their edges; magenta-violet energy twisting in the gaps; a small
+  faceted black body about a third of the way back with a one-handed grip
+  and trigger; two circular magenta ring-ports; a short swept notched tail.
+- NO STRAP HOLDS IT. The VIOLET CABLES do: they run from his wrist on that
+  side, up the arm and over the shoulder into the weapon, and it HANGS IN
+  THE AIR from them with a visible gap of white between it and his back.
+  The cables pull straighter where the weight hangs and stay slack elsewhere.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not turn him into a three-quarter or side view. Both shoulders visible,
+  face front.
+- Do not leave a wide gap of empty white between him and the axe.
+- Do not let the axe or the rail gun rise above the top of his hair.
+- Do not fire either thruster. No flame, plume or glow.
+- Do not put either weapon in his hands. Both hands empty.
+- Do not draw the rail gun as a rifle, carbine or cannon, and do not draw
+  its front as one solid blade. Three prongs, different lengths.
+- Do not add a strap, harness, sling, satchel or buckle anywhere on him.
+- Do not rest either weapon against his body. Both hang clear.
+- Do not run cables across his chest or behind his neck.
+- Do not change his face, hair, coat, boots or proportions.
+- Do not add a background, a shadow, a ground line, text or a border.

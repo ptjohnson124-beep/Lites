@@ -1,0 +1,135 @@
+Repaint of the attached figure. KEEP THE CHARACTER EXACTLY AS SHE IS -
+same face, same skin, same hair, same eyes, same coat, same arms, same
+wings, same sword, same colours, same proportions, same everything. Do not
+redesign her. Only the four things below change.
+
+===========================================================================
+1. THE STANCE
+===========================================================================
+She currently stands dead square with her feet level. Change it to this,
+and change nothing else about her body:
+
+  - HER WEIGHT IS ON HER LEFT LEG. That leg is straight and takes
+    everything. Her LEFT HIP RIDES HIGHER than her right as a result, and
+    her shoulders tilt slightly the other way to balance it.
+  - HER RIGHT KNEE IS SOFT AND SLIGHTLY BENT, that foot A HALF-STEP
+    FORWARD of the other and TURNED OUT a little.
+  - THE SWORD'S TIP RESTS ON THE GROUND beside her right boot, just
+    touching it, taking no weight. She still grips the blade PART-WAY
+    ALONG ITS LENGTH, not by the hilt, arm hanging relaxed and straight.
+  - HER RIGHT HAND stays open and empty at her side, claws loose, but
+    turned so the PALM FACES SLIGHTLY FORWARD.
+  - HER CHIN IS DROPPED A LITTLE so she looks at the viewer from under her
+    brow. Her head does NOT turn or tilt sideways - it stays facing front.
+  - THE WINGS LOSE THEIR MIRROR SYMMETRY: the larger left wing rides HIGH,
+    its top prongs angled up and slightly forward; the smaller right wing
+    sits LOW and sweeps BACK. The total span stays as wide as it is now.
+
+Still calm, still composed, still unhurried. NOT crouched, NOT lunging,
+NOT braced, NOT posed for a fight. She is standing at rest and the rest is
+the frightening part.
+
+===========================================================================
+2. THE MASK - STARTING TO FORM, NOWHERE NEAR FINISHED
+===========================================================================
+A mask is GROWING ON HER FACE FROM THE JAW UPWARD. It is a combination of
+two masks and it is at the very beginning of forming. MOST OF HER FACE IS
+STILL BARE SKIN and must stay that way.
+
+WHAT HAS FORMED, from the bottom up:
+
+  - ALONG HER JAW AND UNDER HER CHIN: two or three HORIZONTAL RIDGED
+    SEGMENTS in PLUM-VIOLET, stacked and wrapping the jawline, like rows
+    of close-set plating. Hard-edged, machined, matte. This is HIS mask.
+  - AT HER MOUTH LINE: A FEW BLUNT GOLD TEETH have pushed through along
+    the lower lip - only FOUR OR FIVE of them, UNEVEN IN HEIGHT, WITH
+    GAPS BETWEEN THEM WHERE NONE HAVE COME IN YET. Not a full row, not a
+    tidy set. Her mouth is still visible and still hers behind them.
+  - ACROSS HER RIGHT CHEEK: the faint beginning of CONCENTRIC RINGS -
+    two or three shallow curved ridges spreading from a point near the
+    jaw, barely raised, more suggestion than structure. These are in
+    DEEP NAVY BLUE. This is HER mask.
+  - AT HER LEFT TEMPLE: ONE small round APERTURE WITH A FINE GOLD RIM in
+    a NAVY housing, sitting flush in the skin. Just the one.
+  - WHERE THE MASK STOPS, THE EDGE IS RAGGED AND THIN - fine filaments
+    reaching up toward her cheekbones and dissolving into bare skin, plum
+    where they leave the plum and navy where they leave the navy. No clean
+    border, no finished rim, no outline. It is mid-growth.
+
+WHAT IS STILL COMPLETELY BARE: both eyes and the skin all around them, the
+bridge of her nose, her forehead, the gold brow slit, her temples apart
+from that one aperture, and most of both cheeks. The mask has NOT reached
+them. Her expression stays fully readable.
+
+TWO MASKS ARE ARRIVING AT ONCE AND THEY ARE DIFFERENT COLOURS. His is
+PLUM-VIOLET. Hers is DEEP NAVY BLUE - clearly blue, not purple, not black.
+Both carry the same gold.
+
+THEY ARE NOT SPLIT LEFT AND RIGHT. They are STACKED BOTTOM TO TOP: his plum
+ridges hold the jaw and the mouth, her navy rings sit above them on the
+cheek, and the two meet and overlap along a line that runs roughly level
+across her lower face. Do not divide her face vertically.
+
+Nothing on the mask glows.
+
+===========================================================================
+3. THE SHADING - BETTER, BUT STILL FLAT CEL
+===========================================================================
+Raise the rendering quality substantially. Every instruction here is about
+HARD-EDGED CEL SHAPES. There are NO gradients, NO airbrushing, NO soft
+blending and NO glow blur anywhere in this image.
+
+  - TWO SHADOW STEPS INSTEAD OF ONE. A mid shadow across every surface
+    turned away from the light, and a SECOND DEEPER SHADOW in the creases,
+    under the coat's open edges, inside the arm joints, under the collar,
+    beneath the hair where it falls on her shoulders, and where the wings
+    meet her back. Each step is a clean cut shape with a hard border.
+  - A COOL RIM LIGHT down the figure's edges from behind - a thin bright
+    pale-violet line along the outer edge of her left arm, her left leg,
+    the left side of her hair and the leading edge of the near wing. It
+    separates her from the white. Keep it thin and keep it hard-edged.
+  - HARD SPECULAR HIGHLIGHTS on the plating of both arms and on the wing
+    prongs: small, sharp, angular shapes of near-white following the form.
+    Not dots, not blurs, not sparkles.
+  - THE COAT GETS A SHEEN BAND - one long hard-edged band of lighter
+    polymer gloss running down each major panel, showing the material is
+    smooth and synthetic. Straight-edged, following the panel seams.
+  - DEEPEN THE CONTRAST OVERALL. The darks go darker, nearly black in the
+    deepest creases. The lit edges go brighter. The midtones stay where
+    they are.
+  - The HAIR gets a second shadow tone under its own mass and keeps its
+    hard-edged cel clumps. Do not render it strand by strand.
+
+The result should look like a high-production cel-animated key frame, NOT
+like a digital painting and NOT like 3D rendering.
+
+===========================================================================
+4. THE LIGHTS STAY RATIONED
+===========================================================================
+Do not add any new glowing element. The only lights in this image remain:
+the cyan-green optic eye, the cyan earring, the amber heart at her
+sternum, the gold script on her arm seams and wing gaps, the gold brow
+slit, the violet and green energy braided through her seams and wings, and
+the pale edge of the sword.
+
+No glowing discs on the body. No new runes, no aura, no particles, no
+light spilling onto her face from the heart or the optic.
+
+===========================================================================
+REFUSALS
+===========================================================================
+- DO NOT redesign the character, her outfit, her arms, her wings or her
+  weapon. This is the same figure in a new stance with better shading.
+- DO NOT cover her eyes, nose, forehead or most of her cheeks with mask.
+- DO NOT finish the mask, close it, give it a clean edge, or give it a
+  full row of teeth.
+- DO NOT split the mask down the middle of her face into two halves,
+  and do not put the plum on one side and the navy on the other.
+- DO NOT make the navy read as purple, violet or black.
+- DO NOT make her crouch, lunge, brace, turn her head or look away.
+- DO NOT let the sword's tip carry her weight or let her lean on it.
+- DO NOT lighten her skin.
+- DO NOT use gradients, airbrushing, soft blending, glow blur or painterly
+  rendering anywhere.
+- DO NOT add new glowing elements, auras, particles or background effects.
+- DO NOT add a background, a cast shadow, a ground line or a border.

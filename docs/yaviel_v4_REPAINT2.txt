@@ -1,0 +1,84 @@
+REPAINT THIS IMAGE. Do not generate a new character.
+
+Nearly everything is right. KEEP: her height, proportions and pose exactly as
+drawn, her face, mismatched eyes, spiked ear-pieces, mask, long blue-streaked
+hair, skin tone, the amber glow at her chest, the cuffs on her belt, the coil
+rifle exactly as it is, the red-and-black right arm with its claws, the
+scarred scrap shoulder, the scrap legs, the knee cuff, the bare right leg,
+the boots, the injector on her thigh, the colours, line weight, shading and
+white background. ALL OF THAT STAYS.
+
+FOUR FIXES. Change nothing else.
+
+===========================================================================
+FIX 1 - TWO THIRDS OF THE SWORD IS MISSING
+===========================================================================
+Right now only the top section shows above her shoulder and then it
+disappears. The blade is AS LONG AS SHE IS TALL, measured tip to pommel,
+and BOTH ENDS must stick out past her body against the white:
+- The TIP stays where it is, above her right shoulder (upper right).
+- The GRIP AND POMMEL must come out the OTHER SIDE, clearly PAST HER LEFT
+  HIP at the lower left, fully clear of her body and her hair.
+- Draw one single straight weapon running the whole diagonal. The part that
+  crosses behind her body is hidden, but the two ends are both visible and
+  they must line up as one straight object.
+- Measure it: tip to pommel is the same length as crown-of-hair to
+  boot-sole. Right now it is about a third of that.
+
+===========================================================================
+FIX 2 - THE SWORD IS THE FINEST OBJECT SHE OWNS. BUILD IT PROPERLY.
+===========================================================================
+It is precision-made, immaculate, and a clear cut above everything else in
+the picture - the opposite of the scrap on her body.
+- SMOOTH MIRROR-BRIGHT BLUE-WHITE PLATING, tight even seams, machined
+  chamfers, flush fasteners. No rust, no dents, no improvised repairs.
+- NEAR THE HILT, BEFORE THE CUTTING EDGE STARTS: a SEGMENTED SECTION of
+  stacked plates with PIERCED SLOTS CUT THROUGH THEM, each segment
+  separated by a narrow dark gap. This part is blunt housing, NOT edge -
+  the gold light shows through the pierced slots.
+- PAST THAT SEGMENTED SECTION the TRUE EDGE begins, clean and unbroken, and
+  runs all the way to the squared tip. The transition between the two must
+  be obvious: segmented and pierced below, solid honed edge above.
+- The gold canticle arcs with their violet cores stay exactly as drawn, and
+  so do the floating gold glyph-shards.
+- One small crude clamp at the base where she forced the node in - ONE
+  small part only. Everything else on the weapon is flawless.
+
+===========================================================================
+FIX 3 - SHE IS STILL NOT GRIPPING THE GUN
+===========================================================================
+Her hand is beside the pistol, not on it. Fix the hand, not the gun.
+- HER FINGERS WRAP AROUND THE GRIP AND HIDE IT. You should NOT be able to
+  see the pistol grip at all - four mechanical fingers are closed over it
+  and the grip is behind them. If the grip is visible, the hand is wrong.
+- The thumb comes over the top of the grip from the far side. The trigger
+  finger lies flat along the outside of the trigger guard.
+- The gun hangs from that fist, MUZZLE DOWN AT THE FLOOR, arm straight and
+  relaxed at her side. Never aimed, never raised, never pointing at her, at
+  the viewer, or upward.
+- Nothing else touches the gun. It is not resting against her leg, not
+  clipped to her arm, not floating. One fist, one grip.
+
+===========================================================================
+FIX 4 - UNDO TWO THINGS I ASKED FOR
+===========================================================================
+- THE JACKET SHOULD NOT BE TATTERED. Remove the ragged torn strips. Both
+  sleeves are INTACT, soft, loose and slightly too big, bunching at the
+  elbow, with the thin cold-blue trim at the cuffs. Where the oversized
+  scrap shoulder comes through on her left, the sleeve has a CLEAN CUT
+  OPENING with a neat hemmed edge - cut deliberately to fit the graft, not
+  torn. Tidy, on purpose. The jacket stays open down the front.
+- REMOVE THE TWO COPPER BOLTS AT THE BASE OF HER THROAT. Delete them
+  entirely - bare skin and the collar of her undershirt there instead.
+  KEEP the small amber glow at the centre of her chest exactly as it is.
+
+===========================================================================
+DO NOT
+===========================================================================
+- Do not change her height, proportions, pose, face, hair, eyes or mask.
+- Do not move or redraw the coil rifle.
+- Do not change the cuffs, the injector, her legs or her boots.
+- Do not remove the scarring at her scrap shoulder or on her leg.
+- Do not close the jacket or change its colour.
+- Do not add rust, dents or damage to the sword.
+- Do not add a background, a shadow, a ground line, text or a border.
