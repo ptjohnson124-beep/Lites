@@ -39,3 +39,11 @@ She has no unit record.
   outfit only, at the user's choice; credit them if the art is shared.
 - `grace_staff_inspiration.jpg`: a seller's sample marked as not to be taken.
   Never fed to the generator.
+
+## Take 1: "all else is good rn"
+`grace_base_take1.png` was liked. Asked for, via `grace_EDIT_1.txt`:
+- She **floats sitting on her staff**, as the witch sheet rides its broom.
+- The cable tail did not read right: one spade-tipped tail from behind her.
+- A **nexus / digital sheen**.
+- **More detail on the staff** (redrawn by `draw_staff.py`). A small bitten
+  apple on a chain was added as one more hint; not yet confirmed.
