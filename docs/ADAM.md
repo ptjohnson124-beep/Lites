@@ -46,3 +46,11 @@ Walks First, Refuse the Word.
 - The tracker record still lists built-in shoulder artillery; it is unchanged.
 - `adam_base_prompt.txt` predates these changes. The paint-over is the source
   of truth.
+
+## After the paint-over
+- The user likes the badge design but it was far too large. Keep it about the
+  size of take 2's card.
+- **The blade is only partly out of his arm**, and he keeps a normal empty hand.
+- The painted take still "feels weird" (squashed body, missing hand), so it is
+  not the source of truth. `adam_EDIT_1.txt` redraws from take 2; paint the
+  badge on afterwards.
