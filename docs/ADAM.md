@@ -54,3 +54,12 @@ Walks First, Refuse the Word.
 - The painted take still "feels weird" (squashed body, missing hand), so it is
   not the source of truth. `adam_EDIT_1.txt` redraws from take 2; paint the
   badge on afterwards.
+
+## Take 3 (liked, awaiting approval)
+- **Canon: he is energetic and beaming. He believes he is a great hero who saved
+  everyone at Engene.**
+- `adam_base_take3.png` came from `adam_EDIT_1.txt` and was liked.
+- `paint_take3.py` adds the open toothy grin and bright eyes, **blood on the
+  bag**, and the detailed badge at small size (`badge.py`). The result is
+  `adam_take3_paintover.png`.
+- The generator spelled the card "Endemic Inc"; the painted badge covers it.
