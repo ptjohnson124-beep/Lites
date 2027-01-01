@@ -4,7 +4,7 @@
 1a. Adam Offman: **approved**
 1b. Grace, the SATAN code: **approved**
 1c. F4TH3R: **approved**
-1d. Doc, Anti-Rover captain (in progress; see `DOC.md`)
+1d. Doc, Anti-Rover captain: **approved**
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel

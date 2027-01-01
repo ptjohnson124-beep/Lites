@@ -26,3 +26,11 @@ ear clip, the light blade under the barrel, the pose, seven heads tall,
 - `doc_look_inspiration.jpg`: another artist's character.
 - `lancer_v7_inspiration.jpg`: Blitz Brigade weapon art, Aleksandr Utkin /
   Gameloft. Credit both if the sprite is shared.
+
+## APPROVED
+- `doc_base_APPROVED.png`, the second of two generations, unedited. The user
+  left the choice to me.
+- `doc_base_take1.png` was passed over: "ANTI-RVER" typo, stray lettering on the
+  coat, no bone tooth tattoo, and the cable stops at his collar.
+- Tracker packing: he is drawn smaller on the canvas than most of the cast
+  (head to feet about 1200 px of 1536). Scale by the man, not the image.
