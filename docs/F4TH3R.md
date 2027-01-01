@@ -52,7 +52,9 @@ their bodies**.
   with a sound-wave ripple.
 - Prompt: `docs/f4th3r_EDIT_1.txt` (A = guide, B = lance model photo).
 
-## APPROVED
+## APPROVED (locked in)
+- The ID was redone to match the ledger (see `BLACKBOX.md`). It replaces the
+  cube-logo card and the `CN/KRA/RITTER/0013` code described below.
 - Redraw (`f4th3r_base_take2.png`) liked ("great"). Added a BlackBox ID under
   his waist band (`paint_id.py`): `f4th3r_base_APPROVED.png`, card alone in
   `f4th3r_blackbox_id.png`.

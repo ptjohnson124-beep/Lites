@@ -9,6 +9,9 @@
 - Normally has a lit dream smoke in his mouth.
 - Change the Japanese lettering/tattoos on the look reference.
 
+- He is an Anti-Rover captain, **not aligned with the Cairn at all**. No
+  BlackBox ID or Cairn markings on him.
+
 ## Tracker
 No unit is named Doc. The closest is `AntiRover Captain` (lvl 32, "bone-tooth
 lead"). `Anti-Rover Captain, Ridge` is someone else. The Lancer V.7 is not in

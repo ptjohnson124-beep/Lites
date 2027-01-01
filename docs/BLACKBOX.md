@@ -9,8 +9,13 @@ user). Not the same file as `ledger/OPUS_LEDGER.html`.
   bars, "BLACKBOX" in gold.
 - A merc's entry: Rang (rank), name and epithet, trade, outpost, kills,
   contracts, Verge, status, star rating, Cairn court grade (S to E).
-- The cube logo and registration codes on the F4TH3R and Merov cards are ours,
-  not the ledger's. F4TH3R has no entry in it.
+
+## ID cards
+Rendered by `tools/blackbox_id.js` in the ledger's seal, colours and fonts:
+`sprites/<name>/ref/<name>_blackbox_id.png`. Add a merc in its `CARDS` table.
+- Merov's fields are the ledger's own (Rang 144).
+- F4TH3R has no ledger entry. Rang 5, Cairn S, 4.8 stars, "ungezählt" kills and
+  AKTIV are ours.
 
 ## Bears on the sprites
 - Merov is Rang 144, REFORMIERT, Cairn B; the entry mentions his snake.

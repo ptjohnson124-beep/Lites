@@ -1,4 +1,4 @@
-from PIL import Image,ImageDraw,ImageFilter,ImageFont
+from PIL import Image,ImageDraw,ImageFilter
 import math
 R='sprites/merov/ref/';S=8
 base=Image.open(R+'merov_base_take2.png').convert('RGB')
@@ -88,26 +88,9 @@ rim=np.array(m.filter(ImageFilter.MaxFilter(7)))>0
 snake=Image.fromarray((((np.array(m)>0)|(rim&(a.mean(2)<110)))*255).astype('uint8'))
 paste_hi(box,blade)
 out.paste(base.crop(box),box[:2],snake.filter(ImageFilter.GaussianBlur(.7)))
-# ---- Blackbox ID in place of the dog tags
-def card():
-    w,h=42,52;c=Image.new('RGBA',(w*S,h*S),(0,0,0,0));d=ImageDraw.Draw(c);s=lambda *v:[t*S for t in v]
-    shp=[(3,1),(31,1),(41,11),(41,48),(38,51),(4,51),(1,48),(1,3)]
-    d.polygon([tuple(s(*p)) for p in shp],fill=(30,28,32),outline=(8,6,8),width=2*S)
-    d.line([tuple(s(*p)) for p in shp+[shp[0]]],fill=(176,172,180),width=int(1.1*S))
-    d.rounded_rectangle(s(15,4,27,7),radius=S,fill=(12,10,12))
-    def pt(x,y):return tuple(s(x,y))
-    top,lt,rt,mid,bl,br,bot=(21,11),(12,16),(30,16),(21,21),(12,27),(30,27),(21,32)   # the black box
-    d.polygon([pt(*p) for p in (top,rt,br,bot,bl,lt)],fill=(6,4,6))
-    for a,b in ((top,rt),(rt,br),(br,bot),(bot,bl),(bl,lt),(lt,top),(lt,mid),(rt,mid),(mid,bot)):
-        d.line([pt(*a),pt(*b)],fill=(236,38,46),width=int(1.3*S))
-    f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',int(5.6*S))
-    d.text(pt(21,37),'BLACKBOX',font=f,anchor='mm',fill=(236,234,238))
-    x=6
-    for bw in (1,2,1,1,3,1,2,1,1,2,1,3,1):
-        d.rectangle(s(x,42,x+bw*.9,47),fill=(210,206,212));x+=bw+.9
-    d.ellipse(s(34,13,38,17),fill=(236,38,46))
-    return c.rotate(-7,expand=True,resample=Image.BICUBIC)
-k=card();k=k.resize((round(k.width*1.17/S),round(k.height*1.17/S)),Image.LANCZOS)
+# ---- Blackbox ID in place of the dog tags (card from tools/blackbox_id.js)
+k=Image.open(R+'merov_blackbox_id.png').convert('RGBA').rotate(-7,expand=True,resample=Image.BICUBIC)
+k=k.resize((round(k.width*.09),round(k.height*.09)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1,60,2))
 glow=Image.new('L',out.size,0);glow.paste(k.getchannel('A'),(447-k.width//2,507),k.getchannel('A'))
 glow=glow.filter(ImageFilter.GaussianBlur(3.5)).point(lambda v:int(v*.55))
 out.paste(Image.new('RGB',out.size,(215,24,40)),(0,0),glow)

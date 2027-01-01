@@ -91,3 +91,8 @@ launcher, and multiple pupils in the eye (**canon: seven**).
 take 2, so treat this file as the source of truth: an edit pass through a
 generator risks losing the fused eye and the blade. Not yet packed into the
 tracker.
+
+## ID redone (locked in)
+The cube-logo card was replaced with a Register card matching the ledger (Rang
+144, Cairn B; see `BLACKBOX.md`). Nothing else on the sprite changed.
+`merov_base_APPROVED.png` is the current one.
