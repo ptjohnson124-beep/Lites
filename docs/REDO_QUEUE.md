@@ -9,6 +9,7 @@
 1f. Salasu, the Virt-Witch (APPROVED; see `SALASU.md`)
 1g. Red, Virtual Delegate (APPROVED; see `RED.md`)
 1h. Model Amber (APPROVED; see `AMBER.md`)
+1i. Mika (in progress; see `MIKA.md`)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel

@@ -295,3 +295,17 @@ specular flash that lingers stops reading as a flash. **520 ms across the
 two grin frames**, deliberately *not* rushed — "you could miss it" is a
 property of its SIZE, not its duration, and making it both tiny and brief
 would mean nobody ever saw it at all.
+
+---
+
+# REDO (`docs/mika_EDIT_1.txt`)
+
+User: drone, not laptop; hair a little longer; detailed barcode; a lanyard
+identifying her as a Vellusan Shuttle manager; Cole's blaster; very detailed,
+head cybernetics mainly. An edit of `ref/ACCEPTED_base.png`.
+
+From the tracker: DREAMER-ISSUE BLASTER (Cole's gift); CHIRP, single yellow eye;
+cervical Axiom lattice cracked along three lines. The no-glow rule still holds.
+
+Mine, not confirmed: the blaster's look, its thigh holster, the lanyard colours.
+The card text and barcode get painted on after the generation.
