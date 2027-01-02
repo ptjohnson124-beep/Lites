@@ -4,6 +4,9 @@
 Leads the cannibals. Wants a very detailed, imposing sprite with a unique halo:
 a Supremacy of great influence and power.
 
+Dustwalker Rath, the ritualized host, is immortal through control of the angelic
+bones in the desert.
+
 ## Tracker
 - Ritualized Agents, "Domineral's proxy host", Angel Proxy. A Dustwalker, by most
   accounts, before the coil-beneath-bone Supremacy took the vessel.
@@ -14,9 +17,10 @@ a Supremacy of great influence and power.
 - The Desert Shade Cannibals are devoted to the proxy. Jorim is a later host.
 
 ## Design
-The halo is the coil itself, an unfinished ring of vertebrae still being added to.
-Armour, silhouette and gesture follow the user's reference (another artist's work,
-signed on the collar; not kept in the repo; credit if shared).
+Base: the user's design sheet of Rath (an artist's sheet with Japanese notes; not
+kept in the repo; credit if shared). The angel bones form the halo, an unfinished
+ring. The Domineral's growth comes from the armour reference (another artist's
+work, signed on the collar): half helm, plates, glass forearms, coolant hoses.
 
 ## Mine, not confirmed
-Halo shape, clawed feet, talisman on the blade, where the sicons sit.
+The ring shape, the half helm, talisman on the blade, where the sicons sit.
