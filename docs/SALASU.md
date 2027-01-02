@@ -15,15 +15,21 @@
   and turns people against each other. It is how she plans to get a new body.
 - Must be very highly detailed and very imposing.
 
-## Tracker
-Rites SHE TAKES A BODY, NEVER ALONE; POSSESS.exe; tool BANISHED MOTHER'S SIGIL.
-Voidlite reads violet.
+## Her body is not fixed (user)
+She takes different targets. The constants are her gear and the vessel signs.
+
+## Tracker (searched, and her sheet spawned)
+Named gear: only BANISHED MOTHER'S SIGIL (virt-forged). No grafts. The weapon
+slot reads "ANTAGONIST'S OWN — whatever this one actually carries"; engine is the
+placeholder "STORM-RENDER". Rites SHE TAKES A BODY, NEVER ALONE; POSSESS.exe.
+Delegates: module SLS-INV_v2.3; Virtual Delegates are "Virtually Abstracted",
+pulled through by her Screen Bleed technique. Voidlite reads violet.
 
 ## Reference
-The user's picture is VIWOW's "Dark Matter Witch" (D.E.A.P/HALO, 2023). Used for
-the kind of tech and the mood only; her design is her own, and the picture is not
-attached to the generator or kept in the repo.
+The user's picture is VIWOW's "Dark Matter Witch" (D.E.A.P/HALO, 2023). The user
+has the artist's okay, so follow it closely; credit VIWOW if shared. Kept out of
+the repo.
 
 ## Mine, not confirmed
-Hat-shaped head rig, hair fading to white, black/bone/violet, feather cartridge
-for the Angel File, pixel breakup on the coat tails.
+Legs and boots (the picture stops at the thigh), black veins in place of the
+cheek marks, the sigil's place on her belt. The skull creature is left out.

@@ -1,56 +1,49 @@
 A single full-body illustration of one character on a pure white background,
-tall portrait canvas. Extremely detailed, crisp fine linework. The figure and her
-equipment fill almost the whole canvas.
+tall portrait canvas. Extremely detailed, crisp fine linework. The figure, her
+outstretched arm and her whole back rig fit inside the frame and fill almost all
+of it.
 
-IMAGE A is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
+IMAGE A is the CHARACTER: her face, hood, head gear, clothes, arms, gloves, gear,
+wires, back rig and colours. Rebuild it faithfully, piece by piece.
+IMAGE B is only for DRAWING STYLE: outlines and flat cel shading. Copy nothing
 else from it.
+From IMAGE A, leave out the title box and all lettering, the spiked skull
+creature and the glitched blocks, and do not copy its painterly brushwork.
 
 1. HER
-A grown woman, very tall and imposing, eight heads tall. Pale drained skin, sharp
-cheekbones, long straight hair, black at the roots and fading to ash white at the
-ends. She is wearing a body that is not hers and it shows in her eyes: the whites
-are black, the irises a cold violet, the skin around them darkened. Fine black
-veins branch from her eyes down one cheek, down her neck and onto one forearm.
-A faint, contemptuous smile, chin slightly raised, looking down at the viewer.
+A grown woman, very tall and imposing, eight heads tall. She faces the viewer,
+chin slightly raised, looking down with a faint, contemptuous smile.
 
-2. HEAD RIG
-A witch's hat built out of hardware: a wide tilted ring of thin segmented black
-panels for the brim, a tall crooked sensor spire for the point, small violet
-lenses, fine cables trailing from the brim into the machine on her back. Her
-whole face stays visible under it.
+2. THE VESSEL SHOWS
+The whites of her eyes are black, the irises keep IMAGE A's orange, and the skin
+around them is darkened. Instead of the white cheek marks, fine black veins
+branch from her eyes down her cheeks and spread along her bare forearm.
 
-3. CLOTHES
-A long structured black coat with a stiff high collar and split tails to the
-calves, over a bone-white fitted tunic; wide leather belts; black trousers; tall
-heavy black boots with metal plates. The very tips of the coat tails break apart
-into small square pixels.
+3. HEAD GEAR
+IMAGE A's white head unit over the blue hood, in fine detail: lenses, vents,
+latches, ports, cables and the blue ties streaming from it.
 
-4. VOIDLITE GLOVES
-Long black gloves with the forearm of one sleeve pushed up to show the veins. A
-small servo motor on every knuckle, thin exposed cables along each finger to a
-servo pack on the wrist, violet light at the fingertips.
+4. VOIDLITE GLOVES AND RECEIVER NODES
+IMAGE A's blue gloves with a servo at every knuckle, and wires running up both
+arms into small receiver nodes clipped along the arms, shoulders and collar, each
+with a violet lens.
 
-5. VOIDLITE RECEIVER NODES
-Several small heavy faceted black modules, each with one violet lens and a short
-antenna: on both shoulders, both upper arms and both hips, all wired to the
-machine on her back.
+5. DARK MATTER ADAPTER
+IMAGE A's machine on her back, made much bigger: rising above her head and wider
+than her shoulders, with struts, tanks, circuit boards, gauges, braided cables
+and a violet-blue plume of energy streaming from it.
 
-6. DARK MATTER ADAPTER
-A huge machine on her back, rising above her head and wider than her shoulders: a
-round central chamber where a ball of pure black hangs inside nested metal rings,
-heat-sink fins, jointed antenna masts fanning out on both sides like bare wings,
-thick braided cables, vents, bolts and gauges. Heavy and precisely engineered.
+6. BELT AND LEGS
+IMAGE A's belt, white module with orange frame and hanging tubes. Add a
+palm-sized engraved black sigil on a short chain. Below: the long bone-white
+tunic, blue suit legs and heavy white and grey boots with orange clasps.
 
-7. AT HER BELT
-A palm-sized engraved black metal sigil on a short chain, and a sealed glass data
-cartridge holding one white feather.
-
-8. POSE
-She stands square to the viewer, weight on one leg. On the RIGHT of the picture
-her hand is raised at chest height, fingers curled as if pulling strings, fine
-violet threads of light between them. The other hand hangs relaxed.
+7. POSE
+As in IMAGE A: one arm stretched out to the LEFT of the picture, fingers pinched
+with black and violet wisps rising from them; the other hand raised to her chest,
+holding her strap. Feet planted apart.
 
 DO NOT
-- Do not add lettering, logos, background, shadow, creatures or other people.
-- Do not crop the hat, the machine or the feet.
+- Do not add lettering, logos, background, shadow or other people.
+- Do not crop the head gear, the hand or the feet.
 - Do not simplify the machinery.
