@@ -17,6 +17,11 @@ const CARDS = {
     rank: '144', grade: 'B', name: 'MEROV', epithet: 'the Laughing Merc, retired-ish',
     trade: 'formerly Surveillance / Merc Control', kills: '1.877', verge: 'TOTAL', status: 'REFORMIERT', rating: 3.2,
   },
+  jamie: {
+    sprite: 'sprites/jamie/ref/jamie_painted.png', face: [790, 266, 1270, 852],
+    rank: '7777', grade: 'B', name: 'JAMIE', epithet: 'glasses stay ON',
+    trade: 'Tools, Fabrication, formerly Everything', kills: '203', verge: '—', status: 'HALBRUHESTAND', rating: 4.4,
+  },
 };
 
 const fontsDir = process.argv[2];
@@ -74,7 +79,7 @@ html,body{width:600px;height:840px;background:transparent}
 <div class="a" style="left:24px;top:222px;width:272px;height:332px;border:5px solid #e8e4da;overflow:hidden;background:#f4f4f4">
  <img src="${png(src)}" style="position:absolute;width:${W * k}px;height:${H * k}px;left:${-x0 * k}px;top:${-y0 * k}px"></div>
 <div class="a l" style="left:320px;width:234px;top:218px;text-align:center;color:#c9a227">RANG</div>
-<div class="a" style="left:320px;width:234px;top:232px;text-align:center;font:700 150px/1.1 Disp">${c.rank}</div>
+<div class="a" style="left:320px;width:234px;top:232px;text-align:center;font:700 ${c.rank.length > 3 ? 112 : 150}px/${c.rank.length > 3 ? 1.5 : 1.1} Disp">${c.rank}</div>
 <div class="a" style="left:342px;width:190px;top:408px;height:146px;border:6px solid #c9a227;text-align:center">
  <div class="l" style="color:#c9a227;margin-top:6px">CAIRN</div>
  <div style="font:700 92px/1 Disp;color:#e8c968">${c.grade}</div></div>
@@ -85,7 +90,7 @@ ${[['TÖTUNGEN', c.kills, '#ff2442'], ['VERGE', c.verge, c.verge === '—' ? '#9
    ['STATUS', c.status, green ? '#3ce88a' : '#e8c968']].map(([l, v, col], i) => `
 <div class="a" style="left:${24 + i * 180}px;width:170px;top:702px;height:60px;border:2px solid #26262e;background:#15151b;text-align:center">
  <div class="l" style="font-size:13px;margin-top:3px">${l}</div>
- <div style="font:700 25px/1.25 Disp;color:${col}">${v}</div></div>`).join('')}
+ <div style="font:700 ${String(v).length > 10 ? 20 : 25}px/${String(v).length > 10 ? 1.55 : 1.25} Disp;color:${col}">${v}</div></div>`).join('')}
 <div class="a" style="left:26px;top:766px;font:400 27px/1 Plex;color:#e8c968">${stars} <span style="font-size:19px">${c.rating.toFixed(1)}</span></div>
 <div class="a" style="left:26px;top:796px;font:500 13px Plex;color:#9a958a">${c.trade}</div>
 <div class="a" style="right:24px;top:768px">${barcode()}</div>

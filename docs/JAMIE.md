@@ -35,3 +35,18 @@ Feedback: more small tattoos; the expression isn't Jamie; engine smoke; stronger
 hair sparkles; the faces in the makeup are weak, wants another tell; trousers and
 glasses more her style. Edit: `jamie_EDIT_2.txt`. The new tell (tagged pans and
 kiss-stamped ID tags) is mine.
+
+## Take 3 (`sprites/jamie/ref/jamie_take3.png`), rejected
+"Go back." The small tattoos and the kiss mark were tacky, the glasses should
+have stayed round, and the trousers and jacket were wrong. The hanging bling was
+liked a lot. The changes that caused this were in my EDIT_2.
+
+## Paint on take 2 (`sprites/jamie/ref/paint_jamie.py`)
+Take 2's outfit, tattoos and round glasses, plus from take 3: hanging gold chains
+(rims tinted to match) and the engine smoke. Also bigger sparkles, the tagged
+makeup case without the kiss prints, and her ID card.
+
+- `jamie_painted.png`: the base sprite, with her unamused resting face.
+- `jamie_haughty.png`: alternate for haughty moments, smirk and heavy lids.
+
+Not locked in yet. Trousers are still take 2's.
