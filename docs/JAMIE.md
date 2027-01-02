@@ -50,3 +50,8 @@ makeup case without the kiss prints, and her ID card.
 - `jamie_haughty.png`: alternate for haughty moments, smirk and heavy lids.
 
 Not locked in yet. Trousers are still take 2's.
+
+Later: the mouth on the base sprite was painted bigger. The jacket is to be
+redone from her Picrew one (pink, black trim, silver studs), tailored and with
+no gold: `jamie_EDIT_3.txt`, applied to take 2. Only the new jacket gets moved
+onto the painted sprites.

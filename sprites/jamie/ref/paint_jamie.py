@@ -248,6 +248,21 @@ for name, haughty in (('jamie_painted', False), ('jamie_haughty', True)):
                       (44, 12, 26, 255))
         lids.stamp()
 
+    if not haughty:
+        # ---- 6c. the same flat, unimpressed mouth, drawn bigger --------------------
+        skin = img.getpixel((int(517.4 * K), int((256 + TOP) * K)))
+        patch = Image.new('L', img.size, 0)
+        ImageDraw.Draw(patch).ellipse([(509 * K, (241.5 + TOP) * K), (526 * K, (252 + TOP) * K)], fill=255)
+        img.paste(skin, (0, 0), patch.filter(ImageFilter.GaussianBlur(2.0)))
+        lips = Layer((500, 234, 536, 262))
+        part = bez((509, 248.6), (517.4, 243.6), (525.8, 248.6))
+        bow = bez((509, 248.6), (512.8, 242.8), (517.4, 244.6))[:-1] + bez((517.4, 244.6), (522, 242.8), (525.8, 248.6))
+        lips.poly(bow + part[::-1], (184, 66, 88, 255))
+        lips.poly(part + bez((523.4, 248), (517.4, 256), (511.4, 248)), (222, 108, 120, 255))
+        lips.line(part, (104, 26, 44, 255), 1.4)
+        lips.line([(515, 250.6), (519, 250.4)], (255, 208, 210, 255), 1.2)
+        lips.stamp()
+
     # ---- 4. the hanging bling ---------------------------------------------------------
     bling = Layer((420, 190, 620, 380))
     left = bez((458, 219), (438, 262), (447, 318), 90)
