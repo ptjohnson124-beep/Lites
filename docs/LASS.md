@@ -17,3 +17,6 @@ the bat are mine. Prompt: `lass_base_prompt.txt`.
 - `ref/lass_painted.png` (`ref/paint_lass.py`, over take 1): slit pupils under a
   lower lid, wider mouth with fangs, venom-thick drool, many more nails, blood
   on the bat.
+
+**Approved:** `ref/lass_base_APPROVED.png` (the painted take). With John:
+`sprites/john_lass/john_lass_duo.png`.

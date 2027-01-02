@@ -390,3 +390,7 @@ now green, blue, violet (`tools/john_tubes.py`).
 The tracker's `john` slot had held the Wire-Bound Cantor's atlas since the
 edge clean-up of 11 December (`080ab73`); his own art is back in it, and the
 exports in `sprites/base_export/` are updated to match.
+
+**Plain John approved:** `sprites/john/ref/john_plain_APPROVED.png`, first
+generation. With Lass: `sprites/john_lass/john_lass_duo.png`
+(`make_duo.py`), him on the left, her in front at 90% of his height.
