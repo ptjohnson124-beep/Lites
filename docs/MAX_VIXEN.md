@@ -14,9 +14,14 @@ chip behind her left ear under the same stitching. The tracker gives Max the
 knuckle work; the user gives Vixen the cyber knuckles.
 
 ## References (kept out of the repo)
-An art piece drawn by NDG as an anniversary gift (of "Innami & Sazanami"): mood
-only, their characters are not copied or attached. A 3D blaster by
-@FALCONDESIGN3D, followed for Vixen's weapon; credit both if shared.
+An art piece drawn by NDG (anniversary gift of "Innami & Sazanami"). The user has
+permission to use it as inspiration, so both looks now follow it closely, without
+its pose, lettering or stickers. A 3D blaster by @FALCONDESIGN3D, followed for
+Vixen's weapon. Credit both if shared.
 
 ## Mine, not confirmed
 Lilac thread, clothes below the jackets, footwear, Vixen holding the blaster.
+
+## Max take 1
+`sprites/max/ref/max_take1.png`. Liked; wants it closer to the art
+(`max_EDIT_1.txt`).

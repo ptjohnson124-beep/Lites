@@ -2,29 +2,33 @@ A single full-body illustration of one character on a pure white background,
 tall portrait canvas. Crisp fine linework and flat cel shading. The figure fills
 almost the whole canvas.
 
-IMAGE A is her BLASTER. Rebuild that design faithfully; leave out its grey
+IMAGE A is inspiration for HER: take the look of the blonde woman, her face, hair,
+clothes and accessories. Not her pose, the man, the lettering or stickers.
+IMAGE B is her BLASTER. Rebuild that design faithfully; leave out its grey
 background and lettering.
-IMAGE B is only for DRAWING STYLE. Copy nothing else from it.
+IMAGE C is only for DRAWING STYLE. Copy nothing else from it.
 
 1. HER
-A young woman, slim, seven and a half heads tall. Very long straight pale blonde
-hair with two small high side tails and a few hair clips. Pale grey-blue eyes,
-long lashes, a tired unimpressed side-eye and a flat little frown.
+A young woman, slim, seven and a half heads tall. Very long straight pale ash
+blonde hair, long fringe, one stray strand on top, a small high side tail, a
+cluster of little clips and tags, and one small curved red horn hair clip. Large
+pale grey-blue eyes with long heavy lashes, a light pink flush across her nose,
+a flat unimpressed little mouth.
 
 2. CLOTHES
-A dark long-sleeved top under a short olive-black jacket with a thick mauve fur
-collar, patched with thick lilac thread. Beaded bracelets on one wrist. A tiny
-patch of the same stitching behind her ear on the RIGHT of the picture.
-Black jeans with a studded belt, and faded pink platform sneakers.
+A dark high-necked top with a muted grey-purple camouflage pattern on the
+sleeves; a short dark jacket with a big mauve-purple fur collar, patched with
+thick lilac thread; a small skeleton charm at her collar; a pink bead bracelet,
+a pink wristband and a black spiked leather cuff. Black ripped jeans with a
+studded belt, and faded pink platform sneakers.
 
 3. CYBER KNUCKLES
 On the hand on the LEFT of the picture: cybernetic brass knuckles, gunmetal and
-brass bars over the fingers, rivets and circuit traces, a thin teal light strip,
-braced to a wrist band.
+brass bars over the fingers, rivets and circuit traces, a thin teal light strip.
 
 4. BLASTER
 In the hand on the RIGHT of the picture, held low and pointed at the ground,
-finger off the trigger: IMAGE A's blaster with its white angular shell, black
+finger off the trigger: IMAGE B's blaster with its white angular shell, black
 caps, iridescent band, silver bolt handle, carbon-fibre grip, and a clear teal
 canopy full of swirling liquid.
 
@@ -33,5 +37,5 @@ Weight on one hip, the knuckled fist planted on her waist, chin lowered, looking
 at the viewer as if she has just had this argument again.
 
 DO NOT
-- Do not add lettering, logos, background, shadow or other people.
+- Do not add lettering, logos, stickers, background, shadow or other people.
 - Do not crop the hair or feet.
