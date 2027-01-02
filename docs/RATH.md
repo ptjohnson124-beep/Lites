@@ -24,3 +24,6 @@ work, signed on the collar): half helm, plates, glass forearms, coolant hoses.
 
 ## Mine, not confirmed
 The ring shape, the half helm, talisman on the blade, where the sicons sit.
+
+## Approved
+`sprites/rath/ref/rath_base_APPROVED.png`, first generation of the rebuilt prompt.
