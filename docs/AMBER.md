@@ -18,3 +18,6 @@ Android seams, tool belt, trousers and boots (the picture stops at the waist).
 `sprites/amber/ref/amber_base_take1.png`. Open headpiece was the wrong call: the
 user wants the full mechanical helm seen, as a main part of her
 (`amber_EDIT_1.txt`).
+
+## APPROVED
+`amber_base_APPROVED.png`: take 1 with the full helm, visor down.
