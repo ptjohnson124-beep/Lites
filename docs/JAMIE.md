@@ -18,3 +18,14 @@ artist not named on it.
 
 ## Mine, not confirmed
 Everything below the chest, the faces in the palette, the hip case, the pose.
+
+## Ledger (`ledger/BLACKBOX_LEDGER.html`, entry 7777)
+"glasses stay ON". Tools, Fabrication, formerly Everything. Cairn B, 203 kills,
+1466 contracts, Verge 0, HALBRUHESTAND, rating 4.4. Last incident: someone
+handled a cosmetics case without permission. Use these on her ID card.
+
+## Take 1 (`sprites/jamie/ref/jamie_take1.png`)
+Feedback: girly but not dainty, heels she can move in; tattoos as a floral sleeve
+matching the shoulder flowers; not holding the kit (stow it or hang it from the
+saw); the weight should show; a much higher grade jacket; a small Blackbox ID.
+Edit: `jamie_EDIT_1.txt`.
