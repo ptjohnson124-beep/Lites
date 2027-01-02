@@ -12,7 +12,7 @@
 1i. Mika (APPROVED; see `MIKA.md`)
 1j. Max and Vixen (APPROVED; see `MAX_VIXEN.md`)
 1k. Rath, proxy of the Domineral (APPROVED; see `RATH.md`)
-1l. Jamie (in progress; see `JAMIE.md`)
+1l. ~~Jamie~~ done (base and haughty; see `JAMIE.md`)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel

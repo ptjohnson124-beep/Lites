@@ -49,7 +49,7 @@ makeup case without the kiss prints, and her ID card.
 - `jamie_painted.png`: the base sprite, with her unamused resting face.
 - `jamie_haughty.png`: alternate for haughty moments, smirk and heavy lids.
 
-Not locked in yet. Trousers are still take 2's.
+Trousers stayed as take 2.
 
 Later: the mouth on the base sprite was painted bigger. The jacket is to be
 redone from her Picrew one (pink, black trim, silver studs), tailored and with
@@ -61,3 +61,6 @@ The user ran `jamie_EDIT_3.txt` on the painted sprite and asked for it to be
 more her style. Only the coat is taken from it. Painted on top (my ideas, not
 yet judged): the peonies from her sleeve as the lining, round studs like her
 hat band, and a silver chain with a star for her star eyes.
+
+## Approved
+`jamie_base_APPROVED.png` (unamused) and `jamie_haughty_APPROVED.png`.
