@@ -18,3 +18,9 @@ terms on AI use).
 ## Mine, not confirmed
 Everything below the chest (trousers, belt strap, high-tops) and the height and
 build. The partner avatar is left out until the user says how it looks.
+
+## Take 1
+`red_take1a.png` (sliced raised wrist) and `red_take1b.png` (broken hanging
+forearm), merged in `red_mesh.png` (`mesh.py`). The user wants a more fitting
+outfit (`red_EDIT_1.txt`: white straitjacket-cut coat with red bleed, my
+proposal; also a stronger eye blur and mouth glitch).

@@ -1,0 +1,26 @@
+Edit IMAGE A. Keep his face, hair, ears, skin, collar, claws, red veins, both
+broken forearms, sneakers, pose, line style and pure white background.
+
+Change only these:
+
+1. NEW OUTFIT. Replace the grey top, trousers and belt with:
+- a long, ragged bone-white coat cut like an undone straitjacket, reaching his
+calves and hanging open, his black collar fully visible; sleeves torn off above
+the elbows so both forearms are bare;
+- leather straps and buckles hanging loose from its upper arms, sides and hem;
+- a fitted black top under it;
+- black trousers bound with straps at the thighs, still ripped at the knees.
+
+2. THE BLEED. Deep red creeps up the white coat from its hem and out of its
+seams, the edges breaking into square red and black pixels, like a render
+failing. Move the pixel glitches on his shoulder and shin onto the new clothes.
+
+3. EYES. Each eye smears sideways off his face into long fading streaks and two
+faint ghost copies.
+
+4. SMILE. Replace the thin bar at the corner of his mouth: that side of his grin
+is cut into two offset slices with glowing red edges, the teeth doubled.
+
+DO NOT
+- Do not add lettering, logos, background, weapons or other people.
+- Do not crop him.
