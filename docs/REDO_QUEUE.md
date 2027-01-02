@@ -6,6 +6,7 @@
 1c. F4TH3R: **approved**
 1d. Doc, Anti-Rover captain: **approved**
 1e. Maxium and Veion, Anti-Rover lieutenants (approved; see `LIEUTENANTS.md`)
+1f. Salasu, the Virt-Witch (in progress; see `SALASU.md`)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel
