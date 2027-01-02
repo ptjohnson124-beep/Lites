@@ -376,3 +376,12 @@ passing `node --check`.
 He has **no uncorrupted sprite.** This is Mad God Corrupted John; plain John
 does not exist as art yet. Worth knowing before anything in the engine tries
 to show him before the seal fails.
+
+---
+
+# Plain John (before the seal fails)
+
+Edit of the accepted corrupted sprite, posed like the user's sketch:
+`john_plain_EDIT.txt`. Tubes are green, blue, violet, as in the sketch and his
+THREE TUBES move; the corrupted sprite has red, amber, blue from the older
+engine block.

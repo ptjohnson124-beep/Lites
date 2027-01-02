@@ -1,0 +1,13 @@
+# Lass
+
+## Tracker
+John and Lass, level 54, artificial: John made her by a method nobody has
+rebuilt. Slow, telegraphs every swing, faithful. THE BAT (nailed, re-nailed),
+HIS JACKET (too big, kept anyway), oversized hands, a venom gland that always
+runs at the corner of her mouth, a refilling toxin sac.
+
+## Design
+The user's sketch (`sprites/john/ref/john_and_lass_concept.jpg`, another
+artist's work: credit if shared). She reads as a student, so the skirt is at the
+knee. Large hands and the oversized jacket come from the tracker. The repairs on
+the bat are mine. Prompt: `lass_base_prompt.txt`.

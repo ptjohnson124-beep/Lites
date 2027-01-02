@@ -235,3 +235,5 @@ virus, which is when this could stop being a husk.
 Look: the user's reference, signed by another artist (kept out of the repo;
 credit if shared). Glow moved from magenta to crimson. Maw, red wire and antenna
 spine come from its tracker grafts. Prompt: `kevanna_fear_husk_prompt.txt`.
+
+Approved: `sprites/kevanna/ref/fear_husk_APPROVED.png`, first generation.

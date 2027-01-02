@@ -18,3 +18,6 @@
 4. Hate Cable Yaviel
 5. Pat
 6. "A few others", not yet named
+7. Kevanna's Fear Husk: **approved** (see `KEVANNA.md`)
+8. Lass (prompt sent; see `LASS.md`)
+9. Plain John (prompt sent; see `JOHN.md`)
