@@ -43,4 +43,9 @@ and a villainous look (`salasu_EDIT_1.txt`). Darker face veins are my addition.
 `salasu_base_take2.png`: constructs, cruel grin, bigger stance. Too much; the
 user wants take 1 back, keeping only the long hair.
 `salasu_hair_paintover.png` (from `paint_hair.py`) is take 1 with take 2's hair
-traced over, no new generation. Awaiting the user's verdict.
+traced over, no new generation. Liked.
+
+## APPROVED
+`salasu_base_APPROVED.png`: the hair paintover plus black veins on her other
+forearm and a one-sided smirk, both asked for (`paint_final.py`). Credit VIWOW
+for the design if shared.

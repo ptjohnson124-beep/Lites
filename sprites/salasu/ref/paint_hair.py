@@ -51,7 +51,7 @@ gear = gear.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
 gear = AND(gear, NOT(empty))                    # no white halo beside the cables
 
 def silhouette(img):                            # everything not connected white
-    m = mask(img, lambda p: min(p) > 244)
+    m = mask(img, lambda p: min(p) > 205)
     for seed in ((0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)):
         if m.getpixel(seed) == 255:
             ImageDraw.floodfill(m, seed, 128)
@@ -88,7 +88,7 @@ trim = ImageDraw.Draw(hair)
 trim.polygon([(220, 793), (250, 784), (250, 800), (227, 819), (215, 812)], fill=0)
 trim.line([(293, 805), (309, 788)], fill=0, width=7)
 trim.line([(254, 851), (265, 839)], fill=0, width=7)
-trim.polygon([(196, 518), (216, 537), (196, 547)], fill=0)
+trim.polygon([(196, 516), (222, 521), (222, 539), (196, 547)], fill=0)
 
 # drop crumbs and stray hairlines
 thick = hair.filter(ImageFilter.MinFilter(5)).load()
@@ -110,5 +110,13 @@ for x0 in range(W):
             for q in comp:
                 px[q] = 0
 
+lines = mask(one, lambda p: lum(p) < 90).filter(ImageFilter.MaxFilter(5))
 one.paste(aligned, (0, 0), hair.filter(ImageFilter.GaussianBlur(0.6)))
+
+# close the pale fringe left between the arm's outline and the hair behind it
+pale = mask(one, lambda p: min(p) > 150 and max(p) - min(p) < 30)
+fringe = AND(AND(hair.filter(ImageFilter.MaxFilter(5)), lines), AND(pale, polys(
+    [(150, 470), (345, 470), (345, 640), (190, 760)])))
+one.paste((34, 29, 38), (0, 0), fringe)
+one.paste(one.filter(ImageFilter.MedianFilter(3)), (0, 0), fringe.filter(ImageFilter.MaxFilter(3)))
 one.save('sprites/salasu/ref/salasu_hair_paintover.png')
