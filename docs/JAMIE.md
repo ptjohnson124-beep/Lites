@@ -29,3 +29,9 @@ Feedback: girly but not dainty, heels she can move in; tattoos as a floral sleev
 matching the shoulder flowers; not holding the kit (stow it or hang it from the
 saw); the weight should show; a much higher grade jacket; a small Blackbox ID.
 Edit: `jamie_EDIT_1.txt`.
+
+## Take 2 (`sprites/jamie/ref/jamie_take2.png`)
+Feedback: more small tattoos; the expression isn't Jamie; engine smoke; stronger
+hair sparkles; the faces in the makeup are weak, wants another tell; trousers and
+glasses more her style. Edit: `jamie_EDIT_2.txt`. The new tell (tagged pans and
+kiss-stamped ID tags) is mine.
