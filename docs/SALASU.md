@@ -38,3 +38,9 @@ cheek marks, the sigil's place on her belt. The skull creature is left out.
 `sprites/salasu/ref/salasu_base_take1.png`. Liked; asked for more hanging hair,
 a bigger presence, dark matter skulls and other constructs forming around her,
 and a villainous look (`salasu_EDIT_1.txt`). Darker face veins are my addition.
+
+## Take 2
+`salasu_base_take2.png`: constructs, cruel grin, bigger stance. Too much; the
+user wants take 1 back, keeping only the long hair.
+`salasu_hair_paintover.png` (from `paint_hair.py`) is take 1 with take 2's hair
+traced over, no new generation. Awaiting the user's verdict.
