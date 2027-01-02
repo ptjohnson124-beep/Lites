@@ -225,3 +225,13 @@ something to point at that looks the part. Revisit this before designing
 Unchained — it is no longer just a numeric threshold, it has an infection
 event behind it, and it ties her into the Storm/Wings-virus arc rather than
 sitting alone.
+
+## The Fear Husk (`JUNKYARD DEMON — Fear Husk`, stage 4-2)
+Not part of her and not a second passenger: what she fears, rendered by the
+storm. GIGA's Custodial Shunt had been recording it, and that is where the storm
+got the shape (GM reveal in 4-3). Her true demon state stays tied to the Wings
+virus, which is when this could stop being a husk.
+
+Look: the user's reference, signed by another artist (kept out of the repo;
+credit if shared). Glow moved from magenta to crimson. Maw, red wire and antenna
+spine come from its tracker grafts. Prompt: `kevanna_fear_husk_prompt.txt`.

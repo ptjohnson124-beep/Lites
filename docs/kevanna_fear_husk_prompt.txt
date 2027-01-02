@@ -1,0 +1,41 @@
+A single full-body 2D game sprite of one huge monster on a pure white background,
+tall portrait canvas. Crisp linework, flat cel shading, high detail.
+
+IMAGE A is THE CREATURE: follow its shape, pose and glowing face closely. Leave
+out its coloured background and the signature.
+IMAGE B is only for DRAWING STYLE. Copy nothing else from it.
+
+1. SHAPE (from IMAGE A)
+A massive hunched body, facing the viewer. Shoulders higher than the head, no
+neck. Very long thin arms. The arm on the RIGHT of the picture reaches down and
+plants a splayed claw on the floor; the other limbs crouch beneath the body and
+end in hooked claws. The whole outline is ragged, like furious scratched ink.
+
+2. FACE (the most important part)
+No eyes, no nose. Only the glowing sigil from IMAGE A, drawn sharp and exact:
+two long upswept horns at the outer ends, flat bars running inward, an open
+angular diamond, a four-point star in the middle with a white-hot point, two
+thin crossing glare lines and one thin drip of light hanging below. Crimson red,
+brighter toward the centre. No purple or magenta.
+
+3. BODY
+Dead matte black. Only two very dark tones inside the outline, just enough to
+read the arms, chest and legs. No skin, fur or armour.
+
+4. RED WIRE
+A few loose, torn red wires hang out of the shoulders and wrap one forearm,
+branching like nerves. Thin and sparse.
+
+5. ANTENNA SPINE
+The jagged spikes along the top of its back in IMAGE A are a crown of broken
+black telecom masts with crossbars and snapped cables.
+
+6. MAW
+Below the sigil, a wide shut jaw of steel teeth, barely visible in the black,
+catching a little red light.
+
+DO NOT
+- No background, floor, shadow, smoke, lettering or signature.
+- No glow spreading onto the white; its light falls only on the black body.
+- Do not turn it into a wolf, bull, tiger or knight, and do not tidy its edges.
+- Only one creature. Do not crop the horns, claws or masts.
