@@ -313,4 +313,6 @@ The card text and barcode get painted on after the generation.
 ## Take 1, painted
 `ref/redo_take1.png` is the generation; `ref/redo_painted.png` (from
 `redo_paint.py`) adds the ID card, a crisp 17385 barcode and Chirp's yellow eye,
-at twice the size. The card layout and "V" mark are mine. Awaiting the verdict.
+at twice the size. The card layout and "V" mark are mine.
+
+**APPROVED** as `ref/mika_base_APPROVED.png`.
