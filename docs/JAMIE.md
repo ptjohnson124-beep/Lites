@@ -55,3 +55,9 @@ Later: the mouth on the base sprite was painted bigger. The jacket is to be
 redone from her Picrew one (pink, black trim, silver studs), tailored and with
 no gold: `jamie_EDIT_3.txt`, applied to take 2. Only the new jacket gets moved
 onto the painted sprites.
+
+## Jacket redo (`sprites/jamie/ref/jamie_jacket_take1.png`)
+The user ran `jamie_EDIT_3.txt` on the painted sprite and asked for it to be
+more her style. Only the coat is taken from it. Painted on top (my ideas, not
+yet judged): the peonies from her sleeve as the lining, round studs like her
+hat band, and a silver chain with a star for her star eyes.

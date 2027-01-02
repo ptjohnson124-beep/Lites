@@ -1,9 +1,10 @@
 """Jamie: take 2 as the base, plus the parts of take 3 worth keeping, painted.
 
 Hanging gold bling on her round glasses, engine smoke, bigger hair sparkles,
-the tagged makeup case (kiss prints removed) and her BlackBox ID. Writes her
-unamused face (jamie_painted.png) and a haughty smirk (jamie_haughty.png).
-Run from the repo root. Coordinates are take 2's own (1024x1536).
+the tagged makeup case (kiss prints removed), her redone jacket with a peony
+lining, studs and star chain, and her BlackBox ID. Writes her unamused face
+(jamie_painted.png) and a haughty smirk (jamie_haughty.png).
+Run from the repo root. Coordinates are take 2's own (1024x1536) unless noted.
 """
 import math
 import os
@@ -195,7 +196,7 @@ def star(layer, x, y, ro, ri, fill, line, n=5, rot=-90, width=0.8):
     layer.poly(pts, fill, line, width)
 
 
-def chain(layer, pts):
+def chain(layer, pts, metal=GOLD, ink=INK):
     run, last, i = 0.0, pts[0], 0
     for q in pts[1:]:
         run += math.dist(last, q)
@@ -205,16 +206,123 @@ def chain(layer, pts):
             oval = [(q[0] + rx * math.cos(t) * math.cos(ang) - ry * math.sin(t) * math.sin(ang),
                      q[1] + rx * math.cos(t) * math.sin(ang) + ry * math.sin(t) * math.cos(ang))
                     for t in (k * math.pi / 10 for k in range(21))]
-            layer.line(oval, INK, 2.2)
-            layer.line(oval, GOLD, 1.1)
+            layer.line(oval, ink, 2.2)
+            layer.line(oval, metal, 1.1)
             run, i = 0.0, i + 1
         last = q
+
+
+plain_size = img.size
+
+# ---- her own jacket --------------------------------------------------------------
+# the user's redo of the painted sprite; only the coat is taken from it (these
+# coordinates are output pixels)
+plain = img
+coat = Image.open(R + 'jamie_jacket_take1.png').convert('RGB').resize(plain_size, Image.LANCZOS)
+where = Image.new('L', plain_size, 0)
+d = ImageDraw.Draw(where)
+d.polygon([(1196, 815), (1330, 800), (1420, 820), (1470, 850), (1500, 920), (1580, 1000), (1700, 1100),
+           (1730, 1300), (1700, 1440), (1600, 1500), (1640, 1660), (1660, 1760), (1520, 1790),
+           (1420, 1750), (1360, 1640), (1285, 1500), (1240, 1420), (1180, 1380), (1170, 1250),
+           (1188, 1000), (1196, 900)], fill=255)
+d.polygon([(760, 1060), (900, 1100), (950, 1250), (945, 1420), (900, 1470), (892, 1600), (850, 1760),
+           (800, 1900), (780, 2010), (730, 2200), (560, 2200), (470, 2140), (440, 1990), (468, 1880),
+           (468, 1800), (520, 1640), (600, 1480), (650, 1340), (690, 1200)], fill=255)
+d.polygon([(1336, 836), (1336, 774), (1450, 774), (1450, 836)], fill=255)      # old lapel tip
+d.rectangle((564, 1470, 610, 1530), fill=255)
+d.rectangle((896, 1590, 1040, 1775), fill=0)                       # her ID card
+where = where.filter(ImageFilter.GaussianBlur(1.5))
+
+
+# ---- her own touches on the coat -------------------------------------------------
+def cut_out(pts):
+    """A piece of the sprite (output pixels) with a smooth edge."""
+    m = Image.new('L', (plain.width * 2, plain.height * 2), 0)
+    ImageDraw.Draw(m).polygon([(x * 2, y * 2) for x, y in pts], fill=255)
+    m = m.resize(plain.size, Image.LANCZOS)
+    piece = plain.convert('RGBA')
+    piece.putalpha(m)
+    return piece.crop(m.getbbox())
+
+
+def zz(x, y):                          # traced on a 3x crop of her sleeve
+    return (600 + x / 3, 860 + y / 3)
+
+
+peony = cut_out([zz(*v) for v in (
+    (600, 150), (640, 145), (690, 160), (720, 185), (760, 175), (800, 195), (815, 230), (805, 255),
+    (850, 250), (880, 270), (890, 300), (875, 340), (830, 370), (810, 400), (835, 420), (840, 460),
+    (830, 500), (790, 520), (780, 545), (740, 555), (700, 545), (665, 505), (650, 480), (640, 520),
+    (610, 555), (560, 570), (520, 550), (480, 520), (470, 480), (480, 450), (500, 440), (450, 420),
+    (430, 390), (440, 360), (480, 330), (460, 300), (465, 275), (500, 240), (520, 210), (550, 190))])
+leaf = cut_out([zz(*v) for v in (
+    (335, 600), (355, 560), (390, 520), (440, 495), (490, 495), (520, 520), (500, 560), (450, 590),
+    (390, 605))])
+
+# 1. the lining: her sleeve's peonies, printed on the black satin
+inner = Image.new('L', plain.size, 0)
+ImageDraw.Draw(inner).polygon(
+    [(450 + x / 1.25, 1150 + y / 1.25) for x, y in (
+        (470, 260), (530, 140), (570, 120), (600, 200), (580, 330), (545, 400), (505, 520), (465, 640),
+        (425, 790), (405, 900), (390, 1000), (360, 1100), (340, 1180), (320, 1140), (285, 1080),
+        (240, 1040), (235, 1000), (260, 950), (250, 945), (120, 915), (70, 912), (100, 880),
+        (200, 830), (270, 795), (290, 700), (320, 600), (360, 500), (400, 420), (440, 330))], fill=255)
+
+print_layer = Image.new('RGBA', plain.size, (0, 0, 0, 0))
+for art, x, y, s, turn in (
+        (leaf, 770, 1890, 1.0, 10), (leaf, 668, 1790, 0.9, 150), (leaf, 870, 1600, 0.9, 60),
+        (leaf, 775, 1440, 0.8, -160), (leaf, 880, 1230, 0.7, 20), (leaf, 700, 2010, 0.8, -70),
+        (peony, 736, 1822, 0.92, 18), (peony, 826, 1520, 0.72, -28), (peony, 668, 1975, 0.56, -45),
+        (peony, 884, 1318, 0.58, 35), (peony, 850, 1760, 0.46, 70)):
+    bit = art.resize((round(art.width * s), round(art.height * s)), Image.LANCZOS)
+    bit = bit.rotate(turn, Image.BICUBIC, expand=True)
+    print_layer.alpha_composite(bit, (x - bit.width // 2, y - bit.height // 2))
+
+
+def dress(img):
+    img.paste(coat, (0, 0), where)
+    under = np.asarray(img).astype(float)
+    top = under.max(axis=2)
+    satin = (top < 125) & (np.abs(under[..., 0] - under[..., 2]) < 30)
+    satin = mask_of(satin & (np.asarray(inner) > 0)).filter(ImageFilter.GaussianBlur(0.6))
+    # the satin's own folds and creases darken the print as it crosses them
+    shade = np.clip(under.mean(axis=2) / 62, 0.22, 1.22)[..., None]
+    flowers = np.asarray(print_layer).astype(float)
+    inked = np.clip(flowers[..., :3] * (0.12 + 0.74 * shade), 0, 255)
+    cover = (flowers[..., 3:] / 255) * (np.asarray(satin).astype(float)[..., None] / 255)
+    img.paste(Image.fromarray((under * (1 - cover) + inked * cover).astype(np.uint8)), (0, 0))
+
+
+def o(x, y):                           # output pixels to take 2's coordinates
+    return (x / K, y / K - TOP)
+
+
+def hardware():
+    """Round studs like her hat band, and a star on a silver chain."""
+    ink, metal = (40, 28, 42, 255), (214, 210, 224, 255)
+    studs = Layer((*o(1220, 820), *o(1480, 1340)))
+    for x, y in ((1420, 872), (1398, 936), (1376, 998), (1353, 1060), (1329, 1122), (1304, 1184),
+                 (1282, 1244), (1266, 1300)):
+        cx, cy = o(x, y)
+        studs.ell(cx, cy, 4.3, 4.3, fill=metal, line=ink, width=1.1)
+        studs.ell(cx + 0.7, cy + 0.9, 2.2, 2.2, fill=(150, 130, 152, 255))
+        studs.ell(cx - 1.1, cy - 1.2, 1.4, 1.4, fill=(255, 255, 255, 255))
+    studs.stamp()
+    hang = Layer((*o(1320, 1020), *o(1600, 1300)))
+    chain(hang, bez(o(1478, 1070), o(1448, 1178), o(1346, 1108), 70), metal, ink)
+    chain(hang, bez(o(1508, 1074), o(1534, 1130), o(1522, 1196), 60), metal, ink)
+    cx, cy = o(1521, 1222)
+    star(hang, cx, cy, 13.5, 6.2, metal, ink, width=1.0)
+    star(hang, cx, cy, 6, 2.8, (244, 74, 150, 255), ink, width=0.6)
+    hang.stamp()
 
 
 # her own unamused face is the sprite; the smirk is the alternate for haughty beats
 plain = img
 for name, haughty in (('jamie_painted', False), ('jamie_haughty', True)):
     img = plain.copy()
+    dress(img)
+    hardware()
     if haughty:
         # ---- 6. the smirk ------------------------------------------------------------------
         skin = img.getpixel((int(517 * K), int((256 + TOP) * K)))
