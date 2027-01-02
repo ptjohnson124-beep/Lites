@@ -10,6 +10,7 @@
 1g. Red, Virtual Delegate (APPROVED; see `RED.md`)
 1h. Model Amber (APPROVED; see `AMBER.md`)
 1i. Mika (APPROVED; see `MIKA.md`)
+1j. Max and Vixen (in progress; see `MAX_VIXEN.md`)
 2. Evie (current art is chibi)
 3. The Namesins
 4. Hate Cable Yaviel
