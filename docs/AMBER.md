@@ -13,4 +13,8 @@ them before sharing. Kept out of the repo.
 
 ## Mine, not confirmed
 Android seams, tool belt, trousers and boots (the picture stops at the waist).
-The helmet is shown open so her face shows.
+
+## Take 1
+`sprites/amber/ref/amber_base_take1.png`. Open headpiece was the wrong call: the
+user wants the full mechanical helm seen, as a main part of her
+(`amber_EDIT_1.txt`).
