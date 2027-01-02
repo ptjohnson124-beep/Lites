@@ -7,6 +7,8 @@ Max keeps the hover-ride keys so she won't leave him (really because she can't
 drive). His guitar is his prized possession besides Vixen. She has cyber brass
 knuckles.
 
+Both have darker skin than the reference art.
+
 ## Tracker
 Both jackets stitched by the same hand. Max's knuckles are never clean and he
 arrives with blood on his chin; Vixen is sharper, cleans up after him, and has a
