@@ -24,3 +24,6 @@ build. The partner avatar is left out until the user says how it looks.
 forearm), merged in `red_mesh.png` (`mesh.py`). The user wants a more fitting
 outfit (`red_EDIT_1.txt`: white straitjacket-cut coat with red bleed, my
 proposal; also a stronger eye blur and mouth glitch).
+
+## APPROVED
+`red_base_APPROVED.png`: the outfit edit of `red_mesh.png`.
