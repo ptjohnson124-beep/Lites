@@ -33,3 +33,8 @@ the repo.
 ## Mine, not confirmed
 Legs and boots (the picture stops at the thigh), black veins in place of the
 cheek marks, the sigil's place on her belt. The skull creature is left out.
+
+## Take 1
+`sprites/salasu/ref/salasu_base_take1.png`. Liked; asked for more hanging hair,
+a bigger presence, dark matter skulls and other constructs forming around her,
+and a villainous look (`salasu_EDIT_1.txt`). Darker face veins are my addition.
