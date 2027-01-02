@@ -383,5 +383,10 @@ to show him before the seal fails.
 
 Edit of the accepted corrupted sprite, posed like the user's sketch:
 `john_plain_EDIT.txt`. Tubes are green, blue, violet, as in the sketch and his
-THREE TUBES move; the corrupted sprite has red, amber, blue from the older
-engine block.
+THREE TUBES move. The corrupted sprite was painted red, amber, blue from the
+engine block; its base, both idle sheets, the idle and the tracker atlas are
+now green, blue, violet (`tools/john_tubes.py`).
+
+The tracker's `john` slot had held the Wire-Bound Cantor's atlas since the
+edge clean-up of 11 December (`080ab73`); his own art is back in it, and the
+exports in `sprites/base_export/` are updated to match.
