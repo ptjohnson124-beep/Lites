@@ -32,4 +32,5 @@ Lilac thread, clothes below the jackets, footwear, Vixen holding the blaster.
 `sprites/max/ref/max_take2.png` and `sprites/vixen/ref/vixen_take1.png`, joined by
 `sprites/max_vixen/make_duo.py` into `max_vixen_duo.png`. Vixen stands in front on
 the left, her elbow over his sleeve; her height (a little shorter) is mine.
-Open point: the blaster came out nearly rifle-sized. Awaiting the verdict.
+**APPROVED** by the user: `max_base_APPROVED.png`, `vixen_base_APPROVED.png` and the
+paired image. The blaster stays as drawn.
